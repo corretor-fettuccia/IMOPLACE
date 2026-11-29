@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-11-28T19:14:49.824068+00:00",
+  "geradoEm": "2026-11-29T23:48:04.024903+00:00",
   "total": 29,
   "imoveis": [
     {
@@ -13,13 +13,13 @@
       "destaque": true,
       "tag": "EXCLUSIVIDADE",
       "ordem": 0,
-      "atualizadoEm": "2026-11-26T18:41:56.856Z",
+      "atualizadoEm": "2026-11-29T23:47:03.150Z",
       "tipo": "Casa",
       "condicao": "Usado",
       "titulo": "CASA 4 DORMITÓRIOS COM SUÍTE E TERRENO DE 360m²",
       "descricao": "Imoplace vende: [EXCLUSIVIDADE] Excelente oportunidade para quem procura espaço, estrutura sólida e potencial de ampliação.\nㅤ\nCasa de alvenaria com laje, aproximadamente 130m² de área construída, em terreno de 12x30 metros (360m²).\nㅤ \nO imóvel possui:\n• 4 dormitórios, sendo 1 suíte  (uma das suítes está inacabada no 2º piso.)\n• Banheiro social\n• Área gourmet com churrasqueira\n• Lavabo na área gourmet\n• Lavanderia\n• Garagem coberta até 2 veículos cobertos + 2 veículos descobertos\n• Caixa d'água\n• Rede elétrica revisada 220v e 110v\n• Ar-condicionado\n• Laje com sótão\n• Cercamento completo de PVC\nㅤ\nDiferencial importante:\n• Estrutura já preparada para construção de segundo piso.\nㅤ\nCondições de negociação:\n• Não aceita financiamento\n• Estuda proposta. \n• Aceita veículo como parte do pagamento mediante avaliação.\n• Não possui matrícula individualizada.\n\nAgende visita e aproveite esta oportunidade!",
       "seo": {
-        "titulo": "CASA 3 DORMITÓRIOS COM SUÍTE E TERRENO DE 360m²",
+        "titulo": "Casa 3 Dormitórios com suíte e terreno de 360m² | Canoas-RS",
         "descricao": "Casa de alvenaria com 130m², 4 dormitórios, suíte, terreno de 360m², espaço gourmet, garagem e estrutura para segundo piso. oportunidade! Conheça na Imoplace!"
       },
       "localizacao": {
@@ -43,6 +43,7 @@
       "areaTotal": 360.0,
       "areaUtil": 130.0,
       "comodidades": [
+        "Churrasqueira",
         "Aceita pets",
         "Quintal"
       ],
@@ -73,7 +74,7 @@
       "vendidoEm": "",
       "tarja": "",
       "tarjaTexto": "",
-      "precoAnterior": null,
+      "precoAnterior": 189000.0,
       "grupos": [
         {
           "id": "G6",
