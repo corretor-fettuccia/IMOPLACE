@@ -1,8 +1,8 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-11-29T23:48:04.024903+00:00",
-  "total": 29,
+  "geradoEm": "2026-11-30T14:21:12.981771+00:00",
+  "total": 30,
   "imoveis": [
     {
       "id": "1004",
@@ -3411,6 +3411,143 @@
               "mime": "image/jpeg"
             }
           }
+        }
+      ]
+    },
+    {
+      "id": "1036",
+      "codigo": "apartamento-2-dormitorios-nossa-senhora-das-gracas-canoas-1036",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/apartamento-2-dormitorios-nossa-senhora-das-gracas-canoas-1036/",
+      "destaque": false,
+      "tag": "",
+      "ordem": 0,
+      "atualizadoEm": "2026-11-30T14:20:10.284Z",
+      "tipo": "Apartamento",
+      "condicao": "Usado",
+      "titulo": "Solar dos Imigrantes no bairro Nossa Senhora das Graças, Canoas",
+      "descricao": "Apartamento de 2 dormitórios com escritório à venda no Solar dos Imigrantes, na Rua Padre Anchieta, bairro Nossa Senhora das Graças, em Canoas/RS. Localizado no 4º pavimento, o imóvel é entregue semi-mobiliado e está pronto para morar.\n\nO living em 2 ambientes se integra à cozinha, criando um espaço amplo e funcional para o dia a dia e para receber a família. Além dos 2 dormitórios, o apartamento conta com escritório, ideal para home office, quarto de hóspedes ou closet, banheiro social e área de serviço separada.\n\nConforto e economia: 2 aparelhos de ar-condicionado split e aquecedor a gás Junkers já instalados.\n\nNo condomínio Solar dos Imigrantes: box privativo de garagem coberto, quiosque com churrasqueira, cerca elétrica e portão eletrônico no acesso de veículos.\n\nDestaques do apartamento:\n- 2 dormitórios + escritório\n- Living 2 ambientes com cozinha integrada\n- 1 banheiro social e área de serviço\n- Semimobiliado\n- 2 splits e aquecedor Junkers\n- Sol da tarde na área de serviço\n- Box privativo coberto\n- Quiosque com churrasqueira (no salão de festas e quiosque)\n- Cerca elétrica e portão eletrônico\n- Portaria eletrônica\n\nDetalhamento:\n- 16 Apartamentos\n- 04 Apartamentos por pavimento \n- 04 Pavimentos\n- 03 churrasqueiras no condomínio.\n- Vagas cobertas.\n\nO bairro Nossa Senhora das Graças é residencial e tranquilo, vizinho ao Centro de Canoas, com fácil acesso a comércio, escolas, serviços e transporte.\n\nAgende sua visita com Roberto Fettuccia, corretor de imóveis CRECI 83599-F.",
+      "seo": {
+        "titulo": "Apartamento 2 dormitórios e escritório à venda em Canoas",
+        "descricao": "Apartamento semimobiliado com 2 dormitórios, escritório e box coberto no Solar dos Imigrantes, Nossa Senhora das Graças, Canoas. Agende sua visita!"
+      },
+      "localizacao": {
+        "bairro": "Nossa Senhora das Graças",
+        "cidade": "Canoas",
+        "uf": "RS",
+        "endereco": "Rua Padre Anchieta 129 - Nossa Senhora das Graças, Canoas/RS",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 318000.0,
+      "condominio": 380.0,
+      "iptuAnual": 980.0,
+      "financiamento": true,
+      "permuta": false,
+      "documentacaoEmDia": true,
+      "dormitorios": 2.0,
+      "suites": 0.0,
+      "banheiros": 1.0,
+      "vagas": 1.0,
+      "areaTotal": 87.0,
+      "areaUtil": null,
+      "comodidades": [
+        "Churrasqueira",
+        "Salão de festas",
+        "Quintal",
+        "Perto do metrô"
+      ],
+      "caracteristicasImovel": [
+        "Semi-mobiliado",
+        "2 dormitórios",
+        "escritório",
+        "living 2 ambientes",
+        "cozinha integrada",
+        "1 banheiro",
+        "área de serviço",
+        "2 splits",
+        "aquecedor Junkers"
+      ],
+      "caracteristicasCondominio": [
+        "Box privativo de garagem coberto",
+        "Quiosque com churrasqueira (03)",
+        "Cerca elétrica",
+        "Portão eletrônico no acesso de veículos",
+        "Salão de festas no rooftop",
+        "Quintal no condomínio"
+      ],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": false,
+        "meta": false,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G5",
+          "nome": "Apartamentos usados",
+          "tipo": "Condomínio fechado",
+          "titulo": ""
+        }
+      ],
+      "unidade": "",
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/apartamento-2-dormitorios-nossa-senhora-das-gracas-canoas-1036/imagens/2e608f24-abe1-4833-b7f5-0fcb95076f0a-con-i760d034a17.v1.webp",
+          "legenda": "Sala com living integrado",
+          "alt": "Solar dos Imigrantes no bairro Nossa Senhora das Graças, Canoas — foto 1"
+        },
+        {
+          "arquivo": "imoveis/apartamento-2-dormitorios-nossa-senhora-das-gracas-canoas-1036/imagens/276359ea-e12a-4d86-a13b-70aa5648aa8c-con-ic5bf07c47e.v1.webp",
+          "legenda": "Sala montada",
+          "alt": "Solar dos Imigrantes no bairro Nossa Senhora das Graças, Canoas — foto 2"
+        },
+        {
+          "arquivo": "imoveis/apartamento-2-dormitorios-nossa-senhora-das-gracas-canoas-1036/imagens/bd4c12a2-6f0d-4cae-8435-453af5cbefad-con-i6f1768dda1.v1.webp",
+          "legenda": "Cozinha montada.",
+          "alt": "Solar dos Imigrantes no bairro Nossa Senhora das Graças, Canoas — foto 3"
+        },
+        {
+          "arquivo": "imoveis/apartamento-2-dormitorios-nossa-senhora-das-gracas-canoas-1036/imagens/c6e61d9a-936f-408a-853e-47ec3b9af321-con-i9f5ce46c18.v1.webp",
+          "legenda": "Dormitório mobiliado.",
+          "alt": "Solar dos Imigrantes no bairro Nossa Senhora das Graças, Canoas — foto 4"
+        },
+        {
+          "arquivo": "imoveis/apartamento-2-dormitorios-nossa-senhora-das-gracas-canoas-1036/imagens/682d1367-c372-4648-a1e6-bdf1b5424578-con-i6a50e34974.v1.webp",
+          "legenda": "Dormitório 02",
+          "alt": "Solar dos Imigrantes no bairro Nossa Senhora das Graças, Canoas — foto 5"
+        },
+        {
+          "arquivo": "imoveis/apartamento-2-dormitorios-nossa-senhora-das-gracas-canoas-1036/imagens/d04f7b76-78b9-4659-8ef1-84c3266cff7b-con-i71b59d53b1.v1.webp",
+          "legenda": "Banheiro social",
+          "alt": "Solar dos Imigrantes no bairro Nossa Senhora das Graças, Canoas — foto 6"
+        },
+        {
+          "arquivo": "imoveis/apartamento-2-dormitorios-nossa-senhora-das-gracas-canoas-1036/imagens/002d40c7-b23b-4dbc-8b37-70f6cfb0fc2d-con-i4558c9edab.v1.webp",
+          "legenda": "Área de serviço",
+          "alt": "Solar dos Imigrantes no bairro Nossa Senhora das Graças, Canoas — foto 7"
+        },
+        {
+          "arquivo": "imoveis/apartamento-2-dormitorios-nossa-senhora-das-gracas-canoas-1036/imagens/a425b8db-6731-42d9-9b90-e40d1b39a7b8-con-id3986e90b9.v1.webp",
+          "legenda": "Quiosque com churrasqueira e lavabo",
+          "alt": "Solar dos Imigrantes no bairro Nossa Senhora das Graças, Canoas — foto 8"
+        },
+        {
+          "arquivo": "imoveis/apartamento-2-dormitorios-nossa-senhora-das-gracas-canoas-1036/imagens/d78b5b06-6413-41f4-a987-6f73a331ad9f-con-ie524b37f31.v1.webp",
+          "legenda": "Fachada",
+          "alt": "Solar dos Imigrantes no bairro Nossa Senhora das Graças, Canoas — foto 9"
         }
       ]
     },
