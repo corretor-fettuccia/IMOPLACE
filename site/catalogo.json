@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-11-30T14:21:12.981771+00:00",
+  "geradoEm": "2026-11-30T14:24:01.660581+00:00",
   "total": 30,
   "imoveis": [
     {
@@ -11,9 +11,9 @@
       "status": "publicado",
       "url": "https://imoplace.com.br/imoveis/novo-imovel-1004/",
       "destaque": true,
-      "tag": "EXCLUSIVIDADE",
+      "tag": "🔥Oportunidade🔥",
       "ordem": 0,
-      "atualizadoEm": "2026-11-29T23:47:03.150Z",
+      "atualizadoEm": "2026-11-30T14:22:38.179Z",
       "tipo": "Casa",
       "condicao": "Usado",
       "titulo": "CASA 4 DORMITÓRIOS COM SUÍTE E TERRENO DE 360m²",
@@ -30,7 +30,7 @@
         "lat": null,
         "lng": null
       },
-      "preco": 175000.0,
+      "preco": 169000.0,
       "condominio": null,
       "iptuAnual": null,
       "financiamento": false,
