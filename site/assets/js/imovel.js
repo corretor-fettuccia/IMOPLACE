@@ -69,7 +69,7 @@ function detailsHTML(item,todos) {
   if(num(item.preco)&&item.areaTotal)linhas.push(['Preço por m²',brl(item.preco/item.areaTotal)]);
   if(num(item.condominio))linhas.push(['Condomínio',brl(item.condominio)]);
   if(num(item.iptuAnual))linhas.push(['IPTU anual',brl(item.iptuAnual)]);
-  return `<a class="back" href="${esc(SITE_ROOT)}index.html#imoveis">← Voltar aos resultados</a>
+  return `<a class="back" href="${esc(SITE_ROOT)}#imoveis">← Voltar aos resultados</a>
   ${galleryHTML(item)}
   ${stats?`<div class="stats">${stats}</div>`:''}
   ${faixaHTML(item)}
@@ -157,7 +157,7 @@ det.addEventListener('click',async e=>{
 function marcarSalvo(salvo){const b=$('#save');if(!b)return;b.setAttribute('aria-pressed',String(salvo));const t=b.querySelector('span');if(t)t.textContent=salvo?'Salvo':'Salvar';}
 getCatalog().then(items=>{
   const item=items.find(x=>x.codigo===code);
-  if(!item){det.innerHTML=`<a class="back" href="${SITE_ROOT}index.html#imoveis">← Voltar</a><div class="box"><h3>Imóvel não disponível</h3></div>`;return;}
+  if(!item){det.innerHTML=`<a class="back" href="${SITE_ROOT}#imoveis">← Voltar</a><div class="box"><h3>Imóvel não disponível</h3></div>`;return;}
   currentItem=item;
   document.title=`${item.titulo} | Imoplace`;
   det.innerHTML=detailsHTML(item,items);det.classList.remove('estado-vendido','estado-indisponivel');if(estadoClasse(item))det.classList.add(estadoClasse(item));ImoplaceMidias.iniciar?.(det);

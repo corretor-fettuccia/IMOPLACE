@@ -281,7 +281,7 @@ def detalhe(item, todos=None):
         if isinstance(item.get(campo), (int, float)) and not isinstance(item.get(campo), bool):
             linhas.append((rotulo, brl(item[campo])))
     valores_box = ('<div class="box imovel-valores"><h3>Valores</h3><dl class="vals">' + ''.join(f'<dt>{r}</dt><dd>{v}</dd>' for r, v in linhas) + '</dl></div>') if linhas else ''
-    return f'''<a class="back" href="{RAIZ_REL}index.html#imoveis">← Voltar aos resultados</a>
+    return f'''<a class="back" href="{RAIZ_REL}#imoveis">← Voltar aos resultados</a>
 {_galeria(item)}
 {stats}
 {_faixa(item)}
@@ -376,8 +376,8 @@ def pagina(item, conf, todos=None):
 </head>
 <body>
 <header class="bar"><div class="wrap">
-<a href="{RAIZ_REL}index.html" class="logo" aria-label="Imoplace, página inicial"><img src="{RAIZ_REL}assets/img/logo.png" alt="" width="50" height="44"><span>Imoplace</span></a>
-<nav aria-label="Principal"><a href="{RAIZ_REL}noticias/">Notícias</a><a href="{RAIZ_REL}index.html#imoveis">Comprar</a><a href="{RAIZ_REL}index.html?categoria=lancamento#imoveis">Lançamentos</a></nav>
+<a href="{RAIZ_REL}" class="logo" aria-label="Imoplace, página inicial"><img src="{RAIZ_REL}assets/img/logo.png" alt="" width="50" height="44"><span>Imoplace</span></a>
+<nav aria-label="Principal"><a href="{RAIZ_REL}noticias/">Notícias</a><a href="{RAIZ_REL}#imoveis">Comprar</a><a href="{RAIZ_REL}?categoria=lancamento#imoveis">Lançamentos</a></nav>
 <div class="actions"><a class="btn btn-accent" href="{RAIZ_REL}anunciar/">Anuncie seu imóvel</a></div>
 </div></header>
 <main class="wrap {estado_classe(item)}" id="det">{detalhe(item, todos)}</main>
@@ -398,7 +398,7 @@ def redirecionamento(destino_rel: str, conf) -> str:
     url = f'{conf["urlPublica"]}/{destino_rel}'
     return f'''<!doctype html>
 <html lang="pt-BR"><head><meta charset="utf-8"><title>Imóvel mudou de endereço</title>
-<meta name="robots" content="noindex,follow"><link rel="canonical" href="{h(url)}">
+<link rel="canonical" href="{h(url)}">
 <meta http-equiv="refresh" content="0; url={h(url)}"></head>
 <body><p>Este imóvel mudou de endereço: <a href="{h(url)}">{h(url)}</a></p></body></html>
 '''
