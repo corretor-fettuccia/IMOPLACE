@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-11-30T15:31:27.677705+00:00",
+  "geradoEm": "2026-11-30T18:34:11.833687+00:00",
   "total": 31,
   "imoveis": [
     {
@@ -3423,7 +3423,7 @@
       "destaque": false,
       "tag": "Sem condomínio",
       "ordem": 0,
-      "atualizadoEm": "2026-11-30T15:30:23.456Z",
+      "atualizadoEm": "2026-11-30T18:33:19.787Z",
       "tipo": "Casa",
       "condicao": "Usado",
       "titulo": "Casa térrea de 2 dormitórios sem condomínio no Niterói, Canoas",
@@ -3482,8 +3482,8 @@
       },
       "disponibilidade": "in_stock",
       "vendidoEm": "",
-      "tarja": "",
-      "tarjaTexto": "",
+      "tarja": "personalizada",
+      "tarjaTexto": "Ganha Brinde!",
       "precoAnterior": null,
       "grupos": [
         {
