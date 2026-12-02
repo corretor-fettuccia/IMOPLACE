@@ -1,8 +1,8 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-02T16:42:15.223911+00:00",
-  "total": 32,
+  "geradoEm": "2026-12-02T16:50:07.715133+00:00",
+  "total": 33,
   "imoveis": [
     {
       "id": "1004",
@@ -3411,6 +3411,141 @@
               "mime": "image/jpeg"
             }
           }
+        }
+      ]
+    },
+    {
+      "id": "1039",
+      "codigo": "floresta-dos-platanos-1039-1039",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/floresta-dos-platanos-1039-1039/",
+      "destaque": false,
+      "tag": "",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-02T16:49:36.653Z",
+      "tipo": "Terreno",
+      "condicao": "Novo",
+      "titulo": "Floresta dos platanos - 1039",
+      "descricao": "Floresta dos Plátanos - Nova Santa Rita - Aceita Aquisição de terreno e construção - Minha Casa Minha Vida\n\nTerrenos planejados | Loteamento residencial com infraestrutura completa e alto potencial de valorização\n\n##MEDIDAS.\nFrente e fundos - 7,50m\nLado direito - 32m\nLado esquerdo - 29m \n\nDestaques / Atributos principais\n\nLoteamento planejado com infraestrutura completa: \n⏺ ruas pavimentadas\n⏺ rede de água\n⏺ rede de esgoto\n⏺ elétrica\n⏺ iluminação pública.\n\n➩ Lotes prontos para construir em várias metragens (ex.: 150 m² - 7,5 x 20 m, até lotes maiores ~245 m²), terrenos altos e com boa drenagem.\n➩ Áreas de lazer e praças previstas - projeto com espaços de convivência, oferecendo qualidade de vida, contato com a natureza e ambientes para família e crianças.\n➩ Localização estrategicamente conectada: próximo à BR-386 e a poucos minutos de Canoas e do comércio regional - acesso que favorece deslocamento e valorização.\n➩ Condições comerciais atrativas: lotes com escritura, possibilidade de financiamento (vários anúncios mencionam opções e parcerias com instituições).\n\nDescrição completa:\nDescubra o Floresta dos Plátanos, um loteamento pensado para quem busca equilíbrio entre tranquilidade, segurança e conveniência. Localizado em Nova Santa Rita, o empreendimento oferece lotes com topografia elevada e dimensões ideais para projetos familiares modernos - da casa compacta ao projeto sob medida - todos com documentação regular e prontos para construção.\n\nO projeto foi concebido com infraestrutura completa: vias asfaltadas, rede de água e esgoto, energia e iluminação pública, além de reservação e ações de drenagem que favorecem terrenos mais secos e prontos para erguer sua residência. \n\nA localização é um dos grandes diferenciais: sensação de bairro residencial tranquilo com acesso rápido às rodovias principais (BR-386) e às facilidades de Canoas e municípios vizinhos - ideal para quem trabalha na região metropolitana e deseja voltar para um lar conectado à natureza. Corretores locais destacam a oferta de lotes em diferentes tamanhos (150 m² a terrenos maiores), com alternativas de pagamento e possibilidades de financiamento. Por isso, além de ser um local para morar, o Floresta dos Plátanos também se apresenta como investimento com potencial de valorização.\n\nPara o comprador exigente\n⏺ Terrenos entregues com escritura definitiva (verificar lote específico).\n⏺ Projeto urbanístico com ruas planejadas, iluminação e praças - ideal para famílias.\n⏺ Facilidade de acesso ao comércio, escolas e transporte local.\n⏺ Condições comerciais flexíveis (consultar disponibilidade atual do lote e possibilidades de financiamento).\n\nGaranta seu lote no Floresta dos Plátanos - terrenos prontos para construir, com infraestrutura completa e localização estratégica. Entre em contato agora para verificar lotes disponíveis, plantas e condições de financiamento.",
+      "seo": {
+        "titulo": "TERRENO - FLORESTA DOS PLATANOS - NOVA SANTA RITA",
+        "descricao": "Lotes para construção - Aceita construção financiada inclusive minha casa minha vida. O melhor de tudo está a minutos de canoas, não alagou, região alta e seca!"
+      },
+      "localizacao": {
+        "bairro": "Caju",
+        "cidade": "Nova santa rita",
+        "uf": "RS",
+        "endereco": "floresta dos platanos - nova santa rita - rs",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 106000.0,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": true,
+      "permuta": false,
+      "documentacaoEmDia": true,
+      "dormitorios": null,
+      "suites": null,
+      "banheiros": null,
+      "vagas": null,
+      "areaTotal": null,
+      "areaUtil": null,
+      "comodidades": [],
+      "caracteristicasImovel": [
+        "Aceita financiamento",
+        "Aquisição e construção",
+        "FGTS",
+        "Minha casa minha vida construção"
+      ],
+      "caracteristicasCondominio": [
+        "Ruas pavimentadas",
+        "Rede de água",
+        "Rede de esgoto",
+        "Internet fibra ótica",
+        "Rede elétrica",
+        "Iluminação pública",
+        "Praças e áreas verdes",
+        "Livre de alagamento."
+      ],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": false,
+        "meta": false,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "personalizada",
+      "tarjaTexto": "Terreno e construção",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G11",
+          "nome": "Floresta dos platanos",
+          "tipo": "Loteamento",
+          "titulo": ""
+        },
+        {
+          "id": "G4",
+          "nome": "Loteamento",
+          "tipo": "Loteamento",
+          "titulo": ""
+        }
+      ],
+      "unidade": "",
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/floresta-dos-platanos-1039-1039/imagens/46b25593-4faf-4c54-ba31-418bef667258-con-i610795945f.v1.webp",
+          "legenda": "Foto 1",
+          "alt": "Floresta dos platanos - 1039 — foto 1"
+        },
+        {
+          "arquivo": "imoveis/floresta-dos-platanos-1039-1039/imagens/055c2bc3-bda4-4a0c-9a8a-87139e05ef6a-con-i9ccfb9795f.v1.webp",
+          "legenda": "Lazer",
+          "alt": "Floresta dos platanos - 1039 — foto 2"
+        },
+        {
+          "arquivo": "imoveis/floresta-dos-platanos-1039-1039/imagens/56d92ce7-3fbe-4f5b-a2a1-8a735023de75-con-id7a35915cc.v1.webp",
+          "legenda": "Áreas verdes",
+          "alt": "Floresta dos platanos - 1039 — foto 3"
+        },
+        {
+          "arquivo": "imoveis/floresta-dos-platanos-1039-1039/imagens/911cbf16-956a-48a3-bf00-6c40d1e7219f-con-i5b1a167c37.v1.webp",
+          "legenda": "Áreas de lazer",
+          "alt": "Floresta dos platanos - 1039 — foto 4"
+        },
+        {
+          "arquivo": "imoveis/floresta-dos-platanos-1039-1039/imagens/a1d518bd-5794-4a33-af21-0fdb528a369b-con-i4cd0df8428.v1.webp",
+          "legenda": "Ruas Pavimentadas",
+          "alt": "Floresta dos platanos - 1039 — foto 5"
+        },
+        {
+          "arquivo": "imoveis/floresta-dos-platanos-1039-1039/imagens/big-20cf775fa6b5dfe621ade096f5d85d52-con-i2028358954.v1.webp",
+          "legenda": "Perto de tudo",
+          "alt": "Floresta dos platanos - 1039 — foto 6"
+        },
+        {
+          "arquivo": "imoveis/floresta-dos-platanos-1039-1039/imagens/big-a21e50bc0d0f25ac2317ba6292e7d139-con-if82d7ffd24.v1.webp",
+          "legenda": "Bairro planejado",
+          "alt": "Floresta dos platanos - 1039 — foto 7"
+        },
+        {
+          "arquivo": "imoveis/floresta-dos-platanos-1039-1039/imagens/big-c66fdf193767d60716017387eb0c8187-con-ie294924052.v1.webp",
+          "legenda": "o que encontra",
+          "alt": "Floresta dos platanos - 1039 — foto 8"
+        },
+        {
+          "arquivo": "imoveis/floresta-dos-platanos-1039-1039/imagens/big-f1192d46328b86894a988e136ee8e4e2-con-icfb4d6da76.v1.webp",
+          "legenda": "Um ótimo lugar para morar.",
+          "alt": "Floresta dos platanos - 1039 — foto 9"
         }
       ]
     },
