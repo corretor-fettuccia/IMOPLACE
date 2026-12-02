@@ -1,8 +1,8 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-02T19:29:46.739991+00:00",
-  "total": 36,
+  "geradoEm": "2026-12-02T19:53:41.005840+00:00",
+  "total": 38,
   "imoveis": [
     {
       "id": "1004",
@@ -3411,6 +3411,250 @@
               "mime": "image/jpeg"
             }
           }
+        }
+      ]
+    },
+    {
+      "id": "1044",
+      "codigo": "paradis-canoas-1044",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/paradis-canoas-1044/",
+      "destaque": false,
+      "tag": "",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-02T19:52:37.387Z",
+      "tipo": "Terreno",
+      "condicao": "Novo",
+      "titulo": "Paradis Canoas | Lotes a partir de 200 m² em bairro planejado - L11-Q B10",
+      "descricao": "O Paradis Canoas é um loteamento residencial já entregue no Parque Ozanan, com terrenos a partir de 200 m². É uma opção para quem quer construir uma casa com planta própria e aproveitar o terreno para ter pátio, jardim ou área de lazer, conforme as regras de construção aplicáveis ao lote.\n\n## DETALHE DA UNIDADE. \n🠶 Área - 200.00M² \n🠶 Frente - 8.00m\n🠶 Profundidade - 25.00m\n\nO que o loteamento oferece?\nAs ruas são asfaltadas e contam com iluminação pública, rede elétrica, água, esgoto e drenagem. O bairro tem áreas verdes, praça de convivência, playground e quadra poliesportiva.\n\nComo é o entorno?\nA BR-118 é uma referência de acesso para os deslocamentos pela Região Metropolitana. No dia a dia, o IFRS Campus Canoas e a Ulbra são referências de ensino na região. O Centro de Canoas concentra comércio e serviços, e o acesso à Refap e ao polo industrial é relevante para quem trabalha nessa parte da cidade.\n\nQuais são as formas de pagamento?\n⮩ Parcelamento direto - Estuda proposta.\n⮩ Aquisição de terreno e construção - Financiamento pelo Minha Casa Minha Vida - Faixa 3\n⮩ Aquisição de terreno e construção - Financiamento pelo Minha Casa Minha Vida - Faixa 4\n⮩ Aquisição de terreno e construção - Financiamento pelo Pró-Cotista\n⮩ Aquisição de terreno e construção - Financiamento pelo SBPE (25% antecipação da obra)\n⮩ Aquisição de terreno e construção - Financiamento pela aquisição direta (só FGTS)\n⮩ Financiamento de lote urbano (Não pode usar FGTS)\n⮩ Aquisição por carta de consórcio contemplada.\n\nComo funciona a aquisição de terreno e construção?\nSe a ideia é comprar o lote e já construir, a modalidade Aquisição de Terreno e Construção da CAIXA permite incluir a compra do terreno e a execução da casa no mesmo financiamento. A contratação depende da análise de crédito, da documentação do lote e da aprovação do projeto e do orçamento da obra. O banco libera os recursos da construção em etapas, conforme o avanço verificado no cronograma. O uso do FGTS pode ser avaliado quando o comprador e a operação atendem às regras da modalidade.\n\nFale pelo WhatsApp para consultar os lotes disponíveis, comparar as condições de pagamento ou agendar uma visita ao Paradis Canoas.",
+      "seo": {
+        "titulo": "Paradis Canoas | Lotes a partir de 200 m² - Casa na planta | L10 - QB1",
+        "descricao": "Lotes a partir de 200 m² no Paradis Canoas, com infraestrutura entregue. Consulte parcelamento direto e financiamento de terreno e construção - MCMV e FGTS."
+      },
+      "localizacao": {
+        "bairro": "Parque Ozanan",
+        "cidade": "Canoas",
+        "uf": "RS",
+        "endereco": "Loteamento Paradis Canoas, Parque Ozanan, Canoas/RS",
+        "lat": -29.8836341,
+        "lng": -51.1413362
+      },
+      "preco": 145000.0,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": true,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": null,
+      "suites": null,
+      "banheiros": null,
+      "vagas": null,
+      "areaTotal": 200.0,
+      "areaUtil": null,
+      "comodidades": [
+        "Playground"
+      ],
+      "caracteristicasImovel": [],
+      "caracteristicasCondominio": [
+        "Ruas asfaltadas",
+        "Iluminação pública",
+        "Rede de água e esgoto",
+        "Drenagem",
+        "Áreas verdes",
+        "Praça de convivência",
+        "Playground",
+        "Quadra poliesportiva"
+      ],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": false,
+        "meta": false,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "personalizada",
+      "tarjaTexto": "200m² (8x25)",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G9",
+          "nome": "Bairro planejado",
+          "tipo": "Bairro",
+          "titulo": ""
+        },
+        {
+          "id": "G12",
+          "nome": "Paradis Canoas",
+          "tipo": "Condomínio",
+          "titulo": ""
+        }
+      ],
+      "unidade": "",
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/paradis-canoas-1044/imagens/attxzdvgt7621nav7-i82f49e8555.v1.webp",
+          "legenda": "Paradis Canoas",
+          "alt": "Paradis Canoas | Lotes a partir de 200 m² em bairro planejado - L11-Q B10 — foto 1"
+        },
+        {
+          "arquivo": "imoveis/paradis-canoas-1044/imagens/canoas-3-convertido-i9341679451.v1.webp",
+          "legenda": "Foto 2",
+          "alt": "Paradis Canoas | Lotes a partir de 200 m² em bairro planejado - L11-Q B10 — foto 2"
+        },
+        {
+          "arquivo": "imoveis/paradis-canoas-1044/imagens/canoas-11-convertido-i8f28d0c3c8.v1.webp",
+          "legenda": "Foto 3",
+          "alt": "Paradis Canoas | Lotes a partir de 200 m² em bairro planejado - L11-Q B10 — foto 3"
+        },
+        {
+          "arquivo": "imoveis/paradis-canoas-1044/imagens/canoas-16-convertido-ib8552fa0b4.v1.webp",
+          "legenda": "Foto 4",
+          "alt": "Paradis Canoas | Lotes a partir de 200 m² em bairro planejado - L11-Q B10 — foto 4"
+        },
+        {
+          "arquivo": "imoveis/paradis-canoas-1044/imagens/canoas-18-convertido-i6eaa0aa0ca.v1.webp",
+          "legenda": "Foto 5",
+          "alt": "Paradis Canoas | Lotes a partir de 200 m² em bairro planejado - L11-Q B10 — foto 5"
+        },
+        {
+          "arquivo": "imoveis/paradis-canoas-1044/imagens/canoas-20-convertido-i2c2827b766.v1.webp",
+          "legenda": "Foto 6",
+          "alt": "Paradis Canoas | Lotes a partir de 200 m² em bairro planejado - L11-Q B10 — foto 6"
+        },
+        {
+          "arquivo": "imoveis/paradis-canoas-1044/imagens/canoas-24-convertido-i17dceb4a01.v1.webp",
+          "legenda": "Foto 7",
+          "alt": "Paradis Canoas | Lotes a partir de 200 m² em bairro planejado - L11-Q B10 — foto 7"
+        }
+      ]
+    },
+    {
+      "id": "1043",
+      "codigo": "paradis-canoas-1043-1043",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/paradis-canoas-1043-1043/",
+      "destaque": false,
+      "tag": "",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-02T19:52:55.763Z",
+      "tipo": "Terreno",
+      "condicao": "Novo",
+      "titulo": "Paradis Canoas | Lotes a partir de 200 m² em bairro planejado (cópia)",
+      "descricao": "O Paradis Canoas é um loteamento residencial já entregue no Parque Ozanan, com terrenos a partir de 200 m². É uma opção para quem quer construir uma casa com planta própria e aproveitar o terreno para ter pátio, jardim ou área de lazer, conforme as regras de construção aplicáveis ao lote.\n\n## DETALHE DA UNIDADE. \n🠶 Área - 200.00M² \n🠶 Frente - 8.00m\n🠶 Profundidade - 25.00m\n\nO que o loteamento oferece?\nAs ruas são asfaltadas e contam com iluminação pública, rede elétrica, água, esgoto e drenagem. O bairro tem áreas verdes, praça de convivência, playground e quadra poliesportiva.\n\nComo é o entorno?\nA BR-118 é uma referência de acesso para os deslocamentos pela Região Metropolitana. No dia a dia, o IFRS Campus Canoas e a Ulbra são referências de ensino na região. O Centro de Canoas concentra comércio e serviços, e o acesso à Refap e ao polo industrial é relevante para quem trabalha nessa parte da cidade.\n\nQuais são as formas de pagamento?\n⮩ Parcelamento direto - Estuda proposta.\n⮩ Aquisição de terreno e construção - Financiamento pelo Minha Casa Minha Vida - Faixa 3\n⮩ Aquisição de terreno e construção - Financiamento pelo Minha Casa Minha Vida - Faixa 4\n⮩ Aquisição de terreno e construção - Financiamento pelo Pró-Cotista\n⮩ Aquisição de terreno e construção - Financiamento pelo SBPE (25% antecipação da obra)\n⮩ Aquisição de terreno e construção - Financiamento pela aquisição direta (só FGTS)\n⮩ Financiamento de lote urbano (Não pode usar FGTS)\n⮩ Aquisição por carta de consórcio contemplada.\n\nComo funciona a aquisição de terreno e construção?\nSe a ideia é comprar o lote e já construir, a modalidade Aquisição de Terreno e Construção da CAIXA permite incluir a compra do terreno e a execução da casa no mesmo financiamento. A contratação depende da análise de crédito, da documentação do lote e da aprovação do projeto e do orçamento da obra. O banco libera os recursos da construção em etapas, conforme o avanço verificado no cronograma. O uso do FGTS pode ser avaliado quando o comprador e a operação atendem às regras da modalidade.\n\nFale pelo WhatsApp para consultar os lotes disponíveis, comparar as condições de pagamento ou agendar uma visita ao Paradis Canoas.",
+      "seo": {
+        "titulo": "Paradis Canoas | Lotes a partir de 200 m² - Casa na planta",
+        "descricao": "Lotes a partir de 200 m² no Paradis Canoas, com infraestrutura entregue. Consulte parcelamento direto e financiamento de terreno e construção - MCMV e FGTS."
+      },
+      "localizacao": {
+        "bairro": "Parque Ozanan",
+        "cidade": "Canoas",
+        "uf": "RS",
+        "endereco": "Loteamento Paradis Canoas, Parque Ozanan, Canoas/RS",
+        "lat": -29.8836341,
+        "lng": -51.1413362
+      },
+      "preco": 145000.0,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": true,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": null,
+      "suites": null,
+      "banheiros": null,
+      "vagas": null,
+      "areaTotal": 200.0,
+      "areaUtil": null,
+      "comodidades": [
+        "Playground"
+      ],
+      "caracteristicasImovel": [],
+      "caracteristicasCondominio": [
+        "Ruas asfaltadas",
+        "Iluminação pública",
+        "Rede de água e esgoto",
+        "Drenagem",
+        "Áreas verdes",
+        "Praça de convivência",
+        "Playground",
+        "Quadra poliesportiva"
+      ],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": false,
+        "meta": false,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "personalizada",
+      "tarjaTexto": "200m² (8x25)",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G9",
+          "nome": "Bairro planejado",
+          "tipo": "Bairro",
+          "titulo": ""
+        },
+        {
+          "id": "G12",
+          "nome": "Paradis Canoas",
+          "tipo": "Condomínio",
+          "titulo": ""
+        }
+      ],
+      "unidade": "",
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/paradis-canoas-1043-1043/imagens/attxzdvgt7621nav7-ifa70c1d0e8.v1.webp",
+          "legenda": "Paradis Canoas",
+          "alt": "Paradis Canoas | Lotes a partir de 200 m² em bairro planejado (cópia) — foto 1"
+        },
+        {
+          "arquivo": "imoveis/paradis-canoas-1043-1043/imagens/canoas-3-convertido-ic82b2fcc7d.v1.webp",
+          "legenda": "Foto 2",
+          "alt": "Paradis Canoas | Lotes a partir de 200 m² em bairro planejado (cópia) — foto 2"
+        },
+        {
+          "arquivo": "imoveis/paradis-canoas-1043-1043/imagens/canoas-11-convertido-iccfd4ac724.v1.webp",
+          "legenda": "Foto 3",
+          "alt": "Paradis Canoas | Lotes a partir de 200 m² em bairro planejado (cópia) — foto 3"
+        },
+        {
+          "arquivo": "imoveis/paradis-canoas-1043-1043/imagens/canoas-16-convertido-id29837e0c2.v1.webp",
+          "legenda": "Foto 4",
+          "alt": "Paradis Canoas | Lotes a partir de 200 m² em bairro planejado (cópia) — foto 4"
+        },
+        {
+          "arquivo": "imoveis/paradis-canoas-1043-1043/imagens/canoas-18-convertido-ide0b0d4c60.v1.webp",
+          "legenda": "Foto 5",
+          "alt": "Paradis Canoas | Lotes a partir de 200 m² em bairro planejado (cópia) — foto 5"
+        },
+        {
+          "arquivo": "imoveis/paradis-canoas-1043-1043/imagens/canoas-20-convertido-i97af4b4cbc.v1.webp",
+          "legenda": "Foto 6",
+          "alt": "Paradis Canoas | Lotes a partir de 200 m² em bairro planejado (cópia) — foto 6"
+        },
+        {
+          "arquivo": "imoveis/paradis-canoas-1043-1043/imagens/canoas-24-convertido-i49761500f6.v1.webp",
+          "legenda": "Foto 7",
+          "alt": "Paradis Canoas | Lotes a partir de 200 m² em bairro planejado (cópia) — foto 7"
         }
       ]
     },
