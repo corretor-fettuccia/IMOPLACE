@@ -1,8 +1,8 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-03T02:53:56.935845+00:00",
-  "total": 41,
+  "geradoEm": "2026-12-03T03:07:21.235288+00:00",
+  "total": 42,
   "imoveis": [
     {
       "id": "1004",
@@ -3750,6 +3750,93 @@
           "arquivo": "imoveis/terreno-484m2-canoas-niteroi-1047/imagens/big-207e36caa2d9f3256916c62cb7559ece-ie823fea067.v1.webp",
           "legenda": "Foto 2",
           "alt": "Lote urbano de 484 m² | Niterói - Canoas — foto 2"
+        }
+      ]
+    },
+    {
+      "id": "1046",
+      "codigo": "terreno-510m2-estancia-velha-canoas-1046",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/terreno-510m2-estancia-velha-canoas-1046/",
+      "destaque": false,
+      "tag": "",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-03T03:06:11.948Z",
+      "tipo": "Terreno",
+      "condicao": "Usado",
+      "titulo": "Terreno de 510 m² próximo à Av. Santos Ferreira | Estância Velha, Canoas",
+      "descricao": "[VENDA] Terreno 510m² | 15m de Frente | Estância Velha | Canoas/RS | FGTS | Financiamento\n\nTerreno Urbano - Estância Velha | Canoas/RS\n Rua Cel. Lafayette Cruz - Estância Velha, Canoas/RS\n\nExcelente oportunidade para quem deseja construir uma residência personalizada em uma das regiões mais valorizadas e consolidadas de Canoas.\n\nCom 510m² de área total e 15 metros de frente, este terreno oferece dimensões ideais para desenvolver um projeto residencial de alto padrão, com ampla liberdade para integrar garagem, piscina, área gourmet, jardim e ambientes planejados conforme o estilo de vida da família.\n\nSua topografia favorece a construção e proporciona excelente aproveitamento do lote, reduzindo adaptações e ampliando as possibilidades arquitetônicas.\n\nUm dos grandes diferenciais é a possibilidade de utilizar a modalidade Aquisição de Terreno e Construção, permitindo financiar a compra do terreno juntamente com a construção da nova residência. Em vez de investir em um imóvel antigo e gastar com reformas, você constrói uma casa moderna, eficiente e totalmente adequada às suas necessidades.\n\nA localização agrega ainda mais valor ao investimento. Situado em uma região residencial elevada e consolidada, o imóvel possui fácil acesso à Avenida Santos Ferreira, BR-116, ParkShopping Canoas, escolas, supermercados, farmácias, comércio, serviços e transporte público, oferecendo mobilidade, conveniência e excelente perspectiva de valorização.\n\nCaracterísticas\n🞦 Área total: 510m²\n🞦 Frente: 15 metros\n🞦 Fundos: 15 metros\n🞦 Frente Leste (sol da manhã)\n🞦 Excelente aproveitamento construtivo\n🞦 Topografia favorável\n🞦 Vocação residencial\n\nIdeal para projetos personalizados\n\nPróximo de\n❱ Avenida Santos Ferreira (a 1 quadra da avenida)\n❱ ParkShopping Canoas (aprox. 5 minutos)\n❱ BR-116\n❱ Escolas\n❱ Supermercados\n❱ Farmácias\n❱ Comércio e serviços\n❱ Transporte público\n\nIndicado para\n⮩ Residência personalizada\n⮩ Sobrado de alto padrão\n⮩ Casa com piscina e área gourmet\n⮩ Aquisição de Terreno e Construção\n⮩ Investidores\n⮩ Formação de patrimônio\n\nCondições de aquisição\n⮩ Aceita financiamento bancário\n⮩ Permite utilização do FGTS conforme regras da instituição financeira\n⮩ Modalidade Aquisição de Terreno e Construção disponível\n\nValor de venda: R$ 380.000,00\n\nDiferencial estratégico\nMais do que comprar um terreno, esta é a oportunidade de construir um patrimônio planejado desde o primeiro dia.\n\nAo optar pela modalidade Terreno e Construção, você transforma um lote bem localizado em uma residência nova, com arquitetura personalizada, melhor eficiência construtiva, menor necessidade de reformas futuras e maior potencial de valorização.\n\nNão escolha apenas um terreno. Escolha a estratégia que permitirá construir o imóvel certo, no lugar certo e da forma mais inteligente.\n\nPare de adaptar seus sonhos ao imóvel que existe. Construa exatamente o imóvel que você deseja.",
+      "seo": {
+        "titulo": "Terreno 510m² em Canoas | Santos Ferreira | Financiamento",
+        "descricao": "Terreno de 510m² com 15m de frente em Estância Velha, Canoas. Aceita financiamento, FGTS e modalidade Terreno e Construção. Saiba mais!"
+      },
+      "localizacao": {
+        "bairro": "Estância Velha",
+        "cidade": "Canoas",
+        "uf": "RS",
+        "endereco": "Rua Coronel Lafayette Cruz - Estância Velha, Canoas/RS",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 380000.0,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": true,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": null,
+      "suites": null,
+      "banheiros": null,
+      "vagas": null,
+      "areaTotal": 510.0,
+      "areaUtil": null,
+      "comodidades": [],
+      "caracteristicasImovel": [
+        "510m²",
+        "Frente 15m",
+        "Profundidade 34m",
+        "Aceita Financiamento",
+        "Frente Leste (sol manhã)",
+        "Vocação residencial"
+      ],
+      "caracteristicasCondominio": [],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": false,
+        "meta": false,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G4",
+          "nome": "Loteamento",
+          "tipo": "Loteamento",
+          "titulo": ""
+        }
+      ],
+      "unidade": "",
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/terreno-510m2-estancia-velha-canoas-1046/imagens/big-ba631be8d1773af5ff7d690b042ddadd-i45fd28ec66.v1.webp",
+          "legenda": "Foto 1",
+          "alt": "Terreno de 510 m² próximo à Av. Santos Ferreira | Estância Velha, Canoas — foto 1"
+        },
+        {
+          "arquivo": "imoveis/terreno-510m2-estancia-velha-canoas-1046/imagens/big-d9101dc93f8b063c98a276596f10fd1e-i1ccce6fef0.v1.webp",
+          "legenda": "Foto 2",
+          "alt": "Terreno de 510 m² próximo à Av. Santos Ferreira | Estância Velha, Canoas — foto 2"
         }
       ]
     },
