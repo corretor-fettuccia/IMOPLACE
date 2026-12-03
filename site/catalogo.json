@@ -1,8 +1,8 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-03T03:20:10.315698+00:00",
-  "total": 43,
+  "geradoEm": "2026-12-03T03:34:35.578168+00:00",
+  "total": 44,
   "imoveis": [
     {
       "id": "1004",
@@ -6642,6 +6642,178 @@
           "arquivo": "imoveis/novo-imovel-1021/imagens/smart-plant-plant-2-fullimage-7-ibb5a0abfcc.v1.webp",
           "legenda": "Foto 12",
           "alt": "Mezzano Domingos Martins | 2 dormitórios com suíte e rooftop | Centro de Canoas — foto 12"
+        }
+      ]
+    },
+    {
+      "id": "1019",
+      "codigo": "area-rural-sentinela-do-sul-1019",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/area-rural-sentinela-do-sul-1019/",
+      "destaque": false,
+      "tag": "",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-03T03:33:30.035Z",
+      "tipo": "Terreno",
+      "condicao": "Usado",
+      "titulo": "Área rural de 8,1 hectares a 1,3 km do Centro | Sentinela do Sul",
+      "descricao": "Imoplace Vende | Área rural de aproximadamente 8,1 hectares em Sentinela do Sul\n\nLocalização e acesso\n• A 1,3 km do Centro de Sentinela do Sul\n• Parte do trajeto em calçamento\n• Acesso rápido à BR-116  \n\nCaracterísticas da propriedade\n• Área produtiva com trechos de mata nativa\n• Solo arenoso, com potencial para cultivo de aipim, milho, batata, feijão, tabaco e batata yacon\n• Área úmida com potencial para cultivo de arroz caixinho  \n\nInfraestrutura\n• Casa de moradia\n• Internet por fibra óptica instalada\n• Dois poços artesianos com boa disponibilidade de água\n• Estufas para secagem de tabaco  \n\nLogística agrícola\n• Região com atividade agrícola e apoio da Prefeitura ao escoamento de hortifrutigranjeiros\n• Rotas de escoamento para municípios como Tapes e Esteio  \n\nDocumentação e negociação\n• Matrícula e escritura informadas como regularizadas\n• Aceita permuta por casa na praia em Santa Catarina\n• Valor de venda de R$ 425.531,91\n\nEntre em contato para agendar uma visita e conferir a documentação.",
+      "seo": {
+        "titulo": "Área rural de 8,1 hectares em Sentinela do Sul",
+        "descricao": "Propriedade com área produtiva, trechos de mata nativa e parte do acesso por via calçada. Consulte as condições de venda."
+      },
+      "localizacao": {
+        "bairro": "Rural",
+        "cidade": "Sentinela do Sul",
+        "uf": "RS",
+        "endereco": "sentinela do sul - rs",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 425531.91,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": false,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": null,
+      "suites": null,
+      "banheiros": null,
+      "vagas": null,
+      "areaTotal": 81000.0,
+      "areaUtil": null,
+      "comodidades": [],
+      "caracteristicasImovel": [
+        "Área produtiva e trechos de mata nativa",
+        "Solo arenoso",
+        "com potencial para cultivos como aipim",
+        "milho e feijão",
+        "Parte do trajeto de acesso com calçamento",
+        "Matrícula e escritura informadas como regularizadas"
+      ],
+      "caracteristicasCondominio": [],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599F",
+        "whatsapp": "51998111078"
+      },
+      "feeds": {
+        "google": false,
+        "meta": false,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "8.1Ha",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G14",
+          "nome": "Área de terras / Fazenda / Sítio",
+          "tipo": "Outro",
+          "titulo": ""
+        }
+      ],
+      "unidade": "",
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/area-rural-sentinela-do-sul-1019/imagens/big-0b5451d8ca828f0c3fd15ca7cf26d55a-i5d2463a315.v1.webp",
+          "legenda": "Foto 1",
+          "alt": "Área rural de 8,1 hectares a 1,3 km do Centro | Sentinela do Sul — foto 1"
+        },
+        {
+          "arquivo": "imoveis/area-rural-sentinela-do-sul-1019/imagens/big-0de8afc9323daceef625a7432c9f8263-ie32ca39650.v1.webp",
+          "legenda": "Foto 2",
+          "alt": "Área rural de 8,1 hectares a 1,3 km do Centro | Sentinela do Sul — foto 2"
+        },
+        {
+          "arquivo": "imoveis/area-rural-sentinela-do-sul-1019/imagens/big-3d36c6ceb912f65a6e6cbad180c4b3cd-ibd4a63ca98.v1.webp",
+          "legenda": "Foto 3",
+          "alt": "Área rural de 8,1 hectares a 1,3 km do Centro | Sentinela do Sul — foto 3"
+        },
+        {
+          "arquivo": "imoveis/area-rural-sentinela-do-sul-1019/imagens/big-3dc193dbe9873d62fec16142bb6d2b36-ia423c54e4e.v1.webp",
+          "legenda": "Foto 4",
+          "alt": "Área rural de 8,1 hectares a 1,3 km do Centro | Sentinela do Sul — foto 4"
+        },
+        {
+          "arquivo": "imoveis/area-rural-sentinela-do-sul-1019/imagens/big-3f31302bc0a6aff1838c235a887f7f09-ie01b194ec2.v1.webp",
+          "legenda": "Foto 5",
+          "alt": "Área rural de 8,1 hectares a 1,3 km do Centro | Sentinela do Sul — foto 5"
+        },
+        {
+          "arquivo": "imoveis/area-rural-sentinela-do-sul-1019/imagens/big-5e19775f9d9527cb72cdb73d9b640e9b-i452875c19c.v1.webp",
+          "legenda": "Foto 6",
+          "alt": "Área rural de 8,1 hectares a 1,3 km do Centro | Sentinela do Sul — foto 6"
+        },
+        {
+          "arquivo": "imoveis/area-rural-sentinela-do-sul-1019/imagens/big-9fb38b6f298ef5596ec04616b29390a0-i460c98f760.v1.webp",
+          "legenda": "Foto 7",
+          "alt": "Área rural de 8,1 hectares a 1,3 km do Centro | Sentinela do Sul — foto 7"
+        },
+        {
+          "arquivo": "imoveis/area-rural-sentinela-do-sul-1019/imagens/big-30ce58f2d479463a1190fa37c4bea4f5-i1ef1609b94.v1.webp",
+          "legenda": "Foto 8",
+          "alt": "Área rural de 8,1 hectares a 1,3 km do Centro | Sentinela do Sul — foto 8"
+        },
+        {
+          "arquivo": "imoveis/area-rural-sentinela-do-sul-1019/imagens/big-076ae1213487188137cbeb5f8482c708-i3e70458263.v1.webp",
+          "legenda": "Foto 9",
+          "alt": "Área rural de 8,1 hectares a 1,3 km do Centro | Sentinela do Sul — foto 9"
+        },
+        {
+          "arquivo": "imoveis/area-rural-sentinela-do-sul-1019/imagens/big-201a8abc8b24012614f7464b4a4a4af6-i2c3ebeeaec.v1.webp",
+          "legenda": "Foto 10",
+          "alt": "Área rural de 8,1 hectares a 1,3 km do Centro | Sentinela do Sul — foto 10"
+        },
+        {
+          "arquivo": "imoveis/area-rural-sentinela-do-sul-1019/imagens/big-516f5eb4febe4c16c3b7fb5c4e78f4d1-i70c7af2895.v1.webp",
+          "legenda": "Foto 11",
+          "alt": "Área rural de 8,1 hectares a 1,3 km do Centro | Sentinela do Sul — foto 11"
+        },
+        {
+          "arquivo": "imoveis/area-rural-sentinela-do-sul-1019/imagens/big-765be8563f1d1ba3107dc8309a6c2aeb-i2867b2e599.v1.webp",
+          "legenda": "Foto 12",
+          "alt": "Área rural de 8,1 hectares a 1,3 km do Centro | Sentinela do Sul — foto 12"
+        },
+        {
+          "arquivo": "imoveis/area-rural-sentinela-do-sul-1019/imagens/big-03546ed48554b078055687b84fb1669f-i0dac86d5db.v1.webp",
+          "legenda": "Foto 13",
+          "alt": "Área rural de 8,1 hectares a 1,3 km do Centro | Sentinela do Sul — foto 13"
+        },
+        {
+          "arquivo": "imoveis/area-rural-sentinela-do-sul-1019/imagens/big-7830f68ae14ee81780b30a8662e35dc4-i6d660f25be.v1.webp",
+          "legenda": "Foto 14",
+          "alt": "Área rural de 8,1 hectares a 1,3 km do Centro | Sentinela do Sul — foto 14"
+        },
+        {
+          "arquivo": "imoveis/area-rural-sentinela-do-sul-1019/imagens/big-82047f79e2c27f562f7d920f5ecb68a9-id42aab7ce0.v1.webp",
+          "legenda": "Foto 15",
+          "alt": "Área rural de 8,1 hectares a 1,3 km do Centro | Sentinela do Sul — foto 15"
+        },
+        {
+          "arquivo": "imoveis/area-rural-sentinela-do-sul-1019/imagens/big-4920360f7a34cc279dbb40969a7dca87-i8c78b4b7ae.v1.webp",
+          "legenda": "Foto 16",
+          "alt": "Área rural de 8,1 hectares a 1,3 km do Centro | Sentinela do Sul — foto 16"
+        },
+        {
+          "arquivo": "imoveis/area-rural-sentinela-do-sul-1019/imagens/big-a488f4bbe4b55423e5960d9bd13edad0-i8a411f583f.v1.webp",
+          "legenda": "Foto 17",
+          "alt": "Área rural de 8,1 hectares a 1,3 km do Centro | Sentinela do Sul — foto 17"
+        },
+        {
+          "arquivo": "imoveis/area-rural-sentinela-do-sul-1019/imagens/big-abbb75156ccf6a269e8d914a51c79c7f-i178a61ecea.v1.webp",
+          "legenda": "Foto 18",
+          "alt": "Área rural de 8,1 hectares a 1,3 km do Centro | Sentinela do Sul — foto 18"
+        },
+        {
+          "arquivo": "imoveis/area-rural-sentinela-do-sul-1019/imagens/big-d8a3b619c436f874606066784a43ec9d-ibe42b3cf9b.v1.webp",
+          "legenda": "Foto 19",
+          "alt": "Área rural de 8,1 hectares a 1,3 km do Centro | Sentinela do Sul — foto 19"
         }
       ]
     },
