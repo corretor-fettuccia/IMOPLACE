@@ -1,8 +1,8 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-03T02:41:23.016440+00:00",
-  "total": 39,
+  "geradoEm": "2026-12-03T02:46:26.841325+00:00",
+  "total": 40,
   "imoveis": [
     {
       "id": "1004",
@@ -3587,6 +3587,83 @@
           "arquivo": "imoveis/novo-imovel-1050/imagens/big-fbcd7848419aa9b88ef31a0be87741f9-con-i5b94f7e288.v1.webp",
           "legenda": "Foto 20",
           "alt": "Apartamento de 3 dormitórios | Rossi Ideal Jardim Figueira | Fátima, Canoas | R$ 230 mil — foto 20"
+        }
+      ]
+    },
+    {
+      "id": "1048",
+      "codigo": "terreno-fatima-canoas-1048",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/terreno-fatima-canoas-1048/",
+      "destaque": false,
+      "tag": "Oportunidade",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-03T02:45:23.691Z",
+      "tipo": "Terreno",
+      "condicao": "Usado",
+      "titulo": "Terreno urbano de 360 m² | Fátima, Canoas",
+      "descricao": "[VENDA] Terreno 360m² | 10x36 | Terreno + Construção | Aceita Financiamento | Bairro Fátima\n \nTerreno / Lote | Bairro Fátima | Canoas/RS\nR$ 210.000,00\n \n360m² de área total | Frente de 10m | Profundidade de 36m | Vocação Residencial e Comercial | Excelente Potencial Construtivo\n \nEste terreno representa uma oportunidade para quem busca maximizar o potencial do investimento imobiliário. Com dimensões de 10x36 metros (360m²), oferece excelente aproveitamento para projetos residenciais, comerciais ou de uso misto, proporcionando maior liberdade arquitetônica e melhor eficiência construtiva.\n \nAlém da aquisição convencional do terreno, existe a possibilidade de estruturar a operação através da modalidade Terreno + Construção, permitindo financiar o terreno e a obra em um único processo bancário, conforme enquadramento e análise de crédito. Uma alternativa estratégica para quem pretende construir um imóvel personalizado, preservando fluxo financeiro e reduzindo o investimento inicial com recursos próprios.\n \nLocalizado no Bairro Fátima, um dos bairros mais consolidados de Canoas, o imóvel encontra-se em região com infraestrutura urbana completa, elevada liquidez imobiliária e acesso rápido à BR-116, Porto Alegre e demais municípios da Região Metropolitana, fatores que contribuem diretamente para valorização patrimonial.\n \nCaracterísticas do imóvel\nTipo: Terreno / Lote\nÁrea: 360,00m²\nIPTU: Consulte\nLocalização: Bairro Fátima | Canoas/RS\n\nConfiguração:\n Área total de 360,00m²\n Frente de 10,00 metros\n Profundidade de 36,00 metros\n Vocação residencial, comercial ou uso misto\n Excelente aproveitamento construtivo\n \nDiferenciais:\n Terreno com excelente relação custo por metro quadrado\n Região consolidada e valorizada\n Alto potencial de liquidez\n Excelente logística urbana\n Ideal para construção financiada\n Indicado para investidores, construtores e famílias\n \nCondições e valores negociais\nValor: R$ 210.000,00\nPermuta: Estuda proposta\nAceita financiamento: Sim\nAceita FGTS: Sim\nParcela R$ 2.908,74 média para aquisiçao e construção - Casa 3 dormitórios\n \nObservações:\n Não aceita dação\n Financiamento bancário disponível\n Valor aproximado de R$ 583,33 por m²\n Possibilidade de análise para operação Terreno + Construção, conforme regras da instituição financeira\n \nPontos relevantes do imóvel\n Topografia favorável ao desenvolvimento construtivo.\n Frente de 10 metros que amplia possibilidades de implantação arquitetônica.\n Excelente para residência personalizada, salas comerciais ou empreendimento de renda.\n Bairro com demanda permanente por imóveis.\n Forte potencial de valorização patrimonial.\n \nPontos próximos\n Fácil acesso à BR-116\n Estação Fátima (Trensurb)\n Centro de Canoas\n ParkShopping Canoas\n Bourbon Canoas\n Canoas Shopping\n Hospital Nossa Senhora das Graças\n Hospital Universitário\n Supermercados\n Farmácias\n Bancos\n Restaurantes\n Escolas\n Clínicas e unidades de saúde\n Academias\n Transporte público urbano e metropolitano\n Rápido acesso ao Aeroporto Internacional Salgado Filho\n Fácil deslocamento para Porto Alegre e Região Metropolitana\n \nSe o seu objetivo é sair do aluguel, construir exatamente o imóvel que deseja ou investir com inteligência, solicite uma análise técnica. Posso estruturar desde a escolha do terreno até a viabilidade da operação de Terreno + Construção, apresentando as melhores estratégias de financiamento para o seu perfil.\n \nContato: 51 998 111 078",
+      "seo": {
+        "titulo": "Terreno 360m² | 10x36 | Terreno + Construção | Financiamento",
+        "descricao": "Terreno 360m² de área total | Frente de 10m | Profundidade de 36m | Vocação Residencial e Comercial | Excelente Potencial Construtivo - Canoas."
+      },
+      "localizacao": {
+        "bairro": "Fátima",
+        "cidade": "Canoas",
+        "uf": "RS",
+        "endereco": "Rua Bartolomeu de Gusmão - Fátima, Canoas/RS",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 210000.0,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": true,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": null,
+      "suites": null,
+      "banheiros": null,
+      "vagas": null,
+      "areaTotal": 360.0,
+      "areaUtil": null,
+      "comodidades": [],
+      "caracteristicasImovel": [
+        "Medidas 10x36"
+      ],
+      "caracteristicasCondominio": [],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": false,
+        "meta": false,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G4",
+          "nome": "Loteamento",
+          "tipo": "Loteamento",
+          "titulo": ""
+        }
+      ],
+      "unidade": "",
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/terreno-fatima-canoas-1048/imagens/big-a0a46ddae9addd3c7c0c4add7f975fda-i13ba1943dd.v1.webp",
+          "legenda": "Foto 1",
+          "alt": "Terreno urbano de 360 m² | Fátima, Canoas — foto 1"
         }
       ]
     },
