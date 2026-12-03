@@ -4,7 +4,7 @@ Regras:
 - Imóvel na fila: usa as fotos da versão ATUAL (manifesto da integração) e baixa só o que falta.
 - Imóvel fora da fila: usa as fotos já publicadas (feed), que já estão no repositório.
 - Falha num imóvel isola só ele: mantém a versão anterior no site (se houver) e não confirma.
-- Pastas e fotos que nenhum imóvel do catálogo usa são removidas; URL antiga vira redirecionamento.
+- Pastas e fotos que nenhum imóvel do catálogo usa são removidas; URL antiga de slug trocado deixa de existir (404).
 """
 import hashlib
 import re
@@ -243,7 +243,7 @@ def montar(feed_itens, pendencias, site, conf, aguardando=frozenset()):
 
 
 def limpar(entradas, site, conf):
-    """Limpa imagens órfãs; redireciona slugs antigos; elimina anúncios despublicados.
+    """Limpa imagens órfãs; remove pastas de slugs antigos; elimina anúncios despublicados.
 
     Nunca altera arquivos fora da pasta controlada imoveis/.
     """
@@ -267,13 +267,13 @@ def limpar(entradas, site, conf):
                 if extra.name not in ('index.html', 'imagens'):
                     shutil.rmtree(extra) if extra.is_dir() else extra.unlink()
             continue
+        # Slug trocado: o endereço antigo deixa de existir (404), sem página de aviso nem redirecionamento.
+        # O sitemap passa a listar só o endereço novo.
         m = RE_PASTA_ID.search(pasta.name)
         novo = por_id.get(m.group(1)) if m else None
         shutil.rmtree(pasta)
         if novo:
-            destino = f'imoveis/{novo["codigo"]}/'
-            gravar(pasta / 'index.html', paginas.redirecionamento(destino, conf))
-            log('limpeza', f'{pasta.name} → redirecionamento para {destino}')
+            log('limpeza', f'{pasta.name}: slug trocado para {novo["codigo"]}; endereço antigo removido')
         else:
             log('limpeza', f'{pasta.name}: despublicado e removido')
 
@@ -288,18 +288,45 @@ def indexacao_home(site, conf):
     gravar(home, novo)
 
 
+def _lastmod(*valores):
+    """Data W3C da alteração mais recente (para <lastmod>); vazio se nenhuma data válida."""
+    datas = []
+    for v in valores:
+        try:
+            d = datetime.fromisoformat(str(v or '').replace('Z', '+00:00'))
+        except ValueError:
+            continue
+        datas.append(d if d.tzinfo else d.replace(tzinfo=timezone.utc))
+    if not datas:
+        return ''
+    return max(datas).astimezone(timezone.utc).strftime('%Y-%m-%dT%H:%M:%S+00:00')
+
+
+def _url_sitemap(loc, lastmod='', extra=''):
+    return '<url><loc>' + xml_esc(loc) + '</loc>' + (f'<lastmod>{lastmod}</lastmod>' if lastmod else '') + extra + '</url>'
+
+
 def gravar_sitemap(entradas, site, conf):
+    """sitemap.xml com <lastmod> real: o Google usa a data para decidir quando rastrear de novo.
+
+    Imóvel: data de atualização (publicar, editar e trocar slug mudam a data).
+    Notícia: atualização ou publicação. Home e /noticias/: a mais recente do conjunto.
+    """
     base = conf['urlPublica']
     if conf['permitirIndexacao']:
-        urls = [f'{base}/'] + [f'{base}/imoveis/{e["codigo"]}/' for e in entradas]
-        corpo = '  <url><loc>'+xml_esc(base+'/')+'</loc></url>\n'
-        corpo += '\n'.join('<url><loc>'+xml_esc(base+'/imoveis/'+e['codigo']+'/')+'</loc>'+''.join('<image:image><image:loc>'+xml_esc(base+'/'+paginas.imagem_seo(f))+'</image:loc></image:image>' for f in e['imagens'])+'</url>' for e in entradas)
-        blog=(ler_json(site/'noticias/catalogo.json',{}) or {}).get('artigos',[])
-        if blog and (site/'noticias/index.html').is_file():
-            corpo += '\n<url><loc>'+xml_esc(base+'/noticias/')+'</loc></url>'
-        corpo += ''.join('\n<url><loc>'+xml_esc(base+'/noticias/'+x['codigo']+'/')+'</loc></url>' for x in blog)
+        blog = (ler_json(site / 'noticias/catalogo.json', {}) or {}).get('artigos', [])
+        mod_imoveis = [e.get('atualizadoEm') for e in entradas]
+        mod_blog = [x.get('atualizadoEm') or x.get('publicadoEm') for x in blog]
+        linhas = [_url_sitemap(base + '/', _lastmod(*mod_imoveis, *mod_blog))]
+        linhas += [_url_sitemap(base + '/imoveis/' + e['codigo'] + '/', _lastmod(e.get('atualizadoEm')),
+                                ''.join('<image:image><image:loc>' + xml_esc(base + '/' + paginas.imagem_seo(f)) + '</image:loc></image:image>' for f in e['imagens']))
+                   for e in entradas]
+        if blog and (site / 'noticias/index.html').is_file():
+            linhas.append(_url_sitemap(base + '/noticias/', _lastmod(*mod_blog)))
+        linhas += [_url_sitemap(base + '/noticias/' + x['codigo'] + '/', _lastmod(x.get('atualizadoEm'), x.get('publicadoEm'))) for x in blog]
         gravar(site / 'sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n'
-               '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n' + corpo + '\n</urlset>\n')
+               '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
+               + '\n'.join(linhas) + '\n</urlset>\n')
         extra = f'Sitemap: {base}/noticias/news.xml\n' if (site / 'noticias/news.xml').is_file() else ''
         gravar(site / 'robots.txt', f'User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n' + extra)
     else:
@@ -315,7 +342,7 @@ def _item_feed(e, conf, meta):
     if meta:
         disp = 'in stock' if disp == 'in_stock' else 'out of stock'
     cond = 'used' if e.get('condicao') == 'Usado' else 'new'
-    desc = (e.get('descricao') or e['titulo'])[:4900]
+    desc = (paginas.descricao_simples(e.get('descricao')) or e['titulo'])[:4900]
     extras = ''.join(f'<g:additional_image_link>{xml_esc(u)}</g:additional_image_link>' for u in fotos[1:11])
     return (f'<item><g:id>{xml_esc(e["id"])}</g:id><title>{xml_esc(e["titulo"][:150])}</title>'
             f'<description>{xml_esc(desc)}</description><link>{xml_esc(base + "/imoveis/" + e["codigo"] + "/")}</link>'

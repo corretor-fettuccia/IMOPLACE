@@ -364,3 +364,5 @@ html:not(.js) .un-mais{display:none}
   .imovel-unidades{padding-left:12px;padding-right:12px}
 }
 @media (prefers-reduced-motion:reduce){.un-atual,.un-aqui i{animation:none}}
+/* Descrição formatada do imóvel (## subtítulo, - lista) */
+.imovel-texto p{margin:0 0 .9em;line-height:1.65}.imovel-texto p:last-child{margin-bottom:0}.imovel-texto h4{font-size:1.05rem;margin:1.2em 0 .45em;color:#142943}.imovel-texto h4:first-child{margin-top:0}.imovel-texto ul{margin:0 0 .9em;padding-left:1.2em}.imovel-texto li{margin:0 0 .35em;line-height:1.55}

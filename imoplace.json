@@ -2,5 +2,7 @@
   "nome": "ImoPlace",
   "urlPublica": "https://imoplace.com.br",
   "permitirIndexacao": true,
-  "ano": "2026"
+  "ano": "2026",
+  "indexNowChave": "38d74d631caa09bc2cfb5e849c244fe9",
+  "searchConsolePropriedade": "sc-domain:imoplace.com.br"
 }

@@ -4,6 +4,7 @@ from formatos_imagens import ordem_formatos
 import hashlib
 import html
 import json
+import re
 from pathlib import Path
 from urllib.parse import quote
 
@@ -26,6 +27,65 @@ TIPOS_SCHEMA = {'casa': 'SingleFamilyResidence', 'sobrado': 'SingleFamilyResiden
 
 def h(v):
     return html.escape(str(v if v is not None else ''), quote=True)
+
+
+# Descrição do imóvel: mesma formatação parcial das notícias.
+#   "## Título" → subtítulo · "- item" → lista · linha em branco → novo parágrafo · **negrito**
+# Texto antigo sem marcação continua igual: cada linha vira quebra de linha no mesmo parágrafo.
+INVISIVEIS = '\u3164\u2800\u200b\u200c\u200d\u2060\ufeff\u00a0'
+
+
+def _linha_vazia(raw: str) -> bool:
+    return not raw.strip().strip(INVISIVEIS).strip()
+
+
+def descricao_html(texto: str) -> str:
+    out, paragrafo, lista = [], [], False
+
+    def fechar_paragrafo():
+        if paragrafo:
+            out.append('<p>' + '<br>'.join(paragrafo) + '</p>')
+            paragrafo.clear()
+
+    for raw in str(texto or '').splitlines():
+        if _linha_vazia(raw):
+            fechar_paragrafo()
+            if lista:
+                out.append('</ul>'); lista = False
+            continue
+        linha = re.sub(r'\*\*([^*]+)\*\*', r'<strong>\1</strong>', h(raw.strip()))
+        if linha.startswith('- '):
+            fechar_paragrafo()
+            if not lista:
+                out.append('<ul>'); lista = True
+            out.append('<li>' + linha[2:].strip() + '</li>')
+            continue
+        if lista:
+            out.append('</ul>'); lista = False
+        if linha.startswith('## '):
+            fechar_paragrafo()
+            out.append('<h4>' + linha[3:].strip() + '</h4>')
+        else:
+            paragrafo.append(linha)
+    fechar_paragrafo()
+    if lista:
+        out.append('</ul>')
+    return '\n'.join(out)
+
+
+def descricao_simples(texto: str) -> str:
+    """Descrição sem as marcações (## - **), para meta description, JSON-LD e feeds."""
+    linhas = []
+    for raw in str(texto or '').splitlines():
+        if _linha_vazia(raw):
+            continue
+        linha = raw.strip()
+        if linha.startswith('## '):
+            linha = linha[3:].strip()
+        elif linha.startswith('- '):
+            linha = linha[2:].strip()
+        linhas.append(linha.replace('**', ''))
+    return ' '.join(linhas)
 
 
 def brl(v):
@@ -287,7 +347,7 @@ def detalhe(item, todos=None):
 {_faixa(item)}
 <div class="dhead"><h1 class="dt">{h(item['titulo'])}</h1></div>
 <div class="imovel-layout">
-<div class="box imovel-sobre"><h3>Sobre o imóvel</h3><p style="white-space:pre-line">{h(item.get('descricao') or 'Descrição não cadastrada.')}</p></div>
+<div class="box imovel-sobre"><h3>Sobre o imóvel</h3><div class="imovel-texto">{descricao_html(item.get('descricao')) or '<p>Descrição não cadastrada.</p>'}</div></div>
 {valores_box}
 {multimidia(item)}
 {localizacao}
@@ -348,7 +408,7 @@ def pagina(item, conf, todos=None):
     url = f'{base}/imoveis/{item["codigo"]}/'
     seo = item.get('seo') or {}
     titulo = f'{seo.get("titulo") or item["titulo"]} | {conf["nome"]}'
-    descricao = (seo.get('descricao') or item.get('descricao') or f'{item.get("tipo", "")} em {local(item)}').strip()[:160]
+    descricao = (seo.get('descricao') or descricao_simples(item.get('descricao')) or f'{item.get("tipo", "")} em {local(item)}').strip()[:160]
     indexar = conf['permitirIndexacao']
     fotos = item.get('imagens') or []
     og = f'\n<meta property="og:image" content="{h(base + "/" + imagem_social(fotos[0]))}">' if fotos else ''

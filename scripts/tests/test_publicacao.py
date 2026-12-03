@@ -328,7 +328,7 @@ class TestPublicacao(Base):
         with mock.patch.object(validar, 'LIMITE_BYTES', total - 1):
             self.assertTrue(any('limite de 1 GB' in p for p in validar.validar(self.site, CONF)))
 
-    def test_despublicar_remove_e_troca_de_slug_redireciona(self):
+    def test_despublicar_remove_e_troca_de_slug_sem_redirecionamento(self):
         foto = webp('x')
         a = item_feed('1003', 'Casa Velha', [{'id': 'i00000000dd', 'arquivo': 'a-i00000000dd.v1.webp', 'versao': 1}])
         b = item_feed('1004', 'Some Daqui', [{'id': 'i00000000ee', 'arquivo': 'b-i00000000ee.v1.webp', 'versao': 1}])
@@ -344,9 +344,9 @@ class TestPublicacao(Base):
                 {'imovelId': '1004', 'versao': 7, 'status': 'baixado', 'imagens': [img_pend('i00000000ee', 'b', 1, foto, operacao='', publicada=1)]}]
         rel = gerador.montar([novo], pend, self.site, CONF)
         self.assertFalse((self.site / 'imoveis/some-daqui-1004').exists())
-        antigo = (self.site / 'imoveis/casa-velha-1003/index.html').read_text(encoding='utf-8')
-        self.assertIn('imoveis/casa-reformada-1003/', antigo)
-        self.assertFalse((self.site / 'imoveis/casa-velha-1003/imagens').exists())
+        # Troca de slug: endereço antigo some por completo (404), sem página de redirecionamento.
+        self.assertFalse((self.site / 'imoveis/casa-velha-1003').exists())
+        self.assertTrue((self.site / 'imoveis/casa-reformada-1003/index.html').is_file())
         conf_1004 = [i for i in rel['confirmar']['imoveis'] if i['imovelId'] == '1004'][0]
         self.assertFalse(conf_1004['noSite'])
         self.assertEqual(rel['confirmar']['imagens'][-1], {'imagemId': 'i00000000ee', 'versao': 1, 'foraDoSite': True})

@@ -12,6 +12,22 @@ const ICONES={dormitorios:'M2 18V6M2 14h20v4M22 14v-2a3 3 0 0 0-3-3h-8v5M6 11.5a
 /* Logo do WhatsApp do botão flutuante: 'fab fa-whatsapp' do Font Awesome Free 6.7.2 (CC BY 4.0). Igual ao paginas.py. */
 const ZAP_FAB='<svg class="zap-ico" width="30" height="30" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>';
 const CARAC_VISIVEIS=6;
+/* Descrição: mesma formatação do paginas.py ("## " subtítulo, "- " lista, linha em branco = parágrafo, **negrito**). */
+const INVISIVEIS=/[ㅤ⠀​‌‍⁠﻿ \s]/g;
+function descricaoHTML(texto){
+  const out=[],par=[];let lista=false;
+  const fecharPar=()=>{if(par.length){out.push('<p>'+par.join('<br>')+'</p>');par.length=0;}};
+  for(const raw of String(texto||'').split(/\r?\n/)){
+    if(!raw.replace(INVISIVEIS,'')){fecharPar();if(lista){out.push('</ul>');lista=false;}continue;}
+    const linha=esc(raw.trim()).replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>');
+    if(linha.startsWith('- ')){fecharPar();if(!lista){out.push('<ul>');lista=true;}out.push('<li>'+linha.slice(2).trim()+'</li>');continue;}
+    if(lista){out.push('</ul>');lista=false;}
+    if(linha.startsWith('## ')){fecharPar();out.push('<h4>'+linha.slice(3).trim()+'</h4>');}
+    else par.push(linha);
+  }
+  fecharPar();if(lista)out.push('</ul>');
+  return out.join('\n');
+}
 const icone=(d,tam=20,cls='ico')=>`<svg class="${cls}" width="${tam}" height="${tam}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;
 const TIPO_ICONES={'casa': 'M3 11l9-7 9 7M5 9.5V20h14V9.5M10 20v-5h4v5', 'apartamento': 'M5 21V4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17M3 21h18M9 7h1M14 7h1M9 11h1M14 11h1M9 15h1M14 15h1', 'terreno': 'M3 7V3h4M17 3h4v4M21 17v4h-4M7 21H3v-4M10 16V8l6 2.5-6 2.5', 'sobrado': 'M4 21V10l8-7 8 7v11M2 21h20M9 21v-4h6v4M9 10h1M14 10h1', 'cobertura': 'M6 21V9h12v12M4 21h16M4 9h16M8 9V6h8v3M10 13h1M13 13h1M10 17h1M13 17h1', 'studio': 'M4 11V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3M2 13a2 2 0 0 1 4 0v2h12v-2a2 2 0 0 1 4 0v4H2zM5 17v2M19 17v2', 'comercial': 'M3 9l2-5h14l2 5M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0M5 12v9h14v-9M10 21v-5h4v5'};
 const TIPO_SINONIMOS={'estudio': 'studio', 'stúdio': 'studio', 'kitnet': 'studio', 'loja': 'comercial', 'sala': 'comercial', 'sala comercial': 'comercial', 'lote': 'terreno'};
@@ -75,7 +91,7 @@ function detailsHTML(item,todos) {
   ${faixaHTML(item)}
   <div class="dhead"><h1 class="dt">${esc(item.titulo)}</h1><div class="dact"><button type="button" class="btn btn-line share-mobile" id="share"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg><span>Compartilhar</span></button><button type="button" class="btn btn-line" id="save" aria-pressed="false">${icone(CORACAO,18,"")}<span>Salvar</span></button></div></div>
   <div class="imovel-layout">
-   <div class="box imovel-sobre"><h3>Sobre o imóvel</h3><p style="white-space:pre-line">${esc(item.descricao||'Descrição não cadastrada.')}</p></div>
+   <div class="box imovel-sobre"><h3>Sobre o imóvel</h3><div class="imovel-texto">${descricaoHTML(item.descricao)||'<p>Descrição não cadastrada.</p>'}</div></div>
    ${linhas.length?`<div class="box imovel-valores"><h3>Valores</h3><dl class="vals">${linhas.map(([r,v])=>`<dt>${r}</dt><dd>${v}</dd>`).join('')}</dl></div>`:''}
    ${ImoplaceMidias.html(item)}
    ${enderecoPublico?`<div class="box imovel-mapa"><h3>Localização</h3>${mapa}<div class="where">${esc(enderecoPublico)}</div></div>`:''}
