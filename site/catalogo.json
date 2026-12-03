@@ -1,8 +1,8 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-02T19:57:47.398874+00:00",
-  "total": 38,
+  "geradoEm": "2026-12-03T02:41:23.016440+00:00",
+  "total": 39,
   "imoveis": [
     {
       "id": "1004",
@@ -3411,6 +3411,182 @@
               "mime": "image/jpeg"
             }
           }
+        }
+      ]
+    },
+    {
+      "id": "1050",
+      "codigo": "novo-imovel-1050",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/novo-imovel-1050/",
+      "destaque": false,
+      "tag": "",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-03T02:40:00.017Z",
+      "tipo": "Apartamento",
+      "condicao": "Usado",
+      "titulo": "Apartamento de 3 dormitórios | Rossi Ideal Jardim Figueira | Fátima, Canoas | R$ 230 mil",
+      "descricao": "Condomínio Rossi Ideal Jardim Figueira | Lazer Completo no Bairro Fátima em Canoas\n\nO imóvel possui excelente iluminação natural, ambientes bem distribuídos, piso laminado instalado e vaga de garagem, oferecendo conforto e praticidade para o dia a dia.\n\nÁrea Privativa 50,67m² \nÁrea Total 89,14m²\n\nCaracterísticas do imóvel\n• 3 dormitórios\n• 3º andar\n• 1 vaga de garagem individual\n• Piso laminado\n• Excelente iluminação natural\n• Ambientes bem distribuídos\n\nViva com mais conforto e qualidade de vida no Condomínio Rossi Ideal Jardim Figueira\nO Condomínio Rossi Ideal Jardim Figueira é um empreendimento residencial projetado para proporcionar conforto, segurança e uma excelente infraestrutura de lazer para toda a família. Localizado na Rua Dom João Becker, 1852, no Bairro Fátima, em Canoas/RS, reúne praticidade, fácil mobilidade e uma estrutura completa para quem deseja morar bem ou investir.\n\nInfraestrutura completa para toda a família\nO empreendimento oferece diversas opções de lazer e convivência, proporcionando qualidade de vida em todos os momentos.\n\nEstrutura do condomínio\n\nPiscina adulta\nGuarita com reconhecimento facial\nPiscina infantil\nSalão de festas\nQuiosques com churrasqueira\nQuadra poliesportiva\nPlayground\nEspaço Baby/Kids Play\nGás central\nÁreas de convivência planejadas\n\nLocalização privilegiada em Canoas\nO Condomínio Rossi Ideal Jardim Figueira está situado em uma das regiões mais tradicionais de Canoas, oferecendo fácil acesso à BR-116, ao Centro da cidade e aos principais bairros da região metropolitana.\n\nA localização proporciona proximidade com supermercados, escolas, farmácias, unidades de saúde, transporte público, comércio local e diversos serviços essenciais, facilitando a rotina dos moradores.\n\nUm condomínio pensado para o dia a dia\nAlém da infraestrutura de lazer, o Condomínio Rossi Ideal Jardim Figueira oferece um ambiente agradável para famílias, casais, investidores e pessoas que procuram segurança, comodidade e excelente custo-benefício.\n\nSua estrutura foi planejada para proporcionar momentos de lazer sem sair de casa, reunindo espaços destinados ao esporte, recreação infantil, confraternizações e convivência entre os moradores.\n\nOs edifícios do condomínio Rossi Ideal Jardim Figueira não possuem elevador. Os blocos do residencial no bairro Fátima possuem padrão walk-up, ou seja, são compostos por 5 pavimentos (térreo mais 4 andares).\n\nCondomínio Rossi Ideal Jardim Figueira em Canoas\nSe você procura um condomínio completo no Bairro Fátima, com excelente localização, infraestrutura de lazer e fácil acesso aos principais pontos de Canoas, o Condomínio Rossi Ideal Jardim Figueira é uma excelente opção para morar ou investir.",
+      "seo": {
+        "titulo": "Apartamento de 3 dormitórios | Rossi Ideal Jardim Figueira | Fátima, Canoas | R$ 230 mil",
+        "descricao": "Condomínio Rossi Ideal Jardim Figueira | Lazer Completo no Bairro Fátima em Canoas\n\nO imóvel possui excelente iluminação natural, ambientes bem distribuídos, pi"
+      },
+      "localizacao": {
+        "bairro": "Fátima",
+        "cidade": "Canoas",
+        "uf": "RS",
+        "endereco": "Rua Dom João Becker, 1852 - Fátima, Canoas/RS",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 230000.0,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": true,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": 3.0,
+      "suites": null,
+      "banheiros": 1.0,
+      "vagas": 1.0,
+      "areaTotal": null,
+      "areaUtil": null,
+      "comodidades": [],
+      "caracteristicasImovel": [],
+      "caracteristicasCondominio": [],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": false,
+        "meta": false,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G5",
+          "nome": "Apartamentos usados",
+          "tipo": "Condomínio fechado",
+          "titulo": ""
+        },
+        {
+          "id": "G13",
+          "nome": "Rossi Jardim Figueira",
+          "tipo": "Condomínio",
+          "titulo": ""
+        }
+      ],
+      "unidade": "",
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/novo-imovel-1050/imagens/big-3da8e3f39c4645cbb959ba78cf411f03-con-i156567c6aa.v1.webp",
+          "legenda": "Foto 1",
+          "alt": "Apartamento de 3 dormitórios | Rossi Ideal Jardim Figueira | Fátima, Canoas | R$ 230 mil — foto 1"
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1050/imagens/big-3e3872dadf2c5e62b94d8cff235a530a-con-i8222dbca0d.v1.webp",
+          "legenda": "Foto 2",
+          "alt": "Apartamento de 3 dormitórios | Rossi Ideal Jardim Figueira | Fátima, Canoas | R$ 230 mil — foto 2"
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1050/imagens/big-5e1294aa1fde390a5dd8be98e0e2dc80-con-ibd460f8893.v1.webp",
+          "legenda": "Foto 3",
+          "alt": "Apartamento de 3 dormitórios | Rossi Ideal Jardim Figueira | Fátima, Canoas | R$ 230 mil — foto 3"
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1050/imagens/big-5fc09e1c2c7c03eeea179759c8b68248-con-id065c22a86.v1.webp",
+          "legenda": "Foto 4",
+          "alt": "Apartamento de 3 dormitórios | Rossi Ideal Jardim Figueira | Fátima, Canoas | R$ 230 mil — foto 4"
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1050/imagens/big-9dfd77afa07e6dd057152687649b4495-con-ic8c026a4b2.v1.webp",
+          "legenda": "Foto 5",
+          "alt": "Apartamento de 3 dormitórios | Rossi Ideal Jardim Figueira | Fátima, Canoas | R$ 230 mil — foto 5"
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1050/imagens/big-9e03e1268c29c0e3e558732ca126131b-1-c-i25ab4cbe43.v1.webp",
+          "legenda": "Foto 6",
+          "alt": "Apartamento de 3 dormitórios | Rossi Ideal Jardim Figueira | Fátima, Canoas | R$ 230 mil — foto 6"
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1050/imagens/big-11a0252e81868dcf0894b8a9a0031a44-con-i26f2c399a0.v1.webp",
+          "legenda": "Foto 7",
+          "alt": "Apartamento de 3 dormitórios | Rossi Ideal Jardim Figueira | Fátima, Canoas | R$ 230 mil — foto 7"
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1050/imagens/big-87bd23c6eadd95c5e26a018fc99be23f-con-ie118a2f489.v1.webp",
+          "legenda": "Foto 8",
+          "alt": "Apartamento de 3 dormitórios | Rossi Ideal Jardim Figueira | Fátima, Canoas | R$ 230 mil — foto 8"
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1050/imagens/big-89f84edbcfc7bc87d4a2efb9b8ef0f6b-con-i1a208d7232.v1.webp",
+          "legenda": "Foto 9",
+          "alt": "Apartamento de 3 dormitórios | Rossi Ideal Jardim Figueira | Fátima, Canoas | R$ 230 mil — foto 9"
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1050/imagens/big-318f0c7935b3e5bc60b6a106bb8323dc-con-i37832412fa.v1.webp",
+          "legenda": "Foto 10",
+          "alt": "Apartamento de 3 dormitórios | Rossi Ideal Jardim Figueira | Fátima, Canoas | R$ 230 mil — foto 10"
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1050/imagens/big-09173f02064db85efbbf5e4650f3d44d-con-i334026cacd.v1.webp",
+          "legenda": "Foto 11",
+          "alt": "Apartamento de 3 dormitórios | Rossi Ideal Jardim Figueira | Fátima, Canoas | R$ 230 mil — foto 11"
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1050/imagens/big-49296f81c681d38db8631b81bbe8bd6c-con-i1b39b73a3b.v1.webp",
+          "legenda": "Foto 12",
+          "alt": "Apartamento de 3 dormitórios | Rossi Ideal Jardim Figueira | Fátima, Canoas | R$ 230 mil — foto 12"
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1050/imagens/big-62555c5db95ef186073224d7f6780487-con-i906e0d1c1b.v1.webp",
+          "legenda": "Foto 13",
+          "alt": "Apartamento de 3 dormitórios | Rossi Ideal Jardim Figueira | Fátima, Canoas | R$ 230 mil — foto 13"
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1050/imagens/big-adfc8c3abf53372b8f4b12c3396891cf-con-id45500c0cc.v1.webp",
+          "legenda": "Foto 14",
+          "alt": "Apartamento de 3 dormitórios | Rossi Ideal Jardim Figueira | Fátima, Canoas | R$ 230 mil — foto 14"
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1050/imagens/big-bdfe31164533bcfe4a9d33c69ce67c11-con-i3c65898064.v1.webp",
+          "legenda": "Foto 15",
+          "alt": "Apartamento de 3 dormitórios | Rossi Ideal Jardim Figueira | Fátima, Canoas | R$ 230 mil — foto 15"
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1050/imagens/big-ca7cbfb74525d1f3356de6fcb1731563-con-i636d7944fb.v1.webp",
+          "legenda": "Foto 16",
+          "alt": "Apartamento de 3 dormitórios | Rossi Ideal Jardim Figueira | Fátima, Canoas | R$ 230 mil — foto 16"
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1050/imagens/big-cd8d7590fa2be05b0ff3e3ae7eae9814-con-ia83d3fb7fb.v1.webp",
+          "legenda": "Foto 17",
+          "alt": "Apartamento de 3 dormitórios | Rossi Ideal Jardim Figueira | Fátima, Canoas | R$ 230 mil — foto 17"
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1050/imagens/big-e8f308c701a5f8cee0723bf0ca845264-con-i332f214d99.v1.webp",
+          "legenda": "Foto 18",
+          "alt": "Apartamento de 3 dormitórios | Rossi Ideal Jardim Figueira | Fátima, Canoas | R$ 230 mil — foto 18"
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1050/imagens/big-f1d50b50ec86a7b8c2c1837c69216b9d-con-i11bcc63be8.v1.webp",
+          "legenda": "Foto 19",
+          "alt": "Apartamento de 3 dormitórios | Rossi Ideal Jardim Figueira | Fátima, Canoas | R$ 230 mil — foto 19"
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1050/imagens/big-fbcd7848419aa9b88ef31a0be87741f9-con-i5b94f7e288.v1.webp",
+          "legenda": "Foto 20",
+          "alt": "Apartamento de 3 dormitórios | Rossi Ideal Jardim Figueira | Fátima, Canoas | R$ 230 mil — foto 20"
         }
       ]
     },
