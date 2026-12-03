@@ -1,8 +1,8 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-03T02:46:26.841325+00:00",
-  "total": 40,
+  "geradoEm": "2026-12-03T02:53:56.935845+00:00",
+  "total": 41,
   "imoveis": [
     {
       "id": "1004",
@@ -3664,6 +3664,92 @@
           "arquivo": "imoveis/terreno-fatima-canoas-1048/imagens/big-a0a46ddae9addd3c7c0c4add7f975fda-i13ba1943dd.v1.webp",
           "legenda": "Foto 1",
           "alt": "Terreno urbano de 360 m² | Fátima, Canoas — foto 1"
+        }
+      ]
+    },
+    {
+      "id": "1047",
+      "codigo": "terreno-484m2-canoas-niteroi-1047",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/terreno-484m2-canoas-niteroi-1047/",
+      "destaque": false,
+      "tag": "Oportunidade",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-03T02:52:45.778Z",
+      "tipo": "Terreno",
+      "condicao": "Novo",
+      "titulo": "Lote urbano de 484 m² | Niterói - Canoas",
+      "descricao": "Terreno Regularizado 484m² à Venda no Bairro Niterói em Canoas\n\nSe você procura um terreno com excelente potencial construtivo, documentação regularizada e localização estratégica, esta é uma oportunidade para transformar seu projeto em realidade.\n\nCom 484m² de área total, aproximadamente 11 metros de frente por 44 metros de profundidade, o terreno apresenta topografia plana, formato retangular e excelente aproveitamento para projetos residenciais, comerciais ou de uso misto, conforme a legislação urbanística vigente.\n\nLocalizado no Bairro Niterói, em Canoas/RS, está próximo à BR-116, proporcionando deslocamento rápido para Porto Alegre e demais municípios da Região Metropolitana. A região conta com infraestrutura consolidada, comércio, supermercados, escolas, farmácias, serviços, transporte público e constante valorização imobiliária.\n\nDestaques do terreno\n\nÁrea total de 484m².\nFrente aproximada de 11 metros.\nProfundidade aproximada de 44 metros.\nTerreno plano e regularizado.\nExcelente aproveitamento construtivo.\nVocação residencial ou comercial.\nRegião consolidada e com elevada demanda imobiliária.\nFácil acesso à BR-116.\n\n \n\nO imóvel atende diferentes perfis de compradores, sendo indicado para:\n\nConstrução de residência personalizada.\nProjeto de Terreno + Construção financiado.\nCasas geminadas ou sobrados.\nMoradia integrada à atividade profissional.\nPequenos empreendimentos comerciais.\nInvestidores que buscam valorização patrimonial e geração de renda.\nFinanciamento e formas de aquisição\n\n \n\nEste terreno permite diversas modalidades de aquisição, ampliando as possibilidades para o comprador:\n\nAceita financiamento bancário.\nPossibilidade de financiamento na modalidade Aquisição de Terreno e Construção, reunindo terreno e obra em uma única operação de crédito, conforme análise da instituição financeira.\nPossibilidade de utilização do FGTS, quando aplicável.\nElegível para programas habitacionais, incluindo Minha Casa Minha Vida, conforme enquadramento vigente.\nAceita Consórcio.\n\n \n\nA modalidade Terreno + Construção possibilita desenvolver um projeto personalizado, adequado às necessidades da família e ao orçamento disponível, evitando as limitações de um imóvel pronto.\n\nLocalização estratégica : O Bairro Niterói destaca-se por sua infraestrutura urbana consolidada e excelente mobilidade, oferecendo fácil acesso aos principais corredores viários de Canoas, Porto Alegre e Região Metropolitana. A proximidade com serviços essenciais e centros comerciais agrega praticidade ao dia a dia e fortalece o potencial de valorização do imóvel.\n\nValor de venda: R$ 318.000,00\n\nExcelente opção para quem deseja construir um sobrado de alto padrão, mantendo ampla área livre para piscina, espaço gourmet, jardim, playground ou outras áreas de lazer, sem comprometer a funcionalidade do projeto arquitetônico.\n\nAgende uma visita e conheça pessoalmente o potencial deste terreno. Também realizamos estudo de viabilidade para operações de Terreno + Construção, apresentando as melhores alternativas de financiamento para cada perfil de comprador.",
+      "seo": {
+        "titulo": "Terreno Regularizado 484m² à Venda no Bairro Niterói Canoas",
+        "descricao": "Terreno plano de 484m² no Bairro Niterói, Canoas. Regularizado, aceita financiamento, FGTS, Minha Casa Minha Vida e Terreno + Construção."
+      },
+      "localizacao": {
+        "bairro": "Niterói",
+        "cidade": "Canoas",
+        "uf": "RS",
+        "endereco": "Rua Arthur Bernardes - Niterói, Canoas/RS",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 210000.0,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": true,
+      "permuta": false,
+      "documentacaoEmDia": true,
+      "dormitorios": null,
+      "suites": null,
+      "banheiros": null,
+      "vagas": null,
+      "areaTotal": 484.0,
+      "areaUtil": null,
+      "comodidades": [],
+      "caracteristicasImovel": [
+        "484m²",
+        "Frente 11m",
+        "Profundidade 44m",
+        "Frente Norte",
+        "Aceita financiamento"
+      ],
+      "caracteristicasCondominio": [],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": false,
+        "meta": false,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "personalizada",
+      "tarjaTexto": "11x44m",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G4",
+          "nome": "Loteamento",
+          "tipo": "Loteamento",
+          "titulo": ""
+        }
+      ],
+      "unidade": "",
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/terreno-484m2-canoas-niteroi-1047/imagens/big-49a113878c7620523bd30c7da1fba26f-i58ad0d0995.v1.webp",
+          "legenda": "Foto 1",
+          "alt": "Lote urbano de 484 m² | Niterói - Canoas — foto 1"
+        },
+        {
+          "arquivo": "imoveis/terreno-484m2-canoas-niteroi-1047/imagens/big-207e36caa2d9f3256916c62cb7559ece-ie823fea067.v1.webp",
+          "legenda": "Foto 2",
+          "alt": "Lote urbano de 484 m² | Niterói - Canoas — foto 2"
         }
       ]
     },
