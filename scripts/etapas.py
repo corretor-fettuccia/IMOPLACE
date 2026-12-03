@@ -78,6 +78,42 @@ def montar_extras():
     log('4/8', 'Sitemap, robots, feeds e indexação da home atualizados')
 
 
+def atualizar_versoes(raiz):
+    """Atualiza o ?v=<hash> de assets/ (CSS e JS) em todas as páginas HTML para o conteúdo atual.
+
+    As páginas de imóvel só são regeradas quando o imóvel passa pela fila; sem isto, uma mudança em
+    style.css ou nos scripts ficaria presa no cache do navegador nas páginas antigas.
+    """
+    import hashlib
+    import re
+    from pathlib import Path
+    raiz = Path(raiz)
+    cache = {}
+
+    def versao(rel):
+        if rel not in cache:
+            try:
+                cache[rel] = hashlib.sha256((raiz / rel).read_bytes()).hexdigest()[:10]
+            except OSError:
+                cache[rel] = None
+        return cache[rel]
+
+    padrao = re.compile(r'((?:\.\./)*)(assets/[\w./-]+\.(?:css|js))\?v=([0-9a-f]{6,64})')
+    trocadas = 0
+    for pagina in raiz.rglob('*.html'):
+        texto = pagina.read_text(encoding='utf-8')
+
+        def troca(m):
+            v = versao(m.group(2))
+            return f'{m.group(1)}{m.group(2)}?v={v}' if v else m.group(0)
+
+        novo = padrao.sub(troca, texto)
+        if novo != texto:
+            pagina.write_text(novo, encoding='utf-8')
+            trocadas += 1
+    return trocadas
+
+
 def montar_site():
     """Separa apenas arquivos públicos do build (nada de scripts, secrets ou docs)."""
     import shutil
@@ -85,6 +121,9 @@ def montar_site():
     if destino.exists():
         shutil.rmtree(destino)
     shutil.copytree(site_dir(), destino)
+    n = atualizar_versoes(destino)
+    if n:
+        log('6/8', f'Versão de CSS/JS atualizada em {n} página(s)')
     # Marcador exclusivo do deploy para evitar confirmação falsa por cache de um catálogo idêntico.
     import hashlib
     j = job()

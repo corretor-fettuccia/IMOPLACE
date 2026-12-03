@@ -1,4 +1,4 @@
-"""Avatar do cachorrinho: só aparece ao lado do WhatsApp flutuante, sem clique nem botão próprio."""
+"""Avatar do cachorrinho: só aparece ao lado do WhatsApp flutuante; duplo clique esconde na sessão."""
 import unittest
 from pathlib import Path
 RAIZ = Path(__file__).resolve().parents[2]
@@ -16,13 +16,15 @@ class TestAvatar(unittest.TestCase):
         src = (RAIZ / 'scripts/paginas.py').read_text(encoding='utf-8')
         self.assertIn('<script src="{ativo("assets/js/avatar.js")}"></script>', src)
 
-    def test_avatar_acompanha_o_botao_e_nao_tem_clique(self):
+    def test_avatar_acompanha_o_botao_e_duplo_clique_esconde(self):
         js = (RAIZ / 'site/assets/js/avatar.js').read_text(encoding='utf-8')
         self.assertIn(".zap-flutuante", js)
         # não some quando o botão flutuante se esconde (botão do cartão à vista); só com visualizador/digitação
-        self.assertIn("!!zap && !document.querySelector('dialog[open]') && !document.querySelector('[data-digitando]')", js)
+        self.assertIn("!!zap && !oculto() && !document.querySelector('dialog[open]') && !document.querySelector('[data-digitando]')", js)
         self.assertNotIn('!!zap && !zap.hidden', js)
-        self.assertNotIn('addEventListener(\'click\'', js)
+        # clique simples não faz nada; só o duplo clique (ou dois toques) esconde
+        self.assertNotIn("spr.addEventListener('click'", js)
+        self.assertIn("spr.addEventListener('dblclick', esconder)", js)
         for frase in ('Eu não mordo!', 'negócio verde', 'eu te ajudo também'):
             self.assertIn(frase, js)
         # versão em sprites: o estilo vem no próprio avatar.js e a folha é WebP
