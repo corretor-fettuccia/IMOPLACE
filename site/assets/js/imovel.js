@@ -171,6 +171,19 @@ det.addEventListener('click',async e=>{
   }
 });
 function marcarSalvo(salvo){const b=$('#save');if(!b)return;b.setAttribute('aria-pressed',String(salvo));const t=b.querySelector('span');if(t)t.textContent=salvo?'Salvo':'Salvar';}
+/* Simulador de financiamento: entra abaixo das listas de imóveis relacionados.
+   Páginas geradas antes do simulador não carregam o CSS/JS dele: carrega aqui. */
+const SIMULADOR_V={js:'1d4ac0618c',css:'a055dfee0f'};
+function montarSimulador(){
+  try{
+    const montar=()=>window.ImoplaceSimulador?.mount(det,currentItem);
+    if(window.ImoplaceSimulador){montar();return;}
+    if(!document.querySelector('link[href*="simulador-imoplace.css"]')){const l=document.createElement('link');l.rel='stylesheet';l.href=SITE_ROOT+'assets/css/simulador-imoplace.css?v='+SIMULADOR_V.css;document.head.appendChild(l);}
+    let sc=document.querySelector('script[src*="simulador-imoplace.js"]');
+    if(sc){sc.addEventListener('load',montar);return;}
+    sc=document.createElement('script');sc.src=SITE_ROOT+'assets/js/simulador-imoplace.js?v='+SIMULADOR_V.js;sc.onload=montar;document.body.appendChild(sc);
+  }catch(e){console.warn('Simulador não carregado.',e);}
+}
 getCatalog().then(items=>{
   const item=items.find(x=>x.codigo===code);
   if(!item){det.innerHTML=`<a class="back" href="${SITE_ROOT}#imoveis">← Voltar</a><div class="box"><h3>Imóvel não disponível</h3></div>`;return;}
@@ -178,7 +191,7 @@ getCatalog().then(items=>{
   document.title=`${item.titulo} | Imoplace`;
   det.innerHTML=detailsHTML(item,items);det.classList.remove('estado-vendido','estado-indisponivel');if(estadoClasse(item))det.classList.add(estadoClasse(item));ImoplaceMidias.iniciar?.(det);
   marcarSalvo(getFavs().includes(item.codigo));
-}).catch(error=>{console.warn('Catálogo temporariamente indisponível. Exibindo HTML estático do build.',error);}).finally(()=>{window.ImoplaceLead?.mount(det);ligarZapFlutuante();});
+}).catch(error=>{console.warn('Catálogo temporariamente indisponível. Exibindo HTML estático do build.',error);}).finally(()=>{window.ImoplaceLead?.mount(det);montarSimulador();ligarZapFlutuante();});
 
 /* Contagem anônima: uma chamada por carregamento; não identifica visitantes. */
 (function(){

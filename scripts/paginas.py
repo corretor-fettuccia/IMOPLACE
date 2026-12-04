@@ -432,6 +432,7 @@ def pagina(item, conf, todos=None):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{ativo("assets/css/style.css")}">
+<link rel="stylesheet" href="{ativo("assets/css/simulador-imoplace.css")}">
 <script type="application/ld+json">{ld}</script>
 </head>
 <body>
@@ -446,6 +447,7 @@ def pagina(item, conf, todos=None):
 <script src="{ativo("assets/js/main.js")}"></script>
 <script src="{ativo("assets/js/midias.js")}"></script>
 <span id="monitor-imovel" data-imovel="{h(item['id'])}" hidden></span>
+<script src="{ativo("assets/js/simulador-imoplace.js")}"></script>
 <script src="{ativo("assets/js/imovel-lead.js")}"></script>
 <script src="{ativo("assets/js/imovel.js")}"></script>
 <script src="{ativo("assets/js/avatar.js")}"></script>
