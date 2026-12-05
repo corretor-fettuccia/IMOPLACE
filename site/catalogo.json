@@ -1,8 +1,8 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-05T11:10:41.716446+00:00",
-  "total": 50,
+  "geradoEm": "2026-12-05T11:28:09.260895+00:00",
+  "total": 51,
   "imoveis": [
     {
       "id": "1056",
@@ -3835,6 +3835,193 @@
               "mime": "image/jpeg"
             }
           }
+        }
+      ]
+    },
+    {
+      "id": "1057",
+      "codigo": "apartamento-3-dormitorios-centro-historico-everest-1057",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/apartamento-3-dormitorios-centro-historico-everest-1057/",
+      "destaque": false,
+      "tag": "Oportunidade",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-05T11:26:43.112Z",
+      "tipo": "Apartamento",
+      "condicao": "Usado",
+      "titulo": "Apartamento de 3 dormitórios (2 suítes) | 159,3 m² | Edifício Everest | Centro Histórico, Porto Alegre",
+      "descricao": "## Apartamento amplo de 3 dormitórios no Edifício Everest\n\nApartamento com 159,3 m² privativos na Rua Duque de Caxias, no Centro Histórico de Porto Alegre. A unidade é lateral, com janelas voltadas para a Avenida Borges de Medeiros e sol da tarde.\n\nSão 3 dormitórios, sendo 2 suítes, em uma planta generosa, difícil de encontrar na região. O imóvel é entregue semimobiliado.\n\n## Destaques\n- 159,3 m² de área privativa\n- 3 dormitórios, sendo 2 suítes\n- Semimobiliado\n- Unidade lateral com vista para a Av. Borges de Medeiros\n- Sol da tarde\n- Vaga coberta no edifício-garagem ao lado\n\n## Condomínio\n- Portaria 24h\n- Elevador\n- Condomínio aproximado de R$ 1.500/mês\n\n## Oportunidade disponível\nMorar no Centro Histórico é ter perto de casa comércio, serviços, cultura, transporte e a orla do Guaíba. Fale com a Imoplace e agende sua visita.",
+      "seo": {
+        "titulo": "Apartamento 3 Dorms 159m² Centro Histórico POA | Everest",
+        "descricao": "Apartamento de 159,3 m² com 3 dormitórios (2 suítes), semimobiliado, sol da tarde e vaga coberta. Edifício Everest, Centro Histórico, Porto Alegre."
+      },
+      "localizacao": {
+        "bairro": "Centro Histórico",
+        "cidade": "Porto Alegre",
+        "uf": "RS",
+        "endereco": "Rua Duque de Caxias, 1361 - Centro Histórico, Porto Alegre/RS",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 870000.0,
+      "condominio": 1500.0,
+      "iptuAnual": null,
+      "financiamento": false,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": 3.0,
+      "suites": 2.0,
+      "banheiros": null,
+      "vagas": 1.0,
+      "areaTotal": null,
+      "areaUtil": 159.3,
+      "comodidades": [
+        "Elevador",
+        "Segurança 24h"
+      ],
+      "caracteristicasImovel": [
+        "159",
+        "3 m² privativos",
+        "3 dormitórios",
+        "2 suítes",
+        "Semimobiliado",
+        "Unidade lateral",
+        "Vista para a Av. Borges de Medeiros",
+        "Sol da tarde",
+        "Vaga coberta em edifício-garagem"
+      ],
+      "caracteristicasCondominio": [
+        "Portaria 24h",
+        "Elevador",
+        "Edifício-garagem ao lado"
+      ],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": false,
+        "meta": false,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G5",
+          "nome": "Apartamentos usados",
+          "tipo": "Condomínio fechado",
+          "titulo": ""
+        }
+      ],
+      "unidade": "",
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/apartamento-3-dormitorios-centro-historico-everest-1057/imagens/realty-media-8c2ddd88-00e4-53ad-b4fd-99b-i3bcfcc8f52.v1.webp",
+          "legenda": "Foto 1",
+          "alt": "Apartamento de 3 dormitórios (2 suítes) | 159,3 m² | Edifício Everest | Centro Histórico, Porto Alegre — foto 1"
+        },
+        {
+          "arquivo": "imoveis/apartamento-3-dormitorios-centro-historico-everest-1057/imagens/realty-media-577117ee-aa0b-5146-8396-9e7-i86bdaa6eb3.v1.webp",
+          "legenda": "Foto 2",
+          "alt": "Apartamento de 3 dormitórios (2 suítes) | 159,3 m² | Edifício Everest | Centro Histórico, Porto Alegre — foto 2"
+        },
+        {
+          "arquivo": "imoveis/apartamento-3-dormitorios-centro-historico-everest-1057/imagens/realty-media-3c3823e1-0e12-50ee-947b-ad7-ic000ba0bda.v1.webp",
+          "legenda": "Foto 3",
+          "alt": "Apartamento de 3 dormitórios (2 suítes) | 159,3 m² | Edifício Everest | Centro Histórico, Porto Alegre — foto 3"
+        },
+        {
+          "arquivo": "imoveis/apartamento-3-dormitorios-centro-historico-everest-1057/imagens/realty-media-c27b900e-0bfc-565a-a244-e6c-i3263462712.v1.webp",
+          "legenda": "Foto 4",
+          "alt": "Apartamento de 3 dormitórios (2 suítes) | 159,3 m² | Edifício Everest | Centro Histórico, Porto Alegre — foto 4"
+        },
+        {
+          "arquivo": "imoveis/apartamento-3-dormitorios-centro-historico-everest-1057/imagens/realty-media-779605be-c601-5c9a-96e9-534-i5c052af723.v1.webp",
+          "legenda": "Foto 5",
+          "alt": "Apartamento de 3 dormitórios (2 suítes) | 159,3 m² | Edifício Everest | Centro Histórico, Porto Alegre — foto 5"
+        },
+        {
+          "arquivo": "imoveis/apartamento-3-dormitorios-centro-historico-everest-1057/imagens/realty-media-bda0148b-4a00-563b-9732-225-iedb66b7a96.v1.webp",
+          "legenda": "Foto 6",
+          "alt": "Apartamento de 3 dormitórios (2 suítes) | 159,3 m² | Edifício Everest | Centro Histórico, Porto Alegre — foto 6"
+        },
+        {
+          "arquivo": "imoveis/apartamento-3-dormitorios-centro-historico-everest-1057/imagens/realty-media-31b8846a-f5e6-5237-9f4a-c9c-i01787670db.v1.webp",
+          "legenda": "Foto 7",
+          "alt": "Apartamento de 3 dormitórios (2 suítes) | 159,3 m² | Edifício Everest | Centro Histórico, Porto Alegre — foto 7"
+        },
+        {
+          "arquivo": "imoveis/apartamento-3-dormitorios-centro-historico-everest-1057/imagens/realty-media-6f78e386-86fa-5e39-a721-a5a-ic80fb5ec27.v1.webp",
+          "legenda": "Foto 8",
+          "alt": "Apartamento de 3 dormitórios (2 suítes) | 159,3 m² | Edifício Everest | Centro Histórico, Porto Alegre — foto 8"
+        },
+        {
+          "arquivo": "imoveis/apartamento-3-dormitorios-centro-historico-everest-1057/imagens/realty-media-ed4a7839-c22f-5945-8f30-16b-iba2468253f.v1.webp",
+          "legenda": "Foto 9",
+          "alt": "Apartamento de 3 dormitórios (2 suítes) | 159,3 m² | Edifício Everest | Centro Histórico, Porto Alegre — foto 9"
+        },
+        {
+          "arquivo": "imoveis/apartamento-3-dormitorios-centro-historico-everest-1057/imagens/realty-media-8484a5a4-a354-573c-8957-16e-ib8f5e51625.v1.webp",
+          "legenda": "Foto 10",
+          "alt": "Apartamento de 3 dormitórios (2 suítes) | 159,3 m² | Edifício Everest | Centro Histórico, Porto Alegre — foto 10"
+        },
+        {
+          "arquivo": "imoveis/apartamento-3-dormitorios-centro-historico-everest-1057/imagens/realty-media-5dbc9755-e518-57d1-83fe-a9c-ic74907a5e4.v1.webp",
+          "legenda": "Foto 11",
+          "alt": "Apartamento de 3 dormitórios (2 suítes) | 159,3 m² | Edifício Everest | Centro Histórico, Porto Alegre — foto 11"
+        },
+        {
+          "arquivo": "imoveis/apartamento-3-dormitorios-centro-historico-everest-1057/imagens/realty-media-fb540576-5a9d-5e19-9cf4-0aa-i4e5a5d4252.v1.webp",
+          "legenda": "Foto 12",
+          "alt": "Apartamento de 3 dormitórios (2 suítes) | 159,3 m² | Edifício Everest | Centro Histórico, Porto Alegre — foto 12"
+        },
+        {
+          "arquivo": "imoveis/apartamento-3-dormitorios-centro-historico-everest-1057/imagens/realty-media-93b8de29-010a-55ba-b09e-4a6-i855bcb5f8b.v1.webp",
+          "legenda": "Foto 13",
+          "alt": "Apartamento de 3 dormitórios (2 suítes) | 159,3 m² | Edifício Everest | Centro Histórico, Porto Alegre — foto 13"
+        },
+        {
+          "arquivo": "imoveis/apartamento-3-dormitorios-centro-historico-everest-1057/imagens/realty-media-bbe21f29-766c-5776-9253-217-ia6d30d84fc.v1.webp",
+          "legenda": "Foto 14",
+          "alt": "Apartamento de 3 dormitórios (2 suítes) | 159,3 m² | Edifício Everest | Centro Histórico, Porto Alegre — foto 14"
+        },
+        {
+          "arquivo": "imoveis/apartamento-3-dormitorios-centro-historico-everest-1057/imagens/realty-media-6b90193f-b424-54de-8440-598-i33531f4669.v1.webp",
+          "legenda": "Foto 15",
+          "alt": "Apartamento de 3 dormitórios (2 suítes) | 159,3 m² | Edifício Everest | Centro Histórico, Porto Alegre — foto 15"
+        },
+        {
+          "arquivo": "imoveis/apartamento-3-dormitorios-centro-historico-everest-1057/imagens/realty-media-a3ce211b-e679-5a76-84c4-3cb-ib71041ac74.v1.webp",
+          "legenda": "Foto 16",
+          "alt": "Apartamento de 3 dormitórios (2 suítes) | 159,3 m² | Edifício Everest | Centro Histórico, Porto Alegre — foto 16"
+        },
+        {
+          "arquivo": "imoveis/apartamento-3-dormitorios-centro-historico-everest-1057/imagens/realty-media-4b885485-5df3-56b8-b892-58f-id03ad471c0.v1.webp",
+          "legenda": "Foto 17",
+          "alt": "Apartamento de 3 dormitórios (2 suítes) | 159,3 m² | Edifício Everest | Centro Histórico, Porto Alegre — foto 17"
+        },
+        {
+          "arquivo": "imoveis/apartamento-3-dormitorios-centro-historico-everest-1057/imagens/realty-media-82de1285-6863-5e74-83b0-5c5-i4d1af6e4fe.v1.webp",
+          "legenda": "Foto 18",
+          "alt": "Apartamento de 3 dormitórios (2 suítes) | 159,3 m² | Edifício Everest | Centro Histórico, Porto Alegre — foto 18"
+        },
+        {
+          "arquivo": "imoveis/apartamento-3-dormitorios-centro-historico-everest-1057/imagens/realty-media-211b58d8-61a4-5efe-851e-b3f-i18a5651629.v1.webp",
+          "legenda": "Foto 19",
+          "alt": "Apartamento de 3 dormitórios (2 suítes) | 159,3 m² | Edifício Everest | Centro Histórico, Porto Alegre — foto 19"
+        },
+        {
+          "arquivo": "imoveis/apartamento-3-dormitorios-centro-historico-everest-1057/imagens/realty-media-493972df-c082-55b0-834d-b57-ie07ab8cccc.v1.webp",
+          "legenda": "Foto 20",
+          "alt": "Apartamento de 3 dormitórios (2 suítes) | 159,3 m² | Edifício Everest | Centro Histórico, Porto Alegre — foto 20"
         }
       ]
     },
