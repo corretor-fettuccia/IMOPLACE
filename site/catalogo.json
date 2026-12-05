@@ -1,8 +1,8 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-05T04:17:52.267107+00:00",
-  "total": 48,
+  "geradoEm": "2026-12-05T04:23:13.768429+00:00",
+  "total": 49,
   "imoveis": [
     {
       "id": "1054",
@@ -3625,6 +3625,178 @@
               "mime": "image/jpeg"
             }
           }
+        }
+      ]
+    },
+    {
+      "id": "1055",
+      "codigo": "apartamento-2-dormitorios-teresopolis-sy-condominio-praca-1055",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/apartamento-2-dormitorios-teresopolis-sy-condominio-praca-1055/",
+      "destaque": false,
+      "tag": "Oportunidade",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-05T04:22:06.018Z",
+      "tipo": "Apartamento",
+      "condicao": "Usado",
+      "titulo": "Apartamento de 2 dormitórios | 59,91 m² | SY Condomínio Praça | Teresópolis, Porto Alegre",
+      "descricao": "## Apartamento de 2 dormitórios no SY Condomínio Praça\n\nApartamento com 59,91 m² de área privativa no bairro Teresópolis, na esquina das ruas Luiz Silva Flores e Dario Totta, em Porto Alegre.\n\nA unidade fica no 5º andar da Torre Oeste do SY Condomínio Praça, o primeiro condomínio praça de Porto Alegre. É de fundos, voltada para a área verde interna, garantindo silêncio e uma vista agradável.\n\n## Destaques do apartamento\n- 59,91 m² de área privativa\n- 2 dormitórios\n- 5º andar, unidade de fundos\n- Vista para a área verde interna do condomínio\n\n## Infraestrutura do condomínio\n- Portaria blindada e segurança 24h\n- Piscina\n- Espaço fitness\n- Salão de festas\n- Playground\n- Área de lazer com churrasqueira e pomar\n\n## Oportunidade disponível\nCondomínio aproximado de R$ 1.000/mês. Uma ótima opção para morar com segurança, lazer completo e contato com a natureza na Zona Sul de Porto Alegre. Fale com a Imoplace e agende sua visita.",
+      "seo": {
+        "titulo": "Apartamento 2 Dorms Teresópolis POA | SY Condomínio Praça",
+        "descricao": "Apartamento de 2 dormitórios com 59,91 m² no SY Condomínio Praça, Teresópolis, Porto Alegre. Piscina, fitness, segurança 24h e área verde."
+      },
+      "localizacao": {
+        "bairro": "Teresópolis",
+        "cidade": "Porto Alegre",
+        "uf": "RS",
+        "endereco": "Rua Dario Totta, 215 - Teresópolis, Porto Alegre/RS",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 399000.0,
+      "condominio": 1000.0,
+      "iptuAnual": null,
+      "financiamento": false,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": 2.0,
+      "suites": null,
+      "banheiros": null,
+      "vagas": null,
+      "areaTotal": null,
+      "areaUtil": 59.91,
+      "comodidades": [
+        "Piscina",
+        "Churrasqueira",
+        "Academia",
+        "Segurança 24h",
+        "Salão de festas",
+        "Playground"
+      ],
+      "caracteristicasImovel": [
+        "59",
+        "91 m² privativos",
+        "2 dormitórios",
+        "5º andar",
+        "Unidade de fundos",
+        "Vista para área verde interna"
+      ],
+      "caracteristicasCondominio": [
+        "Condomínio praça",
+        "Portaria blindada",
+        "Segurança 24h",
+        "Piscina",
+        "Espaço fitness",
+        "Salão de festas",
+        "Playground",
+        "Churrasqueira",
+        "Pomar"
+      ],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": false,
+        "meta": false,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [],
+      "unidade": "",
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/apartamento-2-dormitorios-teresopolis-sy-condominio-praca-1055/imagens/realty-thumbnail-785ed1eb-9f2a-53c4-aabd-i50673c55f2.v1.webp",
+          "legenda": "Foto 1",
+          "alt": "Apartamento de 2 dormitórios | 59,91 m² | SY Condomínio Praça | Teresópolis, Porto Alegre — foto 1"
+        },
+        {
+          "arquivo": "imoveis/apartamento-2-dormitorios-teresopolis-sy-condominio-praca-1055/imagens/realty-media-067bfa43-9ea3-5306-8369-130-i3b6aa7ff12.v1.webp",
+          "legenda": "Foto 2",
+          "alt": "Apartamento de 2 dormitórios | 59,91 m² | SY Condomínio Praça | Teresópolis, Porto Alegre — foto 2"
+        },
+        {
+          "arquivo": "imoveis/apartamento-2-dormitorios-teresopolis-sy-condominio-praca-1055/imagens/realty-media-d92acc70-a279-5192-916b-81b-i7e00e01916.v1.webp",
+          "legenda": "Foto 3",
+          "alt": "Apartamento de 2 dormitórios | 59,91 m² | SY Condomínio Praça | Teresópolis, Porto Alegre — foto 3"
+        },
+        {
+          "arquivo": "imoveis/apartamento-2-dormitorios-teresopolis-sy-condominio-praca-1055/imagens/realty-media-9fb45d2a-9e8e-54ec-ba25-cc4-i5ae20cdbb1.v1.webp",
+          "legenda": "Foto 4",
+          "alt": "Apartamento de 2 dormitórios | 59,91 m² | SY Condomínio Praça | Teresópolis, Porto Alegre — foto 4"
+        },
+        {
+          "arquivo": "imoveis/apartamento-2-dormitorios-teresopolis-sy-condominio-praca-1055/imagens/realty-media-46bdcec5-69e6-5fda-91fe-d6f-i278ed18bea.v1.webp",
+          "legenda": "Foto 5",
+          "alt": "Apartamento de 2 dormitórios | 59,91 m² | SY Condomínio Praça | Teresópolis, Porto Alegre — foto 5"
+        },
+        {
+          "arquivo": "imoveis/apartamento-2-dormitorios-teresopolis-sy-condominio-praca-1055/imagens/realty-media-9d9a4f50-70df-5899-9afc-7fb-iaab32d9210.v1.webp",
+          "legenda": "Foto 6",
+          "alt": "Apartamento de 2 dormitórios | 59,91 m² | SY Condomínio Praça | Teresópolis, Porto Alegre — foto 6"
+        },
+        {
+          "arquivo": "imoveis/apartamento-2-dormitorios-teresopolis-sy-condominio-praca-1055/imagens/realty-media-44549f86-f373-5995-a082-79a-id6e07b7154.v1.webp",
+          "legenda": "Foto 7",
+          "alt": "Apartamento de 2 dormitórios | 59,91 m² | SY Condomínio Praça | Teresópolis, Porto Alegre — foto 7"
+        },
+        {
+          "arquivo": "imoveis/apartamento-2-dormitorios-teresopolis-sy-condominio-praca-1055/imagens/realty-media-0d5f3bad-bd11-5196-ada3-5a6-ia0b6b79595.v1.webp",
+          "legenda": "Foto 8",
+          "alt": "Apartamento de 2 dormitórios | 59,91 m² | SY Condomínio Praça | Teresópolis, Porto Alegre — foto 8"
+        },
+        {
+          "arquivo": "imoveis/apartamento-2-dormitorios-teresopolis-sy-condominio-praca-1055/imagens/realty-media-881c73f5-e320-50cb-b0f4-a3c-i8fb600c15e.v1.webp",
+          "legenda": "Foto 9",
+          "alt": "Apartamento de 2 dormitórios | 59,91 m² | SY Condomínio Praça | Teresópolis, Porto Alegre — foto 9"
+        },
+        {
+          "arquivo": "imoveis/apartamento-2-dormitorios-teresopolis-sy-condominio-praca-1055/imagens/realty-media-17649eb6-09c5-55ca-a88f-0e1-i22a9c997a3.v1.webp",
+          "legenda": "Foto 10",
+          "alt": "Apartamento de 2 dormitórios | 59,91 m² | SY Condomínio Praça | Teresópolis, Porto Alegre — foto 10"
+        },
+        {
+          "arquivo": "imoveis/apartamento-2-dormitorios-teresopolis-sy-condominio-praca-1055/imagens/realty-media-41ed3822-526a-52d8-8085-92e-if1d922fe0b.v1.webp",
+          "legenda": "Foto 11",
+          "alt": "Apartamento de 2 dormitórios | 59,91 m² | SY Condomínio Praça | Teresópolis, Porto Alegre — foto 11"
+        },
+        {
+          "arquivo": "imoveis/apartamento-2-dormitorios-teresopolis-sy-condominio-praca-1055/imagens/realty-media-597ac923-028f-5d89-b58e-f2c-i39299cc711.v1.webp",
+          "legenda": "Foto 12",
+          "alt": "Apartamento de 2 dormitórios | 59,91 m² | SY Condomínio Praça | Teresópolis, Porto Alegre — foto 12"
+        },
+        {
+          "arquivo": "imoveis/apartamento-2-dormitorios-teresopolis-sy-condominio-praca-1055/imagens/realty-media-48b4bc9b-a9dc-578e-94bc-2af-i252094cec7.v1.webp",
+          "legenda": "Foto 13",
+          "alt": "Apartamento de 2 dormitórios | 59,91 m² | SY Condomínio Praça | Teresópolis, Porto Alegre — foto 13"
+        },
+        {
+          "arquivo": "imoveis/apartamento-2-dormitorios-teresopolis-sy-condominio-praca-1055/imagens/realty-media-9f5dbcfe-95ce-5bba-87d0-336-ibede945033.v1.webp",
+          "legenda": "Foto 14",
+          "alt": "Apartamento de 2 dormitórios | 59,91 m² | SY Condomínio Praça | Teresópolis, Porto Alegre — foto 14"
+        },
+        {
+          "arquivo": "imoveis/apartamento-2-dormitorios-teresopolis-sy-condominio-praca-1055/imagens/realty-media-efef4823-51d4-5478-a7de-f1a-i6ce8090909.v1.webp",
+          "legenda": "Foto 15",
+          "alt": "Apartamento de 2 dormitórios | 59,91 m² | SY Condomínio Praça | Teresópolis, Porto Alegre — foto 15"
+        },
+        {
+          "arquivo": "imoveis/apartamento-2-dormitorios-teresopolis-sy-condominio-praca-1055/imagens/realty-media-0a0a5f95-ccbc-5a59-ada6-ef6-ic605b9a71e.v1.webp",
+          "legenda": "Foto 16",
+          "alt": "Apartamento de 2 dormitórios | 59,91 m² | SY Condomínio Praça | Teresópolis, Porto Alegre — foto 16"
+        },
+        {
+          "arquivo": "imoveis/apartamento-2-dormitorios-teresopolis-sy-condominio-praca-1055/imagens/realty-media-ab2fc3d0-ec36-5d07-ac46-83b-ife0d84195e.v1.webp",
+          "legenda": "Foto 17",
+          "alt": "Apartamento de 2 dormitórios | 59,91 m² | SY Condomínio Praça | Teresópolis, Porto Alegre — foto 17"
         }
       ]
     },
