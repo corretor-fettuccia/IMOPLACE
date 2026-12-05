@@ -1,9 +1,196 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-05T11:28:09.260895+00:00",
-  "total": 51,
+  "geradoEm": "2026-12-05T23:08:32.565275+00:00",
+  "total": 52,
   "imoveis": [
+    {
+      "id": "1058",
+      "codigo": "casa-condominio-3-dormitorios-piscina-tristeza-1058",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/casa-condominio-3-dormitorios-piscina-tristeza-1058/",
+      "destaque": true,
+      "tag": "",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-05T23:07:21.183Z",
+      "tipo": "Casa",
+      "condicao": "Usado",
+      "titulo": "Casa em condomínio com 3 dormitórios e piscina no terraço | 153 m² mobiliada | Tristeza, Porto Alegre",
+      "descricao": "## Casa em condomínio, mobiliada, com terraço e piscina\n\nCasa em condomínio com 153 m² de área privativa distribuídos em 3 pavimentos, na Rua General Rondon, no bairro Tristeza, Zona Sul de Porto Alegre. Está totalmente mobiliada com móveis planejados.\n\n## Primeiro pavimento\n- Amplo living com lareira ecológica\n- Lavabo\n- Churrasqueira\n- Cozinha integrada\n- Pátio\n\n## Segundo pavimento\n- 3 dormitórios\n- Suíte com closet e banheira de hidromassagem\n\n## Terceiro pavimento\n- Living com lareira\n- Banheiro completo, com possibilidade de transformar o espaço em uma quarta suíte\n- Terraço com piscina\n\n## Condomínio\n- Portaria 24 horas\n- Condomínio aproximado de R$ 850/mês\n\n## Oportunidade disponível\nUma casa pronta para morar, com espaço, privacidade e segurança em um dos bairros mais tranquilos da Zona Sul. Fale com a Imoplace e agende sua visita.",
+      "seo": {
+        "titulo": "Casa em Condomínio 3 Dorms com Piscina | Tristeza POA",
+        "descricao": "Casa em condomínio de 153 m² mobiliada, 3 dormitórios (suíte com closet e hidro), lareiras, churrasqueira e terraço com piscina. Tristeza, Porto Alegre."
+      },
+      "localizacao": {
+        "bairro": "Tristeza",
+        "cidade": "Porto Alegre",
+        "uf": "RS",
+        "endereco": "Rua General Rondon, 165 - Tristeza, Porto Alegre/RS",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 1150000.0,
+      "condominio": 850.0,
+      "iptuAnual": null,
+      "financiamento": false,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": 3.0,
+      "suites": 1.0,
+      "banheiros": null,
+      "vagas": null,
+      "areaTotal": null,
+      "areaUtil": 153.0,
+      "comodidades": [
+        "Piscina",
+        "Churrasqueira",
+        "Mobiliado",
+        "Segurança 24h"
+      ],
+      "caracteristicasImovel": [
+        "153 m² privativos",
+        "3 pavimentos",
+        "Totalmente mobiliada com planejados",
+        "3 dormitórios",
+        "Suíte com closet e banheira de hidromassagem",
+        "Living com lareira ecológica",
+        "Lavabo",
+        "Churrasqueira",
+        "Cozinha integrada",
+        "Pátio",
+        "Living com lareira no 3º pavimento",
+        "Terraço com piscina"
+      ],
+      "caracteristicasCondominio": [
+        "Condomínio de casas",
+        "Portaria 24 horas",
+        "Vaga de estacionamento"
+      ],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": false,
+        "meta": false,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "personalizada",
+      "tarjaTexto": "Mobiliada",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G3",
+          "nome": "Condomínio de casas",
+          "tipo": "Condomínio",
+          "titulo": ""
+        }
+      ],
+      "unidade": "",
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/casa-condominio-3-dormitorios-piscina-tristeza-1058/imagens/5b377c1b-d9a7-4424-9a5c-6f4d6b4fca49-con-i1085e7fb7a.v1.webp",
+          "legenda": "Foto 1",
+          "alt": "Casa em condomínio com 3 dormitórios e piscina no terraço | 153 m² mobiliada | Tristeza, Porto Alegre — foto 1"
+        },
+        {
+          "arquivo": "imoveis/casa-condominio-3-dormitorios-piscina-tristeza-1058/imagens/0b109180-af95-402c-93f0-e70c9f95c38d-con-i0de0208a14.v1.webp",
+          "legenda": "Foto 2",
+          "alt": "Casa em condomínio com 3 dormitórios e piscina no terraço | 153 m² mobiliada | Tristeza, Porto Alegre — foto 2"
+        },
+        {
+          "arquivo": "imoveis/casa-condominio-3-dormitorios-piscina-tristeza-1058/imagens/7fb4caec-c863-40fb-91f3-59fb8ba5b331-con-ibc88b93a20.v1.webp",
+          "legenda": "Foto 3",
+          "alt": "Casa em condomínio com 3 dormitórios e piscina no terraço | 153 m² mobiliada | Tristeza, Porto Alegre — foto 3"
+        },
+        {
+          "arquivo": "imoveis/casa-condominio-3-dormitorios-piscina-tristeza-1058/imagens/c7b3b928-88bf-4ad3-b39e-846667cbcb39-con-i30acbc1e0a.v1.webp",
+          "legenda": "Foto 4",
+          "alt": "Casa em condomínio com 3 dormitórios e piscina no terraço | 153 m² mobiliada | Tristeza, Porto Alegre — foto 4"
+        },
+        {
+          "arquivo": "imoveis/casa-condominio-3-dormitorios-piscina-tristeza-1058/imagens/2c13580f-a532-49bf-b8db-9cb61b4cb990-con-i0ebf86eec5.v1.webp",
+          "legenda": "Foto 5",
+          "alt": "Casa em condomínio com 3 dormitórios e piscina no terraço | 153 m² mobiliada | Tristeza, Porto Alegre — foto 5"
+        },
+        {
+          "arquivo": "imoveis/casa-condominio-3-dormitorios-piscina-tristeza-1058/imagens/3ce630ed-816b-41cf-a4b3-d4db2e50cd57-con-i20f0ad88d6.v1.webp",
+          "legenda": "Foto 6",
+          "alt": "Casa em condomínio com 3 dormitórios e piscina no terraço | 153 m² mobiliada | Tristeza, Porto Alegre — foto 6"
+        },
+        {
+          "arquivo": "imoveis/casa-condominio-3-dormitorios-piscina-tristeza-1058/imagens/07d8cb10-c651-4fbf-b308-df41bf388f1c-con-i43c2ab1c0f.v1.webp",
+          "legenda": "Foto 7",
+          "alt": "Casa em condomínio com 3 dormitórios e piscina no terraço | 153 m² mobiliada | Tristeza, Porto Alegre — foto 7"
+        },
+        {
+          "arquivo": "imoveis/casa-condominio-3-dormitorios-piscina-tristeza-1058/imagens/063b49bd-ab7f-4c41-8788-5c60503ce611-con-i8c9c50dc82.v1.webp",
+          "legenda": "Foto 8",
+          "alt": "Casa em condomínio com 3 dormitórios e piscina no terraço | 153 m² mobiliada | Tristeza, Porto Alegre — foto 8"
+        },
+        {
+          "arquivo": "imoveis/casa-condominio-3-dormitorios-piscina-tristeza-1058/imagens/1b4cbe5a-f622-453e-bd6e-6556a73552c5-con-i99e5086b74.v1.webp",
+          "legenda": "Foto 9",
+          "alt": "Casa em condomínio com 3 dormitórios e piscina no terraço | 153 m² mobiliada | Tristeza, Porto Alegre — foto 9"
+        },
+        {
+          "arquivo": "imoveis/casa-condominio-3-dormitorios-piscina-tristeza-1058/imagens/86bcfa54-29b9-4236-b850-456010bc865e-con-iddc80c74be.v1.webp",
+          "legenda": "Foto 10",
+          "alt": "Casa em condomínio com 3 dormitórios e piscina no terraço | 153 m² mobiliada | Tristeza, Porto Alegre — foto 10"
+        },
+        {
+          "arquivo": "imoveis/casa-condominio-3-dormitorios-piscina-tristeza-1058/imagens/1517c4ec-8956-4f70-8d60-eb2769078cb0-con-i89510d4a4b.v1.webp",
+          "legenda": "Foto 11",
+          "alt": "Casa em condomínio com 3 dormitórios e piscina no terraço | 153 m² mobiliada | Tristeza, Porto Alegre — foto 11"
+        },
+        {
+          "arquivo": "imoveis/casa-condominio-3-dormitorios-piscina-tristeza-1058/imagens/2408aaf0-2006-452b-b004-e3a188538286-con-i6058d8d193.v1.webp",
+          "legenda": "Foto 12",
+          "alt": "Casa em condomínio com 3 dormitórios e piscina no terraço | 153 m² mobiliada | Tristeza, Porto Alegre — foto 12"
+        },
+        {
+          "arquivo": "imoveis/casa-condominio-3-dormitorios-piscina-tristeza-1058/imagens/53417fb3-e643-4b88-904d-dbd6fdb60cc9-con-ifbbbcdd656.v1.webp",
+          "legenda": "Foto 13",
+          "alt": "Casa em condomínio com 3 dormitórios e piscina no terraço | 153 m² mobiliada | Tristeza, Porto Alegre — foto 13"
+        },
+        {
+          "arquivo": "imoveis/casa-condominio-3-dormitorios-piscina-tristeza-1058/imagens/ac0f600e-44b3-4c1a-b353-217d2f62a955-con-ie08ce13ac1.v1.webp",
+          "legenda": "Foto 14",
+          "alt": "Casa em condomínio com 3 dormitórios e piscina no terraço | 153 m² mobiliada | Tristeza, Porto Alegre — foto 14"
+        },
+        {
+          "arquivo": "imoveis/casa-condominio-3-dormitorios-piscina-tristeza-1058/imagens/b815658a-701b-4d5b-a8a9-e01d90c5da1d-con-i3f3939da3d.v1.webp",
+          "legenda": "Foto 15",
+          "alt": "Casa em condomínio com 3 dormitórios e piscina no terraço | 153 m² mobiliada | Tristeza, Porto Alegre — foto 15"
+        },
+        {
+          "arquivo": "imoveis/casa-condominio-3-dormitorios-piscina-tristeza-1058/imagens/d3cbb538-7642-4e7b-a97d-bd62b15900ca-con-i32d3462e1e.v1.webp",
+          "legenda": "Foto 16",
+          "alt": "Casa em condomínio com 3 dormitórios e piscina no terraço | 153 m² mobiliada | Tristeza, Porto Alegre — foto 16"
+        },
+        {
+          "arquivo": "imoveis/casa-condominio-3-dormitorios-piscina-tristeza-1058/imagens/f0caa3c4-20ef-4084-adbe-8c54b9c7fa12-con-i76735dbe05.v1.webp",
+          "legenda": "Foto 17",
+          "alt": "Casa em condomínio com 3 dormitórios e piscina no terraço | 153 m² mobiliada | Tristeza, Porto Alegre — foto 17"
+        },
+        {
+          "arquivo": "imoveis/casa-condominio-3-dormitorios-piscina-tristeza-1058/imagens/f34c1bc1-9959-461d-9d38-8f12ee27b13f-con-id4ef07492e.v1.webp",
+          "legenda": "Foto 18",
+          "alt": "Casa em condomínio com 3 dormitórios e piscina no terraço | 153 m² mobiliada | Tristeza, Porto Alegre — foto 18"
+        },
+        {
+          "arquivo": "imoveis/casa-condominio-3-dormitorios-piscina-tristeza-1058/imagens/fbbba389-c885-43dc-ac7e-e0c4c225a40c-con-if2219bb410.v1.webp",
+          "legenda": "Foto 19",
+          "alt": "Casa em condomínio com 3 dormitórios e piscina no terraço | 153 m² mobiliada | Tristeza, Porto Alegre — foto 19"
+        }
+      ]
+    },
     {
       "id": "1056",
       "codigo": "cobertura-2-dormitorios-terraco-menino-deus-1056",
