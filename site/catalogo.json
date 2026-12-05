@@ -1,9 +1,109 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-03T19:50:11.486200+00:00",
-  "total": 45,
+  "geradoEm": "2026-12-05T03:21:50.170362+00:00",
+  "total": 46,
   "imoveis": [
+    {
+      "id": "1052",
+      "codigo": "apartamento-mobiliado-canoas-rs-1052",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/apartamento-mobiliado-canoas-rs-1052/",
+      "destaque": true,
+      "tag": "",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-05T03:20:22.771Z",
+      "tipo": "Apartamento",
+      "condicao": "Usado",
+      "titulo": "Apartamento Mobiliado | Canoas | 230m da Estação Mathias | Av Rio Grande do Sul",
+      "descricao": "Imoplace vende | Apartamento mobiliado, de porteira fechada, a 230 m da Estação Mathias Velho\n\nPitoresco e mobiliado com bom gosto, este apartamento no terceiro pavimento está todo montado e é vendido de porteira fechada. A madeira dos móveis, os tons claros e a luz natural deixam os ambientes acolhedores.\n\nA sala de estar e jantar reúne sofá com chaise, mesa de vidro para quatro pessoas e uma janela ampla com vista para as copas das árvores e os telhados do bairro. O passa-pratos com moldura de madeira e três pendentes integra a sala à cozinha, que conta com bancada escura e cooktop de quatro bocas.\n\nNo quarto, a bancada em L acomoda um espaço para home office e um canto com espelho redondo, gaveteiro e prateleira iluminada. O guarda-roupa de quatro portas completa o ambiente.\n\n##Detalhes do imóvel:##\n- Piso porcelanato em todos os cômodos\n- Sala e cozinha integradas\n- Apartamento mobiliado e vendido de porteira fechada\n- Localizado no terceiro pavimento\n- Sala com ar-condicionado e sofá com chaise\n- Mesa de jantar de vidro com quatro cadeiras de madeira\n- Janela ampla na sala, com cortinas do teto ao piso\n- Cozinha com bancada escura e cooktop de quatro bocas\n- Passa-pratos com moldura de madeira e três pendentes\n- Quarto com guarda-roupa de quatro portas e bancada em L para home office\n- Espelho redondo, gaveteiro e prateleira iluminada no quarto\n\n##Localização e entorno:##\n- Avenida Rio Grande do Sul, 211, bairro Mathias Velho, Canoas/RS\n- A 230 metros da Estação Mathias Velho da Trensurb\n- Próximo à QI Escolas e Faculdades, ao Senac e ao Centro Educacional Geração Vida\n- Comércio e serviços no entorno, incluindo a Riachuelo\n\nFale com a Imoplace e agende sua visita.",
+      "seo": {
+        "titulo": "Apartamento Mobiliado Avenida em Canoas RS",
+        "descricao": "Venda de porteira fechada no Mathias Velho, a 230 m da estação da Trensurb. Sala e cozinha integradas, porcelanato e espaço para home office."
+      },
+      "localizacao": {
+        "bairro": "Mathias Velho",
+        "cidade": "Canoas",
+        "uf": "RS",
+        "endereco": "Av Rio grande do sul, 211, Mathias velho, Canoas-RS",
+        "lat": null,
+        "lng": null
+      },
+      "preco": null,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": true,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": null,
+      "suites": null,
+      "banheiros": null,
+      "vagas": null,
+      "areaTotal": 65.0,
+      "areaUtil": null,
+      "comodidades": [],
+      "caracteristicasImovel": [
+        "3º pavimento",
+        "Apartamento mobiliado",
+        "porcelanato em todos os cômodos",
+        "reformado"
+      ],
+      "caracteristicasCondominio": [],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": false,
+        "meta": false,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "personalizada",
+      "tarjaTexto": "Mobiliado 💕",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G5",
+          "nome": "Apartamentos usados",
+          "tipo": "Condomínio fechado",
+          "titulo": ""
+        }
+      ],
+      "unidade": "",
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/apartamento-mobiliado-canoas-rs-1052/imagens/48e2053d-5d6e-4f17-a53e-da7df90b4e99-con-i04b2dc42f4.v1.webp",
+          "legenda": "Cozinha com passa prato",
+          "alt": "Apartamento Mobiliado | Canoas | 230m da Estação Mathias | Av Rio Grande do Sul — foto 1"
+        },
+        {
+          "arquivo": "imoveis/apartamento-mobiliado-canoas-rs-1052/imagens/dormitorio-convertido-i628a5430f2.v1.webp",
+          "legenda": "Dormitório mobiliado",
+          "alt": "Apartamento Mobiliado | Canoas | 230m da Estação Mathias | Av Rio Grande do Sul — foto 2"
+        },
+        {
+          "arquivo": "imoveis/apartamento-mobiliado-canoas-rs-1052/imagens/b7693902-3e90-43c0-9527-26da57d2cc7e-con-i5875894c6d.v1.webp",
+          "legenda": "Sala finamente mobiliada",
+          "alt": "Apartamento Mobiliado | Canoas | 230m da Estação Mathias | Av Rio Grande do Sul — foto 3"
+        },
+        {
+          "arquivo": "imoveis/apartamento-mobiliado-canoas-rs-1052/imagens/b91056d9-667c-4ee2-be1e-6e4f3c62cce2-con-i9ec265dbc2.v1.webp",
+          "legenda": "Fogão cooktop de quatro bocas",
+          "alt": "Apartamento Mobiliado | Canoas | 230m da Estação Mathias | Av Rio Grande do Sul — foto 4"
+        },
+        {
+          "arquivo": "imoveis/apartamento-mobiliado-canoas-rs-1052/imagens/d8f2c417-ed9e-4aef-b9df-1c6dc2a50682-con-i6d9f6d0915.v1.webp",
+          "legenda": "230m da estação do trem",
+          "alt": "Apartamento Mobiliado | Canoas | 230m da Estação Mathias | Av Rio Grande do Sul — foto 5"
+        }
+      ]
+    },
     {
       "id": "1004",
       "codigo": "novo-imovel-1004",
