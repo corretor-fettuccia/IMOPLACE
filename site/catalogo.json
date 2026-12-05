@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-05T04:28:22.476194+00:00",
+  "geradoEm": "2026-12-05T04:30:45.319622+00:00",
   "total": 49,
   "imoveis": [
     {
@@ -13,7 +13,7 @@
       "destaque": true,
       "tag": "Mobiliada",
       "ordem": 0,
-      "atualizadoEm": "2026-12-05T04:16:56.798Z",
+      "atualizadoEm": "2026-12-05T04:29:59.339Z",
       "tipo": "Comercial",
       "condicao": "Usado",
       "titulo": "Sala comercial mobiliada de 34,48 m² com vaga | Getúlio Vargas Prime Offices | Menino Deus, Porto Alegre",
@@ -71,7 +71,14 @@
       "tarja": "",
       "tarjaTexto": "",
       "precoAnterior": null,
-      "grupos": [],
+      "grupos": [
+        {
+          "id": "G16",
+          "nome": "Imovel comercial",
+          "tipo": "Condomínio",
+          "titulo": ""
+        }
+      ],
       "unidade": "",
       "midias": [],
       "links_externos": [],
@@ -3816,7 +3823,7 @@
       "destaque": false,
       "tag": "Oportunidade",
       "ordem": 0,
-      "atualizadoEm": "2026-12-05T04:13:51.474Z",
+      "atualizadoEm": "2026-12-05T04:29:05.980Z",
       "tipo": "Comercial",
       "condicao": "Usado",
       "titulo": "Sala comercial de 42,74 m² | Edifício Time Tower | Auxiliadora, Porto Alegre",
@@ -3880,7 +3887,14 @@
       "tarja": "",
       "tarjaTexto": "",
       "precoAnterior": null,
-      "grupos": [],
+      "grupos": [
+        {
+          "id": "G16",
+          "nome": "Imovel comercial",
+          "tipo": "Condomínio",
+          "titulo": ""
+        }
+      ],
       "unidade": "",
       "midias": [],
       "links_externos": [],
