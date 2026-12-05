@@ -1,8 +1,8 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-05T03:21:50.170362+00:00",
-  "total": 46,
+  "geradoEm": "2026-12-05T04:14:44.776671+00:00",
+  "total": 47,
   "imoveis": [
     {
       "id": "1052",
@@ -3511,6 +3511,131 @@
               "mime": "image/jpeg"
             }
           }
+        }
+      ]
+    },
+    {
+      "id": "1053",
+      "codigo": "sala-comercial-auxiliadora-porto-alegre-time-tower-1053",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/sala-comercial-auxiliadora-porto-alegre-time-tower-1053/",
+      "destaque": false,
+      "tag": "Oportunidade",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-05T04:13:51.474Z",
+      "tipo": "Comercial",
+      "condicao": "Usado",
+      "titulo": "Sala comercial de 42,74 m² | Edifício Time Tower | Auxiliadora, Porto Alegre",
+      "descricao": "## Sala comercial no Edifício Time Tower\n\nSala comercial com 42,74 m² de área privativa na Rua 24 de Outubro, 1681, no bairro Auxiliadora, ao lado da Igreja Auxiliadora, em uma das regiões mais valorizadas de Porto Alegre.\n\nA sala fica no 2º andar de um edifício charmoso, construído em 1991 e reformado para oferecer modernidade e conforto. A orientação oeste garante vista externa agradável e ótima luminosidade natural durante o dia.\n\n## Destaques\n- 42,74 m² de área privativa\n- 2º andar, orientação oeste, com ótima luminosidade\n- Elevador panorâmico e interfone\n- Portaria com segurança 24h e câmeras\n- Possibilidade de financiamento\n- Condomínio aproximado de R$ 750/mês\n\n## Oportunidade disponível\nExcelente opção para quem deseja estabelecer ou expandir suas atividades em endereço nobre, com fácil acesso e infraestrutura completa no entorno. Fale com a Imoplace e agende sua visita.",
+      "seo": {
+        "titulo": "Sala Comercial 42m² Auxiliadora POA | Ed. Time Tower",
+        "descricao": "Sala comercial de 42,74 m² no Ed. Time Tower, Rua 24 de Outubro, Auxiliadora, Porto Alegre. Elevador panorâmico, segurança 24h. Aceita financiamento."
+      },
+      "localizacao": {
+        "bairro": "Auxiliadora",
+        "cidade": "Porto Alegre",
+        "uf": "RS",
+        "endereco": "Rua 24 de Outubro, 1681 - Auxiliadora, Porto Alegre/RS",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 250000.0,
+      "condominio": 750.0,
+      "iptuAnual": null,
+      "financiamento": true,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": null,
+      "suites": null,
+      "banheiros": null,
+      "vagas": null,
+      "areaTotal": null,
+      "areaUtil": 42.74,
+      "comodidades": [
+        "Elevador",
+        "Segurança 24h"
+      ],
+      "caracteristicasImovel": [
+        "42",
+        "74 m² privativos",
+        "2º andar",
+        "Orientação oeste",
+        "Ótima luminosidade natural",
+        "Vista externa agradável"
+      ],
+      "caracteristicasCondominio": [
+        "Elevador panorâmico",
+        "Interfone",
+        "Portaria",
+        "Segurança 24h",
+        "Câmeras de monitoramento",
+        "Edifício reformado"
+      ],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": false,
+        "meta": false,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [],
+      "unidade": "",
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/sala-comercial-auxiliadora-porto-alegre-time-tower-1053/imagens/realty-thumbnail-ac5b6e9b-5812-5277-9d01-idb2609c242.v1.webp",
+          "legenda": "Foto 1",
+          "alt": "Sala comercial de 42,74 m² | Edifício Time Tower | Auxiliadora, Porto Alegre — foto 1"
+        },
+        {
+          "arquivo": "imoveis/sala-comercial-auxiliadora-porto-alegre-time-tower-1053/imagens/realty-media-0314f32a-b3da-5594-a860-492-i2f0ad63f1a.v1.webp",
+          "legenda": "Foto 2",
+          "alt": "Sala comercial de 42,74 m² | Edifício Time Tower | Auxiliadora, Porto Alegre — foto 2"
+        },
+        {
+          "arquivo": "imoveis/sala-comercial-auxiliadora-porto-alegre-time-tower-1053/imagens/realty-media-1d845fc4-37de-5a78-99c0-fd9-iacb5b42171.v1.webp",
+          "legenda": "Foto 3",
+          "alt": "Sala comercial de 42,74 m² | Edifício Time Tower | Auxiliadora, Porto Alegre — foto 3"
+        },
+        {
+          "arquivo": "imoveis/sala-comercial-auxiliadora-porto-alegre-time-tower-1053/imagens/realty-media-619480a9-d55e-5ca3-a010-ace-iced2d24b72.v1.webp",
+          "legenda": "Foto 4",
+          "alt": "Sala comercial de 42,74 m² | Edifício Time Tower | Auxiliadora, Porto Alegre — foto 4"
+        },
+        {
+          "arquivo": "imoveis/sala-comercial-auxiliadora-porto-alegre-time-tower-1053/imagens/realty-media-c8d32902-4351-5085-b5ec-057-i4a957abdc7.v1.webp",
+          "legenda": "Foto 5",
+          "alt": "Sala comercial de 42,74 m² | Edifício Time Tower | Auxiliadora, Porto Alegre — foto 5"
+        },
+        {
+          "arquivo": "imoveis/sala-comercial-auxiliadora-porto-alegre-time-tower-1053/imagens/realty-media-ac7575e6-6bc3-5a5b-b4e8-efc-idf7aeab6bd.v1.webp",
+          "legenda": "Foto 6",
+          "alt": "Sala comercial de 42,74 m² | Edifício Time Tower | Auxiliadora, Porto Alegre — foto 6"
+        },
+        {
+          "arquivo": "imoveis/sala-comercial-auxiliadora-porto-alegre-time-tower-1053/imagens/realty-media-ca33024e-e44b-5981-b589-51e-i63abaa7ed5.v1.webp",
+          "legenda": "Foto 7",
+          "alt": "Sala comercial de 42,74 m² | Edifício Time Tower | Auxiliadora, Porto Alegre — foto 7"
+        },
+        {
+          "arquivo": "imoveis/sala-comercial-auxiliadora-porto-alegre-time-tower-1053/imagens/realty-media-66fc7acc-849c-5661-a456-222-iaae72636fc.v1.webp",
+          "legenda": "Foto 8",
+          "alt": "Sala comercial de 42,74 m² | Edifício Time Tower | Auxiliadora, Porto Alegre — foto 8"
+        },
+        {
+          "arquivo": "imoveis/sala-comercial-auxiliadora-porto-alegre-time-tower-1053/imagens/realty-media-3bcd9812-f7da-509f-bc54-96c-i25bc5a4c45.v1.webp",
+          "legenda": "Foto 9",
+          "alt": "Sala comercial de 42,74 m² | Edifício Time Tower | Auxiliadora, Porto Alegre — foto 9"
         }
       ]
     },
