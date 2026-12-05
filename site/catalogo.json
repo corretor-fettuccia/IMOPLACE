@@ -1,9 +1,212 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-05T04:30:45.319622+00:00",
-  "total": 49,
+  "geradoEm": "2026-12-05T11:10:41.716446+00:00",
+  "total": 50,
   "imoveis": [
+    {
+      "id": "1056",
+      "codigo": "cobertura-2-dormitorios-terraco-menino-deus-1056",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/cobertura-2-dormitorios-terraco-menino-deus-1056/",
+      "destaque": true,
+      "tag": "Cobertura",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-05T11:09:35.392Z",
+      "tipo": "Cobertura",
+      "condicao": "Usado",
+      "titulo": "Cobertura de 2 dormitórios com terraço e vista para o Guaíba | 154,9 m² | Menino Deus, Porto Alegre",
+      "descricao": "## Cobertura com terraço e vista para o pôr do sol no Guaíba\n\nCobertura com 154,9 m² privativos na Rua Miguel Couto, no Menino Deus, próxima à Av. Padre Cacique e ao Estádio Beira-Rio, em Porto Alegre.\n\nSão 2 dormitórios, sendo 1 suíte, e um terraço com sol da tarde e vista para o pôr do sol no Guaíba, perfeito para receber amigos e aproveitar o fim de tarde. A vaga de garagem é coberta e fechada.\n\n## Destaques\n- 154,9 m² de área privativa\n- 2 dormitórios, sendo 1 suíte\n- Terraço com sol da tarde\n- Vista para o pôr do sol no Guaíba\n- Vaga de garagem coberta e fechada\n- Pronta para morar\n\n## Condomínio Diamante Azul\n- 2 torres de 5 pavimentos\n- Elevador\n- Gradil e cerca elétrica\n- Porteiro eletrônico\n- Condomínio aproximado de R$ 740/mês\n\n## Oportunidade disponível\nUma cobertura bem localizada, perto da orla do Guaíba, de parques e das principais vias da Zona Sul e do Centro. Fale com a Imoplace e agende sua visita.",
+      "seo": {
+        "titulo": "Cobertura 2 Dorms com Terraço Menino Deus POA | 154m²",
+        "descricao": "Cobertura de 154,9 m² com 2 dormitórios (1 suíte), terraço com vista para o pôr do sol no Guaíba e vaga coberta. Menino Deus, Porto Alegre."
+      },
+      "localizacao": {
+        "bairro": "Menino Deus",
+        "cidade": "Porto Alegre",
+        "uf": "RS",
+        "endereco": "Rua Miguel Couto, 197 - Menino Deus, Porto Alegre/RS",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 650000.0,
+      "condominio": 740.0,
+      "iptuAnual": null,
+      "financiamento": false,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": 2.0,
+      "suites": 1.0,
+      "banheiros": null,
+      "vagas": 1.0,
+      "areaTotal": 159.3,
+      "areaUtil": 154.9,
+      "comodidades": [
+        "Elevador"
+      ],
+      "caracteristicasImovel": [
+        "154",
+        "9 m² privativos",
+        "2 dormitórios",
+        "1 suíte",
+        "Terraço com sol da tarde",
+        "Vista para o pôr do sol no Guaíba",
+        "Vaga coberta e fechada"
+      ],
+      "caracteristicasCondominio": [
+        "Condomínio Diamante Azul",
+        "2 torres de 5 pavimentos",
+        "Elevador",
+        "Gradil",
+        "Cerca elétrica",
+        "Porteiro eletrônico"
+      ],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": false,
+        "meta": false,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G5",
+          "nome": "Apartamentos usados",
+          "tipo": "Condomínio fechado",
+          "titulo": ""
+        },
+        {
+          "id": "G17",
+          "nome": "Cobertura",
+          "tipo": "Condomínio",
+          "titulo": ""
+        }
+      ],
+      "unidade": "",
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/cobertura-2-dormitorios-terraco-menino-deus-1056/imagens/realty-media-1520cdfb-908d-501d-a700-563-i2ec6863c75.v1.webp",
+          "legenda": "Cobertura - Av Miguel couto",
+          "alt": "Cobertura de 2 dormitórios com terraço e vista para o Guaíba | 154,9 m² | Menino Deus, Porto Alegre — foto 1"
+        },
+        {
+          "arquivo": "imoveis/cobertura-2-dormitorios-terraco-menino-deus-1056/imagens/realty-media-30d8862c-2aa7-534c-8380-072-i673b04d1aa.v1.webp",
+          "legenda": "Foto 2",
+          "alt": "Cobertura de 2 dormitórios com terraço e vista para o Guaíba | 154,9 m² | Menino Deus, Porto Alegre — foto 2"
+        },
+        {
+          "arquivo": "imoveis/cobertura-2-dormitorios-terraco-menino-deus-1056/imagens/realty-media-f8036fb8-eea3-59de-a521-c3e-i53e1503e7f.v1.webp",
+          "legenda": "Foto 3",
+          "alt": "Cobertura de 2 dormitórios com terraço e vista para o Guaíba | 154,9 m² | Menino Deus, Porto Alegre — foto 3"
+        },
+        {
+          "arquivo": "imoveis/cobertura-2-dormitorios-terraco-menino-deus-1056/imagens/realty-thumbnail-16b2c40b-9306-51a4-aeb7-i3b9c6383fb.v1.webp",
+          "legenda": "Foto 4",
+          "alt": "Cobertura de 2 dormitórios com terraço e vista para o Guaíba | 154,9 m² | Menino Deus, Porto Alegre — foto 4"
+        },
+        {
+          "arquivo": "imoveis/cobertura-2-dormitorios-terraco-menino-deus-1056/imagens/realty-media-351f01ad-366e-5408-944e-726-id5d05badeb.v1.webp",
+          "legenda": "Foto 5",
+          "alt": "Cobertura de 2 dormitórios com terraço e vista para o Guaíba | 154,9 m² | Menino Deus, Porto Alegre — foto 5"
+        },
+        {
+          "arquivo": "imoveis/cobertura-2-dormitorios-terraco-menino-deus-1056/imagens/realty-media-048cd15d-e0a1-5d55-beff-267-i3c2b939658.v1.webp",
+          "legenda": "Foto 6",
+          "alt": "Cobertura de 2 dormitórios com terraço e vista para o Guaíba | 154,9 m² | Menino Deus, Porto Alegre — foto 6"
+        },
+        {
+          "arquivo": "imoveis/cobertura-2-dormitorios-terraco-menino-deus-1056/imagens/realty-media-1b8f3386-81a1-52c8-81d7-f41-i9ec6bcad10.v1.webp",
+          "legenda": "Foto 7",
+          "alt": "Cobertura de 2 dormitórios com terraço e vista para o Guaíba | 154,9 m² | Menino Deus, Porto Alegre — foto 7"
+        },
+        {
+          "arquivo": "imoveis/cobertura-2-dormitorios-terraco-menino-deus-1056/imagens/realty-media-5b7f3281-6c69-5dce-98ac-d15-i3c29a1e74b.v1.webp",
+          "legenda": "Foto 8",
+          "alt": "Cobertura de 2 dormitórios com terraço e vista para o Guaíba | 154,9 m² | Menino Deus, Porto Alegre — foto 8"
+        },
+        {
+          "arquivo": "imoveis/cobertura-2-dormitorios-terraco-menino-deus-1056/imagens/realty-media-12e102d6-526e-5afc-a628-cde-i2eea4cdafa.v1.webp",
+          "legenda": "Foto 9",
+          "alt": "Cobertura de 2 dormitórios com terraço e vista para o Guaíba | 154,9 m² | Menino Deus, Porto Alegre — foto 9"
+        },
+        {
+          "arquivo": "imoveis/cobertura-2-dormitorios-terraco-menino-deus-1056/imagens/realty-media-051da438-8b10-5f8c-b4c3-e3e-i966c0f7b1f.v1.webp",
+          "legenda": "Foto 10",
+          "alt": "Cobertura de 2 dormitórios com terraço e vista para o Guaíba | 154,9 m² | Menino Deus, Porto Alegre — foto 10"
+        },
+        {
+          "arquivo": "imoveis/cobertura-2-dormitorios-terraco-menino-deus-1056/imagens/realty-media-5bdab132-58ff-5338-bbdb-4e3-iaf87b11853.v1.webp",
+          "legenda": "Foto 11",
+          "alt": "Cobertura de 2 dormitórios com terraço e vista para o Guaíba | 154,9 m² | Menino Deus, Porto Alegre — foto 11"
+        },
+        {
+          "arquivo": "imoveis/cobertura-2-dormitorios-terraco-menino-deus-1056/imagens/realty-media-d92c3a12-27fc-514b-822a-505-ie7cc0e57b6.v1.webp",
+          "legenda": "Foto 12",
+          "alt": "Cobertura de 2 dormitórios com terraço e vista para o Guaíba | 154,9 m² | Menino Deus, Porto Alegre — foto 12"
+        },
+        {
+          "arquivo": "imoveis/cobertura-2-dormitorios-terraco-menino-deus-1056/imagens/realty-media-bdcd284c-fddc-585a-b0c5-6f0-i47e32156fd.v1.webp",
+          "legenda": "Foto 13",
+          "alt": "Cobertura de 2 dormitórios com terraço e vista para o Guaíba | 154,9 m² | Menino Deus, Porto Alegre — foto 13"
+        },
+        {
+          "arquivo": "imoveis/cobertura-2-dormitorios-terraco-menino-deus-1056/imagens/realty-media-bea661f8-4ffe-55c2-8cf0-380-i8415620ae5.v1.webp",
+          "legenda": "Foto 14",
+          "alt": "Cobertura de 2 dormitórios com terraço e vista para o Guaíba | 154,9 m² | Menino Deus, Porto Alegre — foto 14"
+        },
+        {
+          "arquivo": "imoveis/cobertura-2-dormitorios-terraco-menino-deus-1056/imagens/realty-media-5e1043a7-556c-562c-8624-5ab-ie6fe2689e9.v1.webp",
+          "legenda": "Foto 15",
+          "alt": "Cobertura de 2 dormitórios com terraço e vista para o Guaíba | 154,9 m² | Menino Deus, Porto Alegre — foto 15"
+        },
+        {
+          "arquivo": "imoveis/cobertura-2-dormitorios-terraco-menino-deus-1056/imagens/realty-media-8f7f04c6-4ccb-5659-b4b8-4d6-i19a864f410.v1.webp",
+          "legenda": "Foto 16",
+          "alt": "Cobertura de 2 dormitórios com terraço e vista para o Guaíba | 154,9 m² | Menino Deus, Porto Alegre — foto 16"
+        },
+        {
+          "arquivo": "imoveis/cobertura-2-dormitorios-terraco-menino-deus-1056/imagens/realty-media-a2ec5dfb-762b-5d33-845a-ee1-i4ff980ea51.v1.webp",
+          "legenda": "Foto 17",
+          "alt": "Cobertura de 2 dormitórios com terraço e vista para o Guaíba | 154,9 m² | Menino Deus, Porto Alegre — foto 17"
+        },
+        {
+          "arquivo": "imoveis/cobertura-2-dormitorios-terraco-menino-deus-1056/imagens/realty-media-8c637d4e-2677-550d-82d0-1c4-ib6a39ed827.v1.webp",
+          "legenda": "Foto 18",
+          "alt": "Cobertura de 2 dormitórios com terraço e vista para o Guaíba | 154,9 m² | Menino Deus, Porto Alegre — foto 18"
+        },
+        {
+          "arquivo": "imoveis/cobertura-2-dormitorios-terraco-menino-deus-1056/imagens/realty-media-9ed97b5b-bc8e-5af8-a4b0-e4a-i18f6233299.v1.webp",
+          "legenda": "Foto 19",
+          "alt": "Cobertura de 2 dormitórios com terraço e vista para o Guaíba | 154,9 m² | Menino Deus, Porto Alegre — foto 19"
+        },
+        {
+          "arquivo": "imoveis/cobertura-2-dormitorios-terraco-menino-deus-1056/imagens/realty-media-85ee6f91-5094-505d-accd-d12-idd5ba75fb8.v1.webp",
+          "legenda": "Foto 20",
+          "alt": "Cobertura de 2 dormitórios com terraço e vista para o Guaíba | 154,9 m² | Menino Deus, Porto Alegre — foto 20"
+        },
+        {
+          "arquivo": "imoveis/cobertura-2-dormitorios-terraco-menino-deus-1056/imagens/realty-media-223ec54e-1e46-53aa-9faa-ad3-ibd501f8234.v1.webp",
+          "legenda": "Foto 21",
+          "alt": "Cobertura de 2 dormitórios com terraço e vista para o Guaíba | 154,9 m² | Menino Deus, Porto Alegre — foto 21"
+        },
+        {
+          "arquivo": "imoveis/cobertura-2-dormitorios-terraco-menino-deus-1056/imagens/realty-media-69452cf7-5089-5e93-b67c-786-i8242b52cab.v1.webp",
+          "legenda": "Foto 22",
+          "alt": "Cobertura de 2 dormitórios com terraço e vista para o Guaíba | 154,9 m² | Menino Deus, Porto Alegre — foto 22"
+        }
+      ]
+    },
     {
       "id": "1054",
       "codigo": "sala-comercial-mobiliada-menino-deus-getulio-vargas-1054",
