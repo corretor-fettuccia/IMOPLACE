@@ -1,8 +1,8 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-06T22:06:10.442758+00:00",
-  "total": 54,
+  "geradoEm": "2026-12-06T22:25:51.694377+00:00",
+  "total": 55,
   "imoveis": [
     {
       "id": "1058",
@@ -200,7 +200,7 @@
       "destaque": true,
       "tag": "Cobertura",
       "ordem": 0,
-      "atualizadoEm": "2026-12-06T22:05:04.975Z",
+      "atualizadoEm": "2026-12-06T22:11:13.972Z",
       "tipo": "Cobertura",
       "condicao": "Usado",
       "titulo": "Cobertura de 2 dormitórios com terraço e vista para o Guaíba | 154,9 m² | Menino Deus, Porto Alegre",
@@ -4020,6 +4020,169 @@
               "mime": "image/jpeg"
             }
           }
+        }
+      ]
+    },
+    {
+      "id": "1061",
+      "codigo": "apartamento-garden-2-suites-montserrat-1061",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/apartamento-garden-2-suites-montserrat-1061/",
+      "destaque": false,
+      "tag": "Garden",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-06T22:24:49.833Z",
+      "tipo": "Apartamento",
+      "condicao": "Usado",
+      "titulo": "Apartamento garden com 2 suítes e 2 vagas | 114,05 m² | Mont'Serrat, Porto Alegre",
+      "descricao": "## Apartamento garden no Mont'Serrat\n\nApartamento garden à venda no bairro Mont'Serrat, um dos endereços mais desejados de Porto Alegre, com 114,05 m² de área privativa.\n\nSão 2 dormitórios, ambos suítes, além de lavabo e 2 vagas de garagem lado a lado. Os móveis fixos permanecem no imóvel, o que facilita a mudança.\n\n## Destaques\n- 114,05 m² de área privativa\n- Apartamento garden\n- 2 suítes\n- Lavabo\n- 2 vagas de garagem lado a lado\n- Móveis fixos incluídos\n\n## Condomínio\n- Elevador\n- Churrasqueira\n- Salão de festas\n- Hall de entrada com paisagismo\n- Espaço de convivência externo\n- Condomínio aproximado de R$ 1.100/mês\n\n## Oportunidade disponível\nUm garden bem localizado, com a tranquilidade e a sofisticação do Mont'Serrat e acesso rápido aos bairros Moinhos de Vento e Bela Vista. Fale com a Imoplace e agende sua visita.",
+      "seo": {
+        "titulo": "Apartamento Garden 2 Suítes e 2 Vagas | Mont'Serrat POA",
+        "descricao": "Apartamento garden de 114,05 m² no Mont'Serrat, Porto Alegre: 2 suítes, lavabo, 2 vagas lado a lado e móveis fixos. Elevador e salão de festas."
+      },
+      "localizacao": {
+        "bairro": "Mont'Serrat",
+        "cidade": "Porto Alegre",
+        "uf": "RS",
+        "endereco": "Rua Tenente Coronel Fabrício Pillar, 151 - Mont'Serrat, Porto Alegre/RS",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 1099000.0,
+      "condominio": 1100.0,
+      "iptuAnual": null,
+      "financiamento": false,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": 2.0,
+      "suites": 2.0,
+      "banheiros": null,
+      "vagas": 2.0,
+      "areaTotal": null,
+      "areaUtil": 114.05,
+      "comodidades": [
+        "Churrasqueira",
+        "Elevador",
+        "Salão de festas"
+      ],
+      "caracteristicasImovel": [
+        "114.05 m² privativos",
+        "Garden",
+        "2 suítes",
+        "Lavabo",
+        "2 vagas lado a lado",
+        "Móveis fixos incluídos"
+      ],
+      "caracteristicasCondominio": [
+        "Elevador",
+        "Churrasqueira",
+        "Salão de festas",
+        "Hall com paisagismo",
+        "Espaço de convivência externo"
+      ],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": false,
+        "meta": false,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G18",
+          "nome": "Apartamento Garden",
+          "tipo": "Condomínio",
+          "titulo": ""
+        },
+        {
+          "id": "G5",
+          "nome": "Apartamentos usados",
+          "tipo": "Condomínio fechado",
+          "titulo": ""
+        }
+      ],
+      "unidade": "",
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/apartamento-garden-2-suites-montserrat-1061/imagens/realty-media-0ef0fbb4-0939-5f80-831a-3c9-i50efd7ed54.v1.webp",
+          "legenda": "Foto 1",
+          "alt": "Apartamento garden com 2 suítes e 2 vagas | 114,05 m² | Mont'Serrat, Porto Alegre — foto 1"
+        },
+        {
+          "arquivo": "imoveis/apartamento-garden-2-suites-montserrat-1061/imagens/realty-media-28d4735e-e701-55c8-9330-477-ie910f65500.v1.webp",
+          "legenda": "Foto 2",
+          "alt": "Apartamento garden com 2 suítes e 2 vagas | 114,05 m² | Mont'Serrat, Porto Alegre — foto 2"
+        },
+        {
+          "arquivo": "imoveis/apartamento-garden-2-suites-montserrat-1061/imagens/realty-media-d1041660-d3a5-5ce4-a36b-b2f-i08d4a48b09.v1.webp",
+          "legenda": "Foto 3",
+          "alt": "Apartamento garden com 2 suítes e 2 vagas | 114,05 m² | Mont'Serrat, Porto Alegre — foto 3"
+        },
+        {
+          "arquivo": "imoveis/apartamento-garden-2-suites-montserrat-1061/imagens/realty-media-42c92741-c290-503d-ad6b-aca-ic72b67787b.v1.webp",
+          "legenda": "Foto 4",
+          "alt": "Apartamento garden com 2 suítes e 2 vagas | 114,05 m² | Mont'Serrat, Porto Alegre — foto 4"
+        },
+        {
+          "arquivo": "imoveis/apartamento-garden-2-suites-montserrat-1061/imagens/realty-media-e35afa52-94e0-5cb2-b00c-3b0-i9ffa1b9204.v1.webp",
+          "legenda": "Foto 5",
+          "alt": "Apartamento garden com 2 suítes e 2 vagas | 114,05 m² | Mont'Serrat, Porto Alegre — foto 5"
+        },
+        {
+          "arquivo": "imoveis/apartamento-garden-2-suites-montserrat-1061/imagens/realty-media-0972f019-8f8d-5cb9-a01b-c35-ice4f20b9e2.v1.webp",
+          "legenda": "Foto 6",
+          "alt": "Apartamento garden com 2 suítes e 2 vagas | 114,05 m² | Mont'Serrat, Porto Alegre — foto 6"
+        },
+        {
+          "arquivo": "imoveis/apartamento-garden-2-suites-montserrat-1061/imagens/realty-media-53d993dc-2db0-5b36-b7b0-3fd-i6bf9c56aaf.v1.webp",
+          "legenda": "Foto 7",
+          "alt": "Apartamento garden com 2 suítes e 2 vagas | 114,05 m² | Mont'Serrat, Porto Alegre — foto 7"
+        },
+        {
+          "arquivo": "imoveis/apartamento-garden-2-suites-montserrat-1061/imagens/realty-media-c63e3780-e9b5-5956-98bf-f9e-i0e32e881e5.v1.webp",
+          "legenda": "Foto 8",
+          "alt": "Apartamento garden com 2 suítes e 2 vagas | 114,05 m² | Mont'Serrat, Porto Alegre — foto 8"
+        },
+        {
+          "arquivo": "imoveis/apartamento-garden-2-suites-montserrat-1061/imagens/realty-media-ca161f69-71bf-5e44-8bfe-cd4-i2eaa1dbfc5.v1.webp",
+          "legenda": "Foto 9",
+          "alt": "Apartamento garden com 2 suítes e 2 vagas | 114,05 m² | Mont'Serrat, Porto Alegre — foto 9"
+        },
+        {
+          "arquivo": "imoveis/apartamento-garden-2-suites-montserrat-1061/imagens/realty-media-71c39973-cbda-549a-a20c-3ee-i387e6c1890.v1.webp",
+          "legenda": "Foto 10",
+          "alt": "Apartamento garden com 2 suítes e 2 vagas | 114,05 m² | Mont'Serrat, Porto Alegre — foto 10"
+        },
+        {
+          "arquivo": "imoveis/apartamento-garden-2-suites-montserrat-1061/imagens/realty-media-b9a27568-b016-5c6e-9090-819-i3da382c69e.v1.webp",
+          "legenda": "Foto 11",
+          "alt": "Apartamento garden com 2 suítes e 2 vagas | 114,05 m² | Mont'Serrat, Porto Alegre — foto 11"
+        },
+        {
+          "arquivo": "imoveis/apartamento-garden-2-suites-montserrat-1061/imagens/realty-media-c3e1a31a-59ae-5cd8-ba54-b66-i1bff4866ee.v1.webp",
+          "legenda": "Foto 12",
+          "alt": "Apartamento garden com 2 suítes e 2 vagas | 114,05 m² | Mont'Serrat, Porto Alegre — foto 12"
+        },
+        {
+          "arquivo": "imoveis/apartamento-garden-2-suites-montserrat-1061/imagens/realty-media-778b1ea7-84c1-55e0-898b-fa2-id85465c0f9.v1.webp",
+          "legenda": "Foto 13",
+          "alt": "Apartamento garden com 2 suítes e 2 vagas | 114,05 m² | Mont'Serrat, Porto Alegre — foto 13"
+        },
+        {
+          "arquivo": "imoveis/apartamento-garden-2-suites-montserrat-1061/imagens/realty-media-0e3ef876-c936-5727-908c-adf-i19c6e2f019.v1.webp",
+          "legenda": "Foto 14",
+          "alt": "Apartamento garden com 2 suítes e 2 vagas | 114,05 m² | Mont'Serrat, Porto Alegre — foto 14"
         }
       ]
     },
