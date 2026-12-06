@@ -1,8 +1,8 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-05T23:08:32.565275+00:00",
-  "total": 52,
+  "geradoEm": "2026-12-06T21:45:37.365904+00:00",
+  "total": 53,
   "imoveis": [
     {
       "id": "1058",
@@ -4022,6 +4022,156 @@
               "mime": "image/jpeg"
             }
           }
+        }
+      ]
+    },
+    {
+      "id": "1059",
+      "codigo": "cobertura-nova-terraco-jardim-botanico-barasti-1059",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/cobertura-nova-terraco-jardim-botanico-barasti-1059/",
+      "destaque": false,
+      "tag": "Nova",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-06T21:44:37.407Z",
+      "tipo": "Cobertura",
+      "condicao": "Novo",
+      "titulo": "Cobertura nova com terraço em frente à PUC | 105,23 m² | Barasti 350 | Jardim Botânico, Porto Alegre",
+      "descricao": "## Cobertura nova com terraço no Barasti 350\n\nCobertura nova com 105,23 m², no 9º andar do Condomínio Barasti 350, na Rua Jacob Vontobel, bairro Jardim Botânico, em frente à PUC, em Porto Alegre. Unidade exclusiva no andar, com sol da tarde e vaga de garagem.\n\nA planta tem 1 dormitório, com espaço para transformar em 2, sala integrada com lavabo, banheiro social e um terraço amplo e ensolarado, ideal para relaxar ou receber.\n\n## Destaques\n- 105,23 m²\n- Espera água quente\n- Gás encanado\n- Revestimento de gesso no teto em todos cômodos\n- Cobertura nova, exclusiva no 9º andar\n- 1 dormitório, com espaço para 2\n- Sala integrada com lavabo\n- Banheiro social com ventilação natural\n- Terraço amplo com sol da tarde\n- 1 vaga de garagem\n- Lavanderia privativa (alem do condomínio)\n\n## Infraestrutura do prédio\n- Coworking\n- Salão de festas\n- Bicicletário\n- Lavanderia coletiva\n- Interfone\n- Gás encanado\n- Condomínio aproximado de R$ 780/mês\n\n## Oportunidade disponível\nLocalização estratégica em frente à PUC, com fácil acesso à Av. Ipiranga e à Terceira Perimetral. Ótima opção para morar ou investir. Fale com a Imoplace e agende sua visita.p",
+      "seo": {
+        "titulo": "Cobertura Nova com Terraço em Frente à PUC | Jardim Botânico",
+        "descricao": "Cobertura nova de 105,23 m² no Barasti 350, Jardim Botânico, em frente à PUC. Terraço amplo, sol da tarde, vaga e coworking. Porto Alegre."
+      },
+      "localizacao": {
+        "bairro": "Jardim Botânico",
+        "cidade": "Porto Alegre",
+        "uf": "RS",
+        "endereco": "Rua Jacob Vontobel, 350 - Jardim Botânico, Porto Alegre/RS",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 600000.0,
+      "condominio": 780.0,
+      "iptuAnual": null,
+      "financiamento": false,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": 1.0,
+      "suites": null,
+      "banheiros": 1.0,
+      "vagas": 1.0,
+      "areaTotal": null,
+      "areaUtil": 105.23,
+      "comodidades": [
+        "Salão de festas"
+      ],
+      "caracteristicasImovel": [
+        "105",
+        "23 m²",
+        "Cobertura nova",
+        "Exclusiva no 9º andar",
+        "Espera água quente",
+        "Gás encanado",
+        "Gesso em todos cômodos",
+        "1 dormitório com espaço para 2",
+        "Sala integrada com lavabo",
+        "Banheiro social",
+        "Terraço amplo",
+        "Sol da tarde",
+        "1 vaga (box 12)"
+      ],
+      "caracteristicasCondominio": [
+        "Coworking",
+        "Salão de festas",
+        "Bicicletário",
+        "Lavanderia coletiva",
+        "Interfone"
+      ],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": false,
+        "meta": false,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [],
+      "unidade": "",
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/cobertura-nova-terraco-jardim-botanico-barasti-1059/imagens/realty-media-8cfd6725-4537-5836-9f63-61d-iaf72491d89.v1.webp",
+          "legenda": "Foto 1",
+          "alt": "Cobertura nova com terraço em frente à PUC | 105,23 m² | Barasti 350 | Jardim Botânico, Porto Alegre — foto 1"
+        },
+        {
+          "arquivo": "imoveis/cobertura-nova-terraco-jardim-botanico-barasti-1059/imagens/realty-thumbnail-3a6cb69c-aa88-5d21-ae31-ia6a40c3637.v1.webp",
+          "legenda": "Foto 2",
+          "alt": "Cobertura nova com terraço em frente à PUC | 105,23 m² | Barasti 350 | Jardim Botânico, Porto Alegre — foto 2"
+        },
+        {
+          "arquivo": "imoveis/cobertura-nova-terraco-jardim-botanico-barasti-1059/imagens/realty-media-1b4338bc-2d0d-588e-bda6-b91-ic107faf261.v1.webp",
+          "legenda": "Foto 3",
+          "alt": "Cobertura nova com terraço em frente à PUC | 105,23 m² | Barasti 350 | Jardim Botânico, Porto Alegre — foto 3"
+        },
+        {
+          "arquivo": "imoveis/cobertura-nova-terraco-jardim-botanico-barasti-1059/imagens/realty-media-9213a60b-f347-50d8-8730-b50-i6467213a92.v1.webp",
+          "legenda": "Foto 4",
+          "alt": "Cobertura nova com terraço em frente à PUC | 105,23 m² | Barasti 350 | Jardim Botânico, Porto Alegre — foto 4"
+        },
+        {
+          "arquivo": "imoveis/cobertura-nova-terraco-jardim-botanico-barasti-1059/imagens/realty-media-8883da29-6a4a-5a6d-9bb0-0b5-i9036e1800c.v1.webp",
+          "legenda": "Foto 5",
+          "alt": "Cobertura nova com terraço em frente à PUC | 105,23 m² | Barasti 350 | Jardim Botânico, Porto Alegre — foto 5"
+        },
+        {
+          "arquivo": "imoveis/cobertura-nova-terraco-jardim-botanico-barasti-1059/imagens/realty-media-972cc871-fca4-5a6c-b6fa-9ff-i57d259b3d6.v1.webp",
+          "legenda": "Foto 6",
+          "alt": "Cobertura nova com terraço em frente à PUC | 105,23 m² | Barasti 350 | Jardim Botânico, Porto Alegre — foto 6"
+        },
+        {
+          "arquivo": "imoveis/cobertura-nova-terraco-jardim-botanico-barasti-1059/imagens/realty-media-c2a6a830-8d65-5300-bdc6-195-i5da3bd3ef5.v1.webp",
+          "legenda": "Foto 7",
+          "alt": "Cobertura nova com terraço em frente à PUC | 105,23 m² | Barasti 350 | Jardim Botânico, Porto Alegre — foto 7"
+        },
+        {
+          "arquivo": "imoveis/cobertura-nova-terraco-jardim-botanico-barasti-1059/imagens/realty-media-e860b38a-c155-5fbc-b1a5-6d2-i1ba56072cb.v1.webp",
+          "legenda": "Foto 8",
+          "alt": "Cobertura nova com terraço em frente à PUC | 105,23 m² | Barasti 350 | Jardim Botânico, Porto Alegre — foto 8"
+        },
+        {
+          "arquivo": "imoveis/cobertura-nova-terraco-jardim-botanico-barasti-1059/imagens/realty-media-c898aeae-27ae-5ad1-a265-64f-i1513506637.v1.webp",
+          "legenda": "Foto 9",
+          "alt": "Cobertura nova com terraço em frente à PUC | 105,23 m² | Barasti 350 | Jardim Botânico, Porto Alegre — foto 9"
+        },
+        {
+          "arquivo": "imoveis/cobertura-nova-terraco-jardim-botanico-barasti-1059/imagens/realty-media-032e3956-fdf6-587a-85e5-7f6-i9edc63f43d.v1.webp",
+          "legenda": "Foto 10",
+          "alt": "Cobertura nova com terraço em frente à PUC | 105,23 m² | Barasti 350 | Jardim Botânico, Porto Alegre — foto 10"
+        },
+        {
+          "arquivo": "imoveis/cobertura-nova-terraco-jardim-botanico-barasti-1059/imagens/realty-media-879a1bb3-4472-554f-a588-823-i82634bf58d.v1.webp",
+          "legenda": "Foto 11",
+          "alt": "Cobertura nova com terraço em frente à PUC | 105,23 m² | Barasti 350 | Jardim Botânico, Porto Alegre — foto 11"
+        },
+        {
+          "arquivo": "imoveis/cobertura-nova-terraco-jardim-botanico-barasti-1059/imagens/realty-media-071d0b2e-91cb-566e-b281-b29-i7d9b0775f2.v1.webp",
+          "legenda": "Foto 12",
+          "alt": "Cobertura nova com terraço em frente à PUC | 105,23 m² | Barasti 350 | Jardim Botânico, Porto Alegre — foto 12"
+        },
+        {
+          "arquivo": "imoveis/cobertura-nova-terraco-jardim-botanico-barasti-1059/imagens/realty-media-43a938f8-2525-5fcc-b473-edc-i77214026aa.v1.webp",
+          "legenda": "Foto 13",
+          "alt": "Cobertura nova com terraço em frente à PUC | 105,23 m² | Barasti 350 | Jardim Botânico, Porto Alegre — foto 13"
         }
       ]
     },
