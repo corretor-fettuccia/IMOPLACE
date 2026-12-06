@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-06T22:02:00.133638+00:00",
+  "geradoEm": "2026-12-06T22:04:12.830951+00:00",
   "total": 54,
   "imoveis": [
     {
@@ -403,7 +403,7 @@
       "destaque": true,
       "tag": "Mobiliada",
       "ordem": 0,
-      "atualizadoEm": "2026-12-05T04:29:59.339Z",
+      "atualizadoEm": "2026-12-06T22:03:51.253Z",
       "tipo": "Comercial",
       "condicao": "Usado",
       "titulo": "Sala comercial mobiliada de 34,48 m² com vaga | Getúlio Vargas Prime Offices | Menino Deus, Porto Alegre",
@@ -436,8 +436,7 @@
         "Mobiliado"
       ],
       "caracteristicasImovel": [
-        "34",
-        "48 m² privativos",
+        "34.48 m² privativos",
         "Mobiliada",
         "Pronta para usar",
         "1 vaga de garagem"
@@ -4683,7 +4682,7 @@
       "destaque": false,
       "tag": "Oportunidade",
       "ordem": 0,
-      "atualizadoEm": "2026-12-05T04:29:05.980Z",
+      "atualizadoEm": "2026-12-06T22:03:12.459Z",
       "tipo": "Comercial",
       "condicao": "Usado",
       "titulo": "Sala comercial de 42,74 m² | Edifício Time Tower | Auxiliadora, Porto Alegre",
@@ -4717,8 +4716,7 @@
         "Segurança 24h"
       ],
       "caracteristicasImovel": [
-        "42",
-        "74 m² privativos",
+        "42.74 m² privativos",
         "2º andar",
         "Orientação oeste",
         "Ótima luminosidade natural",
