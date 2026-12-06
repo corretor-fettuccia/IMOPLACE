@@ -1,8 +1,8 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-06T21:45:37.365904+00:00",
-  "total": 53,
+  "geradoEm": "2026-12-06T22:02:00.133638+00:00",
+  "total": 54,
   "imoveis": [
     {
       "id": "1058",
@@ -4022,6 +4022,139 @@
               "mime": "image/jpeg"
             }
           }
+        }
+      ]
+    },
+    {
+      "id": "1060",
+      "codigo": "apartamento-3-dormitorios-sacada-santana-porto-alegre-1060",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/apartamento-3-dormitorios-sacada-santana-porto-alegre-1060/",
+      "destaque": false,
+      "tag": "Oportunidade",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-06T22:01:04.935Z",
+      "tipo": "Apartamento",
+      "condicao": "Usado",
+      "titulo": "Apartamento de 3 dormitórios com sacada | 119,16 m² | Santana, Porto Alegre",
+      "descricao": "## Apartamento de frente com 119 m² no bairro Santana\n\nApartamento de frente com 119,16 m² privativos na Rua Santana, em Porto Alegre. A ampla sala com sacada recebe excelente iluminação natural, e a planta é bem distribuída.\n\nSão 3 dormitórios, incluindo a dependência de empregada, além de 2 banheiros.\n\n## Destaques\n- 119,16 m² de área privativa\n- Apartamento de frente\n- Sala ampla com sacada\n- 3 dormitórios (incluindo dependência de empregada)\n- 2 banheiros\n- Excelente iluminação natural\n- Condomínio aproximado de R$ 600/mês\n\n## Localização\nRegião estratégica, próxima às avenidas Ipiranga e João Pessoa e a poucos minutos do Centro Histórico. O entorno tem infraestrutura completa, com hospitais, universidades, comércio e serviços, além do Parque da Redenção e da UFRGS.\n\n## Oportunidade disponível\nUma ótima opção para quem busca espaço, conforto e localização privilegiada. Fale com a Imoplace e agende sua visita.",
+      "seo": {
+        "titulo": "Apartamento 3 Dorms 119m² com Sacada | Santana, Porto Alegre",
+        "descricao": "Apartamento de frente com 119,16 m², 3 dormitórios, 2 banheiros e sala com sacada no bairro Santana, perto da Redenção e da UFRGS. Porto Alegre."
+      },
+      "localizacao": {
+        "bairro": "Santana",
+        "cidade": "Porto Alegre",
+        "uf": "RS",
+        "endereco": "Rua Santana, 456 - Santana, Porto Alegre/RS",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 399000.0,
+      "condominio": 600.0,
+      "iptuAnual": null,
+      "financiamento": false,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": 3.0,
+      "suites": null,
+      "banheiros": 2.0,
+      "vagas": null,
+      "areaTotal": null,
+      "areaUtil": 119.16,
+      "comodidades": [
+        "Varanda"
+      ],
+      "caracteristicasImovel": [
+        "119.16 m² privativos",
+        "Apartamento de frente",
+        "Sala ampla com sacada",
+        "3 dormitórios",
+        "Dependência de empregada",
+        "2 banheiros",
+        "Excelente iluminação natural"
+      ],
+      "caracteristicasCondominio": [
+        "Próximo às avenidas Ipiranga e João Pessoa",
+        "Perto do Parque da Redenção e da UFRGS"
+      ],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": false,
+        "meta": false,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G5",
+          "nome": "Apartamentos usados",
+          "tipo": "Condomínio fechado",
+          "titulo": ""
+        }
+      ],
+      "unidade": "",
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/apartamento-3-dormitorios-sacada-santana-porto-alegre-1060/imagens/realty-media-6cde8acd-1e41-51b0-8965-ca6-i7aaff02375.v1.webp",
+          "legenda": "Foto 1",
+          "alt": "Apartamento de 3 dormitórios com sacada | 119,16 m² | Santana, Porto Alegre — foto 1"
+        },
+        {
+          "arquivo": "imoveis/apartamento-3-dormitorios-sacada-santana-porto-alegre-1060/imagens/realty-cover-bdafa6df-b282-5c51-af7e-006-i3f7919e883.v1.webp",
+          "legenda": "Foto 2",
+          "alt": "Apartamento de 3 dormitórios com sacada | 119,16 m² | Santana, Porto Alegre — foto 2"
+        },
+        {
+          "arquivo": "imoveis/apartamento-3-dormitorios-sacada-santana-porto-alegre-1060/imagens/realty-media-f2217ca4-2470-50e4-b8be-7e3-ifa6c1f3c1f.v1.webp",
+          "legenda": "Foto 3",
+          "alt": "Apartamento de 3 dormitórios com sacada | 119,16 m² | Santana, Porto Alegre — foto 3"
+        },
+        {
+          "arquivo": "imoveis/apartamento-3-dormitorios-sacada-santana-porto-alegre-1060/imagens/realty-media-b931dcd0-1cd5-5145-9e74-7a2-ieaba79cb24.v1.webp",
+          "legenda": "Foto 4",
+          "alt": "Apartamento de 3 dormitórios com sacada | 119,16 m² | Santana, Porto Alegre — foto 4"
+        },
+        {
+          "arquivo": "imoveis/apartamento-3-dormitorios-sacada-santana-porto-alegre-1060/imagens/realty-media-47ad7d04-64ca-5667-a904-18e-i7734ee5fc1.v1.webp",
+          "legenda": "Foto 5",
+          "alt": "Apartamento de 3 dormitórios com sacada | 119,16 m² | Santana, Porto Alegre — foto 5"
+        },
+        {
+          "arquivo": "imoveis/apartamento-3-dormitorios-sacada-santana-porto-alegre-1060/imagens/realty-media-9c113750-3033-5a40-a2f5-6dc-ib0d1337f90.v1.webp",
+          "legenda": "Foto 6",
+          "alt": "Apartamento de 3 dormitórios com sacada | 119,16 m² | Santana, Porto Alegre — foto 6"
+        },
+        {
+          "arquivo": "imoveis/apartamento-3-dormitorios-sacada-santana-porto-alegre-1060/imagens/realty-media-cb646d49-6c74-53f6-aa50-354-ie968d00a35.v1.webp",
+          "legenda": "Foto 7",
+          "alt": "Apartamento de 3 dormitórios com sacada | 119,16 m² | Santana, Porto Alegre — foto 7"
+        },
+        {
+          "arquivo": "imoveis/apartamento-3-dormitorios-sacada-santana-porto-alegre-1060/imagens/realty-media-4f6479b5-3927-51f5-98f1-b85-i6c10e6056e.v1.webp",
+          "legenda": "Foto 8",
+          "alt": "Apartamento de 3 dormitórios com sacada | 119,16 m² | Santana, Porto Alegre — foto 8"
+        },
+        {
+          "arquivo": "imoveis/apartamento-3-dormitorios-sacada-santana-porto-alegre-1060/imagens/realty-media-60a21274-b8d5-53d4-b7e4-472-i0b67e46c49.v1.webp",
+          "legenda": "Foto 9",
+          "alt": "Apartamento de 3 dormitórios com sacada | 119,16 m² | Santana, Porto Alegre — foto 9"
+        },
+        {
+          "arquivo": "imoveis/apartamento-3-dormitorios-sacada-santana-porto-alegre-1060/imagens/realty-media-afe3ad89-ad63-50ea-9970-8c1-i8c5a601284.v1.webp",
+          "legenda": "Foto 10",
+          "alt": "Apartamento de 3 dormitórios com sacada | 119,16 m² | Santana, Porto Alegre — foto 10"
         }
       ]
     },
