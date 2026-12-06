@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-06T22:04:12.830951+00:00",
+  "geradoEm": "2026-12-06T22:06:10.442758+00:00",
   "total": 54,
   "imoveis": [
     {
@@ -200,7 +200,7 @@
       "destaque": true,
       "tag": "Cobertura",
       "ordem": 0,
-      "atualizadoEm": "2026-12-05T11:09:35.392Z",
+      "atualizadoEm": "2026-12-06T22:05:04.975Z",
       "tipo": "Cobertura",
       "condicao": "Usado",
       "titulo": "Cobertura de 2 dormitórios com terraço e vista para o Guaíba | 154,9 m² | Menino Deus, Porto Alegre",
@@ -233,8 +233,7 @@
         "Elevador"
       ],
       "caracteristicasImovel": [
-        "154",
-        "9 m² privativos",
+        "154.90 m² privativos",
         "2 dormitórios",
         "1 suíte",
         "Terraço com sol da tarde",
@@ -4503,7 +4502,7 @@
       "destaque": false,
       "tag": "Oportunidade",
       "ordem": 0,
-      "atualizadoEm": "2026-12-05T04:27:44.414Z",
+      "atualizadoEm": "2026-12-06T22:04:23.995Z",
       "tipo": "Apartamento",
       "condicao": "Usado",
       "titulo": "Apartamento de 2 dormitórios | 59,91 m² | SY Condomínio Praça | Teresópolis, Porto Alegre",
@@ -4541,8 +4540,7 @@
         "Playground"
       ],
       "caracteristicasImovel": [
-        "59",
-        "91 m² privativos",
+        "59.91 m² privativos",
         "2 dormitórios",
         "5º andar",
         "Unidade de fundos",
