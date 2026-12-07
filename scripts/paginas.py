@@ -160,6 +160,9 @@ def estado_classe(item):
     return {'sold': 'estado-vendido', 'out_of_stock': 'estado-indisponivel'}.get(disponibilidade(item), '')
 
 
+AVISO_VALORES = 'Valores sujeitos a alteração sem aviso prévio. Consulte tabela com condições.'
+
+
 def preco_html(item):
     if disponibilidade(item) == 'sold':
         return '<b class="price price-vendido">Vendido</b>'
@@ -183,7 +186,8 @@ def _faixa(item):
         partes.append(f'<div class="fi fi-local">{icone(FAIXA_ICONES["local"])}<b>{h(nomes[0])}</b><span>{h(", ".join(nomes[1:]))}</span></div>')
     cat = CATEGORIAS.get(str(item.get('categoria') or '').strip().lower(), '')
     partes.append(f'<div class="fi-valor">{preco_html(item)}' + (f'<span>{h(cat)}</span>' if cat else '') + '</div>')
-    return '<div class="faixa-info">' + ''.join(partes) + '</div>'
+    aviso = '' if disponibilidade(item) == 'sold' else f'<p class="aviso-valores">{h(AVISO_VALORES)}</p>'
+    return '<div class="faixa-info">' + ''.join(partes) + '</div>' + aviso
 
 
 def icone(caminho, tam=20, cls='ico'):
