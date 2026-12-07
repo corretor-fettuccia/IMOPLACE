@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-07T01:13:10.936165+00:00",
+  "geradoEm": "2026-12-07T23:40:16.496282+00:00",
   "total": 56,
   "imoveis": [
     {
@@ -91,6 +91,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -308,6 +313,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -495,6 +505,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -685,6 +700,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -800,6 +820,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -839,7 +864,7 @@
       "destaque": true,
       "tag": "🔥Oportunidade🔥",
       "ordem": 0,
-      "atualizadoEm": "2026-11-30T14:22:38.179Z",
+      "atualizadoEm": "2026-12-07T23:38:50.382Z",
       "tipo": "Casa",
       "condicao": "Usado",
       "titulo": "CASA 4 DORMITÓRIOS COM SUÍTE E TERRENO DE 360m²",
@@ -894,10 +919,10 @@
       "feeds": {
         "google": false,
         "meta": false,
-        "disponibilidade": "in_stock"
+        "disponibilidade": "sold"
       },
-      "disponibilidade": "in_stock",
-      "vendidoEm": "",
+      "disponibilidade": "sold",
+      "vendidoEm": "2026-12-07T23:38:50.381Z",
       "tarja": "",
       "tarjaTexto": "",
       "precoAnterior": 189000.0,
@@ -910,6 +935,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -1067,6 +1097,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -1344,6 +1379,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -4328,6 +4368,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -4481,6 +4526,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -4616,6 +4666,11 @@
       "precoAnterior": null,
       "grupos": [],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -4768,6 +4823,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -4961,6 +5021,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -5132,6 +5197,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -5249,6 +5319,11 @@
       "precoAnterior": null,
       "grupos": [],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -5390,6 +5465,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -5562,6 +5642,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -5643,6 +5728,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -5730,6 +5820,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -5836,6 +5931,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -6008,6 +6108,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -6130,6 +6235,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -6252,6 +6362,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -6377,6 +6492,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -6512,6 +6632,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -6647,6 +6772,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -6782,6 +6912,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -6912,6 +7047,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -7079,6 +7219,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -7193,6 +7338,11 @@
       "precoAnterior": null,
       "grupos": [],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [
         {
           "tipo": "iframe",
@@ -7289,6 +7439,11 @@
       "precoAnterior": null,
       "grupos": [],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -7378,6 +7533,11 @@
       "precoAnterior": null,
       "grupos": [],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -7482,6 +7642,11 @@
       "precoAnterior": null,
       "grupos": [],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -7598,6 +7763,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -7695,6 +7865,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -7795,6 +7970,11 @@
       "precoAnterior": null,
       "grupos": [],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [
         {
           "tipo": "video",
@@ -7928,6 +8108,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -8064,6 +8249,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -8196,6 +8386,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -8308,6 +8503,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [
         {
           "tipo": "iframe",
@@ -8485,6 +8685,11 @@
       "precoAnterior": null,
       "grupos": [],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -8622,6 +8827,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -8795,6 +9005,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -8998,6 +9213,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -9204,6 +9424,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -9434,6 +9659,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -9684,6 +9914,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -9826,6 +10061,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [
         {
           "tipo": "iframe",
@@ -9965,6 +10205,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -10222,6 +10467,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [
         {
           "tipo": "iframe",
@@ -10460,6 +10710,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -10636,6 +10891,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -10771,6 +11031,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -10975,6 +11240,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -11169,6 +11439,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
@@ -11293,6 +11568,11 @@
         }
       ],
       "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
       "midias": [],
       "links_externos": [],
       "imagens": [
