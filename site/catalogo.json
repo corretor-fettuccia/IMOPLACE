@@ -1,9 +1,226 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-06T22:25:51.694377+00:00",
-  "total": 55,
+  "geradoEm": "2026-12-07T01:13:10.936165+00:00",
+  "total": 56,
   "imoveis": [
+    {
+      "id": "1062",
+      "codigo": "apartamento-243m2-vista-guaiba-petropolis-1062",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/apartamento-243m2-vista-guaiba-petropolis-1062/",
+      "destaque": true,
+      "tag": "Alto padrão",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-07T01:12:02.430Z",
+      "tipo": "Apartamento",
+      "condicao": "Usado",
+      "titulo": "Apartamento de 243 m² com vista para o Guaíba e 3 vagas | Av. Encantado | Petrópolis, Porto Alegre",
+      "descricao": "## Apartamento de 243 m² com vista permanente para o Guaíba\n\nEste apartamento de 243 m² na Av. Encantado, em Petrópolis, reúne características cada vez mais difíceis de encontrar em um único imóvel: ambientes amplos, vista permanente e uma planta adaptada às necessidades da rotina.\n\n## Living com vista\nO living é o grande destaque. Integrado à varanda fechada com churrasqueira, recebe o sol da tarde e oferece vista aberta para a cidade, com o Guaíba ao fundo. A lareira complementa o ambiente e o torna ainda mais acolhedor em diferentes épocas do ano.\n\n## Área íntima\nAs suítes recebem o sol da manhã. Uma delas foi ampliada com a integração do dormitório ao lado, criando um ambiente versátil que pode funcionar como closet, estar íntimo ou apoio à suíte principal.\n\n## Destaques\n- 243 m² privativos\n- 3 dormitórios com suítes\n- Living integrado à varanda fechada com churrasqueira\n- Lareira\n- Vista permanente para a cidade e o Guaíba\n- Office e lavabo\n- Cozinha totalmente equipada e lavanderia independente\n- Móveis fixos planejados que permanecem no imóvel\n- 3 vagas de garagem individuais em frente ao elevador\n- Condomínio aproximado de R$ 4.300/mês\n\n## Oportunidade disponível\nUm imóvel de alto padrão em Petrópolis para quem valoriza espaço, luz natural e vista. Fale com a Imoplace e agende sua visita.",
+      "seo": {
+        "titulo": "Apartamento 243m² Vista Guaíba Petrópolis POA | 3 Vagas",
+        "descricao": "Apartamento de 243 m² em Petrópolis com vista para a cidade e o Guaíba, varanda com churrasqueira, lareira, suítes, office e 3 vagas. Porto Alegre."
+      },
+      "localizacao": {
+        "bairro": "Petrópolis",
+        "cidade": "Porto Alegre",
+        "uf": "RS",
+        "endereco": "Av. Encantado, 333 - Petrópolis, Porto Alegre/RS",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 5850000.0,
+      "condominio": 4300.0,
+      "iptuAnual": null,
+      "financiamento": false,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": 3.0,
+      "suites": null,
+      "banheiros": null,
+      "vagas": 3.0,
+      "areaTotal": null,
+      "areaUtil": 243.0,
+      "comodidades": [
+        "Churrasqueira",
+        "Elevador",
+        "Varanda"
+      ],
+      "caracteristicasImovel": [
+        "243m² privativos",
+        "3 dormitórios com suítes",
+        "Suíte ampliada com closet ou estar íntimo",
+        "Living integrado à varanda fechada",
+        "Churrasqueira",
+        "Lareira",
+        "Vista permanente para a cidade e o Guaíba",
+        "Sol da tarde no living",
+        "Office",
+        "Lavabo",
+        "Cozinha equipada",
+        "Lavanderia independente",
+        "Móveis fixos planejados",
+        "3 vagas individuais"
+      ],
+      "caracteristicasCondominio": [
+        "Elevador",
+        "Vagas em frente ao elevador"
+      ],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": false,
+        "meta": false,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "personalizada",
+      "tarjaTexto": "Vista permanente",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G5",
+          "nome": "Apartamentos usados",
+          "tipo": "Condomínio fechado",
+          "titulo": ""
+        }
+      ],
+      "unidade": "",
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/apartamento-243m2-vista-guaiba-petropolis-1062/imagens/sala-varanda-4k-convertido-i3f359562f0.v1.webp",
+          "legenda": "Foto 1",
+          "alt": "Apartamento de 243 m² com vista para o Guaíba e 3 vagas | Av. Encantado | Petrópolis, Porto Alegre — foto 1"
+        },
+        {
+          "arquivo": "imoveis/apartamento-243m2-vista-guaiba-petropolis-1062/imagens/sala-vista-panoramica-4k-convertido-i9123e451d7.v1.webp",
+          "legenda": "Foto 2",
+          "alt": "Apartamento de 243 m² com vista para o Guaíba e 3 vagas | Av. Encantado | Petrópolis, Porto Alegre — foto 2"
+        },
+        {
+          "arquivo": "imoveis/apartamento-243m2-vista-guaiba-petropolis-1062/imagens/quarto-tapete-vermelho-outro-angulo-4k-c-i22522bdc22.v1.webp",
+          "legenda": "Foto 3",
+          "alt": "Apartamento de 243 m² com vista para o Guaíba e 3 vagas | Av. Encantado | Petrópolis, Porto Alegre — foto 3"
+        },
+        {
+          "arquivo": "imoveis/apartamento-243m2-vista-guaiba-petropolis-1062/imagens/21dddda0-7bc3-4e01-9e5a-713fffdc5343-con-i5758c0bf30.v1.webp",
+          "legenda": "Foto 4",
+          "alt": "Apartamento de 243 m² com vista para o Guaíba e 3 vagas | Av. Encantado | Petrópolis, Porto Alegre — foto 4"
+        },
+        {
+          "arquivo": "imoveis/apartamento-243m2-vista-guaiba-petropolis-1062/imagens/espaco-gourmet-4k-convertido-i23580b8bb6.v1.webp",
+          "legenda": "Foto 5",
+          "alt": "Apartamento de 243 m² com vista para o Guaíba e 3 vagas | Av. Encantado | Petrópolis, Porto Alegre — foto 5"
+        },
+        {
+          "arquivo": "imoveis/apartamento-243m2-vista-guaiba-petropolis-1062/imagens/sala-integrada-4k-convertido-i4425b6b485.v1.webp",
+          "legenda": "Foto 6",
+          "alt": "Apartamento de 243 m² com vista para o Guaíba e 3 vagas | Av. Encantado | Petrópolis, Porto Alegre — foto 6"
+        },
+        {
+          "arquivo": "imoveis/apartamento-243m2-vista-guaiba-petropolis-1062/imagens/8e05ca27-b7fe-46de-a5e1-7b02ddb680ef-con-i0e9d41eb4b.v1.webp",
+          "legenda": "Foto 7",
+          "alt": "Apartamento de 243 m² com vista para o Guaíba e 3 vagas | Av. Encantado | Petrópolis, Porto Alegre — foto 7"
+        },
+        {
+          "arquivo": "imoveis/apartamento-243m2-vista-guaiba-petropolis-1062/imagens/sala-de-jantar-4k-convertido-i8e4dfc3e16.v1.webp",
+          "legenda": "Foto 8",
+          "alt": "Apartamento de 243 m² com vista para o Guaíba e 3 vagas | Av. Encantado | Petrópolis, Porto Alegre — foto 8"
+        },
+        {
+          "arquivo": "imoveis/apartamento-243m2-vista-guaiba-petropolis-1062/imagens/sala-de-estar-4k-convertido-iaa72e01272.v1.webp",
+          "legenda": "Foto 9",
+          "alt": "Apartamento de 243 m² com vista para o Guaíba e 3 vagas | Av. Encantado | Petrópolis, Porto Alegre — foto 9"
+        },
+        {
+          "arquivo": "imoveis/apartamento-243m2-vista-guaiba-petropolis-1062/imagens/hall-4k-convertido-i7aead20558.v1.webp",
+          "legenda": "Foto 10",
+          "alt": "Apartamento de 243 m² com vista para o Guaíba e 3 vagas | Av. Encantado | Petrópolis, Porto Alegre — foto 10"
+        },
+        {
+          "arquivo": "imoveis/apartamento-243m2-vista-guaiba-petropolis-1062/imagens/lavabo-4k-convertido-i31b122c8fe.v1.webp",
+          "legenda": "Foto 11",
+          "alt": "Apartamento de 243 m² com vista para o Guaíba e 3 vagas | Av. Encantado | Petrópolis, Porto Alegre — foto 11"
+        },
+        {
+          "arquivo": "imoveis/apartamento-243m2-vista-guaiba-petropolis-1062/imagens/quarto-com-balanco-4k-convertido-i4ed6ed2a17.v1.webp",
+          "legenda": "Foto 12",
+          "alt": "Apartamento de 243 m² com vista para o Guaíba e 3 vagas | Av. Encantado | Petrópolis, Porto Alegre — foto 12"
+        },
+        {
+          "arquivo": "imoveis/apartamento-243m2-vista-guaiba-petropolis-1062/imagens/quarto-com-penteadeira-4k-convertido-iccf5782530.v1.webp",
+          "legenda": "Foto 13",
+          "alt": "Apartamento de 243 m² com vista para o Guaíba e 3 vagas | Av. Encantado | Petrópolis, Porto Alegre — foto 13"
+        },
+        {
+          "arquivo": "imoveis/apartamento-243m2-vista-guaiba-petropolis-1062/imagens/2697b3c4-9a31-4cb2-94a9-c67de3c8a79b-con-i13c35b9362.v1.webp",
+          "legenda": "Foto 14",
+          "alt": "Apartamento de 243 m² com vista para o Guaíba e 3 vagas | Av. Encantado | Petrópolis, Porto Alegre — foto 14"
+        },
+        {
+          "arquivo": "imoveis/apartamento-243m2-vista-guaiba-petropolis-1062/imagens/quarto-com-tapete-vermelho-4k-convertido-i976f966b26.v1.webp",
+          "legenda": "Foto 15",
+          "alt": "Apartamento de 243 m² com vista para o Guaíba e 3 vagas | Av. Encantado | Petrópolis, Porto Alegre — foto 15"
+        },
+        {
+          "arquivo": "imoveis/apartamento-243m2-vista-guaiba-petropolis-1062/imagens/9423db3a-02bd-4863-aa38-441c13e0981b-con-i7161024373.v1.webp",
+          "legenda": "Foto 16",
+          "alt": "Apartamento de 243 m² com vista para o Guaíba e 3 vagas | Av. Encantado | Petrópolis, Porto Alegre — foto 16"
+        },
+        {
+          "arquivo": "imoveis/apartamento-243m2-vista-guaiba-petropolis-1062/imagens/aa9dc1a0-ae46-419d-851b-945efd82b696-con-ia8b6dd992d.v1.webp",
+          "legenda": "Foto 17",
+          "alt": "Apartamento de 243 m² com vista para o Guaíba e 3 vagas | Av. Encantado | Petrópolis, Porto Alegre — foto 17"
+        },
+        {
+          "arquivo": "imoveis/apartamento-243m2-vista-guaiba-petropolis-1062/imagens/realty-media-03c198ec-5729-5a55-9484-cc1-idcf3bf97a4.v1.webp",
+          "legenda": "Foto 18",
+          "alt": "Apartamento de 243 m² com vista para o Guaíba e 3 vagas | Av. Encantado | Petrópolis, Porto Alegre — foto 18"
+        },
+        {
+          "arquivo": "imoveis/apartamento-243m2-vista-guaiba-petropolis-1062/imagens/ambiente-espelhado-4k-convertido-i51c0266e77.v1.webp",
+          "legenda": "Foto 19",
+          "alt": "Apartamento de 243 m² com vista para o Guaíba e 3 vagas | Av. Encantado | Petrópolis, Porto Alegre — foto 19"
+        },
+        {
+          "arquivo": "imoveis/apartamento-243m2-vista-guaiba-petropolis-1062/imagens/realty-media-4843aced-ea4d-5fdb-bf00-f06-i83a67ff8fa.v1.webp",
+          "legenda": "Foto 20",
+          "alt": "Apartamento de 243 m² com vista para o Guaíba e 3 vagas | Av. Encantado | Petrópolis, Porto Alegre — foto 20"
+        },
+        {
+          "arquivo": "imoveis/apartamento-243m2-vista-guaiba-petropolis-1062/imagens/area-de-servico-4k-convertido-i3a707b1ffd.v1.webp",
+          "legenda": "Foto 21",
+          "alt": "Apartamento de 243 m² com vista para o Guaíba e 3 vagas | Av. Encantado | Petrópolis, Porto Alegre — foto 21"
+        },
+        {
+          "arquivo": "imoveis/apartamento-243m2-vista-guaiba-petropolis-1062/imagens/closet-com-janela-4k-convertido-id08eeb4892.v1.webp",
+          "legenda": "Foto 22",
+          "alt": "Apartamento de 243 m² com vista para o Guaíba e 3 vagas | Av. Encantado | Petrópolis, Porto Alegre — foto 22"
+        },
+        {
+          "arquivo": "imoveis/apartamento-243m2-vista-guaiba-petropolis-1062/imagens/cozinha-4k-convertido-i180f2a0b00.v1.webp",
+          "legenda": "Foto 23",
+          "alt": "Apartamento de 243 m² com vista para o Guaíba e 3 vagas | Av. Encantado | Petrópolis, Porto Alegre — foto 23"
+        },
+        {
+          "arquivo": "imoveis/apartamento-243m2-vista-guaiba-petropolis-1062/imagens/cozinha-segundo-angulo-4k-convertido-ie1722fab79.v1.webp",
+          "legenda": "Foto 24",
+          "alt": "Apartamento de 243 m² com vista para o Guaíba e 3 vagas | Av. Encantado | Petrópolis, Porto Alegre — foto 24"
+        },
+        {
+          "arquivo": "imoveis/apartamento-243m2-vista-guaiba-petropolis-1062/imagens/escritorio-4k-convertido-idfa50d3054.v1.webp",
+          "legenda": "Foto 25",
+          "alt": "Apartamento de 243 m² com vista para o Guaíba e 3 vagas | Av. Encantado | Petrópolis, Porto Alegre — foto 25"
+        }
+      ]
+    },
     {
       "id": "1058",
       "codigo": "casa-condominio-3-dormitorios-piscina-tristeza-1058",
