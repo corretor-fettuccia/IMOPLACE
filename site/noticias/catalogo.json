@@ -16,7 +16,12 @@
       "seoDescricao": "A faixa de renda segue regras nacionais, mas a localização do imóvel pode mudar o teto de financiamento nas Faixas 1 e 2.",
       "publicadoEm": "2026-12-06T12:11:28.874Z",
       "atualizadoEm": "2026-12-06T12:11:28.874Z",
-      "versao": 1
+      "versao": 1,
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      }
     },
     {
       "id": "n1c52f207f5ce",
@@ -34,7 +39,12 @@
       "seoDescricao": "Entenda como a TR corrige o saldo devedor e o que dá previsibilidade a quem financia o primeiro imóvel.",
       "publicadoEm": "2026-12-06T12:10:40.670Z",
       "atualizadoEm": "2026-12-06T12:10:40.670Z",
-      "versao": 1
+      "versao": 1,
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      }
     },
     {
       "id": "n938a92dd9224",
@@ -62,7 +72,12 @@
       "seoDescricao": "Bitcoin cai abaixo de US$ 42 mil com liquidações bilionárias e temores sobre segurança criptográfica. Entenda a capitulação e o que ela revela sobre patrimônio ",
       "publicadoEm": "2026-12-05T04:51:08.497Z",
       "atualizadoEm": "2026-12-05T04:51:08.497Z",
-      "versao": 1
+      "versao": 1,
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      }
     },
     {
       "id": "n0646bb6cd7de",
@@ -86,7 +101,12 @@
       "seoDescricao": "Entenda como os painéis pré-moldados podem agilizar a obra e o que avaliar para comprar o terreno e construir no mesmo financiamento pela Caixa.",
       "publicadoEm": "2026-12-05T03:37:24.189Z",
       "atualizadoEm": "2026-12-05T03:48:21.048Z",
-      "versao": 2
+      "versao": 2,
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      }
     },
     {
       "id": "n9280e0dcad03",
@@ -110,7 +130,12 @@
       "seoDescricao": "Confira matrícula, infraestrutura, projeto e liberação dos recursos antes de dar sinal no lote.",
       "publicadoEm": "2026-12-03T00:11:46.256Z",
       "atualizadoEm": "2026-12-03T00:21:17.410Z",
-      "versao": 2
+      "versao": 2,
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      }
     },
     {
       "id": "n6058630041fb",
@@ -137,7 +162,12 @@
       "seoDescricao": "Copom manteve a Selic e os bancos subiram os juros do financiamento. Veja o ranking das taxas e por que o Minha Casa Minha Vida e o Pró-Cotista seguem iguais.",
       "publicadoEm": "2026-11-30T01:33:46.807Z",
       "atualizadoEm": "2026-11-30T01:33:46.807Z",
-      "versao": 2
+      "versao": 2,
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      }
     },
     {
       "id": "n8571c33a6cfe",
@@ -161,7 +191,12 @@
       "seoDescricao": "Um FAQ sobre o uso do FGTS na compra da moradia própria, com exemplos de herança, financiamento anterior e compra em outra cidade.",
       "publicadoEm": "2026-11-25T02:51:18.221Z",
       "atualizadoEm": "2026-11-25T03:02:27.814Z",
-      "versao": 3
+      "versao": 3,
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      }
     },
     {
       "id": "nc37b4e4363d2",
@@ -187,7 +222,12 @@
       "seoDescricao": "Veja como juros nos EUA e dólar podem afetar o crédito imobiliário no Brasil. Compare duas taxas em uma simulação de compra em Canoas.",
       "publicadoEm": "2026-11-22T23:55:50.292Z",
       "atualizadoEm": "2026-11-22T23:59:42.513Z",
-      "versao": 2
+      "versao": 2,
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      }
     },
     {
       "id": "nabadf4f92366",
@@ -212,7 +252,12 @@
       "seoDescricao": "La Salle inicia estudos para um campus de Medicina Veterinária em Nova Santa Rita, onde já possui uma área. Veja o potencial para novos negócios.",
       "publicadoEm": "2026-11-20T20:25:51.292Z",
       "atualizadoEm": "2026-11-20T20:38:16.345Z",
-      "versao": 5
+      "versao": 5,
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      }
     },
     {
       "id": "n33a928387dce",
@@ -235,7 +280,12 @@
       "seoDescricao": "Se o apartamento ainda está na planta, como o banco financia a compra? Entenda o que o registro da incorporação tem a ver com isso.",
       "publicadoEm": "2026-11-20T01:35:44.955Z",
       "atualizadoEm": "2026-11-20T01:35:44.955Z",
-      "versao": 1
+      "versao": 1,
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      }
     },
     {
       "id": "nf614a9ac4aa9",
@@ -257,7 +307,12 @@
       "seoDescricao": "O desconto pode chamar atenção. Antes de dar um lance, confira o edital, a ocupação e quanto a compra realmente vai custar.",
       "publicadoEm": "2026-11-20T01:35:31.508Z",
       "atualizadoEm": "2026-11-20T01:35:31.508Z",
-      "versao": 1
+      "versao": 1,
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      }
     },
     {
       "id": "ne8843e733dd9",
@@ -279,7 +334,12 @@
       "seoDescricao": "Veja como as liberações por etapa influenciam os juros durante a construção da sua casa.",
       "publicadoEm": "2026-11-20T01:26:44.553Z",
       "atualizadoEm": "2026-11-20T21:06:42.062Z",
-      "versao": 2
+      "versao": 2,
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      }
     },
     {
       "id": "nd2349d0bd9c7",
@@ -301,7 +361,12 @@
       "seoDescricao": "Entenda por que os encargos da fase de obra podem subir e quando começa a prestação regular do financiamento.",
       "publicadoEm": "2026-11-20T01:26:25.724Z",
       "atualizadoEm": "2026-11-20T21:02:50.006Z",
-      "versao": 2
+      "versao": 2,
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      }
     },
     {
       "id": "n09631883644d",
@@ -325,7 +390,12 @@
       "seoDescricao": "Entenda como juros, crédito e demanda por moradia influenciam as vendas, os aluguéis e os preços dos imóveis em tempos de crise.",
       "publicadoEm": "2026-11-18T13:40:43.003Z",
       "atualizadoEm": "2026-11-18T14:00:23.442Z",
-      "versao": 3
+      "versao": 3,
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      }
     },
     {
       "id": "n74d72b28f9cc",
@@ -348,7 +418,12 @@
       "seoDescricao": "Uma análise sobre o futuro dos bancos, quem pode financiar a moradia e o papel dos imóveis no patrimônio.",
       "publicadoEm": "2026-11-18T11:45:36.831Z",
       "atualizadoEm": "2026-11-18T11:45:36.831Z",
-      "versao": 1
+      "versao": 1,
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      }
     },
     {
       "id": "n7eca5abf4d0a",
@@ -374,7 +449,12 @@
       "seoDescricao": "O SFH segue em vigor. Veja o que muda nas regras da poupança em 2027, qual é o novo teto e como a captação afeta o crédito.",
       "publicadoEm": "2026-11-18T11:24:46.471Z",
       "atualizadoEm": "2026-11-18T11:24:46.471Z",
-      "versao": 1
+      "versao": 1,
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      }
     },
     {
       "id": "nf4713cf09169",
@@ -397,7 +477,12 @@
       "seoDescricao": "Entenda a diferença entre financiar 100% do preço e comprar sem entrada em dinheiro, com um exemplo de R$ 250 mil.",
       "publicadoEm": "2026-11-18T04:42:51.179Z",
       "atualizadoEm": "2026-11-18T04:43:29.928Z",
-      "versao": 2
+      "versao": 2,
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      }
     },
     {
       "id": "n14812988b5a8",
@@ -421,7 +506,12 @@
       "seoDescricao": "Pré-fabricados, equipamentos e BIM já ajudam a reduzir retrabalho. A adoção depende da escala e do projeto.",
       "publicadoEm": "2026-11-18T02:26:32.255Z",
       "atualizadoEm": "2026-11-18T02:26:32.255Z",
-      "versao": 1
+      "versao": 1,
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      }
     },
     {
       "id": "nd725bdc24aee",
@@ -445,7 +535,12 @@
       "seoDescricao": "Compare uso, liquidez, custos e risco antes de escolher onde colocar seu dinheiro.",
       "publicadoEm": "2026-11-18T02:26:26.803Z",
       "atualizadoEm": "2026-11-18T02:26:26.803Z",
-      "versao": 1
+      "versao": 1,
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      }
     },
     {
       "id": "ncd2da26de870",
@@ -468,7 +563,12 @@
       "seoDescricao": "A negociação direta pode ampliar as opções quando o crédito aperta. Compare o preço total e as regras do contrato.",
       "publicadoEm": "2026-11-18T02:26:21.207Z",
       "atualizadoEm": "2026-11-18T02:26:21.207Z",
-      "versao": 1
+      "versao": 1,
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      }
     },
     {
       "id": "nb6d9c157ed42",
@@ -491,7 +591,12 @@
       "seoDescricao": "Saiba quando o saldo do FGTS pode entrar no pagamento de um imóvel residencial usado.",
       "publicadoEm": "2026-11-18T02:26:10.578Z",
       "atualizadoEm": "2026-11-18T02:26:10.578Z",
-      "versao": 1
+      "versao": 1,
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      }
     },
     {
       "id": "n2416f59c64c7",
@@ -514,7 +619,12 @@
       "seoDescricao": "O MCMV Classe Média admite imóveis usados. Se o vendedor ainda deve ao banco, a operação precisa prever a quitação do saldo.",
       "publicadoEm": "2026-11-18T02:26:04.586Z",
       "atualizadoEm": "2026-11-18T02:26:04.586Z",
-      "versao": 1
+      "versao": 1,
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      }
     },
     {
       "id": "n0be3c163eb62",
@@ -537,7 +647,12 @@
       "seoDescricao": "Entenda como o regime de IBS e CBS para imóveis pode alterar custos e margens durante a transição.",
       "publicadoEm": "2026-11-18T02:25:49.682Z",
       "atualizadoEm": "2026-11-18T02:25:49.682Z",
-      "versao": 1
+      "versao": 1,
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      }
     },
     {
       "id": "n98e2e8b213e7",
@@ -560,7 +675,12 @@
       "seoDescricao": "O preço inicial é só uma parte da conta. Confira o que avaliar antes de assinar.",
       "publicadoEm": "2026-11-18T02:25:43.503Z",
       "atualizadoEm": "2026-11-18T02:25:43.503Z",
-      "versao": 1
+      "versao": 1,
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      }
     },
     {
       "id": "nec8dd0ad283d",
@@ -586,7 +706,12 @@
       "seoDescricao": "Entenda como financiar o lote e a casa no mesmo contrato, quanto reservar para começar a obra e quando a prestação começa a reduzir a dívida.",
       "publicadoEm": "2026-11-18T02:25:37.040Z",
       "atualizadoEm": "2026-12-07T23:12:15.107Z",
-      "versao": 4
+      "versao": 4,
+      "video": {
+        "gerar": true,
+        "quando": "agora",
+        "agendadoEm": ""
+      }
     },
     {
       "id": "nc470f76c50ca",
@@ -609,7 +734,12 @@
       "seoDescricao": "A mão de obra representa cerca de 44% do custo nacional medido pelo SINAPI. Veja como isso pode chegar ao preço de venda.",
       "publicadoEm": "2026-11-18T02:25:31.205Z",
       "atualizadoEm": "2026-11-18T02:25:31.205Z",
-      "versao": 1
+      "versao": 1,
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      }
     },
     {
       "id": "n1af058779fb7",
@@ -632,7 +762,12 @@
       "seoDescricao": "Porto Alegre registrou R$ 7.577 por m² em outubro. Veja o que considerar antes de antecipar a compra.",
       "publicadoEm": "2026-11-18T02:25:25.786Z",
       "atualizadoEm": "2026-11-18T02:25:25.786Z",
-      "versao": 1
+      "versao": 1,
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      }
     },
     {
       "id": "naaef5d0d6b40",
@@ -654,7 +789,12 @@
       "seoDescricao": "Compare entrada, parcela e custo total para aproveitar as condições do Minha Casa Minha Vida em 2026.",
       "publicadoEm": "2026-11-18T02:25:00.312Z",
       "atualizadoEm": "2026-11-18T02:25:00.312Z",
-      "versao": 1
+      "versao": 1,
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      }
     },
     {
       "id": "nb1ff3ac5aed7",
@@ -677,7 +817,12 @@
       "seoDescricao": "A rentabilidade média do aluguel residencial foi estimada em 6,13% ao ano em outubro, mesmo percentual registrado em setembro, e abaixo da taxa de juros real pr",
       "publicadoEm": "2026-11-17T03:41:55.188Z",
       "atualizadoEm": "2026-11-17T03:41:55.188Z",
-      "versao": 2
+      "versao": 2,
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      }
     },
     {
       "id": "ne0e351e35ef6",
@@ -700,7 +845,12 @@
       "seoDescricao": "Minha casa minha vida - Subsídio eu saco como ?",
       "publicadoEm": "2026-11-17T03:22:53.572Z",
       "atualizadoEm": "2026-11-17T03:28:18.935Z",
-      "versao": 2
+      "versao": 2,
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      }
     }
   ]
 }
