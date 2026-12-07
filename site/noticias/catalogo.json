@@ -646,11 +646,11 @@
       "seoTitulo": "Reforma Tributária pode mudar o preço dos imóveis?",
       "seoDescricao": "Entenda como o regime de IBS e CBS para imóveis pode alterar custos e margens durante a transição.",
       "publicadoEm": "2026-11-18T02:25:49.682Z",
-      "atualizadoEm": "2026-11-18T02:25:49.682Z",
-      "versao": 1,
+      "atualizadoEm": "2026-12-07T23:50:50.353Z",
+      "versao": 2,
       "video": {
-        "gerar": false,
-        "quando": "",
+        "gerar": true,
+        "quando": "agora",
         "agendadoEm": ""
       }
     },
