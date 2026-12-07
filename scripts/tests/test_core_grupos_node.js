@@ -21,7 +21,8 @@ function contexto(grupos,imoveis){
 // Esquema: aba nova, colunas no fim de IMOVEIS, editáveis e saída pública.
 let t=contexto([],[]);const E=t.c.ESQUEMA;
 assert.deepEqual(Array.from(E.abas.GRUPOS),['ID','NOME','TIPO','TITULO_SECAO','CRIADO_EM','ATUALIZADO_EM']);
-assert.deepEqual(Array.from(E.abas.IMOVEIS.slice(-2)),['GRUPOS_IDS','UNIDADE_NOME']);
+// 4.5.0 entrou no fim de IMOVEIS; versões seguintes acrescentam depois (5.0.0: VIDEO_*), sem mudar a ordem.
+const gi=E.abas.IMOVEIS.indexOf('GRUPOS_IDS');assert(gi>0);assert.equal(E.abas.IMOVEIS[gi+1],'UNIDADE_NOME');
 ['GRUPOS_IDS','UNIDADE_NOME'].forEach(c=>{assert(E.editaveis.includes(c),c);assert(E.texto.IMOVEIS.includes(c),c);});
 const pub=t.c.serializarPublico_({ID:'7',CATEGORIA:'venda',TITULO:'Lote',GRUPOS_IDS:'G2, G5;G2 ,',UNIDADE_NOME:'Lote 12'},[],'');
 assert.deepEqual(Array.from(pub.grupoIds),['G2','G5']);
@@ -60,7 +61,7 @@ assert(imov.includes('grupos: gruposParaFormulario_()'));
 // Aba GRUPOS criada sozinha (sem instalar).
 const planilha=ler('Planilha.gs');
 assert(planilha.includes("if (!sh && nome === 'GRUPOS')"));
-assert(planilha.includes("(nome === 'IMOVEIS' || nome === 'GRUPOS')"));
+assert(planilha.includes("(nome === 'IMOVEIS' || nome === 'GRUPOS'"));   // 5.0.0 acrescenta NOTICIAS na mesma regra
 // Painel: seletor de grupo no imóvel e tela "Grupos".
 const pj=ler('PainelJs.html');
 assert(pj.includes("['GRUPOS_IDS','Grupos (marque quantos quiser)','grupos',{largo:1}]"));
