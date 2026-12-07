@@ -175,7 +175,7 @@ def _fotos(im, rows, pendente=False):
 
 DISPONIBILIDADES = ('in_stock', 'out_of_stock', 'sold')
 COLUNAS_NOVAS_IMOVEIS = ('MIDIAS_JSON', 'LINKS_EXTERNOS_JSON', 'TARJA', 'TARJA_TEXTO', 'PRECO_ANTERIOR', 'VENDIDO_EM',
-                         'GRUPOS_IDS', 'UNIDADE_NOME')
+                         'GRUPOS_IDS', 'UNIDADE_NOME', 'VIDEO_GERAR', 'VIDEO_QUANDO', 'VIDEO_AGENDADO_EM')
 TARJAS = ('', 'black_friday', 'oportunidade', 'baixou_preco', 'lancamento', 'personalizada')
 
 
@@ -207,12 +207,38 @@ def _publico(im, imagens, site):
         disponibilidade=_disp(im), vendidoEm=str(im.get('VENDIDO_EM') or '') if _disp(im)=='sold' else '',
         tarja=str(im.get('TARJA') or '') if str(im.get('TARJA') or '') in TARJAS else '', tarjaTexto=txt('TARJA_TEXTO',20),
         precoAnterior=_numero(im.get('PRECO_ANTERIOR')),
-        grupoIds=_ids_grupos(im.get('GRUPOS_IDS')), unidade=txt('UNIDADE_NOME',40).strip(),
+        grupoIds=_ids_grupos(im.get('GRUPOS_IDS')), unidade=txt('UNIDADE_NOME',40).strip(), video=video_publico(im),
         feeds={'google':_flag(im.get('PUBLICAR_GOOGLE')),'meta':_flag(im.get('PUBLICAR_META')),
                'disponibilidade':_disp(im)},
         imagemCapaId=fotos[0]['id'] if fotos else '', imagens=fotos,
         caminho=caminho,url=site.rstrip('/')+'/'+caminho,atualizadoEm=str(im.get('ATUALIZADO_EM') or ''))
     return item
+
+
+def _data_hora_video(v):
+    """'2026-12-08T10:30' (horário de Brasília, como o painel grava) → '2026-12-08T10:30:00-03:00'. Vazio se inválido."""
+    from datetime import datetime, timedelta
+    if isinstance(v, (int, float)) and not isinstance(v, bool) and v > 0:   # data serial do Sheets
+        v = (datetime(1899, 12, 30) + timedelta(days=float(v))).strftime('%Y-%m-%dT%H:%M')
+    m = re.match(r'^(\d{4})-(\d{2})-(\d{2})[T ](\d{2}):(\d{2})', str(v or '').strip())
+    if not m:
+        return ''
+    try:
+        datetime(*map(int, m.groups()))
+    except ValueError:
+        return ''
+    return f'{m[1]}-{m[2]}-{m[3]}T{m[4]}:{m[5]}:00-03:00'
+
+
+def video_publico(linha):
+    """5.0.0: opção de vídeo para as redes (imóvel e notícia). Sem a coluna ou desmarcado = sem vídeo."""
+    gerar = _flag(linha.get('VIDEO_GERAR'))
+    quando = str(linha.get('VIDEO_QUANDO') or '').strip()
+    quando = quando if quando in ('agora', 'agendado') else 'agora'
+    agendado = _data_hora_video(linha.get('VIDEO_AGENDADO_EM')) if gerar and quando == 'agendado' else ''
+    if gerar and quando == 'agendado' and not agendado:
+        quando = 'agora'   # data perdida: publica assim que a página estiver no site
+    return {'gerar': gerar, 'quando': quando if gerar else '', 'agendadoEm': agendado}
 
 
 def _ids_grupos(v):

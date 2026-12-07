@@ -213,6 +213,20 @@ jobs:
           GOOGLE_ACCESS_TOKEN: ${{ steps.google.outputs.access_token }}
           COMMIT_ANTERIOR: ${{ github.sha }}
         run: python -u scripts/avisar_buscadores.py
+      # 5.0.0: avisa o imoplace-videos (repositório separado) que o site terminou de publicar,
+      # para os vídeos marcados "publicar agora" saírem em seguida. Sem o Secret, pula; nunca derruba a publicação.
+      - name: Avisar o imoplace-videos
+        if: steps.deploy.outcome == 'success' || steps.deploy2.outcome == 'success'
+        continue-on-error: true
+        env:
+          VIDEOS_DISPATCH_TOKEN: ${{ secrets.VIDEOS_DISPATCH_TOKEN }}
+          VIDEOS_REPO: ${{ vars.VIDEOS_REPO || 'corretor-fettuccia/imoplace-videos' }}
+        run: |
+          if [ -z "$VIDEOS_DISPATCH_TOKEN" ]; then echo "Sem VIDEOS_DISPATCH_TOKEN: o imoplace-videos confere sozinho a cada 30 minutos."; exit 0; fi
+          curl -fsS -X POST -H "Accept: application/vnd.github+json" -H "Authorization: Bearer $VIDEOS_DISPATCH_TOKEN" \
+            "https://api.github.com/repos/$VIDEOS_REPO/dispatches" \
+            -d '{"event_type":"imoplace-publicado","client_payload":{"run":"${{ github.run_id }}"}}' \
+            && echo "imoplace-videos avisado."
       - name: '[7/8] Conferir publicação real'
         if: steps.fila.outputs.tem == 'true'
         run: python -u scripts/conferir.py

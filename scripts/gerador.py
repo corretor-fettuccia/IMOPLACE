@@ -42,6 +42,14 @@ def _grupo(g):
     return {k: str(g.get(k) or '').strip() for k in ('id', 'nome', 'tipo', 'titulo')}
 
 
+def _video(v):
+    """5.0.0: opção de vídeo lida pelo imoplace-videos no catálogo público. Ausente = sem vídeo."""
+    v = v if isinstance(v, dict) else {}
+    gerar = bool(v.get('gerar'))
+    quando = v.get('quando') if v.get('quando') in ('agora', 'agendado') else 'agora'
+    return {'gerar': gerar, 'quando': quando if gerar else '', 'agendadoEm': str(v.get('agendadoEm') or '')[:25] if gerar else ''}
+
+
 def _entrada(item, fotos):
     """Formato que a vitrine (main.js / home.js / imovel.js) lê."""
     loc = item.get('localizacao') or {}
@@ -65,6 +73,7 @@ def _entrada(item, fotos):
         'vendidoEm': item.get('vendidoEm') or '', 'tarja': item.get('tarja') or '', 'tarjaTexto': item.get('tarjaTexto') or '',
         'precoAnterior': item.get('precoAnterior'),
         'grupos': [g for g in (_grupo(x) for x in item.get('grupos') or []) if g], 'unidade': str(item.get('unidade') or '')[:40],
+        'video': _video(item.get('video')),
         'midias': item.get('midias') or [], 'links_externos': item.get('links_externos') or [],
         'imagens': [{'arquivo': f['arquivo'], 'legenda': f['legenda'], 'alt': f['alt'], **({'adaptativas': f['adaptativas']} if f.get('adaptativas') else {}), **({'matriz': f['matriz']} if f.get('matriz') else {})} for f in fotos],
     }

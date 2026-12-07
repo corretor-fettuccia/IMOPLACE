@@ -6,11 +6,11 @@ from urllib.parse import quote,urlsplit
 from urllib.error import HTTPError
 from xml.sax.saxutils import escape
 from comum import gravar,gravar_json,ler_json,log
-from core_google import _request,_sheet_id,API
+from core_google import _request,_sheet_id,API,video_publico
 from midias import url_segura
 ROBOTS_INDEX='index,follow,max-image-preview:large'  # mesmo valor de paginas.ROBOTS_INDEX
 
-COLS=['ID','SLUG','TITULO','RESUMO','CORPO','STATUS','CATEGORIA','TAGS','AUTOR','CAPA_URL','CAPA_ALT','SEO_TITULO','SEO_DESCRICAO','CRIADO_EM','ATUALIZADO_EM','PUBLICADO_EM','VERSAO','NOTIFICAR']
+COLS=['ID','SLUG','TITULO','RESUMO','CORPO','STATUS','CATEGORIA','TAGS','AUTOR','CAPA_URL','CAPA_ALT','SEO_TITULO','SEO_DESCRICAO','CRIADO_EM','ATUALIZADO_EM','PUBLICADO_EM','VERSAO','NOTIFICAR','VIDEO_GERAR','VIDEO_QUANDO','VIDEO_AGENDADO_EM']
 
 def tabela(nome):
     try:
@@ -34,7 +34,7 @@ def artigo(row):
     if not title or not body:raise ValueError('Notícia publicada sem título ou corpo')
     cover=url_segura(row.get('CAPA_URL'))
     if cover and urlsplit(cover).path.lower().endswith(('.jxl','.svg')):raise ValueError('Capa de notícia precisa de formato indexável como JPEG/PNG/WebP')
-    return dict(id=iid,slug=slug,codigo=slug+'-'+iid,titulo=title,resumo=str(row.get('RESUMO') or '')[:400],corpo=body,categoria=str(row.get('CATEGORIA') or 'Novidades')[:80],tags=[x.strip() for x in str(row.get('TAGS') or '').split(',') if x.strip()][:20],autor=str(row.get('AUTOR') or 'Imoplace')[:120],capa=cover,capaAlt=str(row.get('CAPA_ALT') or title)[:200],seoTitulo=str(row.get('SEO_TITULO') or title)[:70],seoDescricao=str(row.get('SEO_DESCRICAO') or row.get('RESUMO') or body)[:160],publicadoEm=str(row.get('PUBLICADO_EM') or row.get('CRIADO_EM') or ''),atualizadoEm=str(row.get('ATUALIZADO_EM') or ''),versao=int(row.get('VERSAO') or 0),notificar=str(row.get('NOTIFICAR') or '')=='SIM')
+    return dict(id=iid,slug=slug,codigo=slug+'-'+iid,titulo=title,resumo=str(row.get('RESUMO') or '')[:400],corpo=body,categoria=str(row.get('CATEGORIA') or 'Novidades')[:80],tags=[x.strip() for x in str(row.get('TAGS') or '').split(',') if x.strip()][:20],autor=str(row.get('AUTOR') or 'Imoplace')[:120],capa=cover,capaAlt=str(row.get('CAPA_ALT') or title)[:200],seoTitulo=str(row.get('SEO_TITULO') or title)[:70],seoDescricao=str(row.get('SEO_DESCRICAO') or row.get('RESUMO') or body)[:160],publicadoEm=str(row.get('PUBLICADO_EM') or row.get('CRIADO_EM') or ''),atualizadoEm=str(row.get('ATUALIZADO_EM') or ''),versao=int(row.get('VERSAO') or 0),notificar=str(row.get('NOTIFICAR') or '')=='SIM',video=video_publico(row) if cover else {'gerar':False,'quando':'','agendadoEm':''})
 
 h=lambda v:html.escape(str(v or ''),quote=True)
 def corpo(text):
