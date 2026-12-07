@@ -71,12 +71,12 @@
       "seoTitulo": "Capitulação do Bitcoin: queda abaixo de US$ 42 mil | Imoplace",
       "seoDescricao": "Bitcoin cai abaixo de US$ 42 mil com liquidações bilionárias e temores sobre segurança criptográfica. Entenda a capitulação e o que ela revela sobre patrimônio ",
       "publicadoEm": "2026-12-05T04:51:08.497Z",
-      "atualizadoEm": "2026-12-05T04:51:08.497Z",
-      "versao": 1,
+      "atualizadoEm": "2026-12-07T23:57:21.672Z",
+      "versao": 2,
       "video": {
-        "gerar": false,
-        "quando": "",
-        "agendadoEm": ""
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-07T21:30:00-03:00"
       }
     },
     {
