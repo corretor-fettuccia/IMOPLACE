@@ -45,7 +45,8 @@ function faixaHTML(item){
   if(nomes.length)p.push(`<div class="fi fi-local">${icone(FAIXA_ICONES.local)}<b>${esc(nomes[0])}</b><span>${esc(nomes.slice(1).join(', '))}</span></div>`);
   const cat=CATEGORIAS[String(item.categoria??'').trim().toLowerCase()]||'';
   p.push(`<div class="fi-valor">${precoHTML(item)}${cat?`<span>${esc(cat)}</span>`:''}</div>`);
-  return `<div class="faixa-info">${p.join('')}</div>`;
+  const aviso=disponibilidade(item)==='sold'?'':'<p class="aviso-valores">Valores sujeitos a alteração sem aviso prévio. Consulte tabela com condições.</p>';
+  return `<div class="faixa-info">${p.join('')}</div>${aviso}`;
 }
 function caracGrupo(titulo,arr){
   const itens=(arr||[]).filter(x=>String(x??'').trim());

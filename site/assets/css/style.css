@@ -228,6 +228,7 @@ button:disabled{opacity:.6;cursor:not-allowed}
 .stats div{padding:4px 8px;column-gap:8px}
 .stats b{line-height:1.15}
 .faixa-info{display:flex;align-items:center;gap:0;margin-top:4px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:4px 10px}
+.aviso-valores{margin:6px 0 0;font-size:.8rem;line-height:1.4;color:var(--muted,#5b6472)}
 .faixa-info .fi{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:8px;align-items:center;padding:0 12px;min-width:0}
 .faixa-info .fi:first-child{padding-left:0}
 .faixa-info .fi+.fi{border-left:1px solid var(--line)}
