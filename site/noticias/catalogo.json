@@ -129,12 +129,12 @@
       "seoTitulo": "Terreno e construção pela Caixa: como saber se o terreno pode ser fina",
       "seoDescricao": "Confira matrícula, infraestrutura, projeto e liberação dos recursos antes de dar sinal no lote.",
       "publicadoEm": "2026-12-03T00:11:46.256Z",
-      "atualizadoEm": "2026-12-03T00:21:17.410Z",
-      "versao": 2,
+      "atualizadoEm": "2026-12-08T01:00:26.772Z",
+      "versao": 3,
       "video": {
-        "gerar": false,
-        "quando": "",
-        "agendadoEm": ""
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2027-01-03T12:25:00-03:00"
       }
     },
     {
@@ -161,12 +161,12 @@
       "seoTitulo": "Selic mantida e juros em alta: e o Minha Casa Minha Vida?",
       "seoDescricao": "Copom manteve a Selic e os bancos subiram os juros do financiamento. Veja o ranking das taxas e por que o Minha Casa Minha Vida e o Pró-Cotista seguem iguais.",
       "publicadoEm": "2026-11-30T01:33:46.807Z",
-      "atualizadoEm": "2026-11-30T01:33:46.807Z",
-      "versao": 2,
+      "atualizadoEm": "2026-12-08T01:00:20.422Z",
+      "versao": 3,
       "video": {
-        "gerar": false,
-        "quando": "",
-        "agendadoEm": ""
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2027-01-02T07:12:00-03:00"
       }
     },
     {
@@ -190,12 +190,12 @@
       "seoTitulo": "Regras do FGTS na compra de imóvel | Imoplace",
       "seoDescricao": "Um FAQ sobre o uso do FGTS na compra da moradia própria, com exemplos de herança, financiamento anterior e compra em outra cidade.",
       "publicadoEm": "2026-11-25T02:51:18.221Z",
-      "atualizadoEm": "2026-11-25T03:02:27.814Z",
-      "versao": 3,
+      "atualizadoEm": "2026-12-08T01:00:04.391Z",
+      "versao": 4,
       "video": {
-        "gerar": false,
-        "quando": "",
-        "agendadoEm": ""
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2027-01-01T20:59:00-03:00"
       }
     },
     {
@@ -221,12 +221,12 @@
       "seoTitulo": "Juros nos EUA e financiamento imobiliário no Brasil",
       "seoDescricao": "Veja como juros nos EUA e dólar podem afetar o crédito imobiliário no Brasil. Compare duas taxas em uma simulação de compra em Canoas.",
       "publicadoEm": "2026-11-22T23:55:50.292Z",
-      "atualizadoEm": "2026-11-22T23:59:42.513Z",
-      "versao": 2,
+      "atualizadoEm": "2026-12-08T00:59:53.759Z",
+      "versao": 3,
       "video": {
-        "gerar": false,
-        "quando": "",
-        "agendadoEm": ""
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-31T15:46:00-03:00"
       }
     },
     {
@@ -251,12 +251,12 @@
       "seoTitulo": "La Salle investe em Nova Santa Rita e inicia estudos para campus de Ve",
       "seoDescricao": "La Salle inicia estudos para um campus de Medicina Veterinária em Nova Santa Rita, onde já possui uma área. Veja o potencial para novos negócios.",
       "publicadoEm": "2026-11-20T20:25:51.292Z",
-      "atualizadoEm": "2026-11-20T20:38:16.345Z",
-      "versao": 5,
+      "atualizadoEm": "2026-12-08T00:59:47.265Z",
+      "versao": 6,
       "video": {
-        "gerar": false,
-        "quando": "",
-        "agendadoEm": ""
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-30T09:33:00-03:00"
       }
     },
     {
@@ -279,12 +279,12 @@
       "seoTitulo": "Posso financiar um imóvel que não existe?",
       "seoDescricao": "Se o apartamento ainda está na planta, como o banco financia a compra? Entenda o que o registro da incorporação tem a ver com isso.",
       "publicadoEm": "2026-11-20T01:35:44.955Z",
-      "atualizadoEm": "2026-11-20T01:35:44.955Z",
-      "versao": 1,
+      "atualizadoEm": "2026-12-08T00:59:40.880Z",
+      "versao": 2,
       "video": {
-        "gerar": false,
-        "quando": "",
-        "agendadoEm": ""
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-29T18:20:00-03:00"
       }
     },
     {
@@ -306,12 +306,12 @@
       "seoTitulo": "Imóveis retomados em 2027: como identificar oportunidades sem arremata",
       "seoDescricao": "O desconto pode chamar atenção. Antes de dar um lance, confira o edital, a ocupação e quanto a compra realmente vai custar.",
       "publicadoEm": "2026-11-20T01:35:31.508Z",
-      "atualizadoEm": "2026-11-20T01:35:31.508Z",
-      "versao": 1,
+      "atualizadoEm": "2026-12-08T00:59:27.037Z",
+      "versao": 2,
       "video": {
-        "gerar": false,
-        "quando": "",
-        "agendadoEm": ""
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-28T12:07:00-03:00"
       }
     },
     {
@@ -333,12 +333,12 @@
       "seoTitulo": "Juro de obra no financiamento de terreno e construção",
       "seoDescricao": "Veja como as liberações por etapa influenciam os juros durante a construção da sua casa.",
       "publicadoEm": "2026-11-20T01:26:44.553Z",
-      "atualizadoEm": "2026-11-20T21:06:42.062Z",
-      "versao": 2,
+      "atualizadoEm": "2026-12-08T00:59:19.357Z",
+      "versao": 3,
       "video": {
-        "gerar": false,
-        "quando": "",
-        "agendadoEm": ""
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-27T07:54:00-03:00"
       }
     },
     {
@@ -360,12 +360,12 @@
       "seoTitulo": "O que é juro de obra em um financiamento?",
       "seoDescricao": "Entenda por que os encargos da fase de obra podem subir e quando começa a prestação regular do financiamento.",
       "publicadoEm": "2026-11-20T01:26:25.724Z",
-      "atualizadoEm": "2026-11-20T21:02:50.006Z",
-      "versao": 2,
+      "atualizadoEm": "2026-12-08T00:59:12.943Z",
+      "versao": 3,
       "video": {
-        "gerar": false,
-        "quando": "",
-        "agendadoEm": ""
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-26T20:41:00-03:00"
       }
     },
     {
@@ -389,12 +389,12 @@
       "seoTitulo": "Mercado imobiliário em tempos de crise | Imoplace",
       "seoDescricao": "Entenda como juros, crédito e demanda por moradia influenciam as vendas, os aluguéis e os preços dos imóveis em tempos de crise.",
       "publicadoEm": "2026-11-18T13:40:43.003Z",
-      "atualizadoEm": "2026-11-18T14:00:23.442Z",
-      "versao": 3,
+      "atualizadoEm": "2026-12-08T00:58:51.563Z",
+      "versao": 4,
       "video": {
-        "gerar": false,
-        "quando": "",
-        "agendadoEm": ""
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-25T15:28:00-03:00"
       }
     },
     {
