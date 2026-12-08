@@ -1,6 +1,36 @@
 {
   "artigos": [
     {
+      "id": "n41d363232e45",
+      "slug": "isencao-itbi-canoas",
+      "codigo": "isencao-itbi-canoas-n41d363232e45",
+      "titulo": "Isenção do ITBI em Canoas - Como funciona?",
+      "resumo": "Veja quem pode pedir a isenção do ITBI em Canoas, quais são os limites para o primeiro imóvel e como solicitar a revisão da avaliação municipal.",
+      "corpo": "Quem está comprando o primeiro imóvel para morar em Canoas pode ter direito à isenção do Imposto sobre Transmissão de Bens Imóveis (ITBI). O benefício está previsto no art. 8º da Lei Municipal nº 5.503/2010 e depende da finalidade da compra, do valor do imóvel e dos demais requisitos legais.\n\n## Quem pode pedir a isenção?\n\n- Primeira compra de terreno para construir a casa própria, com avaliação de até 1.000 Unidades Padrão de Capital (UPC).\n- Primeira compra da casa própria para moradia, com avaliação de até 2.000 UPC.\n\nPara essas hipóteses, a lei exige comprovação, por certidão do Registro de Imóveis local, de que o adquirente não possui outro imóvel em Canoas no momento da transmissão. A lei prevê exceções para box ou garagem individual de estacionamento e para fração ideal de outro imóvel de até 50%. O limite em reais é calculado com o valor da UPC na data da avaliação.\n\n## Como pedir na emissão da guia\n\n- No requerimento da guia do ITBI, use o campo “Observação sobre a transação” para solicitar a isenção e indicar o art. 8º, inciso I ou II, da Lei Municipal nº 5.503/2010, conforme o caso.\n- Anexe a documentação exigida pelo Município. O formulário municipal orienta a apresentar documento de identidade, comprovante de estado civil, certidão negativa do Registro de Imóveis (de ambos os cônjuges, quando aplicável) e a guia informativa avaliada, conforme a etapa do pedido.\n- O pedido pode ser apresentado junto à solicitação da guia. A fiscalização municipal analisa o enquadramento e, se os requisitos forem atendidos, a guia é emitida com a isenção.\n\n## E se a avaliação da Prefeitura passar do limite?\n\nSe o valor atribuído ao imóvel superar o teto da hipótese de isenção solicitada, a guia poderá ser emitida com o imposto a pagar. Quem discordar da avaliação pode protocolar pedido administrativo de reavaliação, juntar a guia avaliada e explicar os motivos da divergência. O art. 20 da lei municipal permite anexar laudos para fundamentar o pedido.\n\n## Valor do contrato, avaliação do banco e cálculo do ITBI\n\nNa compra financiada, o contrato registra o preço da operação. O banco avalia o imóvel para analisar a garantia do financiamento. Cada valor tem uma função, e o laudo bancário pode ajudar a demonstrar o valor de mercado em caso de divergência com a avaliação fiscal.\n\nO art. 38 do Código Tributário Nacional (CTN), atualizado pela Lei Complementar nº 227/2026, estabelece o valor venal como base de cálculo do ITBI e prevê critérios técnicos de estimativa e a possibilidade de contestação. Os arts. 147 e 148 tratam do lançamento com base em declaração e do arbitramento em processo regular, conforme o caso.\n\nNo Tema 1.113, o STJ firmou que o valor declarado na transação presume-se compatível com o mercado e que o afastamento dessa presunção exige processo administrativo próprio. O Tribunal também afastou a adoção prévia de valor de referência unilateral e a vinculação à base do IPTU. Na prática, vale examinar a data da operação, a fundamentação da estimativa municipal e as regras de contestação aplicáveis ao caso.\n\n## Fontes oficiais\n\n- Lei Municipal nº 5.503/2010: https://www.canoas.rs.gov.br/wp-content/uploads/2018/04/LEI_N_5503_10.pdf\n- Formulário municipal de isenção do ITBI: https://www.canoas.rs.gov.br/wp-content/uploads/2025/03/ITBI-Pedido-de-Isencao.pdf\n- Código Tributário Nacional, texto atualizado: https://planalto.gov.br/ccivil_03/leis/l5172compilado.htm\n- Tema 1.113 do STJ: https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?cod_tema_final=1113&cod_tema_inicial=1113&novaConsulta=true&tipo_pesquisa=T\n\nFoto ilustrativa de Jakub Zerdzicki, via Pexels.",
+      "categoria": "Legislação tributária",
+      "tags": [
+        "ITBI Canoas",
+        "isenção de ITBI",
+        "primeiro imóvel",
+        "casa própria",
+        "Lei 5.503/2010",
+        "financiamento imobiliário"
+      ],
+      "autor": "Imoplace",
+      "capa": "https://images.pexels.com/photos/34135038/pexels-photo-34135038/free-photo-of-real-estate-keys-and-documents-with-house-models.jpeg?auto=compress&dpr=1&h=750&w=1260",
+      "capaAlt": "Chaves e documentos de compra de imóvel ao lado de miniaturas de casas",
+      "seoTitulo": "Isenção do ITBI em Canoas | Regras e como solicitar",
+      "seoDescricao": "Veja quem pode pedir a isenção do ITBI em Canoas, quais são os limites para o primeiro imóvel e como solicitar a revisão da avaliação municipal.",
+      "publicadoEm": "2026-12-08T20:31:56.577Z",
+      "atualizadoEm": "2026-12-08T20:31:56.577Z",
+      "versao": 1,
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-09T17:00:00-03:00"
+      }
+    },
+    {
       "id": "n130f834062d2",
       "slug": "audiencia-publica-plano-diretor-nova-santa-rita",
       "codigo": "audiencia-publica-plano-diretor-nova-santa-rita-n130f834062d2",
