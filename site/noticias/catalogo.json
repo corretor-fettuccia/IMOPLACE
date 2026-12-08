@@ -1,6 +1,38 @@
 {
   "artigos": [
     {
+      "id": "nc1c2ee76dcc7",
+      "slug": "pdf-a-assinatura-icp-brasil-registro-de-imoveis",
+      "codigo": "pdf-a-assinatura-icp-brasil-registro-de-imoveis-nc1c2ee76dcc7",
+      "titulo": "Registro eletrônico PDF/A e assinaturas ICP-Brasil corrompidas: o que fazer?",
+      "resumo": "Um contrato pode abrir normalmente e parecer intacto na tela, mas chegar ao Registro de Imóveis com uma assinatura inválida ou com um arquivo fora do padrão PDF/A. Para evitar esse problema, é preciso preparar o PDF/A antes da primeira assinatura, preservar o arquivo na troca entre as partes e fazer duas conferências antes do protocolo.",
+      "corpo": "## A diretriz do CNJ para o registro eletrônico\n\nO Código Nacional de Normas do Conselho Nacional de Justiça (CNJ), instituído pelo Provimento nº 149/2023, prevê, entre as formas de apresentação de documentos nato-digitais, o documento gerado eletronicamente em PDF/A e assinado por todos os signatários, inclusive as testemunhas, quando houver. Nessa modalidade, as assinaturas devem ser qualificadas ou avançadas admitidas pelos serviços notariais e registrais. https://atos.cnj.jus.br/atos/detalhar/5243\n\nO PDF/A favorece a preservação do documento ao longo do tempo. A validação das assinaturas permite identificar os signatários e verificar a integridade do arquivo, o que ajuda a manter a rastreabilidade do documento até o protocolo. A assinatura com certificado ICP-Brasil é qualificada. A assinatura eletrônica feita pelo Gov.br é avançada, e seu uso deve observar as exigências aplicáveis ao título apresentado. https://validar.iti.gov.br/\n\n## 1. Gere o PDF/A antes da primeira assinatura\n\nHá duas formas de preparar o arquivo.\n\n- Pelo LibreOffice. Abra o documento e acesse Arquivo → Exportar como → Exportar como PDF. Na janela de configurações, selecione PDF/A e conclua a exportação. Use esse menu para escolher o padrão, pois o ícone de exportação rápida pula a janela de configurações.\n- Com um conversor online. Se você já tem um PDF comum, utilize uma ferramenta como o iLovePDF, na opção “Converter para PDF/A”, e baixe o arquivo convertido. Se o contrato contiver dados pessoais ou informações confidenciais, prefira a exportação local pelo LibreOffice.\n\nConclua a conversão antes que qualquer pessoa assine. O PDF/A gerado nessa etapa é o arquivo que entra no processo de assinatura.\n\n## 2. Troque o arquivo por e-mail enquanto as partes assinam\n\nUse, de preferência, e-mail com o PDF em anexo, pelo computador. A cada assinatura, baixe o arquivo devolvido pelo assinador e envie esse mesmo arquivo à próxima pessoa. Com três signatários, o fluxo fica assim.\n\n1. A primeira pessoa recebe o PDF/A, assina e encaminha o arquivo assinado à segunda.\n2. A segunda assina o arquivo recebido, que já contém a primeira assinatura, e encaminha à terceira o PDF devolvido pelo assinador.\n3. A terceira assina a versão que contém as duas assinaturas anteriores. O arquivo devolvido nessa última etapa é o que segue para a validação.\n\nNão utilize o celular para manusear o PDF assinado. No fluxo de download pelo visualizador descrito aqui, tocar em “Baixar PDF” recria e recodifica o documento. A recodificação altera a estrutura interna e a compressão do arquivo, mesmo quando as páginas continuam visualmente iguais. Essa cópia é diferente do arquivo assinado e pode chegar fora do padrão PDF/A, com assinaturas inválidas ou ausentes.\n\nSe o documento chegar pelo WhatsApp, baixe o anexo original pelo WhatsApp Web no computador. Depois da primeira assinatura, encaminhe sempre o arquivo devolvido pelo assinador, sem usar “Imprimir em PDF”, “Exportar como PDF” ou “Converter para PDF”.\n\n## 3. Faça duas validações depois da última assinatura\n\n1. Valide as assinaturas no ITI. Abra o PDF final no VALIDAR e consulte o relatório. Confira se aparecem todas as pessoas que deveriam ter assinado, inclusive as testemunhas, quando houver, e verifique o resultado de cada assinatura. https://validar.iti.gov.br/\n2. Valide o formato PDF/A. Submeta o mesmo arquivo a um validador de PDF/A e confira se ele atende ao padrão aplicável à apresentação do título no e-Protocolo. Essa conferência verifica o formato, enquanto o relatório do ITI verifica as assinaturas. Manual do e-Protocolo do ONR: https://ridigital.org.br/Downloads/SAEC_eProtocolo.pdf\n\n## 4. Se uma assinatura aparecer como corrompida, recupere a última versão válida\n\nPeça a quem enviou o documento que reencaminhe, por e-mail, o arquivo original baixado do assinador. Valide esse arquivo no ITI. Se as assinaturas anteriores aparecerem válidas, retome o processo a partir dessa versão e colha as que faltam.\n\nSe a falha persistir, volte à última versão que passou na validação. Se nenhuma versão assinada estiver íntegra, recupere o documento de origem, gere novamente o PDF/A e recolha todas as assinaturas. Converter a cópia corrompida em PDF/A não restaura as assinaturas perdidas. https://validar.iti.gov.br/duvidas.html\n\nDepois das duas conferências, protocole no Registro de Imóveis o mesmo PDF validado, sem regravar ou exportar o documento.\n\nEste material foi produzido por Roberto de Paula Fettuccia, corretor de imóveis com CRECI ativo, ex-correspondente CAIXA, com atuação em crédito imobiliário e regularização de imóveis.",
+      "categoria": "Dicas",
+      "tags": [
+        "PDF/A",
+        "assinatura digital ICP-Brasil",
+        "assinatura eletrônica inválida",
+        "validação de assinaturas",
+        "VALIDAR ITI",
+        "Registro de Imóveis",
+        "e-Protocolo",
+        "CNJ"
+      ],
+      "autor": "Roberto de Paula Fettuccia",
+      "capa": "https://raw.githubusercontent.com/corretor-fettuccia/IMOPLACE/d884d87f043c75c408d623154da59b09b2ea883d/assets/noticias/capa-pdfa-icp-brasil-govbr.jpg",
+      "capaAlt": "Montagem editorial do banner do Gov.br com uma senhora irritada, puxando os cabelos com as duas mãos.",
+      "seoTitulo": "PDF/A e assinatura ICP-Brasil no Registro de Imóveis",
+      "seoDescricao": "Veja como gerar o PDF/A, validar assinaturas ICP-Brasil no ITI e recuperar um contrato com assinatura inválida antes de protocolar no Registro de Imóveis.",
+      "publicadoEm": "2026-12-08T14:08:38.531Z",
+      "atualizadoEm": "2026-12-08T14:08:38.531Z",
+      "versao": 6,
+      "video": {
+        "gerar": true,
+        "quando": "agora",
+        "agendadoEm": ""
+      }
+    },
+    {
       "id": "n149c154ae5ef",
       "slug": "mercado-de-veiculos-em-queda-impacto-nos-imoveis",
       "codigo": "mercado-de-veiculos-em-queda-impacto-nos-imoveis-n149c154ae5ef",
