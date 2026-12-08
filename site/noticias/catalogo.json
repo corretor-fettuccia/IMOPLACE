@@ -20,11 +20,11 @@
       "seoTitulo": "Plano Diretor de Nova Santa Rita: audiência pública em 9/12",
       "seoDescricao": "Nova Santa Rita apresenta o diagnóstico da revisão do Plano Diretor em audiência pública no dia 9 de dezembro, às 19h, na Câmara de Vereadores.",
       "publicadoEm": "2026-12-08T16:20:33.929Z",
-      "atualizadoEm": "2026-12-08T16:22:56.240Z",
-      "versao": 2,
+      "atualizadoEm": "2026-12-08T17:06:03.571Z",
+      "versao": 3,
       "video": {
-        "gerar": false,
-        "quando": "",
+        "gerar": true,
+        "quando": "agora",
         "agendadoEm": ""
       }
     },
