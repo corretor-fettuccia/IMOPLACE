@@ -417,12 +417,12 @@
       "seoTitulo": "Apocalipse bancário: o futuro do crédito e dos imóveis",
       "seoDescricao": "Uma análise sobre o futuro dos bancos, quem pode financiar a moradia e o papel dos imóveis no patrimônio.",
       "publicadoEm": "2026-11-18T11:45:36.831Z",
-      "atualizadoEm": "2026-11-18T11:45:36.831Z",
-      "versao": 1,
+      "atualizadoEm": "2026-12-08T00:58:43.033Z",
+      "versao": 2,
       "video": {
-        "gerar": false,
-        "quando": "",
-        "agendadoEm": ""
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-24T09:15:00-03:00"
       }
     },
     {
@@ -448,12 +448,12 @@
       "seoTitulo": "O SFH vai acabar? Entenda o crédito imobiliário em 2027",
       "seoDescricao": "O SFH segue em vigor. Veja o que muda nas regras da poupança em 2027, qual é o novo teto e como a captação afeta o crédito.",
       "publicadoEm": "2026-11-18T11:24:46.471Z",
-      "atualizadoEm": "2026-11-18T11:24:46.471Z",
-      "versao": 1,
+      "atualizadoEm": "2026-12-08T00:58:36.934Z",
+      "versao": 2,
       "video": {
-        "gerar": false,
-        "quando": "",
-        "agendadoEm": ""
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-23T18:02:00-03:00"
       }
     },
     {
@@ -476,12 +476,12 @@
       "seoTitulo": "Imóvel 100% financiado: como funciona na prática?",
       "seoDescricao": "Entenda a diferença entre financiar 100% do preço e comprar sem entrada em dinheiro, com um exemplo de R$ 250 mil.",
       "publicadoEm": "2026-11-18T04:42:51.179Z",
-      "atualizadoEm": "2026-11-18T04:43:29.928Z",
-      "versao": 2,
+      "atualizadoEm": "2026-12-08T00:58:30.693Z",
+      "versao": 3,
       "video": {
-        "gerar": false,
-        "quando": "",
-        "agendadoEm": ""
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-22T12:49:00-03:00"
       }
     },
     {
@@ -505,12 +505,12 @@
       "seoTitulo": "A construção civil será a próxima a acelerar a mecanização?",
       "seoDescricao": "Pré-fabricados, equipamentos e BIM já ajudam a reduzir retrabalho. A adoção depende da escala e do projeto.",
       "publicadoEm": "2026-11-18T02:26:32.255Z",
-      "atualizadoEm": "2026-11-18T02:26:32.255Z",
-      "versao": 1,
+      "atualizadoEm": "2026-12-08T00:58:19.050Z",
+      "versao": 2,
       "video": {
-        "gerar": false,
-        "quando": "",
-        "agendadoEm": ""
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-21T07:36:00-03:00"
       }
     },
     {
@@ -534,12 +534,12 @@
       "seoTitulo": "Imóvel ou criptoativo: o que pesa na escolha?",
       "seoDescricao": "Compare uso, liquidez, custos e risco antes de escolher onde colocar seu dinheiro.",
       "publicadoEm": "2026-11-18T02:26:26.803Z",
-      "atualizadoEm": "2026-11-18T02:26:26.803Z",
-      "versao": 1,
+      "atualizadoEm": "2026-12-08T00:58:11.911Z",
+      "versao": 2,
       "video": {
-        "gerar": false,
-        "quando": "",
-        "agendadoEm": ""
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-20T20:23:00-03:00"
       }
     },
     {
@@ -562,12 +562,12 @@
       "seoTitulo": "Parcelamento direto sem banco: quando faz sentido?",
       "seoDescricao": "A negociação direta pode ampliar as opções quando o crédito aperta. Compare o preço total e as regras do contrato.",
       "publicadoEm": "2026-11-18T02:26:21.207Z",
-      "atualizadoEm": "2026-11-18T02:26:21.207Z",
-      "versao": 1,
+      "atualizadoEm": "2026-12-08T00:58:03.989Z",
+      "versao": 2,
       "video": {
-        "gerar": false,
-        "quando": "",
-        "agendadoEm": ""
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-19T15:10:00-03:00"
       }
     },
     {
@@ -590,12 +590,12 @@
       "seoTitulo": "Posso usar o FGTS para comprar imóvel usado?",
       "seoDescricao": "Saiba quando o saldo do FGTS pode entrar no pagamento de um imóvel residencial usado.",
       "publicadoEm": "2026-11-18T02:26:10.578Z",
-      "atualizadoEm": "2026-11-18T02:26:10.578Z",
-      "versao": 1,
+      "atualizadoEm": "2026-12-08T00:57:58.206Z",
+      "versao": 2,
       "video": {
-        "gerar": false,
-        "quando": "",
-        "agendadoEm": ""
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-18T09:57:00-03:00"
       }
     },
     {
@@ -618,12 +618,12 @@
       "seoTitulo": "Posso comprar imóvel usado e ainda financiado pelo MCMV?",
       "seoDescricao": "O MCMV Classe Média admite imóveis usados. Se o vendedor ainda deve ao banco, a operação precisa prever a quitação do saldo.",
       "publicadoEm": "2026-11-18T02:26:04.586Z",
-      "atualizadoEm": "2026-11-18T02:26:04.586Z",
-      "versao": 1,
+      "atualizadoEm": "2026-12-08T00:57:44.915Z",
+      "versao": 2,
       "video": {
-        "gerar": false,
-        "quando": "",
-        "agendadoEm": ""
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-17T18:44:00-03:00"
       }
     },
     {
@@ -646,12 +646,12 @@
       "seoTitulo": "Reforma Tributária pode mudar o preço dos imóveis?",
       "seoDescricao": "Entenda como o regime de IBS e CBS para imóveis pode alterar custos e margens durante a transição.",
       "publicadoEm": "2026-11-18T02:25:49.682Z",
-      "atualizadoEm": "2026-12-07T23:50:50.353Z",
-      "versao": 2,
+      "atualizadoEm": "2026-12-08T00:57:37.570Z",
+      "versao": 3,
       "video": {
         "gerar": true,
-        "quando": "agora",
-        "agendadoEm": ""
+        "quando": "agendado",
+        "agendadoEm": "2026-12-16T12:31:00-03:00"
       }
     },
     {
@@ -674,12 +674,12 @@
       "seoTitulo": "Comprar imóvel na planta é bom negócio?",
       "seoDescricao": "O preço inicial é só uma parte da conta. Confira o que avaliar antes de assinar.",
       "publicadoEm": "2026-11-18T02:25:43.503Z",
-      "atualizadoEm": "2026-11-18T02:25:43.503Z",
-      "versao": 1,
+      "atualizadoEm": "2026-12-08T00:57:30.915Z",
+      "versao": 2,
       "video": {
-        "gerar": false,
-        "quando": "",
-        "agendadoEm": ""
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-15T07:18:00-03:00"
       }
     },
     {
@@ -705,12 +705,12 @@
       "seoTitulo": "como funciona aquisição de terreno e construção pela caixa",
       "seoDescricao": "Entenda como financiar o lote e a casa no mesmo contrato, quanto reservar para começar a obra e quando a prestação começa a reduzir a dívida.",
       "publicadoEm": "2026-11-18T02:25:37.040Z",
-      "atualizadoEm": "2026-12-07T23:12:15.107Z",
-      "versao": 4,
+      "atualizadoEm": "2026-12-08T00:57:24.657Z",
+      "versao": 5,
       "video": {
         "gerar": true,
-        "quando": "agora",
-        "agendadoEm": ""
+        "quando": "agendado",
+        "agendadoEm": "2026-12-14T20:05:00-03:00"
       }
     },
     {
@@ -733,12 +733,12 @@
       "seoTitulo": "Mão de obra afeta o preço dos imóveis?",
       "seoDescricao": "A mão de obra representa cerca de 44% do custo nacional medido pelo SINAPI. Veja como isso pode chegar ao preço de venda.",
       "publicadoEm": "2026-11-18T02:25:31.205Z",
-      "atualizadoEm": "2026-11-18T02:25:31.205Z",
-      "versao": 1,
+      "atualizadoEm": "2026-12-08T00:57:13.181Z",
+      "versao": 2,
       "video": {
-        "gerar": false,
-        "quando": "",
-        "agendadoEm": ""
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-13T15:52:00-03:00"
       }
     },
     {
