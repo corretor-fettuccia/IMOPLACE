@@ -1,6 +1,36 @@
 {
   "artigos": [
     {
+      "id": "n9d5c94fa9b66",
+      "slug": "desconto-do-primeiro-imovel-como-funciona",
+      "codigo": "desconto-do-primeiro-imovel-como-funciona-n9d5c94fa9b66",
+      "titulo": "Desconto do primeiro imóvel: como funciona?",
+      "resumo": "Quem compra o primeiro imóvel residencial com financiamento pelo SFH pode pagar 50% a menos nos emolumentos dos atos ligados à compra. Veja como pedir o desconto no Rio Grande do Sul.",
+      "corpo": "Vai financiar uma casa ou um apartamento para morar? A primeira aquisição residencial pelo Sistema Financeiro da Habitação (SFH) pode ter 50% de desconto nos emolumentos dos atos ligados à compra. Emolumentos são os valores cobrados pelos serviços do cartório. O benefício está no art. 290 da Lei de Registros Públicos (Lei nº 6.015/1973).\n\n## Quem tem direito?\n\nEm Canoas e no restante do Rio Grande do Sul, o Provimento nº 36/2025 da Corregedoria-Geral da Justiça prevê o desconto na primeira aquisição residencial financiada pelo SFH ou pelo Minha Casa, Minha Vida. Confira no contrato do banco como a operação foi enquadrada. A compra atual à vista fica fora dessa regra.\n\nJá comprou um imóvel à vista, recebeu um por herança ou doação, ou tem um imóvel comercial? Isso, por si só, não impede o benefício no RS. Para essa regra, importa saber se você já fez uma aquisição residencial financiada pelo SFH.\n\n## O que recebe o desconto?\n\nNo RS, o cartório calcula os emolumentos sobre o valor total do imóvel e aplica a redução de 50% aos atos abrangidos pela norma. Exemplo: se o imóvel custa R$ 250 mil e o banco financia R$ 200 mil, o valor de referência é R$ 250 mil. O desconto é aplicado à cobrança dos atos, como o registro da compra e da garantia fiduciária, e deve aparecer no recibo.\n\nA norma estadual exclui as certidões e também prevê a redução para averbações de edificações decorrentes do financiamento e para o cancelamento da respectiva garantia, quando aplicável. O ITBI é um imposto municipal e segue regras próprias.\n\n## Como pedir no cartório?\n\n- Ao apresentar o contrato no Registro de Imóveis, informe que é sua primeira aquisição residencial financiada pelo SFH ou pelo Minha Casa, Minha Vida. Faça o pedido no protocolo, antes de pagar.\n- Apresente o contrato de financiamento e seus documentos de identificação. Preencha a declaração e apresente os demais comprovantes que o cartório solicitar.\n- Confira os atos cobrados e o desconto no recibo. Se o cartório negar o pedido, solicite a justificativa por escrito. Se já pagou, peça a revisão da cobrança com o recibo em mãos.\n\n## Leia também\n\nIsenção do ITBI em Canoas: https://imoplace.com.br/noticias/isencao-itbi-canoas-n41d363232e45/\n\n## Fontes\n\n- Lei de Registros Públicos, art. 290: https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm\n- Provimento nº 36/2025 da CGJ-RS, art. 431, §§ 6º e 7º: https://colegioregistralrs.org.br/img/midias/Provimento%2036-2025%20CGJ-RS.pdf",
+      "categoria": "Registro de imóveis",
+      "tags": [
+        "desconto primeiro imóvel",
+        "registro de imóveis",
+        "emolumentos",
+        "SFH",
+        "Minha Casa Minha Vida",
+        "Canoas"
+      ],
+      "autor": "Imoplace",
+      "capa": "https://raw.githubusercontent.com/corretor-fettuccia/IMOPLACE/90af89ed09743a39e18dde5d0780c4d7f7b140b7/assets/images/matricula-registro-primeiro-imovel.jpg",
+      "capaAlt": "Modelo ilustrativo de matrícula do Registro de Imóveis com uma chave e uma caneta",
+      "seoTitulo": "Desconto de 50% no registro do primeiro imóvel | RS",
+      "seoDescricao": "Veja quem tem direito a 50% de desconto no registro do primeiro imóvel financiado pelo SFH ou Minha Casa, Minha Vida e como pedir no cartório.",
+      "publicadoEm": "2026-12-08T21:13:03.294Z",
+      "atualizadoEm": "2026-12-08T21:13:03.294Z",
+      "versao": 1,
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-11T08:00:00-03:00"
+      }
+    },
+    {
       "id": "n4e4efcca1423",
       "slug": "a-prefeitura-cobrou-itbi-maior-que-o-contrato",
       "codigo": "a-prefeitura-cobrou-itbi-maior-que-o-contrato-n4e4efcca1423",
