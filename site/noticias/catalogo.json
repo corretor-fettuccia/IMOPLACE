@@ -761,12 +761,12 @@
       "seoTitulo": "Metro quadrado em 2026: vale comprar antes de 2027?",
       "seoDescricao": "Porto Alegre registrou R$ 7.577 por m² em outubro. Veja o que considerar antes de antecipar a compra.",
       "publicadoEm": "2026-11-18T02:25:25.786Z",
-      "atualizadoEm": "2026-11-18T02:25:25.786Z",
-      "versao": 1,
+      "atualizadoEm": "2026-12-08T00:57:05.826Z",
+      "versao": 2,
       "video": {
-        "gerar": false,
-        "quando": "",
-        "agendadoEm": ""
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-12T09:39:00-03:00"
       }
     },
     {
@@ -788,12 +788,12 @@
       "seoTitulo": "Minha Casa Minha Vida em 2026: onde estão as oportunidades?",
       "seoDescricao": "Compare entrada, parcela e custo total para aproveitar as condições do Minha Casa Minha Vida em 2026.",
       "publicadoEm": "2026-11-18T02:25:00.312Z",
-      "atualizadoEm": "2026-11-18T02:25:00.312Z",
-      "versao": 1,
+      "atualizadoEm": "2026-12-08T00:56:58.909Z",
+      "versao": 2,
       "video": {
-        "gerar": false,
-        "quando": "",
-        "agendadoEm": ""
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-11T18:26:00-03:00"
       }
     },
     {
@@ -816,12 +816,12 @@
       "seoTitulo": "Aluguel residencial: alta acumulada de janeiro a outubro de 2026",
       "seoDescricao": "A rentabilidade média do aluguel residencial foi estimada em 6,13% ao ano em outubro, mesmo percentual registrado em setembro, e abaixo da taxa de juros real pr",
       "publicadoEm": "2026-11-17T03:41:55.188Z",
-      "atualizadoEm": "2026-11-17T03:41:55.188Z",
-      "versao": 2,
+      "atualizadoEm": "2026-12-08T00:56:34.623Z",
+      "versao": 3,
       "video": {
-        "gerar": false,
-        "quando": "",
-        "agendadoEm": ""
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-10T12:13:00-03:00"
       }
     },
     {
@@ -844,12 +844,12 @@
       "seoTitulo": "MCMV como funciona o subsidio",
       "seoDescricao": "Minha casa minha vida - Subsídio eu saco como ?",
       "publicadoEm": "2026-11-17T03:22:53.572Z",
-      "atualizadoEm": "2026-11-17T03:28:18.935Z",
-      "versao": 2,
+      "atualizadoEm": "2026-12-08T00:56:02.800Z",
+      "versao": 3,
       "video": {
-        "gerar": false,
-        "quando": "",
-        "agendadoEm": ""
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-09T07:00:00-03:00"
       }
     }
   ]
