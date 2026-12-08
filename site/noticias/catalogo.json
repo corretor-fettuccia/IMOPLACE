@@ -1,6 +1,36 @@
 {
   "artigos": [
     {
+      "id": "n35bf6eb183ce",
+      "slug": "mercado-alto-padrao-como-esta-em-tempos-de-crise",
+      "codigo": "mercado-alto-padrao-como-esta-em-tempos-de-crise-n35bf6eb183ce",
+      "titulo": "Mercado alto padrão como está em tempos de crise?",
+      "resumo": "Selic elevada, crédito mais caro e metro quadrado em alta no país. No alto padrão, ter caixa muda o poder de negociação.",
+      "corpo": "O mercado financeiro oscila, a Selic segue elevada e o comprador que depende de financiamento precisa fazer mais contas. Em novembro, o Copom manteve a taxa básica em 13,75% ao ano. Quando o crédito encarece e o banco é mais seletivo na análise da renda, a mesma prestação comporta um financiamento menor. A diferença precisa sair da entrada, da negociação ou do tamanho do imóvel.\n\n## O metro quadrado continua subindo?\n\nEm novembro, o Índice FipeZAP de venda residencial subiu 0,32% no país. Em Canoas, a alta foi de 0,34%, com preço médio anunciado de R$ 5.981 por metro quadrado. Porto Alegre teve leve recuo de 0,09% no mês e preço médio de R$ 7.570 por metro quadrado. O levantamento acompanha anúncios de imóveis residenciais. O comportamento do alto padrão varia conforme o bairro, a oferta e as características de cada imóvel.\n\n## Quem tem caixa pode esperar\n\nNo alto padrão, a volatilidade muda o ritmo da conversa. Quem tem dinheiro aplicado pondera o custo de tirar o capital de lá. Quando aparece um imóvel raro ou um proprietário precisa vender dentro de um prazo, esse mesmo comprador consegue propor pagamento rápido e negociar condições que dependem menos do banco.\n\nFontes: Banco Central do Brasil, histórico da Selic, e Índice FipeZAP de Venda Residencial, novembro de 2026. Foto ilustrativa: Furkan Tumer/Pexels.\n\nE, no meio de tudo isso, sabe como está o mercado de alto padrão? Do mesmo jeito de sempre, para quem tem caixa. A crise muda as manchetes, encarece o crédito e encurta o prazo de quem precisa vender. Quem se desespera torra. Quem tem recurso e paciência faz patrimônio.",
+      "categoria": "Mercado imobiliário",
+      "tags": [
+        "alto padrão",
+        "mercado imobiliário",
+        "Selic",
+        "crédito imobiliário",
+        "Canoas",
+        "Porto Alegre"
+      ],
+      "autor": "Imoplace",
+      "capa": "https://images.pexels.com/photos/14598479/pexels-photo-14598479.jpeg",
+      "capaAlt": "Sala de jantar contemporânea com mesa de mármore, cadeiras com detalhes dourados e lustre",
+      "seoTitulo": "Mercado alto padrão como está em tempos de crise?",
+      "seoDescricao": "Selic elevada, crédito mais caro e metro quadrado em alta no país. No alto padrão, ter caixa muda o poder de negociação.",
+      "publicadoEm": "2026-12-08T01:33:39.741Z",
+      "atualizadoEm": "2026-12-08T01:33:39.741Z",
+      "versao": 4,
+      "video": {
+        "gerar": true,
+        "quando": "agora",
+        "agendadoEm": ""
+      }
+    },
+    {
       "id": "nfcc482a52e70",
       "slug": "minha-casa-minha-vida-e-igual-em-todas-as-cidades-entenda-so",
       "codigo": "minha-casa-minha-vida-e-igual-em-todas-as-cidades-entenda-so-nfcc482a52e70",
