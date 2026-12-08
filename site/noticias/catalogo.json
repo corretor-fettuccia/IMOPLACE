@@ -15,12 +15,12 @@
       "seoTitulo": "Minha Casa Minha Vida é igual em todas as cidades? Entenda sobre",
       "seoDescricao": "A faixa de renda segue regras nacionais, mas a localização do imóvel pode mudar o teto de financiamento nas Faixas 1 e 2.",
       "publicadoEm": "2026-12-06T12:11:28.874Z",
-      "atualizadoEm": "2026-12-06T12:11:28.874Z",
-      "versao": 1,
+      "atualizadoEm": "2026-12-08T01:00:53.261Z",
+      "versao": 2,
       "video": {
-        "gerar": false,
-        "quando": "",
-        "agendadoEm": ""
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2027-01-07T20:17:00-03:00"
       }
     },
     {
@@ -38,12 +38,12 @@
       "seoTitulo": "Minha Casa Minha Vida: a prestação pode dobrar?",
       "seoDescricao": "Entenda como a TR corrige o saldo devedor e o que dá previsibilidade a quem financia o primeiro imóvel.",
       "publicadoEm": "2026-12-06T12:10:40.670Z",
-      "atualizadoEm": "2026-12-06T12:10:40.670Z",
-      "versao": 1,
+      "atualizadoEm": "2026-12-08T01:00:39.979Z",
+      "versao": 2,
       "video": {
-        "gerar": false,
-        "quando": "",
-        "agendadoEm": ""
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2027-01-06T15:04:00-03:00"
       }
     },
     {
@@ -100,12 +100,12 @@
       "seoTitulo": "Casas de painéis de concreto: vantagens e financiamento",
       "seoDescricao": "Entenda como os painéis pré-moldados podem agilizar a obra e o que avaliar para comprar o terreno e construir no mesmo financiamento pela Caixa.",
       "publicadoEm": "2026-12-05T03:37:24.189Z",
-      "atualizadoEm": "2026-12-05T03:48:21.048Z",
-      "versao": 2,
+      "atualizadoEm": "2026-12-08T01:00:32.827Z",
+      "versao": 3,
       "video": {
-        "gerar": false,
-        "quando": "",
-        "agendadoEm": ""
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2027-01-04T18:38:00-03:00"
       }
     },
     {
