@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-09T01:52:54.874695+00:00",
+  "geradoEm": "2026-12-09T02:18:40.102202+00:00",
   "total": 57,
   "imoveis": [
     {
@@ -10892,7 +10892,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-11-26T18:52:23.651Z",
+      "atualizadoEm": "2026-12-09T02:17:41.730Z",
       "tipo": "Apartamento",
       "condicao": "Novo",
       "titulo": "Varandas Trend Living",
@@ -10990,8 +10990,8 @@
       ],
       "unidade": "",
       "video": {
-        "gerar": false,
-        "quando": "",
+        "gerar": true,
+        "quando": "agora",
         "agendadoEm": ""
       },
       "midias": [],
