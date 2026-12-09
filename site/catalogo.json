@@ -1,8 +1,8 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-09T12:50:46.264598+00:00",
-  "total": 57,
+  "geradoEm": "2026-12-09T20:18:18.093552+00:00",
+  "total": 58,
   "imoveis": [
     {
       "id": "1062",
@@ -4277,6 +4277,141 @@
               "mime": "image/jpeg"
             }
           }
+        }
+      ]
+    },
+    {
+      "id": "1068",
+      "codigo": "mahara-apartamento-de-2-dormitorios-com-sacada-e-vaga-cobert-1068",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/mahara-apartamento-de-2-dormitorios-com-sacada-e-vaga-cobert-1068/",
+      "destaque": false,
+      "tag": "REFORMADO",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-09T20:16:54.778Z",
+      "tipo": "Apartamento",
+      "condicao": "Usado",
+      "titulo": "Mahara | Apartamento de 2 dormitórios com sacada e vaga coberta | Fátima, Canoas",
+      "descricao": "Imoplace Vende | Apartamento RECÉM REFORMADO - semimobiliado de 2 dormitórios no Residencial Mahara, em Canoas.\n\nCaracterísticas do apartamento\n• 75,60 m² privativos\n• Sacada, banheiro social e uma vaga\n• Gás encanado\n• Medidor individual\n\nInfraestrutura do condomínio\n• Portaria 24 horas, quadra esportiva e playground\n• Dois salões de festas com churrasqueira\n\nLocalização\n• Bairro Fátima, com acesso às principais vias da cidade\n\nAgende uma visita e consulte as condições de financiamento.",
+      "seo": {
+        "titulo": "Mahara | Apartamento de 2 dormitórios no Fátima, Canoas",
+        "descricao": "Semimobiliado no 3º andar, com 75.60 m² privativos, sacada e vaga coberta. Condomínio com portaria 24h, quadra e dois salões de festas."
+      },
+      "localizacao": {
+        "bairro": "Fátima",
+        "cidade": "Canoas",
+        "uf": "RS",
+        "endereco": "Rua Vinte e Quatro de Outubro, 67",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 200000.0,
+      "condominio": 350.0,
+      "iptuAnual": 275.0,
+      "financiamento": true,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": 2.0,
+      "suites": null,
+      "banheiros": 1.0,
+      "vagas": 1.0,
+      "areaTotal": null,
+      "areaUtil": 75.6,
+      "comodidades": [],
+      "caracteristicasImovel": [
+        "Sacada",
+        "semimobiliado",
+        "vaga coberta",
+        "gás encanado",
+        "lavanderia"
+      ],
+      "caracteristicasCondominio": [
+        "Portaria 24 horas",
+        "dois salões de festas com churrasqueira",
+        "playground",
+        "quadra esportiva",
+        "Acesso monitorado no bloco via biometria",
+        "Acesso de serviço veículo",
+        "Mini-market"
+      ],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": false,
+        "meta": false,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G5",
+          "nome": "Apartamentos usados",
+          "tipo": "Condomínio fechado",
+          "titulo": ""
+        },
+        {
+          "id": "G2",
+          "nome": "Condomínio de apartamento",
+          "tipo": "Condomínio",
+          "titulo": "Condomínio de apartamento"
+        }
+      ],
+      "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/mahara-apartamento-de-2-dormitorios-com-sacada-e-vaga-cobert-1068/imagens/20260720-130042-e8ded0e7-i81152b357b.v1.webp",
+          "legenda": "Vaga coberta",
+          "alt": "Mahara | Apartamento de 2 dormitórios com sacada e vaga coberta | Fátima, Canoas — foto 1"
+        },
+        {
+          "arquivo": "imoveis/mahara-apartamento-de-2-dormitorios-com-sacada-e-vaga-cobert-1068/imagens/20260720-130102-050fdc3b-ia5365bd130.v1.webp",
+          "legenda": "Salão de festas e água filtrada",
+          "alt": "Mahara | Apartamento de 2 dormitórios com sacada e vaga coberta | Fátima, Canoas — foto 2"
+        },
+        {
+          "arquivo": "imoveis/mahara-apartamento-de-2-dormitorios-com-sacada-e-vaga-cobert-1068/imagens/20260720-130049-c8fae2c4-ia1d3ac79fe.v1.webp",
+          "legenda": "Torre em H",
+          "alt": "Mahara | Apartamento de 2 dormitórios com sacada e vaga coberta | Fátima, Canoas — foto 3"
+        },
+        {
+          "arquivo": "imoveis/mahara-apartamento-de-2-dormitorios-com-sacada-e-vaga-cobert-1068/imagens/719818b7-d6c0-45de-b779-63923a327c8d-ib95d616626.v1.webp",
+          "legenda": "Foto 4",
+          "alt": "Mahara | Apartamento de 2 dormitórios com sacada e vaga coberta | Fátima, Canoas — foto 4"
+        },
+        {
+          "arquivo": "imoveis/mahara-apartamento-de-2-dormitorios-com-sacada-e-vaga-cobert-1068/imagens/ca7a5a41-5ea8-474c-b764-86d95adf31fe-i9b994a679d.v1.webp",
+          "legenda": "Foto 5",
+          "alt": "Mahara | Apartamento de 2 dormitórios com sacada e vaga coberta | Fátima, Canoas — foto 5"
+        },
+        {
+          "arquivo": "imoveis/mahara-apartamento-de-2-dormitorios-com-sacada-e-vaga-cobert-1068/imagens/ab80bac6-4772-42cf-a4ce-dac5bb2a1df5-if65af66362.v1.webp",
+          "legenda": "Foto 6",
+          "alt": "Mahara | Apartamento de 2 dormitórios com sacada e vaga coberta | Fátima, Canoas — foto 6"
+        },
+        {
+          "arquivo": "imoveis/mahara-apartamento-de-2-dormitorios-com-sacada-e-vaga-cobert-1068/imagens/97618e7e-7756-460d-8d4d-3ffe1af78ac0-i6092aff3b2.v1.webp",
+          "legenda": "Foto 7",
+          "alt": "Mahara | Apartamento de 2 dormitórios com sacada e vaga coberta | Fátima, Canoas — foto 7"
+        },
+        {
+          "arquivo": "imoveis/mahara-apartamento-de-2-dormitorios-com-sacada-e-vaga-cobert-1068/imagens/fd96f9e3-401e-4379-8bc2-cb79685c0a53-i51420ecc66.v1.webp",
+          "legenda": "Foto 8",
+          "alt": "Mahara | Apartamento de 2 dormitórios com sacada e vaga coberta | Fátima, Canoas — foto 8"
         }
       ]
     },
