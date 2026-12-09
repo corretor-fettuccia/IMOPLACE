@@ -1,8 +1,8 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-08T20:10:26.141946+00:00",
-  "total": 56,
+  "geradoEm": "2026-12-09T01:52:54.874695+00:00",
+  "total": 57,
   "imoveis": [
     {
       "id": "1062",
@@ -4277,6 +4277,104 @@
               "mime": "image/jpeg"
             }
           }
+        }
+      ]
+    },
+    {
+      "id": "1067",
+      "codigo": "terreno-407-m2-centro-canoas-1067",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/terreno-407-m2-centro-canoas-1067/",
+      "destaque": false,
+      "tag": "Exclusividade",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-09T01:51:55.354Z",
+      "tipo": "Terreno",
+      "condicao": "Usado",
+      "titulo": "Terreno de 407 m² no Centro de Canoas | Rua Vasco da Gama",
+      "descricao": "Exclusividade: construção financiada com 25% de antecipação.\n\nOportunidade estratégica na Rua Vasco da Gama, no Centro de Canoas. Terreno amplo, com topografia elevada (fora de alagamento) e excelente potencial construtivo para moradia de alto padrão ou investimento comercial.\n\n## Principais diferenciais\n- Localização premium: no coração de Canoas, em rua tradicional e valorizada\n- Segurança: terreno elevado, não atingido por inundações\n- Pronto para construir: 11 m x 37 m (407 m² no total)\n- Versatilidade: possui 2 edificações antigas (uso temporário ou demolição)\n- Facilidade: aceita financiamento na modalidade Terreno + Obra\n\n## Detalhes técnicos\n- Área total: 407 m²\n- Testada (frente): 11 metros\n- Perfil: urbano, residencial ou comercial\n- Zoneamento flexível: ideal para clínicas, escritórios ou prédio residencial\n\n## Localização\n\nRua Vasco da Gama, 263 - Centro, Canoas/RS. Próximo a toda a rede de serviços, comércio e às principais vias de acesso da cidade.\n\n## Condições de negócio\n\n- Estuda propostas de troca.\n- Financiamento: sim (Terreno + Obra)\n- Permuta: sob consulta",
+      "seo": {
+        "titulo": "Terreno 407 m² no Centro de Canoas, 11m x 37m",
+        "descricao": "Terreno de 407 m² (11 x 37 m) na Rua Vasco da Gama, Centro de Canoas. Área elevada, fora de alagamento. Aceita financiamento Terreno + Obra. aceita troca."
+      },
+      "localizacao": {
+        "bairro": "Centro",
+        "cidade": "Canoas",
+        "uf": "RS",
+        "endereco": "Rua Vasco da Gama, 263 - Centro, Canoas - RS",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 740000.0,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": true,
+      "permuta": true,
+      "documentacaoEmDia": false,
+      "dormitorios": 5.0,
+      "suites": null,
+      "banheiros": 2.0,
+      "vagas": 2.0,
+      "areaTotal": 407.0,
+      "areaUtil": null,
+      "comodidades": [],
+      "caracteristicasImovel": [
+        "11x37",
+        "Frente 11m",
+        "Profundidade 37m",
+        "Terreno elevado",
+        "Fora de alagamento",
+        "2 edificações",
+        "Zoneamento flexível"
+      ],
+      "caracteristicasCondominio": [],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": false,
+        "meta": false,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G6",
+          "nome": "Casa de bairro",
+          "tipo": "Outro",
+          "titulo": ""
+        }
+      ],
+      "unidade": "",
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-09T09:00:00-03:00"
+      },
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/terreno-407-m2-centro-canoas-1067/imagens/whatsapp-image-2026-02-09-at-10-02-42-1-ic5c43490e0.v1.webp",
+          "legenda": "Foto 1",
+          "alt": "Terreno de 407 m² no Centro de Canoas | Rua Vasco da Gama — foto 1"
+        },
+        {
+          "arquivo": "imoveis/terreno-407-m2-centro-canoas-1067/imagens/vascodagama-263-canoas-rs-5-i6487a17787.v1.webp",
+          "legenda": "Foto 2",
+          "alt": "Terreno de 407 m² no Centro de Canoas | Rua Vasco da Gama — foto 2"
+        },
+        {
+          "arquivo": "imoveis/terreno-407-m2-centro-canoas-1067/imagens/vascodagama-263-canoas-rs-2-i256b9e232e.v1.webp",
+          "legenda": "Foto 3",
+          "alt": "Terreno de 407 m² no Centro de Canoas | Rua Vasco da Gama — foto 3"
         }
       ]
     },
@@ -9588,7 +9686,7 @@
       "destaque": false,
       "tag": "Semi Mobiliado",
       "ordem": 0,
-      "atualizadoEm": "2026-12-08T20:08:51.480Z",
+      "atualizadoEm": "2026-12-08T20:20:08.102Z",
       "tipo": "Sobrado",
       "condicao": "Usado",
       "titulo": "Sobrado com suíte master e piscina aquecida | Estância Velha, Canoas",
