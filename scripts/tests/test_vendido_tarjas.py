@@ -97,6 +97,11 @@ class VendidoTarjas(unittest.TestCase):
         self.assertIn("window.addEventListener('scroll', reagir, { passive: true });", js)
         self.assertIn('zap-chamando', js)
 
+    def test_cachorrinho_tem_frases_de_vendido(self):
+        js = (RAIZ / 'site/assets/js/avatar.js').read_text(encoding='utf-8')
+        self.assertIn('Essa belezinha já foi vendida', js)
+        self.assertIn("document.querySelector('#det.estado-vendido') ? MSGS_VENDIDO : MSGS", js)
+
 
 if __name__ == '__main__':
     unittest.main()

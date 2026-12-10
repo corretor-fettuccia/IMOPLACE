@@ -18,6 +18,13 @@
     'Se não encontrou o que está procurando, eu te ajudo também.',
     'Olha só, não uivo não… Se estiver procurando algo neste perfil, clica nesse botão verde aí!'
   ];
+  // Imóvel vendido (#det.estado-vendido): frases próprias, chamando para os outros imóveis. Servem para casa, terreno etc.
+  var MSGS_VENDIDO = [
+    'Ó, chegou tarde! Essa belezinha já foi vendida. Mas calma, clica no botão verde que tenho mais aqui…',
+    'Essa já tem dono novo! Me conta o que você procura no botão verde que eu farejo outra pra você.',
+    'Piscou, vendeu! Quer ver algo parecido? Chama no WhatsApp. Eu não mordo!',
+    'Gostou desse perfil? Esse já foi, mas clica no verde ali, ó, que eu te ajudo a achar outro.'
+  ];
   var CHAVE_OCULTO = 'imoAvatarOculto';
   var GAP_MOBILE = 190; // px livres depois do rodapé no mobile
   var PRIMEIRA = 2000;  // ms entre o botão aparecer e o primeiro ciclo
@@ -129,7 +136,9 @@
   function depois(fn, ms) { timers.push(setTimeout(fn, ms)); }
   function parar() { timers.forEach(clearTimeout); timers = []; }
   function ciclo() {
-    var msg = MSGS[i % MSGS.length]; i++;
+    // Confere a cada fala: o imovel.js pode redesenhar a página e mudar o estado do imóvel.
+    var msgs = document.querySelector('#det.estado-vendido') ? MSGS_VENDIDO : MSGS;
+    var msg = msgs[i % msgs.length]; i++;
     modo('wake');
     depois(function () { modo('dance'); pular(); }, 1300);
     depois(function () { modo('talk'); bubble.textContent = msg; bubble.classList.add('imo-show'); pular(); chamarZap(); }, 3000);
