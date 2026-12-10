@@ -1,6 +1,319 @@
 {
   "artigos": [
     {
+      "id": "n0c253a824430",
+      "slug": "avaliacao-bancaria-abaixo-preco-compra",
+      "codigo": "avaliacao-bancaria-abaixo-preco-compra-n0c253a824430",
+      "titulo": "Avaliação bancária abaixo do preço de compra. E agora?",
+      "resumo": "Entenda como a avaliação da Caixa afeta entrada e valor financiado, com exemplo prático e alternativas para negociar antes de assinar o contrato.",
+      "corpo": "A negociação foi fechada por R$ 300 mil. O engenheiro do banco, entretanto, avaliou o imóvel em R$ 270 mil. O que muda na compra? Essa diferença pode aumentar o recurso próprio necessário e até impedir a operação se o comprador não estiver preparado.\n\n## Como a Caixa calcula o valor de referência\nSegundo as orientações da Caixa, a base considerada é o menor valor entre o preço negociado e o laudo de avaliação. A avaliação analisa o imóvel como garantia do financiamento; preço pedido pelo vendedor, valor de mercado e valor aceito pelo banco não são necessariamente idênticos.\n\n## Exemplo ilustrativo\nConsiderando uma cota hipotética de 80% e desconsiderando subsídios, FGTS, despesas e demais limites de crédito:\n- Preço negociado: R$ 300.000.\n- Avaliação: R$ 270.000.\n- Financiamento máximo pela cota: R$ 216.000.\n- Diferença a pagar ao vendedor: R$ 84.000.\n\nSe a base fosse R$ 300 mil, a mesma cota corresponderia a R$ 240 mil. A avaliação inferior aumentaria a diferença de recursos em R$ 24 mil. A cota real, capacidade de pagamento e regras do produto podem alterar o resultado.\n\n## O que fazer?\n- Renegocie o preço com o vendedor ou reorganize o valor de entrada.\n- Confira se há possibilidade de FGTS ou subsídio conforme o enquadramento.\n- Se identificar erro objetivo no laudo, consulte o banco sobre procedimento formal de revisão.\n- Verifique se a proposta possui condição de aprovação do financiamento e avaliação antes de assumir compromisso definitivo.\n\nNão declare um preço artificial para tentar aumentar o crédito. A operação deve refletir os valores reais e atender às regras da instituição. Uma simulação bem conduzida antes do compromisso reduz o risco de surpresas.\n\n## Referências oficiais\nhttps://www.caixa.gov.br/voce/habitacao/perguntas-frequentes-novos-financiamentos/Paginas/default.aspx\n\nRoberto de Paula Fettuccia — Corretor de imóveis, CRECI 83599F. Conteúdo informativo; consulte profissional habilitado para a análise individual.",
+      "categoria": "Financiamento imobiliário",
+      "tags": [
+        "avaliação bancária",
+        "Caixa",
+        "valor de mercado",
+        "entrada",
+        "financiamento habitacional",
+        "cota financiamento",
+        "comprador"
+      ],
+      "autor": "Roberto de Paula Fettuccia — CRECI 83599F",
+      "capa": "https://unsplash.com/photos/wbDK2HPsze4/download?force=true",
+      "capaAlt": "Chaves, dinheiro e miniaturas de imóveis — Unsplash.",
+      "seoTitulo": "Avaliação bancária abaixo do preço: como financiar o imóvel?",
+      "seoDescricao": "Entenda como a avaliação da Caixa afeta entrada e valor financiado, com exemplo prático e alternativas para negociar antes de assinar o contrato.",
+      "publicadoEm": "2026-12-10T21:28:51.584Z",
+      "atualizadoEm": "2026-12-10T21:28:51.584Z",
+      "versao": 1,
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2027-01-01T08:00:00-03:00"
+      }
+    },
+    {
+      "id": "n96a1d4112b33",
+      "slug": "paguei-sinal-vendedor-desistiu-direitos",
+      "codigo": "paguei-sinal-vendedor-desistiu-direitos-n96a1d4112b33",
+      "titulo": "Paguei o sinal e o vendedor desistiu. Quais são meus direitos?",
+      "resumo": "Entenda quando cabe devolução do sinal em dobro, indenização ou cumprimento do contrato e quais cláusulas devem ser analisadas na compra de imóvel.",
+      "corpo": "Você encontrou o imóvel, assinou um compromisso e pagou o sinal. Dias depois, o vendedor comunica que desistiu. A situação é frustrante, mas a solução depende da natureza do pagamento e do que foi efetivamente contratado.\n\n## O que são arras?\nOs artigos 417 a 420 do Código Civil disciplinam o sinal dado na conclusão do contrato. Quando configuradas como arras confirmatórias, integram a prestação ou são restituídas no cumprimento e podem produzir consequências em caso de inadimplemento.\n\n## Se o vendedor recebeu o sinal e não cumpre o contrato\nPelo artigo 418, inciso II, na redação da Lei 14.905/2024, a parte que deu as arras pode desfazer o contrato e exigir a restituição acrescida de valor equivalente, com os acréscimos legais pertinentes. Exemplo meramente ilustrativo: sinal de R$ 10 mil, quando aplicável a essa regra, pode gerar restituição de R$ 20 mil antes dos demais acréscimos. Já se quem deu as arras descumpre o contrato, a outra parte pode retê-las nas condições legais.\n\nO artigo 419 também prevê, para arras confirmatórias, possibilidade de exigir cumprimento ou indenização suplementar demonstrada. Se as partes pactuaram direito de arrependimento, o artigo 420 estabelece disciplina própria das arras penitenciais.\n\n## Nem todo pagamento é sinal com a mesma natureza\nReserva, adiantamento, corretagem, entrada e arras podem ter funções diferentes. Condições de aprovação de crédito, vistoria, documentação e cláusulas suspensivas podem afastar ou alterar a consequência de uma desistência. Não presuma automaticamente devolução em dobro.\n\nGuarde contrato, proposta, recibos, conversas e comprovantes; formalize a comunicação e procure orientação jurídica antes de assinar distrato. Um contrato bem estruturado é a primeira proteção contra conflitos.\n\n## Referências oficiais\nhttps://planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm\n\nRoberto de Paula Fettuccia — Corretor de imóveis, CRECI 83599F. Conteúdo informativo; consulte profissional habilitado para a análise individual.",
+      "categoria": "Segurança jurídica imobiliária",
+      "tags": [
+        "sinal",
+        "arras",
+        "desistência vendedor",
+        "compra e venda",
+        "contrato imobiliário",
+        "devolução",
+        "indenização"
+      ],
+      "autor": "Roberto de Paula Fettuccia — CRECI 83599F",
+      "capa": "https://images.pexels.com/photos/7841506/pexels-photo-7841506.jpeg?auto=compress&dpr=1&h=750&w=1260",
+      "capaAlt": "Assinatura de documento contratual — RDNE Stock project/Pexels.",
+      "seoTitulo": "Vendedor desistiu após receber sinal: quais são meus direitos?",
+      "seoDescricao": "Entenda quando cabe devolução do sinal em dobro, indenização ou cumprimento do contrato e quais cláusulas devem ser analisadas na compra de imóvel.",
+      "publicadoEm": "2026-12-10T21:28:36.464Z",
+      "atualizadoEm": "2026-12-10T21:28:36.464Z",
+      "versao": 1,
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-30T08:00:00-03:00"
+      }
+    },
+    {
+      "id": "nddd465789c59",
+      "slug": "posso-perder-imovel-quitado-penhora",
+      "codigo": "posso-perder-imovel-quitado-penhora-nddd465789c59",
+      "titulo": "Posso perder um imóvel que já está totalmente quitado?",
+      "resumo": "Mesmo quitado, o imóvel pode sofrer penhora em determinadas situações. Veja a proteção do bem de família e as exceções para dívidas específicas.",
+      "corpo": "Quitar o financiamento é um marco, mas não torna o imóvel absolutamente imune a todas as cobranças. A proteção jurídica depende da natureza da propriedade e da dívida.\n\n## O bem de família\nA Lei 8.009/1990 protege, como regra, o imóvel residencial da entidade familiar contra execução de dívidas. A proteção é relevante, mas a própria lei estabelece exceções. A existência de um imóvel quitado não é sinônimo de impenhorabilidade automática.\n\n## Quando pode haver risco de penhora?\nEntre as exceções legais estão encargos tributários e contribuições incidentes sobre o próprio imóvel, obrigações de financiamento para aquisição ou construção do bem nos limites legais, prestação alimentícia nas hipóteses previstas, certas garantias reais e obrigação de fiança locatícia. Dívidas condominiais da própria unidade também podem fundamentar penhora. Imóveis que não estejam protegidos como bem de família podem responder por outras obrigações, conforme o caso.\n\n## Quitação não é cancelamento registral automático\nSe havia alienação fiduciária, obtenha o termo de quitação e providencie o cancelamento da garantia na matrícula, observada a Lei 9.514/1997. Verifique se existem outras restrições ou averbações e preserve a documentação.\n\n## Como se proteger\n- Mantenha IPTU e condomínio regularizados.\n- Antes de oferecer imóvel como garantia, avalie consequências jurídicas.\n- Confira a matrícula periodicamente quando houver risco concreto de litígio.\n- Não ignore citações ou comunicações de penhora; procure advogado imediatamente.\n\nNão existe perda automática por qualquer dívida. A execução deve observar o procedimento e as proteções legais. Conhecer as exceções é a melhor forma de evitar surpresas.\n\n## Referências oficiais\nhttps://www.planalto.gov.br/ccivil_03/leis/l8009.htm\nhttps://planalto.gov.br/ccivil_03/leis/l9514.htm\n\nRoberto de Paula Fettuccia — Corretor de imóveis, CRECI 83599F. Conteúdo informativo; consulte profissional habilitado para a análise individual.",
+      "categoria": "Segurança jurídica imobiliária",
+      "tags": [
+        "imóvel quitado",
+        "penhora",
+        "leilão",
+        "bem de família",
+        "execução",
+        "dívida condomínio",
+        "IPTU"
+      ],
+      "autor": "Roberto de Paula Fettuccia — CRECI 83599F",
+      "capa": "https://images.pexels.com/photos/6077326/pexels-photo-6077326.jpeg?auto=compress&dpr=1&h=750&w=1260",
+      "capaAlt": "Martelo sobre a base de madeira, representando cobrança judicial — Katrin Bolovtsova/Pexels.",
+      "seoTitulo": "Imóvel quitado pode ser penhorado? Entenda as exceções",
+      "seoDescricao": "Mesmo quitado, o imóvel pode sofrer penhora em determinadas situações. Veja a proteção do bem de família e as exceções para dívidas específicas.",
+      "publicadoEm": "2026-12-10T21:28:20.057Z",
+      "atualizadoEm": "2026-12-10T21:28:20.057Z",
+      "versao": 1,
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-28T08:00:00-03:00"
+      }
+    },
+    {
+      "id": "n6fc9d62ff033",
+      "slug": "banco-aprovou-financiamento-seguranca-juridica",
+      "codigo": "banco-aprovou-financiamento-seguranca-juridica-n6fc9d62ff033",
+      "titulo": "O banco aprovou o financiamento. Isso garante a segurança jurídica da compra?",
+      "resumo": "A aprovação do crédito não elimina todos os riscos. Entenda a avaliação bancária, análise documental e dever do corretor na segurança jurídica imobiliária.",
+      "corpo": "Ter o crédito aprovado é uma importante conquista, mas não significa que todos os riscos da compra foram eliminados. A aprovação do financiamento e a segurança jurídica do negócio são questões diferentes.\n\n## Três análises que não devem ser confundidas\n- Análise de crédito: verifica a capacidade de pagamento e enquadramento do proponente.\n- Avaliação do imóvel: verifica valor e requisitos técnicos da garantia segundo a política do banco.\n- Análise jurídica e documental: verifica documentos e condições exigidas para a contratação e constituição da garantia.\n\nA Caixa esclarece que a avaliação do engenheiro credenciado examina o imóvel para fins de garantia, e que o crédito é liberado ao vendedor após apresentação do contrato registrado. A análise bancária não constitui promessa de ausência de qualquer dívida ou litígio futuro nem substitui a diligência individual do comprador.\n\n## O que ainda deve ser verificado?\nConfira matrícula, titularidade, ônus, certidão fiscal do imóvel, quitação condominial quando aplicável, poderes de representação e riscos derivados da situação do vendedor. A consulta complementar de certidões pode ser prudente, ainda que a lei não as exija universalmente para caracterizar boa-fé. A fraude em execução fiscal possui disciplina específica no CTN.\n\n## O papel do corretor\nO artigo 723 do Código Civil exige diligência e esclarecimento de riscos na mediação. Não basta dizer que o banco aprovou: o corretor deve informar o que sabe, documentar as verificações e encaminhar dúvidas jurídicas complexas a profissional habilitado.\n\nA aprovação do financiamento não substitui a diligência do corretor. O crédito viabiliza a compra; a segurança jurídica protege o patrimônio.\n\n## Referências oficiais\nhttps://www.caixa.gov.br/voce/habitacao/perguntas-frequentes-novos-financiamentos/Paginas/default.aspx\nhttps://planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm\nhttps://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm\n\nRoberto de Paula Fettuccia — Corretor de imóveis, CRECI 83599F. Conteúdo informativo; consulte profissional habilitado para a análise individual.",
+      "categoria": "Financiamento imobiliário",
+      "tags": [
+        "financiamento aprovado",
+        "Caixa",
+        "análise de crédito",
+        "avaliação bancária",
+        "segurança jurídica",
+        "certidões",
+        "corretor"
+      ],
+      "autor": "Roberto de Paula Fettuccia — CRECI 83599F",
+      "capa": "https://unsplash.com/photos/wbDK2HPsze4/download?force=true",
+      "capaAlt": "Chaves, dinheiro e miniaturas de imóveis — Unsplash.",
+      "seoTitulo": "Financiamento aprovado garante uma compra segura?",
+      "seoDescricao": "A aprovação do crédito não elimina todos os riscos. Entenda a avaliação bancária, análise documental e dever do corretor na segurança jurídica imobiliária.",
+      "publicadoEm": "2026-12-10T21:27:59.143Z",
+      "atualizadoEm": "2026-12-10T21:27:59.143Z",
+      "versao": 1,
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-26T08:00:00-03:00"
+      }
+    },
+    {
+      "id": "nc0afac127ab0",
+      "slug": "construcao-nao-averbada-imovel-regularizacao",
+      "codigo": "construcao-nao-averbada-imovel-regularizacao-nc0afac127ab0",
+      "titulo": "Comprei um imóvel e descobri que a construção não está averbada",
+      "resumo": "A casa existe, mas não consta da matrícula? Saiba quais documentos podem ser necessários para averbar a construção e como isso afeta a venda e o financiamento.",
+      "corpo": "Uma casa pronta, habitada e aparentemente regular pode constar no Registro de Imóveis apenas como terreno. A divergência entre a realidade física, o cadastro municipal e a matrícula é mais comum do que parece e pode afetar o valor, a venda e o financiamento.\n\n## O que é averbação da construção?\nÉ o ato que atualiza a matrícula com dados da edificação e outras alterações relevantes. A Lei 6.015/1973, especialmente o artigo 167, disciplina as averbações imobiliárias. Pagar IPTU sobre uma casa ou possuir contas de consumo não significa que a construção esteja averbada.\n\n## Quais problemas podem surgir?\nO banco precisa verificar a documentação e a elegibilidade da garantia. Uma área divergente ou edificação sem regularização pode gerar exigências, reduzir a possibilidade de financiamento ou impedir a contratação conforme o produto e a análise. Isso não significa automaticamente que a construção seja clandestina, nem que toda irregularidade seja impossível de resolver.\n\n## Como regularizar\n- Solicite matrícula atualizada e compare área construída, projeto e cadastro municipal.\n- Consulte a prefeitura sobre alvará, habite-se ou documento equivalente, situação urbanística e eventual regularização de projeto.\n- Se necessário, contrate profissional habilitado para levantamento e documentação técnica.\n- Verifique as obrigações fiscais da obra: CNO, aferição pelo Sero e certidão de regularidade fiscal junto à Receita Federal, quando exigíveis.\n- Apresente a documentação ao Registro de Imóveis e acompanhe a qualificação.\n\nA documentação exigida varia conforme município, idade da obra e hipótese legal. Não prometa ao comprador prazo ou custo fixo sem examinar o caso.\n\n## Antes de assinar a compra\nDefina quem regulariza a edificação, qual o custo estimado e se a compra depende de financiamento. Formalize as condições suspensivas e os prazos. A regularização adequada protege ambas as partes e amplia as possibilidades de comercialização.\n\n## Referências oficiais\nhttps://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm\nhttps://www.gov.br/receitafederal/pt-br/assuntos/construcao-civil/sero/afericao/como-regularizar\nhttps://www.caixa.gov.br/voce/habitacao/perguntas-frequentes-novos-financiamentos/Paginas/default.aspx\n\nRoberto de Paula Fettuccia — Corretor de imóveis, CRECI 83599F. Conteúdo informativo; consulte profissional habilitado para a análise individual.",
+      "categoria": "Registro de imóveis",
+      "tags": [
+        "averbação de construção",
+        "habite-se",
+        "matrícula",
+        "CNO",
+        "Sero",
+        "CND obra",
+        "financiamento",
+        "regularização"
+      ],
+      "autor": "Roberto de Paula Fettuccia — CRECI 83599F",
+      "capa": "https://unsplash.com/photos/wbDK2HPsze4/download?force=true",
+      "capaAlt": "Chaves, dinheiro e miniaturas de imóveis — Unsplash.",
+      "seoTitulo": "Construção não averbada: como regularizar e financiar?",
+      "seoDescricao": "A casa existe, mas não consta da matrícula? Saiba quais documentos podem ser necessários para averbar a construção e como isso afeta a venda e o financiamento.",
+      "publicadoEm": "2026-12-10T21:27:45.452Z",
+      "atualizadoEm": "2026-12-10T21:27:45.452Z",
+      "versao": 1,
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-24T08:00:00-03:00"
+      }
+    },
+    {
+      "id": "nca32988a48fe",
+      "slug": "comprei-imovel-divida-iptu-quem-paga",
+      "codigo": "comprei-imovel-divida-iptu-quem-paga-nca32988a48fe",
+      "titulo": "Comprei um imóvel com dívidas de IPTU. Quem paga?",
+      "resumo": "Descubra quando débitos antigos de IPTU podem atingir o comprador, como consultar certidões municipais e negociar a quitação antes da compra.",
+      "corpo": "O imóvel parece uma oportunidade e a documentação está em ordem. Mas o comprador descobre depois que há anos de IPTU em atraso. Quem responde pelo débito?\n\n## O IPTU acompanha o imóvel?\nO artigo 130 do Código Tributário Nacional prevê que créditos de impostos relacionados à propriedade imobiliária, determinadas taxas e contribuições de melhoria se sub-rogam no adquirente, salvo se o título apresentar prova de quitação. A aquisição em arrematação pública tem regra própria de sub-rogação sobre o preço.\n\nIsso significa que uma dívida anterior pode atingir o novo proprietário, mesmo que o contrato atribua o pagamento ao vendedor. A cláusula contratual é importante para eventual regresso entre as partes, mas não necessariamente impede a cobrança pelo Município. A situação deve ser examinada à luz da legislação tributária aplicável.\n\n## Antes de comprar\n- Consulte a inscrição imobiliária e solicite certidão de débitos do imóvel na prefeitura.\n- Confirme o exercício, valor atualizado, parcelamentos, inscrição em dívida ativa e eventual execução fiscal.\n- Verifique se a certidão cobre todo o imóvel negociado e se está válida.\n- Defina por escrito quem quitará débitos anteriores e como a quitação será demonstrada.\n- Quando houver pendências, negocie o pagamento diretamente pelos canais oficiais e preserve os comprovantes.\n\n## Se a dívida aparecer depois da compra\nObtenha o espelho fiscal, examine o título e as certidões emitidas na negociação e procure o vendedor e a prefeitura. Dependendo da situação, poderá existir direito de ressarcimento contra o vendedor. Não ignore notificações de cobrança ou execução.\n\nUma certidão fiscal é tão importante quanto conferir os acabamentos do imóvel: ela pode evitar despesas inesperadas e litígios.\n\n## Referências oficiais\nhttps://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm\n\nRoberto de Paula Fettuccia — Corretor de imóveis, CRECI 83599F. Conteúdo informativo; consulte profissional habilitado para a análise individual.",
+      "categoria": "Legislação tributária",
+      "tags": [
+        "IPTU atrasado",
+        "dívida tributária",
+        "CTN",
+        "compra de imóvel",
+        "certidão negativa municipal",
+        "execução fiscal"
+      ],
+      "autor": "Roberto de Paula Fettuccia — CRECI 83599F",
+      "capa": "https://unsplash.com/photos/wbDK2HPsze4/download?force=true",
+      "capaAlt": "Chaves, dinheiro e miniaturas de imóveis — Unsplash.",
+      "seoTitulo": "IPTU atrasado na compra de imóvel: quem deve pagar?",
+      "seoDescricao": "Descubra quando débitos antigos de IPTU podem atingir o comprador, como consultar certidões municipais e negociar a quitação antes da compra.",
+      "publicadoEm": "2026-12-10T21:27:32.106Z",
+      "atualizadoEm": "2026-12-10T21:27:32.106Z",
+      "versao": 1,
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-22T08:00:00-03:00"
+      }
+    },
+    {
+      "id": "n14f5a9bee995",
+      "slug": "contrato-de-gaveta-riscos-imovel",
+      "codigo": "contrato-de-gaveta-riscos-imovel-n14f5a9bee995",
+      "titulo": "Contrato de gaveta: uma economia que pode custar o imóvel",
+      "resumo": "Contrato de gaveta pode comprometer a segurança do comprador. Saiba os riscos perante banco, credores e herdeiros e como regularizar o imóvel.",
+      "corpo": "O contrato de gaveta costuma ser utilizado para tentar economizar despesas ou contornar dificuldades na transferência. Em imóvel ainda financiado, pode envolver a entrega das chaves e a promessa de que o comprador passará a pagar as prestações no nome do vendedor. Essa prática pode criar uma exposição patrimonial muito maior que a economia pretendida.\n\n## O contrato entre as partes não altera o registro sozinho\nO instrumento particular pode produzir obrigações entre vendedor e comprador, mas não substitui o registro de título apto nem torna o comprador automaticamente proprietário. O artigo 1.245 do Código Civil disciplina a transferência registral.\n\n## E quando o imóvel ainda está financiado?\nNa alienação fiduciária, a cessão dos direitos do fiduciante exige anuência expressa do fiduciário, conforme o artigo 29 da Lei 9.514/1997. Pagar as parcelas em nome do antigo contratante não torna automaticamente o novo ocupante devedor reconhecido pelo banco. Se houver inadimplência, execução, restrições ou falecimento, a situação pode exigir medidas jurídicas e negociação com a instituição.\n\n## Principais riscos\n- Dificuldades para registrar, vender ou financiar novamente o bem.\n- Disputas com sucessores ou credores do vendedor.\n- Execução da garantia se o financiamento ficar inadimplente.\n- Incerteza sobre seguros, benefícios do FGTS e direitos contratuais.\n\n## Como regularizar\nSolicite matrícula atualizada, contrato de financiamento, comprovantes de pagamento e documentos das partes. Consulte o banco sobre transferência formal, quitação ou contratação de novo financiamento. Se o imóvel estiver quitado e o vendedor se recusar a outorgar o título, procure orientação jurídica sobre adjudicação compulsória ou outra via adequada.\n\nNão transforme uma economia inicial em um problema de anos. A Imoplace pode orientar a organização documental e viabilidade da operação.\n\n## Referências oficiais\nhttps://planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm\nhttps://planalto.gov.br/ccivil_03/leis/l9514.htm\nhttps://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm\n\nRoberto de Paula Fettuccia — Corretor de imóveis, CRECI 83599F. Conteúdo informativo; consulte profissional habilitado para a análise individual.",
+      "categoria": "Segurança jurídica imobiliária",
+      "tags": [
+        "contrato de gaveta",
+        "financiamento imobiliário",
+        "alienação fiduciária",
+        "registro",
+        "cessão de direitos",
+        "riscos",
+        "regularização"
+      ],
+      "autor": "Roberto de Paula Fettuccia — CRECI 83599F",
+      "capa": "https://images.pexels.com/photos/7841506/pexels-photo-7841506.jpeg?auto=compress&dpr=1&h=750&w=1260",
+      "capaAlt": "Assinatura de documento contratual — RDNE Stock project/Pexels.",
+      "seoTitulo": "Contrato de gaveta de imóvel: riscos e regularização",
+      "seoDescricao": "Contrato de gaveta pode comprometer a segurança do comprador. Saiba os riscos perante banco, credores e herdeiros e como regularizar o imóvel.",
+      "publicadoEm": "2026-12-10T21:27:18.780Z",
+      "atualizadoEm": "2026-12-10T21:27:18.780Z",
+      "versao": 1,
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-20T08:00:00-03:00"
+      }
+    },
+    {
+      "id": "nee14480fa900",
+      "slug": "comprei-imovel-sem-registro-sou-proprietario",
+      "codigo": "comprei-imovel-sem-registro-sou-proprietario-nee14480fa900",
+      "titulo": "Comprei um imóvel, mas não registrei. Sou realmente o proprietário?",
+      "resumo": "Entenda por que contrato, escritura e registro são etapas diferentes e como a ausência do registro pode colocar em risco a compra do imóvel.",
+      "corpo": "Pagar o imóvel, receber as chaves e até ter uma escritura em mãos são etapas relevantes, mas não equivalem à transferência registral da propriedade. Na aquisição derivada por negócio entre vivos, o artigo 1.245 do Código Civil estabelece que a propriedade imobiliária se transmite mediante registro do título no Registro de Imóveis.\n\n## Contrato, escritura e registro: não são a mesma coisa\nO contrato estabelece obrigações entre as partes. A escritura pública, quando exigida, formaliza o negócio e constitui título apto a registro, se preenchidos os requisitos. O registro transfere a titularidade perante terceiros. Existem títulos particulares com eficácia de escritura pública, como os previstos na Lei 9.514/1997 para operações de financiamento.\n\n## O que pode acontecer se o registro não for feito?\nEnquanto o título não é registrado, o vendedor continua sendo considerado proprietário para fins registrais. A demora pode expor a compra a penhoras, disputas com herdeiros, alienações posteriores e dificuldades de revenda ou financiamento. O comprador pode ter direitos contratuais e instrumentos de defesa; contudo, isso não substitui automaticamente a titularidade registrada.\n\n## Como regularizar\n- Solicite matrícula atualizada e confira a cadeia dominial e ônus.\n- Identifique se o título exige escritura pública ou possui eficácia legal equivalente.\n- Providencie o ITBI e emolumentos aplicáveis, observadas as hipóteses legais de imunidade, isenção ou redução.\n- Apresente o título ao Registro de Imóveis competente e acompanhe eventuais exigências.\n- Após a conclusão, solicite certidão atualizada para confirmar o registro.\n\nEm caso de recusa do vendedor, falecimento ou ausência de título, a adjudicação compulsória pode ser uma alternativa, conforme os documentos e requisitos legais.\n\nTer as chaves é importante. Ter o título registrado em seu nome é a etapa essencial da proteção patrimonial.\n\n## Referências oficiais\nhttps://planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm\nhttps://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm\nhttps://planalto.gov.br/ccivil_03/leis/l9514.htm\n\nRoberto de Paula Fettuccia — Corretor de imóveis, CRECI 83599F. Conteúdo informativo; consulte profissional habilitado para a análise individual.",
+      "categoria": "Registro de imóveis",
+      "tags": [
+        "registro de imóveis",
+        "escritura pública",
+        "matrícula",
+        "contrato",
+        "propriedade",
+        "comprador",
+        "segurança jurídica"
+      ],
+      "autor": "Roberto de Paula Fettuccia — CRECI 83599F",
+      "capa": "https://images.pexels.com/photos/7841506/pexels-photo-7841506.jpeg?auto=compress&dpr=1&h=750&w=1260",
+      "capaAlt": "Assinatura de documento contratual — RDNE Stock project/Pexels.",
+      "seoTitulo": "Comprei imóvel sem registrar: quem é o proprietário?",
+      "seoDescricao": "Entenda por que contrato, escritura e registro são etapas diferentes e como a ausência do registro pode colocar em risco a compra do imóvel.",
+      "publicadoEm": "2026-12-10T21:27:03.977Z",
+      "atualizadoEm": "2026-12-10T21:27:03.977Z",
+      "versao": 1,
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-18T08:00:00-03:00"
+      }
+    },
+    {
+      "id": "n658bf81ed70c",
+      "slug": "vendedor-faleceu-antes-registro-imovel",
+      "codigo": "vendedor-faleceu-antes-registro-imovel-n658bf81ed70c",
+      "titulo": "Comprei um imóvel e o vendedor faleceu antes do registro. E agora?",
+      "resumo": "O vendedor faleceu após a compra? Entenda a diferença entre escritura, promessa de venda, inventário e adjudicação compulsória para registrar o imóvel.",
+      "corpo": "Você pagou o imóvel e recebeu as chaves. Antes de registrar a aquisição, recebe a notícia de que o vendedor faleceu. O negócio está perdido? Não necessariamente. O caminho depende dos documentos existentes e do estágio da transferência.\n\n## Escritura assinada e título apto ao registro\nSe a escritura pública ou outro título válido já foi formalizado antes do falecimento, o registro pode ser possível mesmo após a morte, observados a continuidade registral, a qualificação do título e eventuais restrições. Apresente o título ao Registro de Imóveis competente para qualificação. Não confunda o momento da assinatura com o momento da aquisição da propriedade: o artigo 1.245 do Código Civil exige o registro do título.\n\n## Quando existe apenas promessa de compra e venda\nSe o vendedor faleceu antes de outorgar o título definitivo, os direitos e obrigações patrimoniais podem integrar o espólio. O comprador deve reunir a promessa de venda, comprovantes de pagamento, documentos do imóvel e informações do inventário. Conforme o caso, a formalização pode envolver o inventariante, sucessores, autorização judicial ou adjudicação compulsória. A Súmula 239 do STJ esclarece que a adjudicação não pressupõe o registro da promessa de compra e venda.\n\n## Adjudicação compulsória judicial ou extrajudicial\nNos casos em que o comprador tem direito à transferência e a outorga não ocorre, a adjudicação pode suprir o título faltante. O artigo 216-B da Lei de Registros Públicos prevê modalidade extrajudicial com representação por advogado, documentação e requisitos próprios. A morte do vendedor não dispensa essas formalidades nem resolve automaticamente disputas entre herdeiros.\n\n## Como prevenir o problema\n- Confira a matrícula e a legitimidade do vendedor antes de pagar.\n- Formalize o negócio com cláusulas claras e preserve todos os comprovantes.\n- Protocole o título tão logo esteja apto ao registro.\n- Se houver falecimento, procure orientação jurídica antes de realizar novos pagamentos ou negociar com herdeiros isoladamente.\n\nO registro tempestivo reduz riscos. Na Imoplace, a segurança documental integra a orientação da compra.\n\n## Referências oficiais\nhttps://planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm\nhttps://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm\nhttps://scon.stj.jus.br/SCON/sumstj/toc.jsp?sumula=239.num.\n\nRoberto de Paula Fettuccia — Corretor de imóveis, CRECI 83599F. Conteúdo informativo; consulte profissional habilitado para a análise individual.",
+      "categoria": "Registro de imóveis",
+      "tags": [
+        "inventário",
+        "falecimento do vendedor",
+        "escritura",
+        "registro de imóveis",
+        "adjudicação compulsória",
+        "comprador",
+        "herdeiros"
+      ],
+      "autor": "Roberto de Paula Fettuccia — CRECI 83599F",
+      "capa": "https://images.pexels.com/photos/7841506/pexels-photo-7841506.jpeg?auto=compress&dpr=1&h=750&w=1260",
+      "capaAlt": "Assinatura de documento contratual — RDNE Stock project/Pexels.",
+      "seoTitulo": "Vendedor morreu antes do registro: como regularizar o imóvel?",
+      "seoDescricao": "O vendedor faleceu após a compra? Entenda a diferença entre escritura, promessa de venda, inventário e adjudicação compulsória para registrar o imóvel.",
+      "publicadoEm": "2026-12-10T21:26:39.334Z",
+      "atualizadoEm": "2026-12-10T21:26:39.334Z",
+      "versao": 1,
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-16T08:00:00-03:00"
+      }
+    },
+    {
+      "id": "n0fc03cc79c64",
+      "slug": "comprando-imovel-vendedor-problemas-justica",
+      "codigo": "comprando-imovel-vendedor-problemas-justica-n0fc03cc79c64",
+      "titulo": "Comprando imóvel de vendedor com problemas na Justiça",
+      "resumo": "Comprar um imóvel de vendedor com dívidas ou processos exige cautela. Entenda os riscos de fraude à execução, as certidões e a responsabilidade do corretor.",
+      "corpo": "Comprar um imóvel é uma das decisões patrimoniais mais importantes de uma família. Entretanto, a aparência de normalidade da negociação, a escritura assinada e até o registro da propriedade em nome do comprador não afastam todos os riscos decorrentes de obrigações do vendedor. Existem diversas situações em que problemas judiciais anteriores à venda podem comprometer o patrimônio adquirido.\n\nImagine comprar um imóvel, pagar o preço, registrar a aquisição e, onze meses depois, descobrir que um credor do antigo proprietário pretende atingir aquele bem. Isso pode ocorrer se estiverem presentes os requisitos legais de fraude à execução ou outra medida patrimonial. O registro não é uma garantia absoluta contra todas as hipóteses, e não existe um prazo geral de doze meses após a compra que torne o imóvel automaticamente imune a essas medidas.\n\n## A execução fiscal merece atenção especial\n\nNo direito tributário, o artigo 185 do Código Tributário Nacional estabelece uma presunção de fraude quando o contribuinte dispõe de patrimônio após a inscrição regular do crédito tributário em dívida ativa, sem conservar recursos suficientes para satisfazer a dívida. O Tema Repetitivo 290 do STJ confirma a regra especial das execuções fiscais para alienações sujeitas à redação vigente desde junho de 2005.\n\nAssim, mesmo que ainda não haja penhora registrada na matrícula e o comprador desconheça a dívida, a alienação pode ser considerada ineficaz perante a Fazenda Pública. Uma decisão posterior à compra pode permitir que a execução alcance o imóvel, observados os requisitos do caso concreto. Não é necessário que a execução tenha sido decidida dentro dos primeiros doze meses da aquisição.\n\nHá nuances importantes: em 2026, o STJ divulgou entendimento que protegeu terceiro de boa-fé que se amparou em certidão negativa expedida pelo próprio Fisco, ainda que emitida equivocadamente. Isso reforça a importância de documentar as diligências, sem transformar a certidão em garantia absoluta de que nenhum litígio ocorrerá. Mesmo quando há dívida, a existência de patrimônio suficiente para quitá-la também pode afastar a presunção prevista no CTN.\n\n## Processos trabalhistas e cíveis\n\nUma reclamação trabalhista, cobrança ou ação indenizatória não torna automaticamente todo imóvel do vendedor indisponível. Contudo, uma execução, penhora, indisponibilidade ou alienação realizada em circunstâncias capazes de frustrar credores pode comprometer a negociação. Na análise de execuções comuns, o artigo 792 do CPC e a Súmula 375 do STJ são referências relevantes, sem prejuízo das particularidades do processo trabalhista.\n\nA consulta à Certidão Negativa de Débitos Trabalhistas (CNDT) deve ser complementada, quando pertinente, pela pesquisa de processos nos tribunais trabalhistas. Uma certidão negativa de débitos não significa necessariamente inexistência de ações em andamento. Avalie também a situação de empresas vinculadas ao vendedor se houver indícios de responsabilidade patrimonial ou risco de desconsideração da personalidade jurídica, sempre com orientação jurídica.\n\n## Processos criminais e medidas patrimoniais\n\nA existência de um processo criminal, isoladamente, não prova culpa nem autoriza o confisco de qualquer bem. Entretanto, o Código de Processo Penal, nos artigos 125 e seguintes, admite o sequestro de imóveis adquiridos com recursos provenientes de infração, inclusive após transferência a terceiros. O adquirente oneroso de boa-fé possui instrumentos legais de defesa, conforme o caso. Indisponibilidades, apreensões e ordens judiciais devem ser examinadas individualmente antes de concluir o negócio.\n\n## Matrícula limpa e certidões: uma proteção complementar\n\nO princípio da concentração dos atos na matrícula, previsto no artigo 54 da Lei 13.097/2015, protege o terceiro de boa-fé nos limites legais. A lei dispensa certidões forenses como condição geral para validade do negócio ou caracterização da boa-fé. Isso não torna inútil a análise preventiva: existem regimes especiais, exceções e situações que merecem investigação adicional, particularmente na esfera tributária.\n\nUma certidão negativa constitui evidência da situação pesquisada no momento de sua emissão, não uma prova infalível de inexistência de qualquer obrigação. Havendo certidão positiva, não significa necessariamente que a compra seja inviável. É fundamental identificar o objeto do processo, valor, estágio, garantias, eventuais constrições, responsabilidade do vendedor e consequências para o imóvel antes de decidir. Nunca oculte a informação do comprador.\n\n## Checklist de segurança jurídica antes da compra\n\n- Matrícula atualizada do imóvel, com análise de titularidade, ônus, averbações, penhoras e indisponibilidades.\n- Certidões dos distribuidores cíveis e de execuções fiscais das localidades relevantes, inclusive Justiça Federal e Estadual, conforme o caso.\n- Certidões tributárias federais, estaduais e municipais do vendedor e certidão fiscal do imóvel, incluindo IPTU.\n- Certidão de débitos trabalhistas (CNDT) e pesquisa de ações trabalhistas quando pertinente.\n- Certidões de distribuição criminal nas jurisdições cabíveis, sem presumir culpa pela existência de processo.\n- Certidão de quitação condominial, quando aplicável, e análise dos documentos pessoais, estado civil, poderes de representação e documentação societária, se o vendedor for pessoa jurídica.\n- Conferência das certidões positivas, inclusive de objeto e pé, e confirmação da autenticidade e validade dos documentos pelos canais oficiais.\n- Registro documental das informações fornecidas ao comprador, atualização das certidões quando necessário e revisão jurídica de riscos identificados antes de pagamentos irreversíveis e assinatura.\n\n## O dever do corretor de imóveis e a boa-fé\n\nA função do corretor vai muito além de aproximar comprador e vendedor. Pelo artigo 723 do Código Civil, a intermediação exige cuidado, prudência e comunicação espontânea de informações relevantes, inclusive dos riscos envolvidos, sob pena de responsabilidade por perdas e danos.\n\nO profissional bem instruído deve saber reconhecer sinais de risco, documentar a análise, encaminhar situações complexas ao advogado e jamais esconder processos, restrições ou informações relevantes para concluir a venda. A prioridade é a segurança jurídica da operação, especialmente a proteção patrimonial do comprador, sem desrespeitar a presunção de inocência e os direitos do vendedor.\n\nQuando houver relação de consumo, o artigo 6º, VIII, do Código de Defesa do Consumidor permite a inversão do ônus da prova em determinadas circunstâncias, a critério judicial. Não é uma punição automática nem decorre simplesmente de má-fé. Demonstrar as diligências, os alertas e os esclarecimentos oferecidos pode ser decisivo para a defesa do corretor, mas não impede por si só a inversão ou eventual responsabilização por falha na prestação do serviço.\n\n## Conclusão\n\nComprar um imóvel não é apenas assinar um contrato e pagar o preço. É adquirir um patrimônio com segurança. Não espere descobrir problemas do vendedor meses depois de registrar a propriedade. Uma análise preventiva criteriosa custa muito menos que enfrentar uma execução, uma penhora ou a perda de um imóvel.\n\nA Imoplace orienta a organização da documentação e a identificação de riscos na negociação imobiliária. Para situações envolvendo processos ou dívidas, procure também assessoria jurídica especializada.\n\nRoberto de Paula Fettuccia — Corretor de imóveis, CRECI 83599F.\n\n## Referências legais e jurisprudência\n\nCódigo Tributário Nacional, art. 185 — https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm\nSTJ, Tema Repetitivo 290 — https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?cod_tema_final=290&cod_tema_inicial=290&novaConsulta=true&tipo_pesquisa=T\nSTJ, Informativo de Jurisprudência, edição extraordinária 32, julho de 2026 — https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisar&aplicacao=informativo&b=INFJ&i=61&l=20&livre=1&p=true&refinar=S.DISP.\nSúmula 375 do STJ — https://scon.stj.jus.br/SCON/sumstj/doc.jsp?b=SUMU&livre=%22375%22.num.\nCódigo de Processo Civil, art. 792 — https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm\nCódigo de Processo Penal, arts. 125 a 130 — https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm\nLei 13.097/2015, art. 54 — https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13097.htm\nCódigo Civil, art. 723 — https://planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm\nCódigo de Defesa do Consumidor, art. 6º, VIII — https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm\nFoto de capa: https://www.pexels.com/photo/close-up-shot-of-a-person-writing-on-a-contract-7841506/\n\nConteúdo informativo; não substitui parecer jurídico individualizado.",
+      "categoria": "Segurança jurídica imobiliária",
+      "tags": [
+        "compra de imóvel",
+        "fraude à execução",
+        "certidões negativas",
+        "dívida ativa",
+        "execução fiscal",
+        "segurança jurídica",
+        "corretor de imóveis",
+        "matrícula",
+        "boa-fé",
+        "penhora"
+      ],
+      "autor": "Roberto de Paula Fettuccia — CRECI 83599F",
+      "capa": "https://images.pexels.com/photos/7841506/pexels-photo-7841506.jpeg?auto=compress&dpr=1&h=750&w=1260",
+      "capaAlt": "Pessoa assinando documento jurídico, simbolizando a análise de certidões e segurança na compra de imóveis. Foto: RDNE Stock project/Pexels.",
+      "seoTitulo": "Comprar imóvel de vendedor com dívidas e processos: riscos",
+      "seoDescricao": "O vendedor tem dívidas ou processos judiciais? Saiba como evitar fraude à execução, quais certidões consultar e como proteger a compra do seu imóvel.",
+      "publicadoEm": "2026-12-10T21:20:26.085Z",
+      "atualizadoEm": "2026-12-10T21:20:26.085Z",
+      "versao": 2,
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-14T08:00:00-03:00"
+      }
+    },
+    {
       "id": "n433ad93be640",
       "slug": "quantas-parcelas-financiamento-atraso-execucao",
       "codigo": "quantas-parcelas-financiamento-atraso-execucao-n433ad93be640",
