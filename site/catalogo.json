@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-10T14:56:20.597973+00:00",
+  "geradoEm": "2026-12-10T15:40:17.179725+00:00",
   "total": 59,
   "imoveis": [
     {
@@ -759,7 +759,7 @@
       "destaque": true,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-05T03:20:22.771Z",
+      "atualizadoEm": "2026-12-10T15:39:11.426Z",
       "tipo": "Apartamento",
       "condicao": "Usado",
       "titulo": "Apartamento Mobiliado | Canoas | 230m da Estação Mathias | Av Rio Grande do Sul",
@@ -852,6 +852,16 @@
           "arquivo": "imoveis/apartamento-mobiliado-canoas-rs-1052/imagens/d8f2c417-ed9e-4aef-b9df-1c6dc2a50682-con-i6d9f6d0915.v1.webp",
           "legenda": "230m da estação do trem",
           "alt": "Apartamento Mobiliado | Canoas | 230m da Estação Mathias | Av Rio Grande do Sul — foto 5"
+        },
+        {
+          "arquivo": "imoveis/apartamento-mobiliado-canoas-rs-1052/imagens/0122ef70-c147-44be-b25f-35b578aa0301-i67bb7e4d1d.v1.webp",
+          "legenda": "Foto 6",
+          "alt": "Apartamento Mobiliado | Canoas | 230m da Estação Mathias | Av Rio Grande do Sul — foto 6"
+        },
+        {
+          "arquivo": "imoveis/apartamento-mobiliado-canoas-rs-1052/imagens/562cd7e4-bc66-42c8-8405-ac5bde4b0443-i0390deb746.v1.webp",
+          "legenda": "Foto 7",
+          "alt": "Apartamento Mobiliado | Canoas | 230m da Estação Mathias | Av Rio Grande do Sul — foto 7"
         }
       ]
     },
