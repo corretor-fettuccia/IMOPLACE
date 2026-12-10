@@ -61,12 +61,12 @@
       "seoTitulo": "SAC ou Price: parcela e valor do financiamento imobiliário",
       "seoDescricao": "Entenda as diferenças entre SAC e Price, como cada sistema impacta as parcelas, os juros, o saldo devedor e o valor aprovado no financiamento imobiliário.",
       "publicadoEm": "2026-12-10T02:43:15.570Z",
-      "atualizadoEm": "2026-12-10T11:13:54.345Z",
-      "versao": 4,
+      "atualizadoEm": "2026-12-10T11:14:52.262Z",
+      "versao": 5,
       "video": {
         "gerar": true,
-        "quando": "agora",
-        "agendadoEm": ""
+        "quando": "agendado",
+        "agendadoEm": "2026-12-10T08:30:00-03:00"
       }
     },
     {
