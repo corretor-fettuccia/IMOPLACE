@@ -305,12 +305,12 @@
       "seoTitulo": "Comprar imóvel de vendedor com dívidas e processos: riscos",
       "seoDescricao": "O vendedor tem dívidas ou processos judiciais? Saiba como evitar fraude à execução, quais certidões consultar e como proteger a compra do seu imóvel.",
       "publicadoEm": "2026-12-10T21:20:26.085Z",
-      "atualizadoEm": "2026-12-10T21:20:26.085Z",
-      "versao": 2,
+      "atualizadoEm": "2026-12-10T21:40:28.569Z",
+      "versao": 3,
       "video": {
         "gerar": true,
         "quando": "agendado",
-        "agendadoEm": "2026-12-14T08:00:00-03:00"
+        "agendadoEm": "2026-12-10T19:00:00-03:00"
       }
     },
     {
