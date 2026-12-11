@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-11T01:49:06.723181+00:00",
+  "geradoEm": "2026-12-11T01:50:52.525889+00:00",
   "total": 59,
   "imoveis": [
     {
@@ -8163,7 +8163,7 @@
       "destaque": false,
       "tag": "Mini Sítio",
       "ordem": 0,
-      "atualizadoEm": "2026-11-27T11:02:50.770Z",
+      "atualizadoEm": "2026-12-11T01:49:24.708Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "Terreno de 1.909 m² à venda | 30 m de frente | Ideal para sítio próximo à cidade",
@@ -8208,7 +8208,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -8270,7 +8270,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-11-20T00:16:56.777Z",
+      "atualizadoEm": "2026-12-11T01:50:16.418Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "Aura Legano | Terrenos em condomínio-clube | Nova Santa Rita",
@@ -8320,7 +8320,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
