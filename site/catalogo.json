@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-11T01:56:18.041750+00:00",
+  "geradoEm": "2026-12-11T02:02:06.460172+00:00",
   "total": 59,
   "imoveis": [
     {
@@ -1036,7 +1036,7 @@
       "destaque": true,
       "tag": "Exclusividade",
       "ordem": 1,
-      "atualizadoEm": "2026-12-09T10:55:32.161Z",
+      "atualizadoEm": "2026-12-11T02:01:31.266Z",
       "tipo": "Sobrado",
       "condicao": "Usado",
       "titulo": "Sobrado Colonial | 3 Dormitórios com Suíte Master | Salão de Festas | Centro de Nova Santa Rita",
@@ -1101,7 +1101,7 @@
         "whatsapp": "51998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -9309,7 +9309,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-11-26T18:41:06.340Z",
+      "atualizadoEm": "2026-12-11T01:56:22.875Z",
       "tipo": "Casa",
       "condicao": "Usado",
       "titulo": "Casa semimobiliada de 3 dormitórios e 100 m² | Centro de Nova Santa Rita",
@@ -9355,7 +9355,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -9512,7 +9512,7 @@
       "destaque": false,
       "tag": "DESTAQUE",
       "ordem": 0,
-      "atualizadoEm": "2026-11-26T18:44:05.703Z",
+      "atualizadoEm": "2026-12-11T01:57:14.192Z",
       "tipo": "Casa",
       "condicao": "Novo",
       "titulo": "Reservas do Lago | Casa de 240 m² com 4 dormitórios | Nova Santa Rita",
@@ -9557,7 +9557,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -9715,7 +9715,7 @@
       "destaque": false,
       "tag": "Nunca Habitado",
       "ordem": 0,
-      "atualizadoEm": "2026-11-26T18:50:18.698Z",
+      "atualizadoEm": "2026-12-11T01:58:04.637Z",
       "tipo": "Sobrado",
       "condicao": "Novo",
       "titulo": "Reservas do Lago | Sobrado de 234 m² com 3 suítes | Nova Santa Rita",
@@ -9768,7 +9768,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -9956,7 +9956,7 @@
       "destaque": false,
       "tag": "Semi Mobiliado",
       "ordem": 0,
-      "atualizadoEm": "2026-12-08T20:20:08.102Z",
+      "atualizadoEm": "2026-12-11T01:58:57.677Z",
       "tipo": "Sobrado",
       "condicao": "Usado",
       "titulo": "Sobrado com suíte master e piscina aquecida | Estância Velha, Canoas",
@@ -10009,7 +10009,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -10206,7 +10206,7 @@
       "destaque": false,
       "tag": "REFORMADO",
       "ordem": 0,
-      "atualizadoEm": "2026-11-26T18:24:13.837Z",
+      "atualizadoEm": "2026-12-11T01:59:48.409Z",
       "tipo": "Apartamento",
       "condicao": "Usado",
       "titulo": "Mahara | Apartamento de 2 dormitórios com sacada e vaga coberta | Fátima, Canoas",
@@ -10258,7 +10258,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -10331,7 +10331,7 @@
       "destaque": false,
       "tag": "PROMOÇÃO",
       "ordem": 0,
-      "atualizadoEm": "2026-11-26T18:24:43.496Z",
+      "atualizadoEm": "2026-12-11T02:00:39.898Z",
       "tipo": "Apartamento",
       "condicao": "Novo",
       "titulo": "Varandas Trend Living | Apartamentos de 2 e 3 Dormitórios com Suíte e Churrasqueira | Canoas",
@@ -10411,7 +10411,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
