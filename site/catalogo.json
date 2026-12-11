@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-11T01:46:08.143612+00:00",
+  "geradoEm": "2026-12-11T01:49:06.723181+00:00",
   "total": 59,
   "imoveis": [
     {
@@ -8057,7 +8057,7 @@
       "destaque": false,
       "tag": "BLACK FRIDAY",
       "ordem": 0,
-      "atualizadoEm": "2026-11-27T20:56:28.019Z",
+      "atualizadoEm": "2026-12-11T01:48:33.398Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "Terreno plano de 250 m² à venda | Vale do Sol, Nova Santa Rita",
@@ -8106,7 +8106,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "sold"
       },
