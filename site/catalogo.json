@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-11T09:22:59.119905+00:00",
+  "geradoEm": "2026-12-11T17:33:46.206806+00:00",
   "total": 59,
   "imoveis": [
     {
@@ -427,7 +427,7 @@
       "destaque": true,
       "tag": "Cobertura",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T01:25:09.938Z",
+      "atualizadoEm": "2026-12-11T17:32:49.171Z",
       "tipo": "Cobertura",
       "condicao": "Usado",
       "titulo": "Cobertura de 2 dormitórios com terraço e vista para o Guaíba | 154,9 m² | Menino Deus, Porto Alegre",
@@ -506,9 +506,9 @@
       ],
       "unidade": "",
       "video": {
-        "gerar": false,
-        "quando": "",
-        "agendadoEm": ""
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-11T15:00:00-03:00"
       },
       "midias": [],
       "links_externos": [],
