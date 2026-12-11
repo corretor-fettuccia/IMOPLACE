@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-11T19:52:26+00:00",
+  "geradoEm": "2026-12-11T19:54:17+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -7,7 +7,28 @@
       "tipo": "cidade",
       "imoveis": 12,
       "indexar": true,
-      "lastmod": "2026-12-11T19:51:27+00:00"
+      "lastmod": "2026-12-11T19:54:11+00:00"
+    },
+    {
+      "caminho": "cidades/porto-alegre/auxiliadora/",
+      "tipo": "bairro",
+      "imoveis": 1,
+      "indexar": false,
+      "lastmod": "2026-12-11T19:52:44+00:00"
+    },
+    {
+      "caminho": "cidades/porto-alegre/centro-historico/",
+      "tipo": "bairro",
+      "imoveis": 1,
+      "indexar": false,
+      "lastmod": "2026-12-11T19:53:41+00:00"
+    },
+    {
+      "caminho": "cidades/porto-alegre/jardim-botanico/",
+      "tipo": "bairro",
+      "imoveis": 1,
+      "indexar": false,
+      "lastmod": "2026-12-11T19:54:11+00:00"
     }
   ],
   "links": {
@@ -58,6 +79,10 @@
         "nome": "Porto Alegre",
         "uf": "RS",
         "caminho": "cidades/porto-alegre/"
+      },
+      "bairro": {
+        "nome": "Jardim Botânico",
+        "caminho": "cidades/porto-alegre/jardim-botanico/"
       }
     },
     "apartamento-3-dormitorios-centro-historico-everest-1057": {
@@ -65,6 +90,10 @@
         "nome": "Porto Alegre",
         "uf": "RS",
         "caminho": "cidades/porto-alegre/"
+      },
+      "bairro": {
+        "nome": "Centro Histórico",
+        "caminho": "cidades/porto-alegre/centro-historico/"
       }
     },
     "apartamento-2-dormitorios-teresopolis-sy-condominio-praca-1055": {
@@ -79,6 +108,10 @@
         "nome": "Porto Alegre",
         "uf": "RS",
         "caminho": "cidades/porto-alegre/"
+      },
+      "bairro": {
+        "nome": "Auxiliadora",
+        "caminho": "cidades/porto-alegre/auxiliadora/"
       }
     },
     "novo-imovel-1026": {

@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-11T19:52:26.732199+00:00",
+  "geradoEm": "2026-12-11T19:54:17.227885+00:00",
   "total": 59,
   "imoveis": [
     {
@@ -4998,7 +4998,7 @@
       "destaque": false,
       "tag": "Nova",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T01:22:03.039Z",
+      "atualizadoEm": "2026-12-11T19:54:11.519Z",
       "tipo": "Cobertura",
       "condicao": "Novo",
       "titulo": "Cobertura nova com terraço em frente à PUC | 105,23 m² | Barasti 350 | Jardim Botânico, Porto Alegre",
@@ -5148,6 +5148,10 @@
           "nome": "Porto Alegre",
           "uf": "RS",
           "caminho": "cidades/porto-alegre/"
+        },
+        "bairro": {
+          "nome": "Jardim Botânico",
+          "caminho": "cidades/porto-alegre/jardim-botanico/"
         }
       }
     },
@@ -5160,7 +5164,7 @@
       "destaque": false,
       "tag": "Oportunidade",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T01:24:08.877Z",
+      "atualizadoEm": "2026-12-11T19:53:41.246Z",
       "tipo": "Apartamento",
       "condicao": "Usado",
       "titulo": "Apartamento de 3 dormitórios (2 suítes) | 159,3 m² | Edifício Everest | Centro Histórico, Porto Alegre",
@@ -5347,6 +5351,10 @@
           "nome": "Porto Alegre",
           "uf": "RS",
           "caminho": "cidades/porto-alegre/"
+        },
+        "bairro": {
+          "nome": "Centro Histórico",
+          "caminho": "cidades/porto-alegre/centro-historico/"
         }
       }
     },
@@ -5549,7 +5557,7 @@
       "destaque": false,
       "tag": "Oportunidade",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T01:28:46.279Z",
+      "atualizadoEm": "2026-12-11T19:52:44.153Z",
       "tipo": "Comercial",
       "condicao": "Usado",
       "titulo": "Sala comercial de 42,74 m² | Edifício Time Tower | Auxiliadora, Porto Alegre",
@@ -5680,6 +5688,10 @@
           "nome": "Porto Alegre",
           "uf": "RS",
           "caminho": "cidades/porto-alegre/"
+        },
+        "bairro": {
+          "nome": "Auxiliadora",
+          "caminho": "cidades/porto-alegre/auxiliadora/"
         }
       }
     },
