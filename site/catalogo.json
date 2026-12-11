@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-11T01:43:56.379860+00:00",
+  "geradoEm": "2026-12-11T01:46:08.143612+00:00",
   "total": 59,
   "imoveis": [
     {
@@ -7502,7 +7502,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-11-30T14:20:10.284Z",
+      "atualizadoEm": "2026-12-11T01:44:02.894Z",
       "tipo": "Apartamento",
       "condicao": "Usado",
       "titulo": "Solar dos Imigrantes no bairro Nossa Senhora das Graças, Canoas",
@@ -7562,7 +7562,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -7644,7 +7644,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-11-28T19:13:40.600Z",
+      "atualizadoEm": "2026-12-11T01:44:54.284Z",
       "tipo": "Terreno",
       "condicao": "Usado",
       "titulo": "Terreno de esquina de 200 m² à venda no Igara, Canoas",
@@ -7688,7 +7688,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -7739,7 +7739,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-11-25T12:05:40.512Z",
+      "atualizadoEm": "2026-12-11T01:45:47.220Z",
       "tipo": "Comercial",
       "condicao": "Usado",
       "titulo": "Galpão à venda em Niterói, Canoas | Estacionamento e acesso para caminhões",
@@ -7789,7 +7789,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
