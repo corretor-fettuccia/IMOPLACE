@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-11T02:10:17.918791+00:00",
+  "geradoEm": "2026-12-11T09:22:59.119905+00:00",
   "total": 59,
   "imoveis": [
     {
@@ -7839,7 +7839,7 @@
       "destaque": false,
       "tag": "Black Friday",
       "ordem": 0,
-      "atualizadoEm": "2026-11-24T13:36:32.214Z",
+      "atualizadoEm": "2026-12-11T01:46:44.243Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "Lote 200m² (10x20) por R$70.000 | Terreno a 650m da BR-386 em Nova Santa Rita",
@@ -7883,7 +7883,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -7948,7 +7948,7 @@
       "destaque": false,
       "tag": "Black Friday",
       "ordem": 0,
-      "atualizadoEm": "2026-11-24T13:38:56.681Z",
+      "atualizadoEm": "2026-12-11T01:47:34.744Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "Lote 400m² (10x40) por R$120.000 | Terreno a 650m da BR-386 em Nova Santa Rita",
@@ -7992,7 +7992,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
