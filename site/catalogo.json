@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-11T17:33:46.206806+00:00",
+  "geradoEm": "2026-12-11T19:52:26.732199+00:00",
   "total": 59,
   "imoveis": [
     {
@@ -224,7 +224,14 @@
           "legenda": "Foto 25",
           "alt": "Apartamento de 243 m² com vista para o Guaíba e 3 vagas | Av. Encantado | Petrópolis, Porto Alegre — foto 25"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Porto Alegre",
+          "uf": "RS",
+          "caminho": "cidades/porto-alegre/"
+        }
+      }
     },
     {
       "id": "1058",
@@ -416,7 +423,14 @@
           "legenda": "Foto 19",
           "alt": "Casa em condomínio com 3 dormitórios e piscina no terraço | 153 m² mobiliada | Tristeza, Porto Alegre — foto 19"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Porto Alegre",
+          "uf": "RS",
+          "caminho": "cidades/porto-alegre/"
+        }
+      }
     },
     {
       "id": "1056",
@@ -623,7 +637,14 @@
           "legenda": "Foto 22",
           "alt": "Cobertura de 2 dormitórios com terraço e vista para o Guaíba | 154,9 m² | Menino Deus, Porto Alegre — foto 22"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Porto Alegre",
+          "uf": "RS",
+          "caminho": "cidades/porto-alegre/"
+        }
+      }
     },
     {
       "id": "1054",
@@ -748,7 +769,14 @@
           "legenda": "Foto 8",
           "alt": "Sala comercial mobiliada de 34,48 m² com vaga | Getúlio Vargas Prime Offices | Menino Deus, Porto Alegre — foto 8"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Porto Alegre",
+          "uf": "RS",
+          "caminho": "cidades/porto-alegre/"
+        }
+      }
     },
     {
       "id": "1052",
@@ -4807,7 +4835,14 @@
           "legenda": "Foto 14",
           "alt": "Apartamento garden com 2 suítes e 2 vagas | 114,05 m² | Mont'Serrat, Porto Alegre — foto 14"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Porto Alegre",
+          "uf": "RS",
+          "caminho": "cidades/porto-alegre/"
+        }
+      }
     },
     {
       "id": "1060",
@@ -4945,7 +4980,14 @@
           "legenda": "Foto 10",
           "alt": "Apartamento de 3 dormitórios com sacada | 119,16 m² | Santana, Porto Alegre — foto 10"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Porto Alegre",
+          "uf": "RS",
+          "caminho": "cidades/porto-alegre/"
+        }
+      }
     },
     {
       "id": "1059",
@@ -5100,7 +5142,14 @@
           "legenda": "Foto 13",
           "alt": "Cobertura nova com terraço em frente à PUC | 105,23 m² | Barasti 350 | Jardim Botânico, Porto Alegre — foto 13"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Porto Alegre",
+          "uf": "RS",
+          "caminho": "cidades/porto-alegre/"
+        }
+      }
     },
     {
       "id": "1057",
@@ -5292,7 +5341,14 @@
           "legenda": "Foto 20",
           "alt": "Apartamento de 3 dormitórios (2 suítes) | 159,3 m² | Edifício Everest | Centro Histórico, Porto Alegre — foto 20"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Porto Alegre",
+          "uf": "RS",
+          "caminho": "cidades/porto-alegre/"
+        }
+      }
     },
     {
       "id": "1055",
@@ -5475,7 +5531,14 @@
           "legenda": "Foto 17",
           "alt": "Apartamento de 2 dormitórios | 59,91 m² | SY Condomínio Praça | Teresópolis, Porto Alegre — foto 17"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Porto Alegre",
+          "uf": "RS",
+          "caminho": "cidades/porto-alegre/"
+        }
+      }
     },
     {
       "id": "1053",
@@ -5611,7 +5674,14 @@
           "legenda": "Foto 9",
           "alt": "Sala comercial de 42,74 m² | Edifício Time Tower | Auxiliadora, Porto Alegre — foto 9"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Porto Alegre",
+          "uf": "RS",
+          "caminho": "cidades/porto-alegre/"
+        }
+      }
     },
     {
       "id": "1051",
@@ -8668,7 +8738,14 @@
           "legenda": "Foto 10",
           "alt": "Grand Park Lindóia | 2 e 3 dormitórios | Zona Norte de Porto Alegre — foto 10"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Porto Alegre",
+          "uf": "RS",
+          "caminho": "cidades/porto-alegre/"
+        }
+      }
     },
     {
       "id": "1025",
@@ -10960,7 +11037,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T02:05:02.672Z",
+      "atualizadoEm": "2026-12-11T19:51:27.669Z",
       "tipo": "Apartamento",
       "condicao": "Na planta",
       "titulo": "MRV - Apartamento | Sacada + churrasqueira | Alto Petropolis | POA",
@@ -11151,7 +11228,14 @@
           "legenda": "Dormitório vira também escritório",
           "alt": "MRV - Apartamento | Sacada + churrasqueira | Alto Petropolis | POA — foto 13"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Porto Alegre",
+          "uf": "RS",
+          "caminho": "cidades/porto-alegre/"
+        }
+      }
     },
     {
       "id": "1007",
