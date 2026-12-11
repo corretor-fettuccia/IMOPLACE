@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-11T21:10:47.770843+00:00",
+  "geradoEm": "2026-12-11T21:24:25.014358+00:00",
   "total": 59,
   "imoveis": [
     {
@@ -11019,7 +11019,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T20:03:07.876Z",
+      "atualizadoEm": "2026-12-11T21:23:15.498Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "Legano Multy - Loteamento",
@@ -11030,7 +11030,7 @@
       },
       "localizacao": {
         "bairro": "Legano Multy",
-        "cidade": "Nova santa rita",
+        "cidade": "Nova Santa Rita",
         "uf": "RS",
         "endereco": "Av. Vereador Deoclécio Rodrigues, Nova Santa Rita - RS, 92480-000",
         "lat": null,
