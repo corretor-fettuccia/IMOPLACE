@@ -29,14 +29,18 @@ def sincronizar():
 def montar_catalogo():
     """Prepara o snapshot validado e o catálogo candidato, sem baixar nenhuma foto."""
     j = job()
-    itens = contrato.validar_feed(ler_feed())
+    feed = ler_feed()
+    itens = contrato.validar_feed(feed)
     versoes = {str(p['imovelId']): int(p['versao']) for p in j['pendencias']}
     for i in itens:
         if i['id'] in versoes and int(i.get('versao', -1)) != versoes[i['id']]:
             raise RuntimeError('Feed mais recente que a fila para imóvel ' + i['id'] + '; reinicie a execução.')
     j['feedSnapshot'] = 'feed-snapshot.json'
     salvar(j)
-    gravar_json(estado_dir() / j['feedSnapshot'], {'imoveis': itens})
+    snapshot = {'imoveis': itens}
+    if isinstance(feed.get('localidades'), dict):
+        snapshot['localidades'] = feed['localidades']   # 5.1.0: cadastro de cidades e bairros
+    gravar_json(estado_dir() / j['feedSnapshot'], snapshot)
     manifestos = {p['imovelId']: p for p in j['pendencias']}
     entradas = []
     for i in itens:
@@ -57,7 +61,8 @@ def montar_imoveis():
     snapshot = ler_json(estado_dir() / j['feedSnapshot'])
     if not snapshot:
         raise RuntimeError('Snapshot da etapa 2 ausente')
-    rel = gerador.montar(snapshot['imoveis'], j['pendencias'], site_dir(), config(), set(j.get('aguardando') or []))
+    rel = gerador.montar(snapshot['imoveis'], j['pendencias'], site_dir(), config(), set(j.get('aguardando') or []),
+                         locais=snapshot.get('localidades'))
     if rel['falhas']:
         log('3/8', f'{len(rel["falhas"])} imóvel(is) falharam; mantendo publicação anterior quando houver. Os demais prosseguem.')
     import migrar_legado

@@ -105,7 +105,7 @@ def baixar_fotos(fotos, site, stats):
         stats['transferidas']+=1;stats['bytes']+=len(dados)
 
 
-def montar(feed_itens, pendencias, site, conf, aguardando=frozenset()):
+def montar(feed_itens, pendencias, site, conf, aguardando=frozenset(), locais=None):
     """Gera catalogo.json, páginas, limpeza, sitemap, robots e feeds. Devolve o relatório do job.
 
     aguardando: IDs que seguem na fila para as próximas execuções (ex.: reconstrução em lotes).
@@ -218,6 +218,13 @@ def montar(feed_itens, pendencias, site, conf, aguardando=frozenset()):
     from imagens_adaptativas import enriquecer
     enriquecer(entradas, site)
     entradas.sort(key=lambda e: (-int(bool(e['destaque'])), e.get('ordem') or 0, -int(e['id'])))
+    # 5.1.0: páginas de cidade e bairro (pasta própria, limpeza própria) e o link do anúncio para elas.
+    import localidades
+    links = localidades.gerar(entradas, locais, site, conf)
+    for e in entradas:
+        e.pop('paginasLocal', None)
+        if links.get(e['codigo']):
+            e['paginasLocal'] = links[e['codigo']]
     # Publicação deve identificar uma execução nova, inclusive quando somente os arquivos do site mudarem.
     # O conteúdo permanece estável se a lista não mudou: evita commits desnecessários.
     anterior_catalogo = ler_json(site / 'catalogo.json', {}) or {}
@@ -330,6 +337,8 @@ def gravar_sitemap(entradas, site, conf):
         linhas += [_url_sitemap(base + '/imoveis/' + e['codigo'] + '/', _lastmod(e.get('atualizadoEm')),
                                 ''.join('<image:image><image:loc>' + xml_esc(base + '/' + paginas.imagem_seo(f)) + '</image:loc></image:image>' for f in e['imagens']))
                    for e in entradas]
+        import localidades
+        linhas += [_url_sitemap(u, m) for u, m in localidades.paginas_sitemap(site, base)]
         if blog and (site / 'noticias/index.html').is_file():
             linhas.append(_url_sitemap(base + '/noticias/', _lastmod(*mod_blog)))
         linhas += [_url_sitemap(base + '/noticias/' + x['codigo'] + '/', _lastmod(x.get('atualizadoEm'), x.get('publicadoEm'))) for x in blog]

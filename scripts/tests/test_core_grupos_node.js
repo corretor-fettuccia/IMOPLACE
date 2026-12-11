@@ -60,8 +60,9 @@ assert(imov.includes("clone.UNIDADE_NOME = '';"));
 assert(imov.includes('grupos: gruposParaFormulario_()'));
 // Aba GRUPOS criada sozinha (sem instalar).
 const planilha=ler('Planilha.gs');
-assert(planilha.includes("if (!sh && nome === 'GRUPOS')"));
-assert(planilha.includes("(nome === 'IMOVEIS' || nome === 'GRUPOS'"));   // 5.0.0 acrescenta NOTICIAS na mesma regra
+assert(planilha.includes("var ABAS_AUTOMATICAS_ = ['GRUPOS', 'CIDADES', 'BAIRROS'];"));   // 5.1.0: GRUPOS, CIDADES e BAIRROS
+assert(planilha.includes("if (!sh && ABAS_AUTOMATICAS_.indexOf(nome) >= 0)"));
+assert(planilha.includes("(nome === 'IMOVEIS' || nome === 'NOTICIAS' || ABAS_AUTOMATICAS_.indexOf(nome) >= 0)"));
 // Painel: seletor de grupo no imóvel e tela "Grupos".
 const pj=ler('PainelJs.html');
 assert(pj.includes("['GRUPOS_IDS','Grupos (marque quantos quiser)','grupos',{largo:1}]"));
