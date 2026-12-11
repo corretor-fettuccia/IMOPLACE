@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-11T01:25:40.638038+00:00",
+  "geradoEm": "2026-12-11T01:27:16.534381+00:00",
   "total": 59,
   "imoveis": [
     {
@@ -634,7 +634,7 @@
       "destaque": true,
       "tag": "Mobiliada",
       "ordem": 0,
-      "atualizadoEm": "2026-12-06T22:03:51.253Z",
+      "atualizadoEm": "2026-12-11T01:27:10.153Z",
       "tipo": "Comercial",
       "condicao": "Usado",
       "titulo": "Sala comercial mobiliada de 34,48 m² com vaga | Getúlio Vargas Prime Offices | Menino Deus, Porto Alegre",
@@ -682,7 +682,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -5303,7 +5303,7 @@
       "destaque": false,
       "tag": "Oportunidade",
       "ordem": 0,
-      "atualizadoEm": "2026-12-06T22:04:23.995Z",
+      "atualizadoEm": "2026-12-11T01:26:04.106Z",
       "tipo": "Apartamento",
       "condicao": "Usado",
       "titulo": "Apartamento de 2 dormitórios | 59,91 m² | SY Condomínio Praça | Teresópolis, Porto Alegre",
@@ -5364,7 +5364,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
