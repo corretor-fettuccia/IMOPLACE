@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-11T01:35:15.807453+00:00",
+  "geradoEm": "2026-12-11T01:37:00.493337+00:00",
   "total": 59,
   "imoveis": [
     {
@@ -6210,7 +6210,7 @@
       "destaque": false,
       "tag": "Aceita financiamento",
       "ordem": 0,
-      "atualizadoEm": "2026-12-03T03:40:37.946Z",
+      "atualizadoEm": "2026-12-11T01:35:28.278Z",
       "tipo": "Apartamento",
       "condicao": "Usado",
       "titulo": "Apartamento de 2 dormitórios | Jardim Park Canoas | Estância Velha, Canoas",
@@ -6268,7 +6268,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -6396,7 +6396,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-02T19:52:37.387Z",
+      "atualizadoEm": "2026-12-11T01:36:55.761Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "Paradis Canoas | Lotes a partir de 200 m² em bairro planejado - L11-Q B10",
@@ -6445,7 +6445,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
