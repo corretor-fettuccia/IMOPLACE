@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-11T20:03:57+00:00",
+  "geradoEm": "2026-12-11T20:05:57+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -7,7 +7,28 @@
       "tipo": "cidade",
       "imoveis": 29,
       "indexar": true,
-      "lastmod": "2026-12-11T20:02:38+00:00"
+      "lastmod": "2026-12-11T20:05:49+00:00"
+    },
+    {
+      "caminho": "cidades/canoas/centro/",
+      "tipo": "bairro",
+      "imoveis": 4,
+      "indexar": true,
+      "lastmod": "2026-12-11T20:04:54+00:00"
+    },
+    {
+      "caminho": "cidades/canoas/estancia-velha/",
+      "tipo": "bairro",
+      "imoveis": 4,
+      "indexar": true,
+      "lastmod": "2026-12-11T20:05:31+00:00"
+    },
+    {
+      "caminho": "cidades/canoas/fatima/",
+      "tipo": "bairro",
+      "imoveis": 4,
+      "indexar": true,
+      "lastmod": "2026-12-11T20:05:49+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/",
@@ -186,6 +207,10 @@
         "nome": "Canoas",
         "uf": "RS",
         "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Fátima",
+        "caminho": "cidades/canoas/fatima/"
       }
     },
     "terreno-407-m2-centro-canoas-1067": {
@@ -193,6 +218,10 @@
         "nome": "Canoas",
         "uf": "RS",
         "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Centro",
+        "caminho": "cidades/canoas/centro/"
       }
     },
     "apartamento-garden-2-suites-montserrat-1061": {
@@ -266,6 +295,10 @@
         "nome": "Canoas",
         "uf": "RS",
         "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Centro",
+        "caminho": "cidades/canoas/centro/"
       }
     },
     "novo-imovel-1050": {
@@ -273,6 +306,10 @@
         "nome": "Canoas",
         "uf": "RS",
         "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Fátima",
+        "caminho": "cidades/canoas/fatima/"
       }
     },
     "terreno-fatima-canoas-1048": {
@@ -280,6 +317,10 @@
         "nome": "Canoas",
         "uf": "RS",
         "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Fátima",
+        "caminho": "cidades/canoas/fatima/"
       }
     },
     "terreno-484m2-canoas-niteroi-1047": {
@@ -294,6 +335,10 @@
         "nome": "Canoas",
         "uf": "RS",
         "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Estância Velha",
+        "caminho": "cidades/canoas/estancia-velha/"
       }
     },
     "apartamento-ajardim-park-canoas-estancia-velha-2dorm-1045": {
@@ -301,6 +346,10 @@
         "nome": "Canoas",
         "uf": "RS",
         "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Estância Velha",
+        "caminho": "cidades/canoas/estancia-velha/"
       }
     },
     "paradis-canoas-1044": {
@@ -445,6 +494,10 @@
         "nome": "Canoas",
         "uf": "RS",
         "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Centro",
+        "caminho": "cidades/canoas/centro/"
       }
     },
     "mezzano-canoas-2-dormitorios-centro-elevador-duplo-rooftop-1021": {
@@ -452,6 +505,10 @@
         "nome": "Canoas",
         "uf": "RS",
         "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Centro",
+        "caminho": "cidades/canoas/centro/"
       }
     },
     "novo-imovel-1018": {
@@ -480,6 +537,10 @@
         "nome": "Canoas",
         "uf": "RS",
         "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Estância Velha",
+        "caminho": "cidades/canoas/estancia-velha/"
       }
     },
     "mahara3ae-1014": {
@@ -487,6 +548,10 @@
         "nome": "Canoas",
         "uf": "RS",
         "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Fátima",
+        "caminho": "cidades/canoas/fatima/"
       }
     },
     "varandas-trend-living-sacada-churrasqueira-monte-castelo-1013": {
@@ -540,6 +605,10 @@
         "nome": "Canoas",
         "uf": "RS",
         "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Estância Velha",
+        "caminho": "cidades/canoas/estancia-velha/"
       }
     },
     "ora-lottici-1003": {
