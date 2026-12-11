@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-11T20:05:57.758113+00:00",
+  "geradoEm": "2026-12-11T20:07:56.402679+00:00",
   "total": 59,
   "imoveis": [
     {
@@ -937,7 +937,7 @@
       "destaque": true,
       "tag": "🔥Oportunidade🔥",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T02:08:40.201Z",
+      "atualizadoEm": "2026-12-11T20:07:20.382Z",
       "tipo": "Casa",
       "condicao": "Usado",
       "titulo": "CASA 4 DORMITÓRIOS COM SUÍTE E TERRENO DE 360m²",
@@ -4482,6 +4482,10 @@
           "nome": "Canoas",
           "uf": "RS",
           "caminho": "cidades/canoas/"
+        },
+        "bairro": {
+          "nome": "Mato Grande",
+          "caminho": "cidades/canoas/mato-grande/"
         }
       }
     },
@@ -8026,6 +8030,10 @@
           "nome": "Canoas",
           "uf": "RS",
           "caminho": "cidades/canoas/"
+        },
+        "bairro": {
+          "nome": "Igara",
+          "caminho": "cidades/canoas/igara/"
         }
       }
     },
@@ -9038,7 +9046,7 @@
       "destaque": false,
       "tag": "PROMOCAO",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T01:52:52.058Z",
+      "atualizadoEm": "2026-12-11T20:06:45.417Z",
       "tipo": "Apartamento",
       "condicao": "Usado",
       "titulo": "Grand Park Moinhos | 2 e 3 dormitórios e gardens | Canoas",
@@ -9140,6 +9148,10 @@
           "nome": "Canoas",
           "uf": "RS",
           "caminho": "cidades/canoas/"
+        },
+        "bairro": {
+          "nome": "Marechal Rondon",
+          "caminho": "cidades/canoas/marechal-rondon/"
         }
       }
     },
@@ -11400,6 +11412,10 @@
           "nome": "Canoas",
           "uf": "RS",
           "caminho": "cidades/canoas/"
+        },
+        "bairro": {
+          "nome": "Igara",
+          "caminho": "cidades/canoas/igara/"
         }
       }
     },
@@ -11803,7 +11819,7 @@
       "destaque": false,
       "tag": "a partir R$719/Mês",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T02:06:45.126Z",
+      "atualizadoEm": "2026-12-11T20:07:41.761Z",
       "tipo": "Apartamento",
       "condicao": "Na planta",
       "titulo": "𝗥𝗘𝗦𝗜𝗗𝗘𝗡𝗖𝗜𝗔𝗟 𝗟𝗔𝗦 𝗣𝗔𝗟𝗠𝗔𝗦 𝗖𝗔𝗡𝗢𝗔𝗦 | Mato Grande | Canoas | Baliza",
@@ -11993,6 +12009,10 @@
           "nome": "Canoas",
           "uf": "RS",
           "caminho": "cidades/canoas/"
+        },
+        "bairro": {
+          "nome": "Mato Grande",
+          "caminho": "cidades/canoas/mato-grande/"
         }
       }
     },
@@ -12210,7 +12230,7 @@
       "destaque": false,
       "tag": "NA PLANTA 100% FINANCIADO",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T02:09:32.822Z",
+      "atualizadoEm": "2026-12-11T20:06:25.740Z",
       "tipo": "Apartamento",
       "condicao": "Na planta",
       "titulo": "ORA Lottici - 2 e 3 Dormitórios",
@@ -12354,6 +12374,10 @@
           "nome": "Canoas",
           "uf": "RS",
           "caminho": "cidades/canoas/"
+        },
+        "bairro": {
+          "nome": "Igara",
+          "caminho": "cidades/canoas/igara/"
         }
       }
     },

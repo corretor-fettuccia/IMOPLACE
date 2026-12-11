@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-11T20:05:57+00:00",
+  "geradoEm": "2026-12-11T20:07:56+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -7,7 +7,7 @@
       "tipo": "cidade",
       "imoveis": 29,
       "indexar": true,
-      "lastmod": "2026-12-11T20:05:49+00:00"
+      "lastmod": "2026-12-11T20:07:41+00:00"
     },
     {
       "caminho": "cidades/canoas/centro/",
@@ -29,6 +29,27 @@
       "imoveis": 4,
       "indexar": true,
       "lastmod": "2026-12-11T20:05:49+00:00"
+    },
+    {
+      "caminho": "cidades/canoas/igara/",
+      "tipo": "bairro",
+      "imoveis": 3,
+      "indexar": true,
+      "lastmod": "2026-12-11T20:06:25+00:00"
+    },
+    {
+      "caminho": "cidades/canoas/marechal-rondon/",
+      "tipo": "bairro",
+      "imoveis": 1,
+      "indexar": false,
+      "lastmod": "2026-12-11T20:06:45+00:00"
+    },
+    {
+      "caminho": "cidades/canoas/mato-grande/",
+      "tipo": "bairro",
+      "imoveis": 2,
+      "indexar": false,
+      "lastmod": "2026-12-11T20:07:41+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/",
@@ -200,6 +221,10 @@
         "nome": "Canoas",
         "uf": "RS",
         "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Mato Grande",
+        "caminho": "cidades/canoas/mato-grande/"
       }
     },
     "mahara-apartamento-de-2-dormitorios-com-sacada-e-vaga-cobert-1068": {
@@ -420,6 +445,10 @@
         "nome": "Canoas",
         "uf": "RS",
         "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Igara",
+        "caminho": "cidades/canoas/igara/"
       }
     },
     "galpao-comercial-niteroi-canoas-1034": {
@@ -487,6 +516,10 @@
         "nome": "Canoas",
         "uf": "RS",
         "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Marechal Rondon",
+        "caminho": "cidades/canoas/marechal-rondon/"
       }
     },
     "monet-bold-incorp-1024": {
@@ -573,6 +606,10 @@
         "nome": "Canoas",
         "uf": "RS",
         "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Igara",
+        "caminho": "cidades/canoas/igara/"
       }
     },
     "novo-imovel-1008": {
@@ -598,6 +635,10 @@
         "nome": "Canoas",
         "uf": "RS",
         "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Mato Grande",
+        "caminho": "cidades/canoas/mato-grande/"
       }
     },
     "avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005": {
@@ -616,6 +657,10 @@
         "nome": "Canoas",
         "uf": "RS",
         "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Igara",
+        "caminho": "cidades/canoas/igara/"
       }
     },
     "av-walter-spiess-2000-bairro-olaria-canoas-rs-1001": {
