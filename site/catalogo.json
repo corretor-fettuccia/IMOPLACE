@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-11T01:15:31.321098+00:00",
+  "geradoEm": "2026-12-11T01:17:44.072563+00:00",
   "total": 59,
   "imoveis": [
     {
@@ -4415,7 +4415,7 @@
       "destaque": false,
       "tag": "REFORMADO",
       "ordem": 0,
-      "atualizadoEm": "2026-12-09T20:32:14.958Z",
+      "atualizadoEm": "2026-12-11T01:17:32.267Z",
       "tipo": "Apartamento",
       "condicao": "Usado",
       "titulo": "Mahara | Apartamento de 2 dormitórios com sacada e vaga coberta | Fátima, Canoas",
@@ -4469,7 +4469,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -11871,7 +11871,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-11-26T18:43:07.205Z",
+      "atualizadoEm": "2026-12-11T01:16:26.739Z",
       "tipo": "Apartamento",
       "condicao": "Usado",
       "titulo": "MY HOUSE - OLARIA 2 DORMITÓRIOS",
@@ -11918,7 +11918,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
