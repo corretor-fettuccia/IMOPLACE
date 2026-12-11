@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-11T20:12:18.641058+00:00",
+  "geradoEm": "2026-12-11T20:18:27.579982+00:00",
   "total": 59,
   "imoveis": [
     {
@@ -9584,7 +9584,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T01:55:31.300Z",
+      "atualizadoEm": "2026-12-11T20:12:18.212Z",
       "tipo": "Terreno",
       "condicao": "Usado",
       "titulo": "Área rural de 8,1 hectares a 1,3 km do Centro | Sentinela do Sul",

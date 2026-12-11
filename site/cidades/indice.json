@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-11T20:12:18+00:00",
+  "geradoEm": "2026-12-11T20:18:27+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -203,7 +203,7 @@
       "tipo": "cidade",
       "imoveis": 1,
       "indexar": false,
-      "lastmod": "2026-12-11T20:12:15+00:00"
+      "lastmod": "2026-12-11T20:12:18+00:00"
     }
   ],
   "links": {
