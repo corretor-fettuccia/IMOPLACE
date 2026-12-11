@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-11T20:07:56.402679+00:00",
+  "geradoEm": "2026-12-11T20:10:27.423064+00:00",
   "total": 59,
   "imoveis": [
     {
@@ -1094,7 +1094,7 @@
       "destaque": true,
       "tag": "Exclusividade",
       "ordem": 1,
-      "atualizadoEm": "2026-12-11T02:01:31.266Z",
+      "atualizadoEm": "2026-12-11T20:10:13.133Z",
       "tipo": "Sobrado",
       "condicao": "Usado",
       "titulo": "Sobrado Colonial | 3 Dormitórios com Suíte Master | Salão de Festas | Centro de Nova Santa Rita",
@@ -1346,6 +1346,10 @@
           "nome": "Nova Santa Rita",
           "uf": "RS",
           "caminho": "cidades/nova-santa-rita/"
+        },
+        "bairro": {
+          "nome": "Centro",
+          "caminho": "cidades/nova-santa-rita/centro/"
         }
       }
     },
@@ -6317,6 +6321,10 @@
           "nome": "Canoas",
           "uf": "RS",
           "caminho": "cidades/canoas/"
+        },
+        "bairro": {
+          "nome": "Niterói",
+          "caminho": "cidades/canoas/niteroi/"
         }
       }
     },
@@ -6751,6 +6759,10 @@
           "nome": "Canoas",
           "uf": "RS",
           "caminho": "cidades/canoas/"
+        },
+        "bairro": {
+          "nome": "Parque Ozanan",
+          "caminho": "cidades/canoas/parque-ozanan/"
         }
       }
     },
@@ -6885,6 +6897,10 @@
           "nome": "Canoas",
           "uf": "RS",
           "caminho": "cidades/canoas/"
+        },
+        "bairro": {
+          "nome": "Parque Ozanan",
+          "caminho": "cidades/canoas/parque-ozanan/"
         }
       }
     },
@@ -6897,7 +6913,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T01:38:49.125Z",
+      "atualizadoEm": "2026-12-11T20:09:10.908Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "Paradis Canoas | Lotes a partir de 200 m² em bairro planejado",
@@ -7019,6 +7035,10 @@
           "nome": "Canoas",
           "uf": "RS",
           "caminho": "cidades/canoas/"
+        },
+        "bairro": {
+          "nome": "Parque Ozanan",
+          "caminho": "cidades/canoas/parque-ozanan/"
         }
       }
     },
@@ -7779,6 +7799,10 @@
           "nome": "Canoas",
           "uf": "RS",
           "caminho": "cidades/canoas/"
+        },
+        "bairro": {
+          "nome": "Niterói",
+          "caminho": "cidades/canoas/niteroi/"
         }
       }
     },
@@ -7928,6 +7952,10 @@
           "nome": "Canoas",
           "uf": "RS",
           "caminho": "cidades/canoas/"
+        },
+        "bairro": {
+          "nome": "Nossa Senhora das Graças",
+          "caminho": "cidades/canoas/nossa-senhora-das-gracas/"
         }
       }
     },
@@ -8046,7 +8074,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T01:45:47.220Z",
+      "atualizadoEm": "2026-12-11T20:08:16.853Z",
       "tipo": "Comercial",
       "condicao": "Usado",
       "titulo": "Galpão à venda em Niterói, Canoas | Estacionamento e acesso para caminhões",
@@ -8141,6 +8169,10 @@
           "nome": "Canoas",
           "uf": "RS",
           "caminho": "cidades/canoas/"
+        },
+        "bairro": {
+          "nome": "Niterói",
+          "caminho": "cidades/canoas/niteroi/"
         }
       }
     },
@@ -9907,6 +9939,10 @@
           "nome": "Nova Santa Rita",
           "uf": "RS",
           "caminho": "cidades/nova-santa-rita/"
+        },
+        "bairro": {
+          "nome": "Centro",
+          "caminho": "cidades/nova-santa-rita/centro/"
         }
       }
     },
@@ -10932,6 +10968,10 @@
           "nome": "Canoas",
           "uf": "RS",
           "caminho": "cidades/canoas/"
+        },
+        "bairro": {
+          "nome": "Nossa Senhora das Graças",
+          "caminho": "cidades/canoas/nossa-senhora-das-gracas/"
         }
       }
     },
@@ -11641,7 +11681,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T02:05:54.543Z",
+      "atualizadoEm": "2026-12-11T20:08:35.880Z",
       "tipo": "Apartamento",
       "condicao": "Novo",
       "titulo": "Varandas Trend Living",
@@ -11807,6 +11847,10 @@
           "nome": "Canoas",
           "uf": "RS",
           "caminho": "cidades/canoas/"
+        },
+        "bairro": {
+          "nome": "Nossa Senhora das Graças",
+          "caminho": "cidades/canoas/nossa-senhora-das-gracas/"
         }
       }
     },
@@ -12390,7 +12434,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T20:02:38.358Z",
+      "atualizadoEm": "2026-12-11T20:09:29.643Z",
       "tipo": "Apartamento",
       "condicao": "Usado",
       "titulo": "MY HOUSE - OLARIA 2 DORMITÓRIOS",
@@ -12514,6 +12558,10 @@
           "nome": "Canoas",
           "uf": "RS",
           "caminho": "cidades/canoas/"
+        },
+        "bairro": {
+          "nome": "Olaria",
+          "caminho": "cidades/canoas/olaria/"
         }
       }
     }

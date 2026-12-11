@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-11T20:07:56+00:00",
+  "geradoEm": "2026-12-11T20:10:27+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -7,7 +7,7 @@
       "tipo": "cidade",
       "imoveis": 29,
       "indexar": true,
-      "lastmod": "2026-12-11T20:07:41+00:00"
+      "lastmod": "2026-12-11T20:09:29+00:00"
     },
     {
       "caminho": "cidades/canoas/centro/",
@@ -52,11 +52,46 @@
       "lastmod": "2026-12-11T20:07:41+00:00"
     },
     {
+      "caminho": "cidades/canoas/niteroi/",
+      "tipo": "bairro",
+      "imoveis": 3,
+      "indexar": true,
+      "lastmod": "2026-12-11T20:08:16+00:00"
+    },
+    {
+      "caminho": "cidades/canoas/nossa-senhora-das-gracas/",
+      "tipo": "bairro",
+      "imoveis": 3,
+      "indexar": true,
+      "lastmod": "2026-12-11T20:08:35+00:00"
+    },
+    {
+      "caminho": "cidades/canoas/olaria/",
+      "tipo": "bairro",
+      "imoveis": 1,
+      "indexar": false,
+      "lastmod": "2026-12-11T20:09:29+00:00"
+    },
+    {
+      "caminho": "cidades/canoas/parque-ozanan/",
+      "tipo": "bairro",
+      "imoveis": 3,
+      "indexar": true,
+      "lastmod": "2026-12-11T20:09:10+00:00"
+    },
+    {
       "caminho": "cidades/nova-santa-rita/",
       "tipo": "cidade",
       "imoveis": 14,
       "indexar": true,
-      "lastmod": "2026-12-11T20:03:07+00:00"
+      "lastmod": "2026-12-11T20:10:13+00:00"
+    },
+    {
+      "caminho": "cidades/nova-santa-rita/centro/",
+      "tipo": "bairro",
+      "imoveis": 2,
+      "indexar": false,
+      "lastmod": "2026-12-11T20:10:13+00:00"
     },
     {
       "caminho": "cidades/osorio/",
@@ -207,6 +242,10 @@
         "nome": "Nova Santa Rita",
         "uf": "RS",
         "caminho": "cidades/nova-santa-rita/"
+      },
+      "bairro": {
+        "nome": "Centro",
+        "caminho": "cidades/nova-santa-rita/centro/"
       }
     },
     "reservas-do-lago-sobrado-4-suites-vaga-carro-eletrico-nsr-1011": {
@@ -353,6 +392,10 @@
         "nome": "Canoas",
         "uf": "RS",
         "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Niterói",
+        "caminho": "cidades/canoas/niteroi/"
       }
     },
     "terreno-510m2-estancia-velha-canoas-1046": {
@@ -382,6 +425,10 @@
         "nome": "Canoas",
         "uf": "RS",
         "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Parque Ozanan",
+        "caminho": "cidades/canoas/parque-ozanan/"
       }
     },
     "paradis-canoas-1043-1043": {
@@ -389,6 +436,10 @@
         "nome": "Canoas",
         "uf": "RS",
         "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Parque Ozanan",
+        "caminho": "cidades/canoas/parque-ozanan/"
       }
     },
     "paradis-canoas-loteamento-1042": {
@@ -396,6 +447,10 @@
         "nome": "Canoas",
         "uf": "RS",
         "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Parque Ozanan",
+        "caminho": "cidades/canoas/parque-ozanan/"
       }
     },
     "floresta-dos-platanos-1041": {
@@ -431,6 +486,10 @@
         "nome": "Canoas",
         "uf": "RS",
         "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Niterói",
+        "caminho": "cidades/canoas/niteroi/"
       }
     },
     "apartamento-2-dormitorios-nossa-senhora-das-gracas-canoas-1036": {
@@ -438,6 +497,10 @@
         "nome": "Canoas",
         "uf": "RS",
         "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Nossa Senhora das Graças",
+        "caminho": "cidades/canoas/nossa-senhora-das-gracas/"
       }
     },
     "lote-esquina-200m2-igara-canoas-1035": {
@@ -456,6 +519,10 @@
         "nome": "Canoas",
         "uf": "RS",
         "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Niterói",
+        "caminho": "cidades/canoas/niteroi/"
       }
     },
     "lote-200m-10x20-por-70mil-terreno-a-650m-da-br-386-em-no-1033": {
@@ -549,6 +616,10 @@
         "nome": "Nova Santa Rita",
         "uf": "RS",
         "caminho": "cidades/nova-santa-rita/"
+      },
+      "bairro": {
+        "nome": "Centro",
+        "caminho": "cidades/nova-santa-rita/centro/"
       }
     },
     "sobrado-04dormitorios-reservas-do-lago-nova-santa-rita-1017": {
@@ -592,6 +663,10 @@
         "nome": "Canoas",
         "uf": "RS",
         "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Nossa Senhora das Graças",
+        "caminho": "cidades/canoas/nossa-senhora-das-gracas/"
       }
     },
     "leganomulty-novasantarita-1010": {
@@ -628,6 +703,10 @@
         "nome": "Canoas",
         "uf": "RS",
         "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Nossa Senhora das Graças",
+        "caminho": "cidades/canoas/nossa-senhora-das-gracas/"
       }
     },
     "laspalmas-baliza-1006": {
@@ -668,6 +747,10 @@
         "nome": "Canoas",
         "uf": "RS",
         "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Olaria",
+        "caminho": "cidades/canoas/olaria/"
       }
     }
   }
