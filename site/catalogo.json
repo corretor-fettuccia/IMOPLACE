@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-11T01:41:46.211671+00:00",
+  "geradoEm": "2026-12-11T01:43:56.379860+00:00",
   "total": 59,
   "imoveis": [
     {
@@ -7197,7 +7197,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-02T16:41:03.989Z",
+      "atualizadoEm": "2026-12-11T01:42:20.028Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "Floresta dos platanos",
@@ -7249,7 +7249,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -7337,7 +7337,7 @@
       "destaque": false,
       "tag": "Sem condomínio",
       "ordem": 0,
-      "atualizadoEm": "2026-11-30T18:33:19.787Z",
+      "atualizadoEm": "2026-12-11T01:43:11.524Z",
       "tipo": "Casa",
       "condicao": "Usado",
       "titulo": "Casa térrea de 2 dormitórios sem condomínio no Niterói, Canoas",
@@ -7390,7 +7390,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
