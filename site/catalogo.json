@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-10T18:17:42.490145+00:00",
+  "geradoEm": "2026-12-11T01:15:31.321098+00:00",
   "total": 59,
   "imoveis": [
     {
@@ -4311,7 +4311,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-10T14:55:08.735Z",
+      "atualizadoEm": "2026-12-11T01:14:22.128Z",
       "tipo": "Terreno",
       "condicao": "Usado",
       "titulo": "Terreno para construção financiada, com 225 m² no Mato Grande, Canoas.",
@@ -4357,7 +4357,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
