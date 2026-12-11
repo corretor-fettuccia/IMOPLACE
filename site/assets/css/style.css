@@ -367,3 +367,5 @@ html:not(.js) .un-mais{display:none}
 @media (prefers-reduced-motion:reduce){.un-atual,.un-aqui i{animation:none}}
 /* Descrição formatada do imóvel (## subtítulo, - lista) */
 .imovel-texto p{margin:0 0 .9em;line-height:1.65}.imovel-texto p:last-child{margin-bottom:0}.imovel-texto h4{font-size:1.05rem;margin:1.2em 0 .45em;color:#142943}.imovel-texto h4:first-child{margin-top:0}.imovel-texto ul{margin:0 0 .9em;padding-left:1.2em}.imovel-texto li{margin:0 0 .35em;line-height:1.55}
+/* 5.1.0: links do anúncio para as páginas de bairro e cidade */
+.loc-links{display:flex;flex-wrap:wrap;gap:8px 18px;margin:10px 0 0;font-size:.9rem}.loc-links a{color:var(--brand);font-weight:600;text-decoration:none}.loc-links a:hover{text-decoration:underline}

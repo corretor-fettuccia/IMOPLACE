@@ -301,6 +301,19 @@ def unidades_html(item, todos):
     return f'<div class="imovel-unidades-lista">{"".join(tabelas)}</div>' if tabelas else ''
 
 
+def links_local(item):
+    """5.1.0: links do anúncio para a página do bairro e da cidade (quando elas existem)."""
+    pl = item.get('paginasLocal') or {}
+    itens = []
+    if pl.get('bairro'):
+        b = pl['bairro']
+        itens.append(f'<a href="{RAIZ_REL}{h(b["caminho"])}">Imóveis no {h(b["nome"])} →</a>')
+    if pl.get('cidade'):
+        c = pl['cidade']
+        itens.append(f'<a href="{RAIZ_REL}{h(c["caminho"])}">Imóveis em {h(c["nome"])} →</a>')
+    return f'<p class="loc-links">{"".join(itens)}</p>' if itens else ''
+
+
 def detalhe(item, todos=None):
     def m2(v):
         return f'{v} m²' if v is not None else None
@@ -336,7 +349,9 @@ def detalhe(item, todos=None):
         'loading="lazy" referrerpolicy="no-referrer-when-downgrade" '
         'allowfullscreen></iframe></div>'
     ) if consulta_mapa else ''
-    localizacao = f'<div class="box imovel-mapa"><h3>Localização</h3>{mapa}<div class="where">{h(endereco)}</div></div>' if consulta_mapa else ''
+    locais = links_local(item)
+    localizacao = (f'<div class="box imovel-mapa"><h3>Localização</h3>{mapa}<div class="where">{h(endereco)}</div>{locais}</div>' if consulta_mapa
+                   else (f'<div class="box imovel-mapa"><h3>Localização</h3>{locais}</div>' if locais else ''))
     # Valores: o preço já está no topo; linha sem valor não aparece, e o quadro some se não sobrar nenhuma.
     linhas = []
     if isinstance(item.get('preco'), (int, float)) and item.get('areaTotal'):
@@ -401,9 +416,11 @@ def dados_estruturados(item, conf, url, descricao):
         if anunc.get('nome'):
             oferta['seller'] = {'@type': 'RealEstateAgent' if anunc.get('creci') else 'Person', 'name': anunc['nome']}
         anuncio['offers'] = oferta
+    pl = item.get('paginasLocal') or {}
+    passos = [('Início', base + '/')] + [(pl[k]['nome'], f'{base}/{pl[k]["caminho"]}') for k in ('cidade', 'bairro') if pl.get(k)]
+    passos.append((item['titulo'], url))
     trilha = {'@type': 'BreadcrumbList', 'itemListElement': [
-        {'@type': 'ListItem', 'position': 1, 'name': 'Início', 'item': base + '/'},
-        {'@type': 'ListItem', 'position': 2, 'name': item['titulo'], 'item': url}]}
+        {'@type': 'ListItem', 'position': k + 1, 'name': n, 'item': u} for k, (n, u) in enumerate(passos)]}
     return {'@context': 'https://schema.org', '@graph': [anuncio, trilha]}
 
 

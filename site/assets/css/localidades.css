@@ -1,0 +1,16 @@
+/* Imoplace 5.1.0 — páginas de cidade e bairro (/cidades/…) */
+.loc-pagina{padding-bottom:32px}
+.loc-trilha ol{display:flex;flex-wrap:wrap;gap:4px;list-style:none;margin:16px 0 0;padding:0;font-size:.85rem;color:var(--muted)}
+.loc-trilha li+li::before{content:'›';margin-right:4px}
+.loc-trilha a{color:var(--muted);text-decoration:none}.loc-trilha a:hover{color:var(--brand);text-decoration:underline}
+.loc-trilha a[aria-current]{color:var(--ink);font-weight:600}
+.loc-h1{font:800 1.5rem/1.15 var(--h);letter-spacing:-.02em;margin:0;display:inline}
+.loc-texto{max-width:860px;margin:0 0 18px;line-height:1.6;color:var(--ink)}
+.loc-texto h2,.loc-texto h3{font:700 1.1rem var(--h);margin:16px 0 6px}
+.loc-voltar{margin:22px 0 0}.loc-voltar a,.loc-bairros a{color:var(--brand);font-weight:600;text-decoration:none}
+.loc-bairros{margin:28px 0 0}.loc-bairros h2{font:700 1.15rem var(--h);margin:0 0 10px}
+.loc-bairros ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.loc-bairros li a{display:inline-flex;gap:6px;align-items:center;padding:7px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface)}
+.loc-bairros li a:hover{border-color:var(--brand)}
+.loc-bairros li span{color:var(--muted);font-weight:500;font-size:.85em}
+@media(max-width:560px){.loc-h1{font-size:1.25rem}}

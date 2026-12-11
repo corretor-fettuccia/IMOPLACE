@@ -93,6 +93,12 @@ def validar(site=None, conf=None) -> list:
             rel = str(pagina.parent.relative_to(site)).replace('\\', '/') + '/'
             if rel not in paginas_ok and 'http-equiv="refresh"' not in pagina.read_text(encoding='utf-8'):
                 problemas.append(f'página órfã (fora do catálogo): {rel}')
+    # 5.1.0: páginas de cidade e bairro (pasta cidades/, índice próprio).
+    import localidades
+    paginas_ok |= localidades.paginas_existentes(site)
+    for rel in localidades.paginas_existentes(site):
+        if not dentro(site, site / rel) or not rel.startswith('cidades/'):
+            problemas.append(f'página de localidade fora da pasta cidades/: {rel}')
     blog_path=site/'noticias/catalogo.json'
     if blog_path.is_file():
         try:

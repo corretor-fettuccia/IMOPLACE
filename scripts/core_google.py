@@ -15,6 +15,7 @@ from comum import CONTRATO
 
 API = 'https://sheets.googleapis.com/v4/spreadsheets'
 COLUMNS = ('IMOVEIS', 'IMAGENS', 'FILA', 'RESULTADOS')
+ABAS_LOCALIDADES = ('CIDADES', 'BAIRROS')
 EVENT_COLS = ['EVENTO_ID','JOB_ID','IMOVEL_ID','VERSAO','OPERACAO','STATUS','CODIGO',
               'MENSAGEM','URL','GITHUB_RUN_ID','DATA','IMAGENS_JSON']
 
@@ -73,6 +74,10 @@ def ler_tabelas():
             for x in (_request(f'{API}/{sid}?fields=sheets.properties.title').get('sheets') or [])}
     if 'GRUPOS' in abas:
         specs.append(('GRUPOS', 'A1:F'))
+    # 5.1.0: cadastro de cidades e bairros (opcional; sem as abas, as páginas de localidade não mudam).
+    for aba in ABAS_LOCALIDADES:
+        if aba in abas:
+            specs.append((aba, 'A1:J'))
     ranges = '&'.join('ranges=' + quote("'" + nome + "'!" + faixa, safe='') for nome, faixa in specs)
     ret = _request(f'{API}/{sid}/values:batchGet?{ranges}&valueRenderOption=UNFORMATTED_VALUE')
     vr = ret.get('valueRanges') or []
@@ -83,7 +88,7 @@ def ler_tabelas():
         linhas = retorno.get('values') or []
         if not linhas and faixa == 'BE1:BF':
             continue  # planilha anterior à evolução: coleção vazia
-        if not linhas and nome == 'GRUPOS':
+        if not linhas and nome in ('GRUPOS',) + ABAS_LOCALIDADES:
             continue
         if not linhas:
             raise RuntimeError(f'Aba {nome} vazia ou sem cabeçalho: execute a preparação do CORE.')
@@ -102,7 +107,10 @@ def ler_tabelas():
             if any(x != '' for x in registro.values()):
                 saida[nome].append(registro)
     saida.setdefault('GRUPOS', [])
-    if set(saida) != set(COLUMNS) | {'GRUPOS'}:
+    localidades = {a for a in ABAS_LOCALIDADES if a in abas}
+    for aba in localidades:
+        saida.setdefault(aba, [])
+    if set(saida) != set(COLUMNS) | {'GRUPOS'} | localidades:
         raise RuntimeError('Acesso insuficiente às quatro abas principais do CORE.')
     if not set(EVENT_COLS).issubset(set(parts['RESULTADOS'][0][0])):
         raise RuntimeError('Aba RESULTADOS sem colunas necessárias ao feedback por imóvel.')
@@ -263,6 +271,21 @@ def _grupos(tabelas):
     return saida
 
 
+def _localidades(tabelas):
+    """5.1.0: cadastro de cidades e bairros, só o que as páginas públicas usam. None = planilha sem o cadastro."""
+    if 'CIDADES' not in tabelas or 'BAIRROS' not in tabelas:
+        return None
+    def txt(v, n): return str(v if v is not None else '').strip()[:n]
+    cidades = [{'id': txt(c.get('ID'), 20), 'nome': txt(c.get('NOME'), 80), 'uf': txt(c.get('UF'), 2).upper(),
+                'slug': txt(c.get('SLUG'), 80), 'texto': txt(c.get('TEXTO'), 6000), 'atualizadoEm': txt(c.get('ATUALIZADO_EM'), 40)}
+               for c in tabelas.get('CIDADES') or [] if txt(c.get('ID'), 20) and txt(c.get('NOME'), 80)]
+    bairros = [{'id': txt(b.get('ID'), 20), 'cidadeId': txt(b.get('CIDADE_ID'), 20), 'nome': txt(b.get('NOME'), 80),
+                'slug': txt(b.get('SLUG'), 80), 'texto': txt(b.get('TEXTO'), 6000),
+                'gerarPagina': txt(b.get('GERAR_PAGINA'), 5).upper() != 'NAO', 'atualizadoEm': txt(b.get('ATUALIZADO_EM'), 40)}
+               for b in tabelas.get('BAIRROS') or [] if txt(b.get('ID'), 20) and txt(b.get('NOME'), 80)]
+    return {'cidades': cidades, 'bairros': bairros}
+
+
 def _manifesto(im, fotos):
     iid=str(im['ID']); codigo=_slug(im.get('SLUG') or im.get('TITULO'))+'-'+iid
     lista=[]
@@ -370,7 +393,11 @@ def montar_feed(tabelas, url):
         item['grupos']=[grupos[g] for g in item['grupoIds'] if g in grupos]
         publicados.append(item)
     publicados.sort(key=lambda x:(-int(x['destaque']), x['ordem'], -int(x['id'])))
-    return {'ok':True,'contrato':CONTRATO,'snapshotCompleto':True,'total':len(publicados),'imoveis':publicados}
+    feed={'ok':True,'contrato':CONTRATO,'snapshotCompleto':True,'total':len(publicados),'imoveis':publicados}
+    locais=_localidades(tabelas)
+    if locais is not None:
+        feed['localidades']=locais
+    return feed
 
 
 def validar_reserva(job_id, dados):

@@ -55,9 +55,11 @@ def cmd_pendencias():
 def cmd_gerar():
     job = _job()
     conf = config()
-    itens = contrato.validar_feed(ler_feed())
+    feed = ler_feed()
+    itens = contrato.validar_feed(feed)
     log('feed', f'{len(itens)} imóvel(is) publicados no feed')
-    relatorio = gerador.montar(itens, job['pendencias'], site_dir(), conf, set(job.get('aguardando') or []))
+    relatorio = gerador.montar(itens, job['pendencias'], site_dir(), conf, set(job.get('aguardando') or []),
+                               locais=feed.get('localidades') if isinstance(feed.get('localidades'), dict) else None)
     job['relatorio'] = relatorio
     gravar_json(estado_dir() / JOB, job)
 
