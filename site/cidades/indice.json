@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-11T20:18:27+00:00",
+  "geradoEm": "2026-12-11T21:10:47+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -7,7 +7,7 @@
       "tipo": "cidade",
       "imoveis": 29,
       "indexar": true,
-      "lastmod": "2026-12-11T20:09:29+00:00"
+      "lastmod": "2026-12-11T21:09:46+00:00"
     },
     {
       "caminho": "cidades/canoas/centro/",
@@ -21,7 +21,7 @@
       "tipo": "bairro",
       "imoveis": 4,
       "indexar": true,
-      "lastmod": "2026-12-11T20:05:31+00:00"
+      "lastmod": "2026-12-11T21:09:43+00:00"
     },
     {
       "caminho": "cidades/canoas/fatima/",
@@ -49,7 +49,7 @@
       "tipo": "bairro",
       "imoveis": 2,
       "indexar": false,
-      "lastmod": "2026-12-11T20:07:41+00:00"
+      "lastmod": "2026-12-11T21:09:44+00:00"
     },
     {
       "caminho": "cidades/canoas/niteroi/",
@@ -70,7 +70,7 @@
       "tipo": "bairro",
       "imoveis": 1,
       "indexar": false,
-      "lastmod": "2026-12-11T20:09:29+00:00"
+      "lastmod": "2026-12-11T21:09:46+00:00"
     },
     {
       "caminho": "cidades/canoas/parque-ozanan/",
@@ -84,14 +84,14 @@
       "tipo": "cidade",
       "imoveis": 14,
       "indexar": true,
-      "lastmod": "2026-12-11T20:11:21+00:00"
+      "lastmod": "2026-12-11T21:09:49+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/caju/",
       "tipo": "bairro",
       "imoveis": 4,
       "indexar": true,
-      "lastmod": "2026-12-11T20:10:50+00:00"
+      "lastmod": "2026-12-11T21:09:49+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/centro/",
@@ -126,7 +126,7 @@
       "tipo": "cidade",
       "imoveis": 12,
       "indexar": true,
-      "lastmod": "2026-12-11T19:58:14+00:00"
+      "lastmod": "2026-12-11T21:09:50+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/auxiliadora/",
@@ -154,28 +154,28 @@
       "tipo": "bairro",
       "imoveis": 1,
       "indexar": false,
-      "lastmod": "2026-12-11T19:54:45+00:00"
+      "lastmod": "2026-12-11T19:54:47+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/menino-deus/",
       "tipo": "bairro",
       "imoveis": 2,
       "indexar": false,
-      "lastmod": "2026-12-11T19:55:17+00:00"
+      "lastmod": "2026-12-11T19:55:20+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/mont-serrat/",
       "tipo": "bairro",
       "imoveis": 1,
       "indexar": false,
-      "lastmod": "2026-12-11T19:55:46+00:00"
+      "lastmod": "2026-12-11T19:55:48+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/petropolis/",
       "tipo": "bairro",
       "imoveis": 2,
       "indexar": false,
-      "lastmod": "2026-12-11T19:56:15+00:00"
+      "lastmod": "2026-12-11T21:09:50+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/santana/",
