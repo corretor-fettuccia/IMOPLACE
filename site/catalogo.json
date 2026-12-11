@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-11T01:52:44.850211+00:00",
+  "geradoEm": "2026-12-11T01:56:18.041750+00:00",
   "total": 59,
   "imoveis": [
     {
@@ -235,7 +235,7 @@
       "destaque": true,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-05T23:07:21.183Z",
+      "atualizadoEm": "2026-12-11T01:23:02.502Z",
       "tipo": "Casa",
       "condicao": "Usado",
       "titulo": "Casa em condomínio com 3 dormitórios e piscina no terraço | 153 m² mobiliada | Tristeza, Porto Alegre",
@@ -295,7 +295,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -5111,7 +5111,7 @@
       "destaque": false,
       "tag": "Oportunidade",
       "ordem": 0,
-      "atualizadoEm": "2026-12-05T11:26:43.112Z",
+      "atualizadoEm": "2026-12-11T01:24:08.877Z",
       "tipo": "Apartamento",
       "condicao": "Usado",
       "titulo": "Apartamento de 3 dormitórios (2 suítes) | 159,3 m² | Edifício Everest | Centro Histórico, Porto Alegre",
@@ -5166,7 +5166,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -8679,7 +8679,7 @@
       "destaque": false,
       "tag": "PROMOCAO",
       "ordem": 0,
-      "atualizadoEm": "2026-11-26T18:20:45.736Z",
+      "atualizadoEm": "2026-12-11T01:52:52.058Z",
       "tipo": "Apartamento",
       "condicao": "Usado",
       "titulo": "Grand Park Moinhos | 2 e 3 dormitórios e gardens | Canoas",
@@ -8729,7 +8729,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -8786,7 +8786,7 @@
       "destaque": false,
       "tag": "Pronto para morar.",
       "ordem": 0,
-      "atualizadoEm": "2026-11-26T18:19:14.571Z",
+      "atualizadoEm": "2026-12-11T01:53:50.031Z",
       "tipo": "Apartamento",
       "condicao": "Novo",
       "titulo": "Monet | 2 e 3 dormitórios com lazer no rooftop | Centro de Canoas",
@@ -8840,7 +8840,7 @@
         "whatsapp": "555199811178"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -8984,7 +8984,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-09T12:49:35.448Z",
+      "atualizadoEm": "2026-12-11T01:54:40.139Z",
       "tipo": "Apartamento",
       "condicao": "Na planta",
       "titulo": "Mezzano Domingos Martins | 2 dormitórios com suíte e rooftop | Centro de Canoas",
@@ -9035,7 +9035,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -9132,7 +9132,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-03T03:33:30.035Z",
+      "atualizadoEm": "2026-12-11T01:55:31.300Z",
       "tipo": "Terreno",
       "condicao": "Usado",
       "titulo": "Área rural de 8,1 hectares a 1,3 km do Centro | Sentinela do Sul",
@@ -9177,7 +9177,7 @@
         "whatsapp": "51998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
