@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-11T02:02:06.460172+00:00",
+  "geradoEm": "2026-12-11T02:10:17.918791+00:00",
   "total": 59,
   "imoveis": [
     {
@@ -886,7 +886,7 @@
       "destaque": true,
       "tag": "🔥Oportunidade🔥",
       "ordem": 0,
-      "atualizadoEm": "2026-12-07T23:38:50.382Z",
+      "atualizadoEm": "2026-12-11T02:08:40.201Z",
       "tipo": "Casa",
       "condicao": "Usado",
       "titulo": "CASA 4 DORMITÓRIOS COM SUÍTE E TERRENO DE 360m²",
@@ -939,7 +939,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "sold"
       },
@@ -1293,7 +1293,7 @@
       "destaque": true,
       "tag": "4 suítes - Impecável",
       "ordem": 1,
-      "atualizadoEm": "2026-11-26T18:46:25.190Z",
+      "atualizadoEm": "2026-12-11T02:02:32.504Z",
       "tipo": "Sobrado",
       "condicao": "Usado",
       "titulo": "Reservas Do Lago Sobrado 1011",
@@ -1377,7 +1377,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -10494,7 +10494,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-11-26T18:49:25.077Z",
+      "atualizadoEm": "2026-12-11T02:03:14.127Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "Legano Multy - Loteamento",
@@ -10555,7 +10555,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -10742,7 +10742,7 @@
       "destaque": false,
       "tag": "Infra no Rooftop",
       "ordem": 0,
-      "atualizadoEm": "2026-11-27T16:25:00.395Z",
+      "atualizadoEm": "2026-12-11T02:04:11.432Z",
       "tipo": "Apartamento",
       "condicao": "Na planta",
       "titulo": "LINQ Your Place | 2 Dormitórios com Sacada e Churrasqueira no Igara – Canoas | Parcelas a partir de R$ 1.800/mês",
@@ -10817,7 +10817,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -10960,7 +10960,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-11-26T18:53:40.523Z",
+      "atualizadoEm": "2026-12-11T02:05:02.672Z",
       "tipo": "Apartamento",
       "condicao": "Na planta",
       "titulo": "MRV - Apartamento | Sacada + churrasqueira | Alto Petropolis | POA",
@@ -11054,7 +11054,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -11162,7 +11162,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-09T02:17:41.730Z",
+      "atualizadoEm": "2026-12-11T02:05:54.543Z",
       "tipo": "Apartamento",
       "condicao": "Novo",
       "titulo": "Varandas Trend Living",
@@ -11241,7 +11241,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -11333,7 +11333,7 @@
       "destaque": false,
       "tag": "a partir R$719/Mês",
       "ordem": 0,
-      "atualizadoEm": "2026-11-26T18:55:10.534Z",
+      "atualizadoEm": "2026-12-11T02:06:45.126Z",
       "tipo": "Apartamento",
       "condicao": "Na planta",
       "titulo": "𝗥𝗘𝗦𝗜𝗗𝗘𝗡𝗖𝗜𝗔𝗟 𝗟𝗔𝗦 𝗣𝗔𝗟𝗠𝗔𝗦 𝗖𝗔𝗡𝗢𝗔𝗦 | Mato Grande | Canoas | Baliza",
@@ -11381,7 +11381,7 @@
         "whatsapp": "5551998111978"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -11528,7 +11528,7 @@
       "destaque": false,
       "tag": "a partir 2mil/mês",
       "ordem": 0,
-      "atualizadoEm": "2026-11-26T18:55:46.821Z",
+      "atualizadoEm": "2026-12-11T02:07:48.988Z",
       "tipo": "Apartamento",
       "condicao": "Na planta",
       "titulo": "Napoles - Apartamento com 2 Dormitórios, Sacada e Churrasqueira em Canoas | Parcelas a partir de R$ 2.000/mês",
@@ -11590,7 +11590,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -11722,7 +11722,7 @@
       "destaque": false,
       "tag": "NA PLANTA 100% FINANCIADO",
       "ordem": 0,
-      "atualizadoEm": "2026-11-26T18:51:47.045Z",
+      "atualizadoEm": "2026-12-11T02:09:32.822Z",
       "tipo": "Apartamento",
       "condicao": "Na planta",
       "titulo": "ORA Lottici - 2 e 3 Dormitórios",
@@ -11789,7 +11789,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
