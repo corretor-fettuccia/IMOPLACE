@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-11T19:54:17+00:00",
+  "geradoEm": "2026-12-11T19:57:37+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -7,7 +7,7 @@
       "tipo": "cidade",
       "imoveis": 12,
       "indexar": true,
-      "lastmod": "2026-12-11T19:54:11+00:00"
+      "lastmod": "2026-12-11T19:57:17+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/auxiliadora/",
@@ -29,6 +29,48 @@
       "imoveis": 1,
       "indexar": false,
       "lastmod": "2026-12-11T19:54:11+00:00"
+    },
+    {
+      "caminho": "cidades/porto-alegre/jardim-lindoia/",
+      "tipo": "bairro",
+      "imoveis": 1,
+      "indexar": false,
+      "lastmod": "2026-12-11T19:54:45+00:00"
+    },
+    {
+      "caminho": "cidades/porto-alegre/menino-deus/",
+      "tipo": "bairro",
+      "imoveis": 2,
+      "indexar": false,
+      "lastmod": "2026-12-11T19:55:17+00:00"
+    },
+    {
+      "caminho": "cidades/porto-alegre/mont-serrat/",
+      "tipo": "bairro",
+      "imoveis": 1,
+      "indexar": false,
+      "lastmod": "2026-12-11T19:55:46+00:00"
+    },
+    {
+      "caminho": "cidades/porto-alegre/petropolis/",
+      "tipo": "bairro",
+      "imoveis": 2,
+      "indexar": false,
+      "lastmod": "2026-12-11T19:56:15+00:00"
+    },
+    {
+      "caminho": "cidades/porto-alegre/santana/",
+      "tipo": "bairro",
+      "imoveis": 1,
+      "indexar": false,
+      "lastmod": "2026-12-11T19:56:46+00:00"
+    },
+    {
+      "caminho": "cidades/porto-alegre/teresopolis/",
+      "tipo": "bairro",
+      "imoveis": 1,
+      "indexar": false,
+      "lastmod": "2026-12-11T19:57:17+00:00"
     }
   ],
   "links": {
@@ -37,6 +79,10 @@
         "nome": "Porto Alegre",
         "uf": "RS",
         "caminho": "cidades/porto-alegre/"
+      },
+      "bairro": {
+        "nome": "Petrópolis",
+        "caminho": "cidades/porto-alegre/petropolis/"
       }
     },
     "casa-condominio-3-dormitorios-piscina-tristeza-1058": {
@@ -51,6 +97,10 @@
         "nome": "Porto Alegre",
         "uf": "RS",
         "caminho": "cidades/porto-alegre/"
+      },
+      "bairro": {
+        "nome": "Menino Deus",
+        "caminho": "cidades/porto-alegre/menino-deus/"
       }
     },
     "sala-comercial-mobiliada-menino-deus-getulio-vargas-1054": {
@@ -58,6 +108,10 @@
         "nome": "Porto Alegre",
         "uf": "RS",
         "caminho": "cidades/porto-alegre/"
+      },
+      "bairro": {
+        "nome": "Menino Deus",
+        "caminho": "cidades/porto-alegre/menino-deus/"
       }
     },
     "apartamento-garden-2-suites-montserrat-1061": {
@@ -65,6 +119,10 @@
         "nome": "Porto Alegre",
         "uf": "RS",
         "caminho": "cidades/porto-alegre/"
+      },
+      "bairro": {
+        "nome": "Mont'Serrat",
+        "caminho": "cidades/porto-alegre/mont-serrat/"
       }
     },
     "apartamento-3-dormitorios-sacada-santana-porto-alegre-1060": {
@@ -72,6 +130,10 @@
         "nome": "Porto Alegre",
         "uf": "RS",
         "caminho": "cidades/porto-alegre/"
+      },
+      "bairro": {
+        "nome": "Santana",
+        "caminho": "cidades/porto-alegre/santana/"
       }
     },
     "cobertura-nova-terraco-jardim-botanico-barasti-1059": {
@@ -101,6 +163,10 @@
         "nome": "Porto Alegre",
         "uf": "RS",
         "caminho": "cidades/porto-alegre/"
+      },
+      "bairro": {
+        "nome": "Teresópolis",
+        "caminho": "cidades/porto-alegre/teresopolis/"
       }
     },
     "sala-comercial-auxiliadora-porto-alegre-time-tower-1053": {
@@ -119,6 +185,10 @@
         "nome": "Porto Alegre",
         "uf": "RS",
         "caminho": "cidades/porto-alegre/"
+      },
+      "bairro": {
+        "nome": "Jardim Lindóia",
+        "caminho": "cidades/porto-alegre/jardim-lindoia/"
       }
     },
     "novo-imovel-1008": {
@@ -126,6 +196,10 @@
         "nome": "Porto Alegre",
         "uf": "RS",
         "caminho": "cidades/porto-alegre/"
+      },
+      "bairro": {
+        "nome": "Petrópolis",
+        "caminho": "cidades/porto-alegre/petropolis/"
       }
     }
   }

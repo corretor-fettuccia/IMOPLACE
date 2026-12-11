@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-11T19:54:17.227885+00:00",
+  "geradoEm": "2026-12-11T19:57:37.329711+00:00",
   "total": 59,
   "imoveis": [
     {
@@ -230,6 +230,10 @@
           "nome": "Porto Alegre",
           "uf": "RS",
           "caminho": "cidades/porto-alegre/"
+        },
+        "bairro": {
+          "nome": "Petrópolis",
+          "caminho": "cidades/porto-alegre/petropolis/"
         }
       }
     },
@@ -643,6 +647,10 @@
           "nome": "Porto Alegre",
           "uf": "RS",
           "caminho": "cidades/porto-alegre/"
+        },
+        "bairro": {
+          "nome": "Menino Deus",
+          "caminho": "cidades/porto-alegre/menino-deus/"
         }
       }
     },
@@ -775,6 +783,10 @@
           "nome": "Porto Alegre",
           "uf": "RS",
           "caminho": "cidades/porto-alegre/"
+        },
+        "bairro": {
+          "nome": "Menino Deus",
+          "caminho": "cidades/porto-alegre/menino-deus/"
         }
       }
     },
@@ -4841,6 +4853,10 @@
           "nome": "Porto Alegre",
           "uf": "RS",
           "caminho": "cidades/porto-alegre/"
+        },
+        "bairro": {
+          "nome": "Mont'Serrat",
+          "caminho": "cidades/porto-alegre/mont-serrat/"
         }
       }
     },
@@ -4853,7 +4869,7 @@
       "destaque": false,
       "tag": "Oportunidade",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T01:21:22.917Z",
+      "atualizadoEm": "2026-12-11T19:56:46.590Z",
       "tipo": "Apartamento",
       "condicao": "Usado",
       "titulo": "Apartamento de 3 dormitórios com sacada | 119,16 m² | Santana, Porto Alegre",
@@ -4986,6 +5002,10 @@
           "nome": "Porto Alegre",
           "uf": "RS",
           "caminho": "cidades/porto-alegre/"
+        },
+        "bairro": {
+          "nome": "Santana",
+          "caminho": "cidades/porto-alegre/santana/"
         }
       }
     },
@@ -5367,7 +5387,7 @@
       "destaque": false,
       "tag": "Oportunidade",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T01:26:04.106Z",
+      "atualizadoEm": "2026-12-11T19:57:17.311Z",
       "tipo": "Apartamento",
       "condicao": "Usado",
       "titulo": "Apartamento de 2 dormitórios | 59,91 m² | SY Condomínio Praça | Teresópolis, Porto Alegre",
@@ -5545,6 +5565,10 @@
           "nome": "Porto Alegre",
           "uf": "RS",
           "caminho": "cidades/porto-alegre/"
+        },
+        "bairro": {
+          "nome": "Teresópolis",
+          "caminho": "cidades/porto-alegre/teresopolis/"
         }
       }
     },
@@ -8756,6 +8780,10 @@
           "nome": "Porto Alegre",
           "uf": "RS",
           "caminho": "cidades/porto-alegre/"
+        },
+        "bairro": {
+          "nome": "Jardim Lindóia",
+          "caminho": "cidades/porto-alegre/jardim-lindoia/"
         }
       }
     },
@@ -11246,6 +11274,10 @@
           "nome": "Porto Alegre",
           "uf": "RS",
           "caminho": "cidades/porto-alegre/"
+        },
+        "bairro": {
+          "nome": "Petrópolis",
+          "caminho": "cidades/porto-alegre/petropolis/"
         }
       }
     },
