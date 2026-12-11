@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-11T01:27:16.534381+00:00",
+  "geradoEm": "2026-12-11T01:33:37.587988+00:00",
   "total": 59,
   "imoveis": [
     {
@@ -759,7 +759,7 @@
       "destaque": true,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-10T17:19:26.447Z",
+      "atualizadoEm": "2026-12-11T01:29:40.412Z",
       "tipo": "Apartamento",
       "condicao": "Usado",
       "titulo": "Apartamento Mobiliado com vaga dupla coberta| Canoas | 230m da Estação Mathias | Av Rio Grande do Sul",
@@ -804,7 +804,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -5486,7 +5486,7 @@
       "destaque": false,
       "tag": "Oportunidade",
       "ordem": 0,
-      "atualizadoEm": "2026-12-06T22:03:12.459Z",
+      "atualizadoEm": "2026-12-11T01:28:46.279Z",
       "tipo": "Comercial",
       "condicao": "Usado",
       "titulo": "Sala comercial de 42,74 m² | Edifício Time Tower | Auxiliadora, Porto Alegre",
@@ -5540,7 +5540,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -5622,7 +5622,7 @@
       "destaque": false,
       "tag": "Oportunidade",
       "ordem": 0,
-      "atualizadoEm": "2026-12-03T19:49:09.547Z",
+      "atualizadoEm": "2026-12-11T01:30:27.582Z",
       "tipo": "Comercial",
       "condicao": "Usado",
       "titulo": "Pavilhão de esquina com a BR-116 | 380 m² construídos | Centro, Canoas",
@@ -5669,7 +5669,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -5764,7 +5764,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-03T02:40:00.017Z",
+      "atualizadoEm": "2026-12-11T01:31:16.297Z",
       "tipo": "Apartamento",
       "condicao": "Usado",
       "titulo": "Apartamento de 3 dormitórios | Rossi Ideal Jardim Figueira | Fátima, Canoas | R$ 230 mil",
@@ -5802,7 +5802,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -5945,7 +5945,7 @@
       "destaque": false,
       "tag": "Oportunidade",
       "ordem": 0,
-      "atualizadoEm": "2026-12-03T02:45:23.691Z",
+      "atualizadoEm": "2026-12-11T01:32:11.193Z",
       "tipo": "Terreno",
       "condicao": "Usado",
       "titulo": "Terreno urbano de 360 m² | Fátima, Canoas",
@@ -5985,7 +5985,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -6027,7 +6027,7 @@
       "destaque": false,
       "tag": "Oportunidade",
       "ordem": 0,
-      "atualizadoEm": "2026-12-08T20:06:32.690Z",
+      "atualizadoEm": "2026-12-11T01:33:05.563Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "Terreno para Aquisição e construção 484 m² | Niterói - Canoas",
@@ -6071,7 +6071,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
