@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-11T01:50:52.525889+00:00",
+  "geradoEm": "2026-12-11T01:52:44.850211+00:00",
   "total": 59,
   "imoveis": [
     {
@@ -8395,7 +8395,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-11-26T18:45:40.292Z",
+      "atualizadoEm": "2026-12-11T01:51:09.757Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "NAU Marina & Moradas | Terrenos com acesso náutico em Osório",
@@ -8445,7 +8445,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -8538,7 +8538,7 @@
       "destaque": false,
       "tag": "Aceita Parcelamento direto",
       "ordem": 0,
-      "atualizadoEm": "2026-11-26T18:20:08.676Z",
+      "atualizadoEm": "2026-12-11T01:52:01.100Z",
       "tipo": "Apartamento",
       "condicao": "Novo",
       "titulo": "Grand Park Lindóia | 2 e 3 dormitórios | Zona Norte de Porto Alegre",
@@ -8592,7 +8592,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
