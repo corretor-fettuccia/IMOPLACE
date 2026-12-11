@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-11T01:17:44.072563+00:00",
+  "geradoEm": "2026-12-11T01:22:52.648436+00:00",
   "total": 59,
   "imoveis": [
     {
@@ -13,7 +13,7 @@
       "destaque": true,
       "tag": "Alto padrão",
       "ordem": 0,
-      "atualizadoEm": "2026-12-07T01:12:02.430Z",
+      "atualizadoEm": "2026-12-11T01:19:49.414Z",
       "tipo": "Apartamento",
       "condicao": "Usado",
       "titulo": "Apartamento de 243 m² com vista para o Guaíba e 3 vagas | Av. Encantado | Petrópolis, Porto Alegre",
@@ -73,7 +73,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -4552,7 +4552,7 @@
       "destaque": false,
       "tag": "Exclusividade",
       "ordem": 0,
-      "atualizadoEm": "2026-12-09T01:51:55.354Z",
+      "atualizadoEm": "2026-12-11T01:18:51.180Z",
       "tipo": "Terreno",
       "condicao": "Usado",
       "titulo": "Terreno de 407 m² no Centro de Canoas | Rua Vasco da Gama",
@@ -4598,7 +4598,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -4650,7 +4650,7 @@
       "destaque": false,
       "tag": "Garden",
       "ordem": 0,
-      "atualizadoEm": "2026-12-06T22:24:49.833Z",
+      "atualizadoEm": "2026-12-11T01:20:38.443Z",
       "tipo": "Apartamento",
       "condicao": "Usado",
       "titulo": "Apartamento garden com 2 suítes e 2 vagas | 114,05 m² | Mont'Serrat, Porto Alegre",
@@ -4705,7 +4705,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -4818,7 +4818,7 @@
       "destaque": false,
       "tag": "Oportunidade",
       "ordem": 0,
-      "atualizadoEm": "2026-12-06T22:01:04.935Z",
+      "atualizadoEm": "2026-12-11T01:21:22.917Z",
       "tipo": "Apartamento",
       "condicao": "Usado",
       "titulo": "Apartamento de 3 dormitórios com sacada | 119,16 m² | Santana, Porto Alegre",
@@ -4869,7 +4869,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -4956,7 +4956,7 @@
       "destaque": false,
       "tag": "Nova",
       "ordem": 0,
-      "atualizadoEm": "2026-12-06T21:44:37.407Z",
+      "atualizadoEm": "2026-12-11T01:22:03.039Z",
       "tipo": "Cobertura",
       "condicao": "Novo",
       "titulo": "Cobertura nova com terraço em frente à PUC | 105,23 m² | Barasti 350 | Jardim Botânico, Porto Alegre",
@@ -5016,7 +5016,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
