@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-11T19:57:37.329711+00:00",
+  "geradoEm": "2026-12-11T19:59:27.122476+00:00",
   "total": 59,
   "imoveis": [
     {
@@ -246,7 +246,7 @@
       "destaque": true,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T01:23:02.502Z",
+      "atualizadoEm": "2026-12-11T19:58:14.973Z",
       "tipo": "Casa",
       "condicao": "Usado",
       "titulo": "Casa em condomínio com 3 dormitórios e piscina no terraço | 153 m² mobiliada | Tristeza, Porto Alegre",
@@ -433,6 +433,10 @@
           "nome": "Porto Alegre",
           "uf": "RS",
           "caminho": "cidades/porto-alegre/"
+        },
+        "bairro": {
+          "nome": "Tristeza",
+          "caminho": "cidades/porto-alegre/tristeza/"
         }
       }
     },

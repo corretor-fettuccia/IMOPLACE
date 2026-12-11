@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-11T19:57:37+00:00",
+  "geradoEm": "2026-12-11T19:59:27+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -7,7 +7,7 @@
       "tipo": "cidade",
       "imoveis": 12,
       "indexar": true,
-      "lastmod": "2026-12-11T19:57:17+00:00"
+      "lastmod": "2026-12-11T19:58:14+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/auxiliadora/",
@@ -71,6 +71,13 @@
       "imoveis": 1,
       "indexar": false,
       "lastmod": "2026-12-11T19:57:17+00:00"
+    },
+    {
+      "caminho": "cidades/porto-alegre/tristeza/",
+      "tipo": "bairro",
+      "imoveis": 1,
+      "indexar": false,
+      "lastmod": "2026-12-11T19:58:14+00:00"
     }
   ],
   "links": {
@@ -90,6 +97,10 @@
         "nome": "Porto Alegre",
         "uf": "RS",
         "caminho": "cidades/porto-alegre/"
+      },
+      "bairro": {
+        "nome": "Tristeza",
+        "caminho": "cidades/porto-alegre/tristeza/"
       }
     },
     "cobertura-2-dormitorios-terraco-menino-deus-1056": {
