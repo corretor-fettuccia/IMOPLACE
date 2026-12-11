@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-11T20:10:27.423064+00:00",
+  "geradoEm": "2026-12-11T20:12:18.641058+00:00",
   "total": 59,
   "imoveis": [
     {
@@ -7186,6 +7186,10 @@
           "nome": "Nova Santa Rita",
           "uf": "RS",
           "caminho": "cidades/nova-santa-rita/"
+        },
+        "bairro": {
+          "nome": "Caju",
+          "caminho": "cidades/nova-santa-rita/caju/"
         }
       }
     },
@@ -7333,6 +7337,10 @@
           "nome": "Nova Santa Rita",
           "uf": "RS",
           "caminho": "cidades/nova-santa-rita/"
+        },
+        "bairro": {
+          "nome": "Caju",
+          "caminho": "cidades/nova-santa-rita/caju/"
         }
       }
     },
@@ -7480,6 +7488,10 @@
           "nome": "Nova Santa Rita",
           "uf": "RS",
           "caminho": "cidades/nova-santa-rita/"
+        },
+        "bairro": {
+          "nome": "Caju",
+          "caminho": "cidades/nova-santa-rita/caju/"
         }
       }
     },
@@ -7492,7 +7504,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T01:42:20.028Z",
+      "atualizadoEm": "2026-12-11T20:10:50.026Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "Floresta dos platanos",
@@ -7627,6 +7639,10 @@
           "nome": "Nova Santa Rita",
           "uf": "RS",
           "caminho": "cidades/nova-santa-rita/"
+        },
+        "bairro": {
+          "nome": "Caju",
+          "caminho": "cidades/nova-santa-rita/caju/"
         }
       }
     },
@@ -8776,7 +8792,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T20:03:37.388Z",
+      "atualizadoEm": "2026-12-11T20:11:46.685Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "NAU Marina & Moradas | Terrenos com acesso náutico em Osório",
@@ -8914,6 +8930,10 @@
           "nome": "Osório",
           "uf": "RS",
           "caminho": "cidades/osorio/"
+        },
+        "bairro": {
+          "nome": "Palmital",
+          "caminho": "cidades/osorio/palmital/"
         }
       }
     },
@@ -9730,7 +9750,14 @@
           "legenda": "Foto 19",
           "alt": "Área rural de 8,1 hectares a 1,3 km do Centro | Sentinela do Sul — foto 19"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Sentinela do Sul",
+          "uf": "RS",
+          "caminho": "cidades/sentinela-do-sul/"
+        }
+      }
     },
     {
       "id": "1018",
@@ -10153,6 +10180,10 @@
           "nome": "Nova Santa Rita",
           "uf": "RS",
           "caminho": "cidades/nova-santa-rita/"
+        },
+        "bairro": {
+          "nome": "Sanga Funda",
+          "caminho": "cidades/nova-santa-rita/sanga-funda/"
         }
       }
     },
@@ -10165,7 +10196,7 @@
       "destaque": false,
       "tag": "Nunca Habitado",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T01:58:04.637Z",
+      "atualizadoEm": "2026-12-11T20:11:21.559Z",
       "tipo": "Sobrado",
       "condicao": "Novo",
       "titulo": "Reservas do Lago | Sobrado de 234 m² com 3 suítes | Nova Santa Rita",
@@ -10401,6 +10432,10 @@
           "nome": "Nova Santa Rita",
           "uf": "RS",
           "caminho": "cidades/nova-santa-rita/"
+        },
+        "bairro": {
+          "nome": "Sanga Funda",
+          "caminho": "cidades/nova-santa-rita/sanga-funda/"
         }
       }
     },

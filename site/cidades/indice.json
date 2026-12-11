@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-11T20:10:27+00:00",
+  "geradoEm": "2026-12-11T20:12:18+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -84,7 +84,14 @@
       "tipo": "cidade",
       "imoveis": 14,
       "indexar": true,
-      "lastmod": "2026-12-11T20:10:13+00:00"
+      "lastmod": "2026-12-11T20:11:21+00:00"
+    },
+    {
+      "caminho": "cidades/nova-santa-rita/caju/",
+      "tipo": "bairro",
+      "imoveis": 4,
+      "indexar": true,
+      "lastmod": "2026-12-11T20:10:50+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/centro/",
@@ -94,11 +101,25 @@
       "lastmod": "2026-12-11T20:10:13+00:00"
     },
     {
+      "caminho": "cidades/nova-santa-rita/sanga-funda/",
+      "tipo": "bairro",
+      "imoveis": 2,
+      "indexar": false,
+      "lastmod": "2026-12-11T20:11:21+00:00"
+    },
+    {
       "caminho": "cidades/osorio/",
       "tipo": "cidade",
       "imoveis": 1,
       "indexar": false,
-      "lastmod": "2026-12-11T20:03:37+00:00"
+      "lastmod": "2026-12-11T20:11:46+00:00"
+    },
+    {
+      "caminho": "cidades/osorio/palmital/",
+      "tipo": "bairro",
+      "imoveis": 1,
+      "indexar": false,
+      "lastmod": "2026-12-11T20:11:46+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/",
@@ -176,6 +197,13 @@
       "imoveis": 1,
       "indexar": false,
       "lastmod": "2026-12-11T19:58:14+00:00"
+    },
+    {
+      "caminho": "cidades/sentinela-do-sul/",
+      "tipo": "cidade",
+      "imoveis": 1,
+      "indexar": false,
+      "lastmod": "2026-12-11T20:12:15+00:00"
     }
   ],
   "links": {
@@ -458,6 +486,10 @@
         "nome": "Nova Santa Rita",
         "uf": "RS",
         "caminho": "cidades/nova-santa-rita/"
+      },
+      "bairro": {
+        "nome": "Caju",
+        "caminho": "cidades/nova-santa-rita/caju/"
       }
     },
     "floresta-dos-platanos-1040-1040": {
@@ -465,6 +497,10 @@
         "nome": "Nova Santa Rita",
         "uf": "RS",
         "caminho": "cidades/nova-santa-rita/"
+      },
+      "bairro": {
+        "nome": "Caju",
+        "caminho": "cidades/nova-santa-rita/caju/"
       }
     },
     "floresta-dos-platanos-1039-1039": {
@@ -472,6 +508,10 @@
         "nome": "Nova Santa Rita",
         "uf": "RS",
         "caminho": "cidades/nova-santa-rita/"
+      },
+      "bairro": {
+        "nome": "Caju",
+        "caminho": "cidades/nova-santa-rita/caju/"
       }
     },
     "floresta-dos-platanos-1038": {
@@ -479,6 +519,10 @@
         "nome": "Nova Santa Rita",
         "uf": "RS",
         "caminho": "cidades/nova-santa-rita/"
+      },
+      "bairro": {
+        "nome": "Caju",
+        "caminho": "cidades/nova-santa-rita/caju/"
       }
     },
     "casa-terrea-2-dormitorios-niteroi-canoas-1037": {
@@ -565,6 +609,10 @@
         "nome": "Osório",
         "uf": "RS",
         "caminho": "cidades/osorio/"
+      },
+      "bairro": {
+        "nome": "Palmital",
+        "caminho": "cidades/osorio/palmital/"
       }
     },
     "novo-imovel-1026": {
@@ -611,6 +659,13 @@
         "caminho": "cidades/canoas/centro/"
       }
     },
+    "area-rural-sentinela-do-sul-1019": {
+      "cidade": {
+        "nome": "Sentinela do Sul",
+        "uf": "RS",
+        "caminho": "cidades/sentinela-do-sul/"
+      }
+    },
     "novo-imovel-1018": {
       "cidade": {
         "nome": "Nova Santa Rita",
@@ -627,6 +682,10 @@
         "nome": "Nova Santa Rita",
         "uf": "RS",
         "caminho": "cidades/nova-santa-rita/"
+      },
+      "bairro": {
+        "nome": "Sanga Funda",
+        "caminho": "cidades/nova-santa-rita/sanga-funda/"
       }
     },
     "novo-imovel-1016": {
@@ -634,6 +693,10 @@
         "nome": "Nova Santa Rita",
         "uf": "RS",
         "caminho": "cidades/nova-santa-rita/"
+      },
+      "bairro": {
+        "nome": "Sanga Funda",
+        "caminho": "cidades/nova-santa-rita/sanga-funda/"
       }
     },
     "sobrado-suite-piscina-vaga-park-shopping-canoas-1015": {
