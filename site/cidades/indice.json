@@ -1,7 +1,28 @@
 {
-  "geradoEm": "2026-12-11T19:59:27+00:00",
+  "geradoEm": "2026-12-11T20:03:57+00:00",
   "minimoIndexar": 3,
   "paginas": [
+    {
+      "caminho": "cidades/canoas/",
+      "tipo": "cidade",
+      "imoveis": 29,
+      "indexar": true,
+      "lastmod": "2026-12-11T20:02:38+00:00"
+    },
+    {
+      "caminho": "cidades/nova-santa-rita/",
+      "tipo": "cidade",
+      "imoveis": 14,
+      "indexar": true,
+      "lastmod": "2026-12-11T20:03:07+00:00"
+    },
+    {
+      "caminho": "cidades/osorio/",
+      "tipo": "cidade",
+      "imoveis": 1,
+      "indexar": false,
+      "lastmod": "2026-12-11T20:03:37+00:00"
+    },
     {
       "caminho": "cidades/porto-alegre/",
       "tipo": "cidade",
@@ -125,6 +146,55 @@
         "caminho": "cidades/porto-alegre/menino-deus/"
       }
     },
+    "apartamento-mobiliado-canoas-rs-1052": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      }
+    },
+    "novo-imovel-1004": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      }
+    },
+    "sobrado-671m2-total-330m2-privativo-nova-santa-rita-1012": {
+      "cidade": {
+        "nome": "Nova Santa Rita",
+        "uf": "RS",
+        "caminho": "cidades/nova-santa-rita/"
+      }
+    },
+    "reservas-do-lago-sobrado-4-suites-vaga-carro-eletrico-nsr-1011": {
+      "cidade": {
+        "nome": "Nova Santa Rita",
+        "uf": "RS",
+        "caminho": "cidades/nova-santa-rita/"
+      }
+    },
+    "terreno-financiavel-225m2-mato-grande-canoas-1069": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      }
+    },
+    "mahara-apartamento-de-2-dormitorios-com-sacada-e-vaga-cobert-1068": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      }
+    },
+    "terreno-407-m2-centro-canoas-1067": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      }
+    },
     "apartamento-garden-2-suites-montserrat-1061": {
       "cidade": {
         "nome": "Porto Alegre",
@@ -191,6 +261,167 @@
         "caminho": "cidades/porto-alegre/auxiliadora/"
       }
     },
+    "galpao-armazem-pavilhao-em-canoas-centro-br116-1051": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      }
+    },
+    "novo-imovel-1050": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      }
+    },
+    "terreno-fatima-canoas-1048": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      }
+    },
+    "terreno-484m2-canoas-niteroi-1047": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      }
+    },
+    "terreno-510m2-estancia-velha-canoas-1046": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      }
+    },
+    "apartamento-ajardim-park-canoas-estancia-velha-2dorm-1045": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      }
+    },
+    "paradis-canoas-1044": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      }
+    },
+    "paradis-canoas-1043-1043": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      }
+    },
+    "paradis-canoas-loteamento-1042": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      }
+    },
+    "floresta-dos-platanos-1041": {
+      "cidade": {
+        "nome": "Nova Santa Rita",
+        "uf": "RS",
+        "caminho": "cidades/nova-santa-rita/"
+      }
+    },
+    "floresta-dos-platanos-1040-1040": {
+      "cidade": {
+        "nome": "Nova Santa Rita",
+        "uf": "RS",
+        "caminho": "cidades/nova-santa-rita/"
+      }
+    },
+    "floresta-dos-platanos-1039-1039": {
+      "cidade": {
+        "nome": "Nova Santa Rita",
+        "uf": "RS",
+        "caminho": "cidades/nova-santa-rita/"
+      }
+    },
+    "floresta-dos-platanos-1038": {
+      "cidade": {
+        "nome": "Nova Santa Rita",
+        "uf": "RS",
+        "caminho": "cidades/nova-santa-rita/"
+      }
+    },
+    "casa-terrea-2-dormitorios-niteroi-canoas-1037": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      }
+    },
+    "apartamento-2-dormitorios-nossa-senhora-das-gracas-canoas-1036": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      }
+    },
+    "lote-esquina-200m2-igara-canoas-1035": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      }
+    },
+    "galpao-comercial-niteroi-canoas-1034": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      }
+    },
+    "lote-200m-10x20-por-70mil-terreno-a-650m-da-br-386-em-no-1033": {
+      "cidade": {
+        "nome": "Nova Santa Rita",
+        "uf": "RS",
+        "caminho": "cidades/nova-santa-rita/"
+      }
+    },
+    "terreno10x40-nova-santa-rita-rs-terreno-lote-1032": {
+      "cidade": {
+        "nome": "Nova Santa Rita",
+        "uf": "RS",
+        "caminho": "cidades/nova-santa-rita/"
+      }
+    },
+    "terreno-vale-do-sol-nova-santa-rita-1031": {
+      "cidade": {
+        "nome": "Nova Santa Rita",
+        "uf": "RS",
+        "caminho": "cidades/nova-santa-rita/"
+      }
+    },
+    "terreno-1909-m2-sitio-proximo-a-cidade-1030": {
+      "cidade": {
+        "nome": "Nova Santa Rita",
+        "uf": "RS",
+        "caminho": "cidades/nova-santa-rita/"
+      }
+    },
+    "novo-imovel-1028": {
+      "cidade": {
+        "nome": "Nova Santa Rita",
+        "uf": "RS",
+        "caminho": "cidades/nova-santa-rita/"
+      }
+    },
+    "novo-imovel-1027": {
+      "cidade": {
+        "nome": "Osório",
+        "uf": "RS",
+        "caminho": "cidades/osorio/"
+      }
+    },
     "novo-imovel-1026": {
       "cidade": {
         "nome": "Porto Alegre",
@@ -202,6 +433,83 @@
         "caminho": "cidades/porto-alegre/jardim-lindoia/"
       }
     },
+    "novo-imovel-1025": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      }
+    },
+    "monet-bold-incorp-1024": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      }
+    },
+    "mezzano-canoas-2-dormitorios-centro-elevador-duplo-rooftop-1021": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      }
+    },
+    "novo-imovel-1018": {
+      "cidade": {
+        "nome": "Nova Santa Rita",
+        "uf": "RS",
+        "caminho": "cidades/nova-santa-rita/"
+      }
+    },
+    "sobrado-04dormitorios-reservas-do-lago-nova-santa-rita-1017": {
+      "cidade": {
+        "nome": "Nova Santa Rita",
+        "uf": "RS",
+        "caminho": "cidades/nova-santa-rita/"
+      }
+    },
+    "novo-imovel-1016": {
+      "cidade": {
+        "nome": "Nova Santa Rita",
+        "uf": "RS",
+        "caminho": "cidades/nova-santa-rita/"
+      }
+    },
+    "sobrado-suite-piscina-vaga-park-shopping-canoas-1015": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      }
+    },
+    "mahara3ae-1014": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      }
+    },
+    "varandas-trend-living-sacada-churrasqueira-monte-castelo-1013": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      }
+    },
+    "leganomulty-novasantarita-1010": {
+      "cidade": {
+        "nome": "Nova Santa Rita",
+        "uf": "RS",
+        "caminho": "cidades/nova-santa-rita/"
+      }
+    },
+    "rua-camboatas-465-igara-canoas-rs-1009": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      }
+    },
     "novo-imovel-1008": {
       "cidade": {
         "nome": "Porto Alegre",
@@ -211,6 +519,41 @@
       "bairro": {
         "nome": "Petrópolis",
         "caminho": "cidades/porto-alegre/petropolis/"
+      }
+    },
+    "novo-imovel-1007": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      }
+    },
+    "laspalmas-baliza-1006": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      }
+    },
+    "avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      }
+    },
+    "ora-lottici-1003": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      }
+    },
+    "av-walter-spiess-2000-bairro-olaria-canoas-rs-1001": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
       }
     }
   }

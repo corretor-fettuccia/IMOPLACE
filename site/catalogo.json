@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-11T19:59:27.122476+00:00",
+  "geradoEm": "2026-12-11T20:03:57.950904+00:00",
   "total": 59,
   "imoveis": [
     {
@@ -919,7 +919,14 @@
           "legenda": "Foto 9",
           "alt": "Apartamento Mobiliado com vaga dupla coberta| Canoas | 230m da Estação Mathias | Av Rio Grande do Sul — foto 9"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        }
+      }
     },
     {
       "id": "1004",
@@ -1069,7 +1076,14 @@
           "legenda": "Sala",
           "alt": "CASA 4 DORMITÓRIOS COM SUÍTE E TERRENO DE 360m² — foto 12"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        }
+      }
     },
     {
       "id": "1012",
@@ -1326,7 +1340,14 @@
           "legenda": "Foto 31",
           "alt": "Sobrado Colonial | 3 Dormitórios com Suíte Master | Salão de Festas | Centro de Nova Santa Rita — foto 31"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Nova Santa Rita",
+          "uf": "RS",
+          "caminho": "cidades/nova-santa-rita/"
+        }
+      }
     },
     {
       "id": "1011",
@@ -4344,7 +4365,14 @@
             }
           }
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Nova Santa Rita",
+          "uf": "RS",
+          "caminho": "cidades/nova-santa-rita/"
+        }
+      }
     },
     {
       "id": "1069",
@@ -4448,7 +4476,14 @@
           "legenda": "Foto 2",
           "alt": "Terreno para construção financiada, com 225 m² no Mato Grande, Canoas. — foto 2"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        }
+      }
     },
     {
       "id": "1068",
@@ -4585,7 +4620,14 @@
           "legenda": "Foto 8",
           "alt": "Mahara | Apartamento de 2 dormitórios com sacada e vaga coberta | Fátima, Canoas — foto 8"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        }
+      }
     },
     {
       "id": "1067",
@@ -4683,7 +4725,14 @@
           "legenda": "Foto 3",
           "alt": "Terreno de 407 m² no Centro de Canoas | Rua Vasco da Gama — foto 3"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        }
+      }
     },
     {
       "id": "1061",
@@ -5863,7 +5912,14 @@
           "legenda": "Foto 13",
           "alt": "Pavilhão de esquina com a BR-116 | 380 m² construídos | Centro, Canoas — foto 13"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        }
+      }
     },
     {
       "id": "1050",
@@ -6044,7 +6100,14 @@
           "legenda": "Foto 20",
           "alt": "Apartamento de 3 dormitórios | Rossi Ideal Jardim Figueira | Fátima, Canoas | R$ 230 mil — foto 20"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        }
+      }
     },
     {
       "id": "1048",
@@ -6126,7 +6189,14 @@
           "legenda": "Foto 1",
           "alt": "Terreno urbano de 360 m² | Fátima, Canoas — foto 1"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        }
+      }
     },
     {
       "id": "1047",
@@ -6217,7 +6287,14 @@
           "legenda": "Foto 2",
           "alt": "Terreno para Aquisição e construção 484 m² | Niterói - Canoas — foto 2"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        }
+      }
     },
     {
       "id": "1046",
@@ -6309,7 +6386,14 @@
           "legenda": "Foto 2",
           "alt": "Terreno de 510 m² próximo à Av. Santos Ferreira | Estância Velha, Canoas — foto 2"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        }
+      }
     },
     {
       "id": "1045",
@@ -6495,7 +6579,14 @@
           "legenda": "Foto 17",
           "alt": "Apartamento de 2 dormitórios | Jardim Park Canoas | Estância Velha, Canoas — foto 17"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        }
+      }
     },
     {
       "id": "1044",
@@ -6622,7 +6713,14 @@
           "legenda": "Foto 7",
           "alt": "Paradis Canoas | Lotes a partir de 200 m² em bairro planejado - L11-Q B10 — foto 7"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        }
+      }
     },
     {
       "id": "1043",
@@ -6749,7 +6847,14 @@
           "legenda": "Foto 7",
           "alt": "Paradis Canoas | Lotes a partir de 200 m² em bairro planejado (cópia) — foto 7"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        }
+      }
     },
     {
       "id": "1042",
@@ -6876,7 +6981,14 @@
           "legenda": "Foto 7",
           "alt": "Paradis Canoas | Lotes a partir de 200 m² em bairro planejado — foto 7"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        }
+      }
     },
     {
       "id": "1041",
@@ -7016,7 +7128,14 @@
           "legenda": "Um ótimo lugar para morar.",
           "alt": "Floresta dos platanos - 1041 — foto 9"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Nova Santa Rita",
+          "uf": "RS",
+          "caminho": "cidades/nova-santa-rita/"
+        }
+      }
     },
     {
       "id": "1040",
@@ -7156,7 +7275,14 @@
           "legenda": "Um ótimo lugar para morar.",
           "alt": "Floresta dos platanos - 1040 — foto 9"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Nova Santa Rita",
+          "uf": "RS",
+          "caminho": "cidades/nova-santa-rita/"
+        }
+      }
     },
     {
       "id": "1039",
@@ -7296,7 +7422,14 @@
           "legenda": "Um ótimo lugar para morar.",
           "alt": "Floresta dos platanos - 1039 — foto 9"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Nova Santa Rita",
+          "uf": "RS",
+          "caminho": "cidades/nova-santa-rita/"
+        }
+      }
     },
     {
       "id": "1038",
@@ -7436,7 +7569,14 @@
           "legenda": "Um ótimo lugar para morar.",
           "alt": "Floresta dos platanos — foto 9"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Nova Santa Rita",
+          "uf": "RS",
+          "caminho": "cidades/nova-santa-rita/"
+        }
+      }
     },
     {
       "id": "1037",
@@ -7601,7 +7741,14 @@
           "legenda": "Foto 15",
           "alt": "Casa térrea de 2 dormitórios sem condomínio no Niterói, Canoas — foto 15"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        }
+      }
     },
     {
       "id": "1036",
@@ -7743,7 +7890,14 @@
           "legenda": "Fachada",
           "alt": "Solar dos Imigrantes no bairro Nossa Senhora das Graças, Canoas — foto 9"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        }
+      }
     },
     {
       "id": "1035",
@@ -7838,7 +7992,14 @@
           "legenda": "IGARA | Lote esquina",
           "alt": "Terreno de esquina de 200 m² à venda no Igara, Canoas — foto 2"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        }
+      }
     },
     {
       "id": "1034",
@@ -7938,7 +8099,14 @@
           "legenda": "Vista do Galpão",
           "alt": "Galpão à venda em Niterói, Canoas | Estacionamento e acesso para caminhões — foto 4"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        }
+      }
     },
     {
       "id": "1033",
@@ -8047,7 +8215,14 @@
           "legenda": "Medidas 10x20",
           "alt": "Lote 200m² (10x20) por R$70.000 | Terreno a 650m da BR-386 em Nova Santa Rita — foto 7"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Nova Santa Rita",
+          "uf": "RS",
+          "caminho": "cidades/nova-santa-rita/"
+        }
+      }
     },
     {
       "id": "1032",
@@ -8156,7 +8331,14 @@
           "legenda": "Foto 7",
           "alt": "Lote 400m² (10x40) por R$120.000 | Terreno a 650m da BR-386 em Nova Santa Rita — foto 7"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Nova Santa Rita",
+          "uf": "RS",
+          "caminho": "cidades/nova-santa-rita/"
+        }
+      }
     },
     {
       "id": "1031",
@@ -8262,7 +8444,14 @@
           "legenda": "Playground",
           "alt": "Terreno plano de 250 m² à venda | Vale do Sol, Nova Santa Rita — foto 4"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Nova Santa Rita",
+          "uf": "RS",
+          "caminho": "cidades/nova-santa-rita/"
+        }
+      }
     },
     {
       "id": "1030",
@@ -8369,7 +8558,14 @@
           "legenda": "Foto 5",
           "alt": "Terreno de 1.909 m² à venda | 30 m de frente | Ideal para sítio próximo à cidade — foto 5"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Nova Santa Rita",
+          "uf": "RS",
+          "caminho": "cidades/nova-santa-rita/"
+        }
+      }
     },
     {
       "id": "1028",
@@ -8494,7 +8690,14 @@
           "legenda": "Foto 5",
           "alt": "Aura Legano | Terrenos em condomínio-clube | Nova Santa Rita — foto 5"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Nova Santa Rita",
+          "uf": "RS",
+          "caminho": "cidades/nova-santa-rita/"
+        }
+      }
     },
     {
       "id": "1027",
@@ -8505,7 +8708,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T01:51:09.757Z",
+      "atualizadoEm": "2026-12-11T20:03:37.388Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "NAU Marina & Moradas | Terrenos com acesso náutico em Osório",
@@ -8637,7 +8840,14 @@
           "legenda": "Foto 10",
           "alt": "NAU Marina & Moradas | Terrenos com acesso náutico em Osório — foto 10"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Osório",
+          "uf": "RS",
+          "caminho": "cidades/osorio/"
+        }
+      }
     },
     {
       "id": "1026",
@@ -8896,7 +9106,14 @@
           "legenda": "Suíte",
           "alt": "Grand Park Moinhos | 2 e 3 dormitórios e gardens | Canoas — foto 4"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        }
+      }
     },
     {
       "id": "1024",
@@ -9094,7 +9311,14 @@
           "legenda": "Foto 16",
           "alt": "Monet | 2 e 3 dormitórios com lazer no rooftop | Centro de Canoas — foto 16"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        }
+      }
     },
     {
       "id": "1021",
@@ -9242,7 +9466,14 @@
           "legenda": "Planta Final 02 e 03",
           "alt": "Mezzano Domingos Martins | 2 dormitórios com suíte e rooftop | Centro de Canoas — foto 12"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        }
+      }
     },
     {
       "id": "1019",
@@ -9622,7 +9853,14 @@
           "legenda": "Lavanderia",
           "alt": "Casa semimobiliada de 3 dormitórios e 100 m² | Centro de Nova Santa Rita — foto 24"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Nova Santa Rita",
+          "uf": "RS",
+          "caminho": "cidades/nova-santa-rita/"
+        }
+      }
     },
     {
       "id": "1017",
@@ -9825,7 +10063,14 @@
           "legenda": "Foto 23",
           "alt": "Reservas do Lago | Casa de 240 m² com 4 dormitórios | Nova Santa Rita — foto 23"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Nova Santa Rita",
+          "uf": "RS",
+          "caminho": "cidades/nova-santa-rita/"
+        }
+      }
     },
     {
       "id": "1016",
@@ -10066,7 +10311,14 @@
           "legenda": "Quadra de Tenis",
           "alt": "Reservas do Lago | Sobrado de 234 m² com 3 suítes | Nova Santa Rita — foto 29"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Nova Santa Rita",
+          "uf": "RS",
+          "caminho": "cidades/nova-santa-rita/"
+        }
+      }
     },
     {
       "id": "1015",
@@ -10316,7 +10568,14 @@
           "legenda": "Área Gourmet",
           "alt": "Sobrado com suíte master e piscina aquecida | Estância Velha, Canoas — foto 32"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        }
+      }
     },
     {
       "id": "1014",
@@ -10441,7 +10700,14 @@
           "legenda": "Sala e cozinha integrada + Sacada",
           "alt": "Mahara | Apartamento de 2 dormitórios com sacada e vaga coberta | Fátima, Canoas — foto 6"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        }
+      }
     },
     {
       "id": "1013",
@@ -10604,7 +10870,14 @@
           "legenda": "Foto 7",
           "alt": "Varandas Trend Living | Apartamentos de 2 e 3 Dormitórios com Suíte e Churrasqueira | Canoas — foto 7"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        }
+      }
     },
     {
       "id": "1010",
@@ -10615,7 +10888,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T02:03:14.127Z",
+      "atualizadoEm": "2026-12-11T20:03:07.876Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "Legano Multy - Loteamento",
@@ -10852,7 +11125,14 @@
           "legenda": "Foto 30",
           "alt": "Legano Multy - Loteamento — foto 30"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Nova Santa Rita",
+          "uf": "RS",
+          "caminho": "cidades/nova-santa-rita/"
+        }
+      }
     },
     {
       "id": "1009",
@@ -11070,7 +11350,14 @@
           "legenda": "Espaço Pet",
           "alt": "LINQ Your Place | 2 Dormitórios com Sacada e Churrasqueira no Igara – Canoas | Parcelas a partir de R$ 1.800/mês — foto 19"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        }
+      }
     },
     {
       "id": "1008",
@@ -11454,7 +11741,14 @@
           "legenda": "Foto 11",
           "alt": "Varandas Trend Living — foto 11"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        }
+      }
     },
     {
       "id": "1006",
@@ -11649,7 +11943,14 @@
           "legenda": "Foto 22",
           "alt": "𝗥𝗘𝗦𝗜𝗗𝗘𝗡𝗖𝗜𝗔𝗟 𝗟𝗔𝗦 𝗣𝗔𝗟𝗠𝗔𝗦 𝗖𝗔𝗡𝗢𝗔𝗦 | Mato Grande | Canoas | Baliza — foto 22"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        }
+      }
     },
     {
       "id": "1005",
@@ -11843,7 +12144,14 @@
           "legenda": "Unidade 47m²",
           "alt": "2 dormitórios | 47m²"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        }
+      }
     },
     {
       "id": "1003",
@@ -11992,7 +12300,14 @@
           "legenda": "Área arborizada no condomínio",
           "alt": "ORA Lottici - 2 e 3 Dormitórios — foto 9"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        }
+      }
     },
     {
       "id": "1001",
@@ -12003,7 +12318,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T01:16:26.739Z",
+      "atualizadoEm": "2026-12-11T20:02:38.358Z",
       "tipo": "Apartamento",
       "condicao": "Usado",
       "titulo": "MY HOUSE - OLARIA 2 DORMITÓRIOS",
@@ -12121,7 +12436,14 @@
           "legenda": "Cozinha",
           "alt": "MY HOUSE - OLARIA 2 DORMITÓRIOS — foto 9"
         }
-      ]
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        }
+      }
     }
   ]
 }
