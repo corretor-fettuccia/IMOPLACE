@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-11T01:37:00.493337+00:00",
+  "geradoEm": "2026-12-11T01:41:46.211671+00:00",
   "total": 59,
   "imoveis": [
     {
@@ -6523,7 +6523,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-02T19:52:55.763Z",
+      "atualizadoEm": "2026-12-11T01:37:58.441Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "Paradis Canoas | Lotes a partir de 200 m² em bairro planejado (cópia)",
@@ -6572,7 +6572,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -6650,7 +6650,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-02T19:54:05.980Z",
+      "atualizadoEm": "2026-12-11T01:38:49.125Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "Paradis Canoas | Lotes a partir de 200 m² em bairro planejado",
@@ -6699,7 +6699,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -6777,7 +6777,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-02T17:06:27.580Z",
+      "atualizadoEm": "2026-12-11T01:39:42.002Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "Floresta dos platanos - 1041",
@@ -6829,7 +6829,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -6917,7 +6917,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-02T17:07:20.641Z",
+      "atualizadoEm": "2026-12-11T01:40:31.621Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "Floresta dos platanos - 1040",
@@ -6969,7 +6969,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
@@ -7057,7 +7057,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-02T17:07:55.218Z",
+      "atualizadoEm": "2026-12-11T01:41:23.846Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "Floresta dos platanos - 1039",
@@ -7109,7 +7109,7 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
+        "google": true,
         "meta": false,
         "disponibilidade": "in_stock"
       },
