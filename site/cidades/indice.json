@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-12T00:50:35+00:00",
+  "geradoEm": "2026-12-12T00:52:42+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -7,7 +7,7 @@
       "tipo": "cidade",
       "imoveis": 29,
       "indexar": true,
-      "lastmod": "2026-12-12T00:46:44+00:00"
+      "lastmod": "2026-12-12T00:51:12+00:00"
     },
     {
       "caminho": "cidades/canoas/centro/",
@@ -56,7 +56,7 @@
       "tipo": "bairro",
       "imoveis": 3,
       "indexar": true,
-      "lastmod": "2026-12-12T00:44:16+00:00"
+      "lastmod": "2026-12-12T00:51:12+00:00"
     },
     {
       "caminho": "cidades/canoas/nossa-senhora-das-gracas/",
@@ -203,7 +203,7 @@
       "tipo": "cidade",
       "imoveis": 1,
       "indexar": false,
-      "lastmod": "2026-12-11T20:12:18+00:00"
+      "lastmod": "2026-12-12T00:52:30+00:00"
     }
   ],
   "links": {
