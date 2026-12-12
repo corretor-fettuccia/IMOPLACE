@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-12T00:48:00+00:00",
+  "geradoEm": "2026-12-12T00:50:35+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -84,14 +84,14 @@
       "tipo": "cidade",
       "imoveis": 14,
       "indexar": true,
-      "lastmod": "2026-12-11T21:23:15+00:00"
+      "lastmod": "2026-12-12T00:48:01+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/caju/",
       "tipo": "bairro",
       "imoveis": 4,
       "indexar": true,
-      "lastmod": "2026-12-11T21:09:49+00:00"
+      "lastmod": "2026-12-12T00:48:01+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/centro/",
@@ -112,14 +112,14 @@
       "tipo": "cidade",
       "imoveis": 1,
       "indexar": false,
-      "lastmod": "2026-12-11T20:11:46+00:00"
+      "lastmod": "2026-12-12T00:49:25+00:00"
     },
     {
       "caminho": "cidades/osorio/palmital/",
       "tipo": "bairro",
       "imoveis": 1,
       "indexar": false,
-      "lastmod": "2026-12-11T20:11:46+00:00"
+      "lastmod": "2026-12-12T00:49:25+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/",
