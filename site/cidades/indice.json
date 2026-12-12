@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-12T01:48:45+00:00",
+  "geradoEm": "2026-12-12T01:53:18+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -7,7 +7,7 @@
       "tipo": "cidade",
       "imoveis": 30,
       "indexar": true,
-      "lastmod": "2026-12-12T01:47:38+00:00"
+      "lastmod": "2026-12-12T01:52:18+00:00"
     },
     {
       "caminho": "cidades/canoas/centro/",
@@ -21,7 +21,7 @@
       "tipo": "bairro",
       "imoveis": 5,
       "indexar": true,
-      "lastmod": "2026-12-12T01:47:38+00:00"
+      "lastmod": "2026-12-12T01:52:18+00:00"
     },
     {
       "caminho": "cidades/canoas/fatima/",

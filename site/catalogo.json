@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-12T01:48:45.918309+00:00",
+  "geradoEm": "2026-12-12T01:53:18.398181+00:00",
   "total": 60,
   "imoveis": [
     {
@@ -13,7 +13,7 @@
       "destaque": true,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-12T01:47:38.115Z",
+      "atualizadoEm": "2026-12-12T01:52:18.632Z",
       "tipo": "Apartamento",
       "condicao": "Na planta",
       "titulo": "MRV - Porto Chardonnay | Apartamento | Varanda ou área privativa | Estância Velha | Canoas",
@@ -30,7 +30,7 @@
         "lat": null,
         "lng": null
       },
-      "preco": null,
+      "preco": 239900.0,
       "condominio": null,
       "iptuAnual": null,
       "financiamento": true,
