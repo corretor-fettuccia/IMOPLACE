@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-11T21:24:25+00:00",
+  "geradoEm": "2026-12-12T00:43:51+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -7,14 +7,14 @@
       "tipo": "cidade",
       "imoveis": 29,
       "indexar": true,
-      "lastmod": "2026-12-11T21:09:46+00:00"
+      "lastmod": "2026-12-12T00:42:48+00:00"
     },
     {
       "caminho": "cidades/canoas/centro/",
       "tipo": "bairro",
       "imoveis": 4,
       "indexar": true,
-      "lastmod": "2026-12-11T20:04:54+00:00"
+      "lastmod": "2026-12-12T00:42:48+00:00"
     },
     {
       "caminho": "cidades/canoas/estancia-velha/",
@@ -49,7 +49,7 @@
       "tipo": "bairro",
       "imoveis": 2,
       "indexar": false,
-      "lastmod": "2026-12-11T21:09:44+00:00"
+      "lastmod": "2026-12-11T21:35:10+00:00"
     },
     {
       "caminho": "cidades/canoas/niteroi/",
