@@ -1,13 +1,13 @@
 {
-  "geradoEm": "2026-12-12T01:54:52+00:00",
+  "geradoEm": "2026-12-12T02:11:16+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
       "caminho": "cidades/canoas/",
       "tipo": "cidade",
-      "imoveis": 30,
+      "imoveis": 31,
       "indexar": true,
-      "lastmod": "2026-12-12T01:52:18+00:00"
+      "lastmod": "2026-12-12T02:10:12+00:00"
     },
     {
       "caminho": "cidades/canoas/centro/",
@@ -78,6 +78,13 @@
       "imoveis": 3,
       "indexar": true,
       "lastmod": "2026-12-12T00:46:44+00:00"
+    },
+    {
+      "caminho": "cidades/canoas/rio-branco/",
+      "tipo": "bairro",
+      "imoveis": 1,
+      "indexar": false,
+      "lastmod": "2026-12-12T02:10:12+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/",
@@ -292,6 +299,17 @@
         "nome": "Nova Santa Rita",
         "uf": "RS",
         "caminho": "cidades/nova-santa-rita/"
+      }
+    },
+    "mrv-porto-dos-lirios-rio-branco-canoas-1071": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Rio Branco",
+        "caminho": "cidades/canoas/rio-branco/"
       }
     },
     "terreno-financiavel-225m2-mato-grande-canoas-1069": {

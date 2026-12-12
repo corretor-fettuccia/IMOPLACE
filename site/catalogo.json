@@ -1,8 +1,8 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-12T01:54:52.991954+00:00",
-  "total": 60,
+  "geradoEm": "2026-12-12T02:11:16.736435+00:00",
+  "total": 61,
   "imoveis": [
     {
       "id": "1070",
@@ -4572,6 +4572,164 @@
           "nome": "Nova Santa Rita",
           "uf": "RS",
           "caminho": "cidades/nova-santa-rita/"
+        }
+      }
+    },
+    {
+      "id": "1071",
+      "codigo": "mrv-porto-dos-lirios-rio-branco-canoas-1071",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/mrv-porto-dos-lirios-rio-branco-canoas-1071/",
+      "destaque": false,
+      "tag": "",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-12T02:10:12.532Z",
+      "tipo": "Apartamento",
+      "condicao": "Na planta",
+      "titulo": "MRV - Apartamento 2 dormitórios | Churrasqueira e pet place | Rio Branco | Canoas",
+      "descricao": "Imoplace Vende | MRV - Porto dos Lírios - Lançamento em Canoas: seu primeiro apartamento no bairro Rio Branco, com subsídio de até R$ 55 mil pelo Minha Casa, Minha Vida!\n\nConheça o Residencial Porto dos Lírios, novo lançamento da MRV com apartamentos de 2 dormitórios, projetados para quem busca conforto, segurança e qualidade de vida e quer sair do aluguel.\n\nLocalizado na Rua Boa Esperança, 2115, no bairro Rio Branco, em Canoas, o empreendimento une tranquilidade e praticidade, com espaços de convivência e lazer para toda a família.\n\nSeu apartamento, do seu jeito!\n\nConheça os detalhes da planta:\n✔ Apartamentos de 2 dormitórios\n✔ Planta de referência com 38,40 m²\n✔ Sala, cozinha e banheiro com ambientes funcionais\n✔ Unidades térreas e em andares (consulte disponibilidade)\n✔ Previsão para ar-condicionado\n✔ Piso cerâmico na cozinha e no banheiro\n✔ Tanque em louça\n✔ Previsão para medição individualizada de água e gás\n✔ Dispositivos economizadores de água e energia\n\nMais praticidade para sua rotina e liberdade para transformar cada ambiente no seu novo lar.\n\n🌴 Lazer para aproveitar sem sair de casa!\n\nNo Porto dos Lírios, as crianças têm espaço para brincar e a família tem onde reunir os amigos:\n✔ Churrasqueira\n✔ Playground\n✔ Pet Place\n✔ Espaço Fogueira\n✔ Bicicletário descoberto\n✔ Coleta seletiva\n\n📍 Localização em Canoas\n\nNo bairro Rio Branco, o Porto dos Lírios oferece fácil acesso a parques, escolas, comércios e centros de saúde, com tudo o que você precisa ao seu alcance no dia a dia.\n\nFacilidades para conquistar seu apartamento!\n✔ Enquadramento no Minha Casa, Minha Vida\n✔ Subsídios de até R$ 55.000,00, conforme enquadramento\n✔ Possibilidade de utilização do FGTS\n✔ Parcelas que cabem no seu bolso e facilidades de pagamento da MRV\n✔ Atendimento para simulação e composição de renda\n\nDescubra as condições disponíveis para o seu perfil e conheça as possibilidades de conquistar seu apartamento MRV!\n📲 Quero conhecer o Porto dos Lírios!\n\nFale com nossos consultores e receba informações sobre plantas, unidades disponíveis, condições comerciais e simulação de financiamento.\n\nImoplace | Atendimento imobiliário – CRECI 083599-F\n\nInformações e imagens ilustrativas conforme materiais comerciais do empreendimento. Metragens, vagas, características, disponibilidade e condições de financiamento variam conforme a unidade e documentação contratual. Subsídios do Minha Casa, Minha Vida, uso do FGTS e aprovação de crédito dependem do enquadramento e das regras vigentes. Consulte as condições atualizadas.",
+      "seo": {
+        "titulo": "MRV Porto dos Lírios | Apto 2 dorm | Rio Branco | Canoas",
+        "descricao": "Lançamento MRV com 2 dormitórios, churrasqueira, playground e pet place. Subsídio de até R$ 55 mil no Minha Casa Minha Vida. Rio Branco, Canoas-RS"
+      },
+      "localizacao": {
+        "bairro": "Rio Branco",
+        "cidade": "Canoas",
+        "uf": "RS",
+        "endereco": "Rua Boa Esperança, 2115, no bairro Rio Branco",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 220990.0,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": true,
+      "permuta": false,
+      "documentacaoEmDia": true,
+      "dormitorios": 2.0,
+      "suites": null,
+      "banheiros": 1.0,
+      "vagas": null,
+      "areaTotal": 38.4,
+      "areaUtil": 38.4,
+      "comodidades": [
+        "Churrasqueira",
+        "Aceita pets",
+        "Playground"
+      ],
+      "caracteristicasImovel": [
+        "2 dormitórios",
+        "Sala",
+        "Cozinha",
+        "Banheiro social",
+        "Previsão para ar-condicionado",
+        "Tanque em louça",
+        "Piso cerâmico na cozinha e banheiro",
+        "Previsão para medição individualizada de água e gás",
+        "Dispositivos economizadores de água e energia"
+      ],
+      "caracteristicasCondominio": [
+        "Churrasqueira",
+        "Playground",
+        "Pet Place",
+        "Espaço Fogueira",
+        "Bicicletário descoberto",
+        "Coleta seletiva"
+      ],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": true,
+        "meta": false,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "lancamento",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G2",
+          "nome": "Condomínio de apartamento",
+          "tipo": "Condomínio",
+          "titulo": "Condomínio de apartamento"
+        },
+        {
+          "id": "G10",
+          "nome": "MRV",
+          "tipo": "Outro",
+          "titulo": ""
+        }
+      ],
+      "unidade": "",
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-11T23:40:00-03:00"
+      },
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/mrv-porto-dos-lirios-rio-branco-canoas-1071/imagens/porto-dos-lirios-interna-living-ib3f0da9cd8.v1.webp",
+          "legenda": "Foto 1",
+          "alt": "MRV - Apartamento 2 dormitórios | Churrasqueira e pet place | Rio Branco | Canoas — foto 1"
+        },
+        {
+          "arquivo": "imoveis/mrv-porto-dos-lirios-rio-branco-canoas-1071/imagens/porto-dos-lirios-interna-area-privativa-i46cb98810c.v1.webp",
+          "legenda": "Foto 2",
+          "alt": "MRV - Apartamento 2 dormitórios | Churrasqueira e pet place | Rio Branco | Canoas — foto 2"
+        },
+        {
+          "arquivo": "imoveis/mrv-porto-dos-lirios-rio-branco-canoas-1071/imagens/porto-dos-lirios-interna-quarto-menor-ifbf6572ebf.v1.webp",
+          "legenda": "Foto 3",
+          "alt": "MRV - Apartamento 2 dormitórios | Churrasqueira e pet place | Rio Branco | Canoas — foto 3"
+        },
+        {
+          "arquivo": "imoveis/mrv-porto-dos-lirios-rio-branco-canoas-1071/imagens/porto-dos-lrios-ppc-guarita07053473-69a0-i0a9bb7870c.v1.webp",
+          "legenda": "Foto 4",
+          "alt": "MRV - Apartamento 2 dormitórios | Churrasqueira e pet place | Rio Branco | Canoas — foto 4"
+        },
+        {
+          "arquivo": "imoveis/mrv-porto-dos-lirios-rio-branco-canoas-1071/imagens/porto-dos-lrios-ppc-espaco-fogode20e823--i3bc055ac9b.v1.webp",
+          "legenda": "Foto 5",
+          "alt": "MRV - Apartamento 2 dormitórios | Churrasqueira e pet place | Rio Branco | Canoas — foto 5"
+        },
+        {
+          "arquivo": "imoveis/mrv-porto-dos-lirios-rio-branco-canoas-1071/imagens/porto-dos-lirios-ppc-gourmet-i862fd4d6df.v1.webp",
+          "legenda": "Foto 6",
+          "alt": "MRV - Apartamento 2 dormitórios | Churrasqueira e pet place | Rio Branco | Canoas — foto 6"
+        },
+        {
+          "arquivo": "imoveis/mrv-porto-dos-lirios-rio-branco-canoas-1071/imagens/porto-dos-lirios-ppc-pet-place-i5c8a0c7b8a.v1.webp",
+          "legenda": "Foto 7",
+          "alt": "MRV - Apartamento 2 dormitórios | Churrasqueira e pet place | Rio Branco | Canoas — foto 7"
+        },
+        {
+          "arquivo": "imoveis/mrv-porto-dos-lirios-rio-branco-canoas-1071/imagens/porto-dos-lirios-implantacao-3g-geral-01-ic6b2c4c660.v1.webp",
+          "legenda": "Foto 8",
+          "alt": "MRV - Apartamento 2 dormitórios | Churrasqueira e pet place | Rio Branco | Canoas — foto 8"
+        },
+        {
+          "arquivo": "imoveis/mrv-porto-dos-lirios-rio-branco-canoas-1071/imagens/101410-porto-dos-lirios-img-aerea-ib2ee4269a1.v1.webp",
+          "legenda": "Foto 9",
+          "alt": "MRV - Apartamento 2 dormitórios | Churrasqueira e pet place | Rio Branco | Canoas — foto 9"
+        }
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        },
+        "bairro": {
+          "nome": "Rio Branco",
+          "caminho": "cidades/canoas/rio-branco/"
         }
       }
     },
