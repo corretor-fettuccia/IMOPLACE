@@ -1,13 +1,13 @@
 {
-  "geradoEm": "2026-12-12T00:52:42+00:00",
+  "geradoEm": "2026-12-12T01:48:45+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
       "caminho": "cidades/canoas/",
       "tipo": "cidade",
-      "imoveis": 29,
+      "imoveis": 30,
       "indexar": true,
-      "lastmod": "2026-12-12T00:51:12+00:00"
+      "lastmod": "2026-12-12T01:47:38+00:00"
     },
     {
       "caminho": "cidades/canoas/centro/",
@@ -19,9 +19,9 @@
     {
       "caminho": "cidades/canoas/estancia-velha/",
       "tipo": "bairro",
-      "imoveis": 4,
+      "imoveis": 5,
       "indexar": true,
-      "lastmod": "2026-12-11T21:09:43+00:00"
+      "lastmod": "2026-12-12T01:47:38+00:00"
     },
     {
       "caminho": "cidades/canoas/fatima/",
@@ -207,6 +207,17 @@
     }
   ],
   "links": {
+    "mrv-porto-chardonnay-estancia-velha-canoas-1070": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Estância Velha",
+        "caminho": "cidades/canoas/estancia-velha/"
+      }
+    },
     "apartamento-243m2-vista-guaiba-petropolis-1062": {
       "cidade": {
         "nome": "Porto Alegre",
