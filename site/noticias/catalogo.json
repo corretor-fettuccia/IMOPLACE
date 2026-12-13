@@ -761,19 +761,30 @@
       "resumo": "A faixa de renda segue regras nacionais, mas a localização do imóvel pode mudar o teto de financiamento nas Faixas 1 e 2.",
       "corpo": "Você sabia que uma família pode continuar na mesma faixa de renda do Minha Casa Minha Vida ao procurar imóvel em outra cidade e, ainda assim, encontrar outro limite de preço para financiar? Isso importa principalmente nas Faixas 1 e 2 da linha financiada.\n\n## O que muda de uma cidade para outra?\nAs faixas de renda seguem regras nacionais. Já o teto do imóvel para as Faixas 1 e 2 varia conforme a localização. Segundo o Ministério das Cidades, os limites vão de R$ 210 mil a R$ 275 mil para famílias com renda mensal bruta de até R$ 5 mil, conforme a tabela vigente consultada em 6 de dezembro de 2026. O Agente Operador do FGTS pode atualizar a tabela a partir de dados populacionais do IBGE.\n\n## E na prática, entre Nova Santa Rita e Porto Alegre?\nSe você está pesquisando imóveis nas duas cidades, consulte o enquadramento do endereço de cada imóvel na tabela vigente. O porte populacional ajuda a entender a classificação, mas comparar só o número de moradores ou a densidade das duas cidades não permite deduzir o teto. Uma casa que cabe no orçamento também precisa caber nas regras de enquadramento do imóvel.\n\n## O subsídio também muda?\nO desconto depende da renda familiar e das regras aplicáveis à operação. O próprio teto de subsídio do programa pode variar por região. Para saber quanto faz diferença na entrada ou no valor financiado, simule cada imóvel com a mesma renda familiar e compare o desconto e as condições. Se houver contrapartida estadual ou municipal, ela também pode mudar a conta.\n\n[Consulte os limites de enquadramento por município na página do Ministério das Cidades](https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/habitacao/programa-minha-casa-minha-vida/mcmv-fgts).\n\nLeia também: [Selic mantida, bancos sobem os juros. E o Minha Casa Minha Vida, como fica?](https://imoplace.com.br/noticias/selic-mantida-bancos-sobem-juros-minha-casa-minha-vida-n6058630041fb/)\n\nFoto de capa: Porto Alegre, Pedu0303, Wikimedia Commons (CC0).",
       "categoria": "Financiamento",
-      "tags": [],
-      "autor": "Imoplace",
+      "tags": [
+        "minha casa minha vida",
+        "MCMV",
+        "teto do imóvel",
+        "faixa 1",
+        "faixa 2",
+        "enquadramento por município",
+        "subsídio FGTS",
+        "financiamento habitacional",
+        "Nova Santa Rita",
+        "Porto Alegre"
+      ],
+      "autor": "Roberto de Paula Fettuccia",
       "capa": "https://commons.wikimedia.org/wiki/Special:FilePath/Skyline_Porto_Alegre,_Rio_Grande_do_Sul_2026.jpg",
       "capaAlt": "Vista urbana de Porto Alegre, no Rio Grande do Sul",
-      "seoTitulo": "Minha Casa Minha Vida é igual em todas as cidades? Entenda sobre",
-      "seoDescricao": "A faixa de renda segue regras nacionais, mas a localização do imóvel pode mudar o teto de financiamento nas Faixas 1 e 2.",
+      "seoTitulo": "Minha Casa Minha Vida: teto do imóvel muda por cidade",
+      "seoDescricao": "A faixa de renda do Minha Casa Minha Vida é nacional, mas o teto do imóvel nas Faixas 1 e 2 varia por cidade, de R$ 210 mil a R$ 275 mil. Veja como consultar.",
       "publicadoEm": "2026-12-06T12:11:28.874Z",
-      "atualizadoEm": "2026-12-08T01:00:53.261Z",
-      "versao": 2,
+      "atualizadoEm": "2026-12-13T02:15:14.082Z",
+      "versao": 3,
       "video": {
         "gerar": true,
         "quando": "agendado",
-        "agendadoEm": "2027-01-07T20:17:00-03:00"
+        "agendadoEm": "2027-01-14T07:00:00-03:00"
       }
     },
     {
