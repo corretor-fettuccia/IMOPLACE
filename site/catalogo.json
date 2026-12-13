@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-13T00:35:24.926493+00:00",
+  "geradoEm": "2026-12-13T01:58:09.062491+00:00",
   "total": 61,
   "imoveis": [
     {
@@ -11381,7 +11381,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-13T00:34:26.824Z",
+      "atualizadoEm": "2026-12-13T01:57:14.746Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "Legano Multy - Nova Santa Rita - RS",
@@ -11465,7 +11465,18 @@
         "quando": "",
         "agendadoEm": ""
       },
-      "midias": [],
+      "midias": [
+        {
+          "tipo": "iframe",
+          "url": "https://corretor-fettuccia.github.io/PDI/legano-multy/",
+          "titulo": "Implantação Legano Multy",
+          "descricao": "",
+          "ordem": 1.0,
+          "visivel": true,
+          "proporcao": "",
+          "capa": ""
+        }
+      ],
       "links_externos": [],
       "imagens": [
         {
