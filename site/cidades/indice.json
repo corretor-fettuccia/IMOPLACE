@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-13T00:18:06+00:00",
+  "geradoEm": "2026-12-13T00:35:24+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -91,7 +91,7 @@
       "tipo": "cidade",
       "imoveis": 14,
       "indexar": true,
-      "lastmod": "2026-12-13T00:17:10+00:00"
+      "lastmod": "2026-12-13T00:34:26+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/caju/",
@@ -761,7 +761,7 @@
         "caminho": "cidades/canoas/nossa-senhora-das-gracas/"
       }
     },
-    "leganomulty-novasantarita-1010": {
+    "legano-multy-nova-santa-rita-1010": {
       "cidade": {
         "nome": "Nova Santa Rita",
         "uf": "RS",
