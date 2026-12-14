@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-13T01:58:09.062491+00:00",
+  "geradoEm": "2026-12-14T15:01:44.836942+00:00",
   "total": 61,
   "imoveis": [
     {
@@ -4742,14 +4742,14 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T21:35:10.165Z",
+      "atualizadoEm": "2026-12-14T15:00:33.536Z",
       "tipo": "Terreno",
       "condicao": "Usado",
       "titulo": "Terreno para construção financiada, com 225 m² no Mato Grande, Canoas.",
       "descricao": "Imoplace vende – Terreno murado à venda no bairro Mato Grande, em Canoas/RS, no loteamento Residencial Central Park.\n\nSão 225 m², com 11,25 metros de frente e 20 metros de profundidade, portão metálico e estruturas remanescentes no local.\n\nExcelente oportunidade para quem deseja construir a casa própria, com possibilidade de financiamento bancário na modalidade de Aquisição de Terreno e Construção pelo programa Minha Casa, Minha Vida.\n\nAqui a grande oportunidade é ter um imóvel sem dividir pátio com mais ninguém, se você valoriza \n\n## Detalhes do terreno\n- Área total: 225 m²;\n- Frente: 11,25 metros;\n- Profundidade: 20 metros;\n- Terreno murado;\n- Portão metálico;\n- Possibilidade de aquisição de terreno e construção financiada pelo Minha Casa, Minha Vida.\n\n## Localização\n- Próximo a farmácias;\n- Próximo a pontos de ônibus;\n- Próximo a supermercados;\n- Próximo à rede pública de ensino;\n- Próximo a unidade de saúde da rede municipal.\n\n## Aquisição de Terreno e Construção: uma excelente opção!\nJá pensou em construir sua casa do seu jeito, financiando o terreno e a construção em um único contrato?\n\nA modalidade de Aquisição de Terreno e Construção (ATC) permite financiar simultaneamente a compra do terreno e a construção da residência, sem a necessidade de adquirir previamente o lote com recursos próprios.\n\n## Como funciona?\nO comprador escolhe o terreno e desenvolve um projeto residencial de acordo com suas necessidades e capacidade financeira. Após a aprovação do crédito, do projeto e da documentação, os recursos destinados à construção são liberados conforme a evolução da obra e o cronograma aprovado pela instituição financeira.\n\n## Quais são as vantagens?\n- Financiamento do terreno e da construção em um único contrato;\n- Liberdade para personalizar o projeto arquitetônico;\n- Possibilidade de utilização do saldo do FGTS;\n- Possibilidade de subsídio pelo Minha Casa, Minha Vida, conforme enquadramento;\n- Escolha dos acabamentos e da distribuição dos ambientes;\n- Possibilidade de construir uma residência individual, não geminada;\n- Planejamento da construção de acordo com o orçamento familiar.\n\nDiferentemente da aquisição de um imóvel pronto, essa modalidade proporciona maior liberdade para construir uma residência que realmente atenda às necessidades da sua família.\nMais do que comprar um terreno, você pode conquistar uma casa planejada especialmente para você.\nConte com assessoria especializada em financiamento imobiliário e na modalidade de Aquisição de Terreno e Construção.\nEntre em contato para mais informações, análise de viabilidade e simulação de financiamento.\n\nFinanciamento sujeito à análise de crédito, avaliação do imóvel, aprovação do projeto e regras vigentes da instituição financeira.",
       "seo": {
         "titulo": "Terreno financiável de 225 m² no Mato Grande | Canoas",
-        "descricao": "Terreno murado de 225 m² no Mato Grande, Canoas/RS, por R$ 120 mil. Frente de 11,25 m, portão metálico e possibilidade de financiamento."
+        "descricao": "Terreno murado de 225 m² no Mato Grande, Canoas/RS, por R$ 127.200 mil. Frente de 11,25 m, portão metálico e possibilidade de financiamento."
       },
       "localizacao": {
         "bairro": "Mato Grande",
@@ -4808,8 +4808,9 @@
       "unidade": "",
       "video": {
         "gerar": true,
-        "quando": "agora",
-        "agendadoEm": ""
+        "quando": "agendado",
+        "agendadoEm": "2026-12-14T12:05:00-03:00",
+        "narracao2": "Cansou de dividir espaço no condomínio? Que tal um pátio só seu? No Mato Grande, em Canoas, você pode financiar o terreno e a construção da sua casa juntos pelo Minha Casa Minha Vida. Me chama pra simular."
       },
       "midias": [
         {
