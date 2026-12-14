@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-14T15:01:44.836942+00:00",
+  "geradoEm": "2026-12-14T15:15:23.295091+00:00",
   "total": 61,
   "imoveis": [
     {
@@ -4742,7 +4742,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-14T15:00:33.536Z",
+      "atualizadoEm": "2026-12-14T15:14:13.850Z",
       "tipo": "Terreno",
       "condicao": "Usado",
       "titulo": "Terreno para construção financiada, com 225 m² no Mato Grande, Canoas.",
@@ -4808,8 +4808,8 @@
       "unidade": "",
       "video": {
         "gerar": true,
-        "quando": "agendado",
-        "agendadoEm": "2026-12-14T12:05:00-03:00",
+        "quando": "agora",
+        "agendadoEm": "",
         "narracao2": "Cansou de dividir espaço no condomínio? Que tal um pátio só seu? No Mato Grande, em Canoas, você pode financiar o terreno e a construção da sua casa juntos pelo Minha Casa Minha Vida. Me chama pra simular."
       },
       "midias": [

@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-14T15:01:44+00:00",
+  "geradoEm": "2026-12-14T15:15:23+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -7,7 +7,7 @@
       "tipo": "cidade",
       "imoveis": 31,
       "indexar": true,
-      "lastmod": "2026-12-14T15:00:33+00:00"
+      "lastmod": "2026-12-14T15:14:13+00:00"
     },
     {
       "caminho": "cidades/canoas/centro/",
@@ -49,7 +49,7 @@
       "tipo": "bairro",
       "imoveis": 2,
       "indexar": false,
-      "lastmod": "2026-12-14T15:00:33+00:00"
+      "lastmod": "2026-12-14T15:14:13+00:00"
     },
     {
       "caminho": "cidades/canoas/niteroi/",
