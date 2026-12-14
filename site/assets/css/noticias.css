@@ -74,3 +74,5 @@
 .rel-mini-rotulo{color:#142943}
 .rel-mini-ver{background:#142943}
 @media(max-width:640px){.rel-mini{border-radius:0}.rel-mini-foto{border-radius:0}}
+
+.news-hero h1 .news-kicker{display:block;margin:0 0 14px;line-height:1.5;letter-spacing:.14em}

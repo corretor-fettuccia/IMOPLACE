@@ -308,6 +308,62 @@ def indexacao_home(site, conf):
     gravar(home, novo)
 
 
+HOME_DESTAQUES = 12   # igual ao "Exibir 12 imóveis" padrão da home
+
+
+def _ordem_home(entradas):
+    """Mesma ordem padrão do home.js ("Mais relevantes"): destaque primeiro, depois disponível > indisponível > vendido."""
+    pos = {'in_stock': 0, 'out_of_stock': 1, 'sold': 2}
+    lista = sorted(entradas, key=lambda e: -int(bool(e.get('destaque'))))
+    return sorted(lista, key=lambda e: pos.get(paginas.disponibilidade(e), 0))
+
+
+def _bloco(txt, nome, conteudo):
+    """Troca o trecho entre <!--imoplace:nome--> e <!--/imoplace:nome-->; devolve o texto sem mudança se faltar marcador."""
+    ini, fim = f'<!--imoplace:{nome}-->', f'<!--/imoplace:{nome}-->'
+    a, b = txt.find(ini), txt.find(fim)
+    if a < 0 or b < a:
+        return txt
+    return txt[:a + len(ini)] + conteudo + txt[b:]
+
+
+def home_estatica(site, entradas, conf):
+    """5.3.0 SEO: a home já sai do servidor com os imóveis em destaque e os links das páginas de cidade.
+
+    O home.js continua igual (filtros, paginação); ele só substitui estes cards quando o catálogo carrega.
+    Assim o Google encontra os anúncios e as cidades no HTML, sem depender de JavaScript.
+    """
+    home = site / 'index.html'
+    if not home.is_file():
+        return
+    import localidades
+    txt = home.read_text(encoding='utf-8')
+    ordem = _ordem_home(entradas)
+    total = len(entradas)
+    cards = ''.join(localidades._card(e) for e in ordem[:HOME_DESTAQUES])
+    txt = _bloco(txt, 'destaques', cards)
+    txt = _bloco(txt, 'contagem', f'{total} {"imóvel" if total == 1 else "imóveis"}')
+    # Cidades: só as que têm página no ar, com a contagem de imóveis disponíveis.
+    existentes = localidades.paginas_existentes(site)
+    cidades = {}
+    for e in entradas:
+        c = (e.get('paginasLocal') or {}).get('cidade')
+        if not c or c.get('caminho') not in existentes or paginas.disponibilidade(e) == 'sold':
+            continue
+        cidades.setdefault(c['caminho'], {'nome': c['nome'], 'uf': c.get('uf') or '', 'n': 0})['n'] += 1
+    if cidades:
+        itens = ''.join(f'<li><a href="/{paginas.h(cam)}">Imóveis em {paginas.h(c["nome"])} <span>{c["n"]}</span></a></li>'
+                        for cam, c in sorted(cidades.items(), key=lambda x: (-x[1]['n'], localidades.chave(x[1]['nome']))))
+        bloco = ('<section class="home-cidades" aria-labelledby="home-cidades-t"><h2 id="home-cidades-t">Imóveis à venda por cidade</h2>'
+                 '<p>Veja todos os imóveis de cada cidade, com os bairros e as faixas de preço.</p>'
+                 f'<ul>{itens}</ul></section>')
+    else:
+        bloco = ''
+    txt = _bloco(txt, 'cidades', bloco)
+    gravar(home, txt)
+    log('site', f'home: {min(total, HOME_DESTAQUES)} imóvel(is) e {len(cidades)} cidade(s) no HTML')
+
+
 def _lastmod(*valores):
     """Data W3C da alteração mais recente (para <lastmod>); vazio se nenhuma data válida."""
     datas = []

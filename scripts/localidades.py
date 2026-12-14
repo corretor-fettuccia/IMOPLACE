@@ -173,8 +173,16 @@ def _card(e):
             f'<div class="sl on">{img}</div></div><div class="body"><div class="price">{preco}</div>'
             f'<a class="title" href="/imoveis/{h(e["codigo"])}/">{h(e.get("tipo"))} · {h(e["titulo"])}</a>'
             f'<div class="where">{h(paginas.local(e))}</div>'
-            f'<div class="specs"><span><b>{v(e.get("dormitorios"))}</b> dorm.</span><span><b>{v(e.get("banheiros"))}</b> banh.</span>'
-            f'<span><b>{v(e.get("vagas"))}</b> vagas</span><span><b>{v(e.get("areaTotal"))}</b> m²</span></div></div></article>')
+            f'<div class="specs">{especs(e, v)}</div></div></article>')
+
+
+def especs(e, v):
+    """Specs do card; terreno mostra só a área (5.3.0)."""
+    area = f'<span><b>{v(e.get("areaTotal"))}</b> m²</span>'
+    if paginas.sem_comodos(e):
+        return area
+    return (f'<span><b>{v(e.get("dormitorios"))}</b> dorm.</span><span><b>{v(e.get("banheiros"))}</b> banh.</span>'
+            f'<span><b>{v(e.get("vagas"))}</b> vagas</span>' + area)
 
 
 def _tipos(lista):

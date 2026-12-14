@@ -123,7 +123,8 @@ const params=new URLSearchParams(location.search);
 if (params.get('categoria')==='lancamento') tab='lancamento';
 if (params.get('codigo')) $('#cod').value=params.get('codigo').replace(/\D/g,'');
 tabs.forEach(btn=>btn.setAttribute('aria-selected',String(btn.dataset.tab===tab)));
-grid.innerHTML='<p class="empty-state">Carregando imóveis...</p>';
+/* 5.3.0: a home já vem com os destaques no HTML (SEO); só mostra "Carregando" se o grid estiver vazio. */
+if (!grid.querySelector('.card')) grid.innerHTML='<p class="empty-state">Carregando imóveis...</p>';
 getCatalog().then(items=>{entries=items;apply();}).catch(error=>{
   console.error('Falha no catálogo',error);
   grid.innerHTML='<p class="empty-state">Não foi possível carregar o catálogo. Abra o projeto pelo servidor HTTP local, não diretamente pelo arquivo.</p>';

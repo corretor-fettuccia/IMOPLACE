@@ -156,6 +156,19 @@ def tarja_html(item):
     return f'<span class="tarja tarja--{s[0]}">{h(s[1])}</span>' if s else ''
 
 
+TIPOS_SEM_COMODOS = {'terreno', 'lote', 'area', 'área', 'area rural', 'área rural'}
+
+
+def sem_comodos(item):
+    """5.3.0: terreno/lote não exibe dormitórios, suítes, banheiros e vagas (evita dado incoerente no site e no Google)."""
+    return str(item.get('tipo') or '').strip().lower() in TIPOS_SEM_COMODOS
+
+
+def comodo(item, campo):
+    """Valor do cômodo para exibir; None quando o tipo não tem cômodos."""
+    return None if sem_comodos(item) else item.get(campo)
+
+
 def estado_classe(item):
     return {'sold': 'estado-vendido', 'out_of_stock': 'estado-indisponivel'}.get(disponibilidade(item), '')
 
@@ -314,11 +327,20 @@ def links_local(item):
     return f'<p class="loc-links">{"".join(itens)}</p>' if itens else ''
 
 
+def trilha_html(item):
+    """5.3.0: trilha visível (Início › Cidade › Bairro › Imóvel), igual ao BreadcrumbList do JSON-LD."""
+    pl = item.get('paginasLocal') or {}
+    passos = [('Início', RAIZ_REL)] + [(pl[k]['nome'], RAIZ_REL + pl[k]['caminho']) for k in ('cidade', 'bairro') if pl.get(k)]
+    itens = ''.join(f'<li><a href="{h(u)}">{h(n)}</a></li>' for n, u in passos)
+    itens += f'<li><span aria-current="page">{h(item.get("titulo"))}</span></li>'
+    return f'<nav class="loc-trilha imovel-trilha" aria-label="Você está em"><ol>{itens}</ol></nav>\n'
+
+
 def detalhe(item, todos=None):
     def m2(v):
         return f'{v} m²' if v is not None else None
-    valores = [(item.get('dormitorios'), 'Dormitórios', 'dormitorios'), (item.get('suites'), 'Suítes', 'suites'),
-               (item.get('banheiros'), 'Banheiros', 'banheiros'), (item.get('vagas'), 'Vagas', 'vagas'),
+    valores = [(comodo(item, 'dormitorios'), 'Dormitórios', 'dormitorios'), (comodo(item, 'suites'), 'Suítes', 'suites'),
+               (comodo(item, 'banheiros'), 'Banheiros', 'banheiros'), (comodo(item, 'vagas'), 'Vagas', 'vagas'),
                (m2(item.get('areaTotal')), 'Área total', 'area'), (m2(item.get('areaUtil')), 'Área útil', 'area')]
     # Campo vazio não aparece (antes: "Não informado").
     stats = ''.join(f'<div>{icone(ICONES[i])}<b>{h(v)}</b><span>{h(r)}</span></div>' for v, r, i in valores if v is not None)
@@ -360,7 +382,7 @@ def detalhe(item, todos=None):
         if isinstance(item.get(campo), (int, float)) and not isinstance(item.get(campo), bool):
             linhas.append((rotulo, brl(item[campo])))
     valores_box = ('<div class="box imovel-valores"><h3>Valores</h3><dl class="vals">' + ''.join(f'<dt>{r}</dt><dd>{v}</dd>' for r, v in linhas) + '</dl></div>') if linhas else ''
-    return f'''<a class="back" href="{RAIZ_REL}#imoveis">← Voltar aos resultados</a>
+    return f'''{trilha_html(item)}<a class="back" href="{RAIZ_REL}#imoveis">← Voltar aos resultados</a>
 {_galeria(item)}
 {stats}
 {_faixa(item)}
@@ -397,8 +419,8 @@ def dados_estruturados(item, conf, url, descricao):
         imovel['geo'] = {'@type': 'GeoCoordinates', 'latitude': lat, 'longitude': lng}
     if tipo != 'Place':
         for campo, prop in (('dormitorios', 'numberOfBedrooms'), ('banheiros', 'numberOfBathroomsTotal')):
-            if _numero(item.get(campo)) is not None:
-                imovel[prop] = _numero(item.get(campo))
+            if _numero(comodo(item, campo)) is not None:
+                imovel[prop] = _numero(comodo(item, campo))
         area = _numero(item.get('areaUtil')) or _numero(item.get('areaTotal'))
         if area is not None:
             imovel['floorSize'] = {'@type': 'QuantitativeValue', 'value': area, 'unitCode': 'MTK'}

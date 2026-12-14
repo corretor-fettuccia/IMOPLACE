@@ -78,6 +78,7 @@ def montar_extras():
         raise RuntimeError('Catálogo final da etapa 3 ausente')
     conf = config()
     gerador.indexacao_home(site_dir(), conf)
+    gerador.home_estatica(site_dir(), cat['imoveis'], conf)
     gerador.gravar_sitemap(cat['imoveis'], site_dir(), conf)
     gerador.gravar_feeds(cat['imoveis'], site_dir(), conf)
     log('4/8', 'Sitemap, robots, feeds e indexação da home atualizados')

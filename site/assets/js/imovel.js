@@ -67,11 +67,18 @@ function galleryHTML(item) {
   const faixa=imgs.slice(1).map((_,j)=>{const k=j+1;return `<button type="button" class="gal-mini${k<5?' so-cel':''}" data-k="${k}" aria-label="Ampliar foto ${k+1}: ${legenda(k)}">${imgTag(item,k,'','132px')}</button>`;}).join('');
   return `<div class="gal${imgs.length===1?' single':''}" id="gal">${mosaico}</div>${faixa?`<div class="gal-faixa${imgs.length<=5?' so-cel':''}" role="group" aria-label="Mais fotos">${faixa}</div>`:''}`;
 }
+/* 5.3.0: trilha visível (igual a paginas.trilha_html no motor). */
+function trilhaHTML(item) {
+  const pl=item.paginasLocal||{};
+  const passos=[['Início',SITE_ROOT],...['cidade','bairro'].filter(k=>pl[k]).map(k=>[pl[k].nome,SITE_ROOT+pl[k].caminho])];
+  return '<nav class="loc-trilha imovel-trilha" aria-label="Você está em"><ol>'+passos.map(([n,u])=>`<li><a href="${esc(u)}">${esc(n)}</a></li>`).join('')
+    +`<li><span aria-current="page">${esc(item.titulo)}</span></li></ol></nav>\n`;
+}
 function detailsHTML(item,todos) {
   const m2=v=>vazio(v)?null:v+' m²';
   const fields=[
-    [item.dormitorios,'Dormitórios','dormitorios'],[item.suites,'Suítes','suites'],[item.banheiros,'Banheiros','banheiros'],
-    [item.vagas,'Vagas','vagas'],[m2(item.areaTotal),'Área total','area'],[m2(item.areaUtil),'Área útil','area']
+    ...(semComodos(item)?[]:[[item.dormitorios,'Dormitórios','dormitorios'],[item.suites,'Suítes','suites'],[item.banheiros,'Banheiros','banheiros'],
+    [item.vagas,'Vagas','vagas']]),[m2(item.areaTotal),'Área total','area'],[m2(item.areaUtil),'Área útil','area']
   ];
   const whats=String(item.anunciante?.whatsapp||'').replace(/\D/g,'');
   const zapLink=whats.length>=10?`https://wa.me/${whats}?text=${encodeURIComponent('Olá! Tenho interesse no imóvel '+(item.id||item.codigo)+' anunciado no Imoplace.')}`:'';
@@ -86,7 +93,7 @@ function detailsHTML(item,todos) {
   if(num(item.preco)&&item.areaTotal)linhas.push(['Preço por m²',brl(item.preco/item.areaTotal)]);
   if(num(item.condominio))linhas.push(['Condomínio',brl(item.condominio)]);
   if(num(item.iptuAnual))linhas.push(['IPTU anual',brl(item.iptuAnual)]);
-  return `<a class="back" href="${esc(SITE_ROOT)}#imoveis">← Voltar aos resultados</a>
+  return `${trilhaHTML(item)}<a class="back" href="${esc(SITE_ROOT)}#imoveis">← Voltar aos resultados</a>
   ${galleryHTML(item)}
   ${stats?`<div class="stats">${stats}</div>`:''}
   ${faixaHTML(item)}

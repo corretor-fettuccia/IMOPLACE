@@ -90,6 +90,9 @@ function unidadesHTML(item,items){
   const tabelas=gruposDo(item).map(g=>{const l=unidadesGrupo(item,items,String(g.id));return l.length?tabelaGrupo(item,g,l):'';}).join('');
   return tabelas?`<div class="imovel-unidades-lista">${tabelas}</div>`:'';
 }
+/* 5.3.0: terreno/lote não exibe cômodos (igual ao motor: paginas.sem_comodos). */
+const TIPOS_SEM_COMODOS = new Set(['terreno','lote','area','área','area rural','área rural']);
+const semComodos = item => TIPOS_SEM_COMODOS.has(String(item.tipo ?? '').trim().toLowerCase());
 function cardHTML(item) {
   const pics = (item.imagens || []).slice(0,5);
   const first = pics.length ? pics : [{arquivo:'',alt:'Imagem indisponível',legenda:'Sem imagem'}];
@@ -103,7 +106,7 @@ function cardHTML(item) {
   <div class="body"><div class="price">${precoHTML(item,'price-v')}</div>
     <a class="title" href="${esc(detailURL(item))}">${esc(item.tipo)} · ${esc(item.titulo)}</a>
     <div class="where">${esc(local(item))}</div>
-    <div class="specs"><span><b>${esc(item.dormitorios ?? '—')}</b> dorm.</span><span><b>${esc(item.banheiros ?? '—')}</b> banh.</span><span><b>${esc(item.vagas ?? '—')}</b> vagas</span><span><b>${esc(item.areaTotal ?? '—')}</b> m²</span></div>
+    <div class="specs">${semComodos(item)?'':`<span><b>${esc(item.dormitorios ?? '—')}</b> dorm.</span><span><b>${esc(item.banheiros ?? '—')}</b> banh.</span><span><b>${esc(item.vagas ?? '—')}</b> vagas</span>`}<span><b>${esc(item.areaTotal ?? '—')}</b> m²</span></div>
   </div></article>`;
 }
 const REDUCED_MOTION = matchMedia('(prefers-reduced-motion: reduce)');
