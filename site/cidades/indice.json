@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-14T18:31:13+00:00",
+  "geradoEm": "2026-12-14T19:31:21+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -131,9 +131,9 @@
     {
       "caminho": "cidades/porto-alegre/",
       "tipo": "cidade",
-      "imoveis": 13,
+      "imoveis": 14,
       "indexar": true,
-      "lastmod": "2026-12-14T18:29:59+00:00"
+      "lastmod": "2026-12-14T19:30:00+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/auxiliadora/",
@@ -141,6 +141,13 @@
       "imoveis": 2,
       "indexar": false,
       "lastmod": "2026-12-14T18:29:59+00:00"
+    },
+    {
+      "caminho": "cidades/porto-alegre/bela-vista/",
+      "tipo": "bairro",
+      "imoveis": 1,
+      "indexar": false,
+      "lastmod": "2026-12-14T19:30:00+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/centro-historico/",
@@ -354,6 +361,17 @@
       "bairro": {
         "nome": "Auxiliadora",
         "caminho": "cidades/porto-alegre/auxiliadora/"
+      }
+    },
+    "arte-cidade-nilo-bela-vista-porto-alegre-1064": {
+      "cidade": {
+        "nome": "Porto Alegre",
+        "uf": "RS",
+        "caminho": "cidades/porto-alegre/"
+      },
+      "bairro": {
+        "nome": "Bela Vista",
+        "caminho": "cidades/porto-alegre/bela-vista/"
       }
     },
     "apartamento-garden-2-suites-montserrat-1061": {
