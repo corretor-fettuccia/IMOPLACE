@@ -1,5 +1,6 @@
-Imoplace 5.1.0 — motor GitHub
+Imoplace 5.2.0 — motor GitHub
 Fonte de verdade: branch main. CORE e Monitor são projetos Apps Script separados (fora deste repositório).
 Administração: /adm redireciona para a implantação do CORE.
 Workflow de publicação: .github/workflows/publicar.yml
 5.1.0: páginas de cidade e bairro em /cidades/ (scripts/localidades.py), a partir das abas CIDADES e BAIRROS do CORE.
+5.2.0: narração do segundo slide do vídeo do imóvel (coluna VIDEO_NARRACAO_2 do CORE -> video.narracao2 no catalogo.json).

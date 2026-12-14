@@ -5,7 +5,7 @@ const root=path.resolve(__dirname,'../../..');const dir=path.join(root,'CORE');
 const ler=n=>fs.readFileSync(path.join(dir,n),'utf8');
 const c={console,Date};vm.createContext(c);vm.runInContext(ler('Esquema.gs')+'\n'+ler('Midias.gs'),c);
 const E=c.ESQUEMA,V=['VIDEO_GERAR','VIDEO_QUANDO','VIDEO_AGENDADO_EM'];
-assert.deepEqual(Array.from(E.abas.IMOVEIS.slice(-3)),V,'colunas de vídeo no fim de IMOVEIS');
+assert.deepEqual(Array.from(E.abas.IMOVEIS.slice(-4,-1)),V,'colunas de vídeo no fim de IMOVEIS (5.2.0: seguidas da narração do 2º slide)');
 assert.deepEqual(Array.from(E.abas.NOTICIAS.slice(-3)),V,'colunas de vídeo no fim de NOTICIAS');
 V.forEach(k=>assert(E.editaveis.includes(k),k));
 assert(E.booleanos.includes('VIDEO_GERAR'));assert(E.texto.IMOVEIS.includes('VIDEO_AGENDADO_EM'));

@@ -47,7 +47,11 @@ def _video(v):
     v = v if isinstance(v, dict) else {}
     gerar = bool(v.get('gerar'))
     quando = v.get('quando') if v.get('quando') in ('agora', 'agendado') else 'agora'
-    return {'gerar': gerar, 'quando': quando if gerar else '', 'agendadoEm': str(v.get('agendadoEm') or '')[:25] if gerar else ''}
+    saida = {'gerar': gerar, 'quando': quando if gerar else '', 'agendadoEm': str(v.get('agendadoEm') or '')[:25] if gerar else ''}
+    narracao = str(v.get('narracao2') or '').strip()
+    if gerar and narracao:   # 5.2.0: narração do segundo slide (texto livre, opcional)
+        saida['narracao2'] = narracao
+    return saida
 
 
 def _entrada(item, fotos):

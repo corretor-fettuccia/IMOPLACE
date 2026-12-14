@@ -183,7 +183,8 @@ def _fotos(im, rows, pendente=False):
 
 DISPONIBILIDADES = ('in_stock', 'out_of_stock', 'sold')
 COLUNAS_NOVAS_IMOVEIS = ('MIDIAS_JSON', 'LINKS_EXTERNOS_JSON', 'TARJA', 'TARJA_TEXTO', 'PRECO_ANTERIOR', 'VENDIDO_EM',
-                         'GRUPOS_IDS', 'UNIDADE_NOME', 'VIDEO_GERAR', 'VIDEO_QUANDO', 'VIDEO_AGENDADO_EM')
+                         'GRUPOS_IDS', 'UNIDADE_NOME', 'VIDEO_GERAR', 'VIDEO_QUANDO', 'VIDEO_AGENDADO_EM',
+                         'VIDEO_NARRACAO_2')
 TARJAS = ('', 'black_friday', 'oportunidade', 'baixou_preco', 'lancamento', 'personalizada')
 
 
@@ -215,7 +216,7 @@ def _publico(im, imagens, site):
         disponibilidade=_disp(im), vendidoEm=str(im.get('VENDIDO_EM') or '') if _disp(im)=='sold' else '',
         tarja=str(im.get('TARJA') or '') if str(im.get('TARJA') or '') in TARJAS else '', tarjaTexto=txt('TARJA_TEXTO',20),
         precoAnterior=_numero(im.get('PRECO_ANTERIOR')),
-        grupoIds=_ids_grupos(im.get('GRUPOS_IDS')), unidade=txt('UNIDADE_NOME',40).strip(), video=video_publico(im),
+        grupoIds=_ids_grupos(im.get('GRUPOS_IDS')), unidade=txt('UNIDADE_NOME',40).strip(), video=video_imovel(im),
         feeds={'google':_flag(im.get('PUBLICAR_GOOGLE')),'meta':_flag(im.get('PUBLICAR_META')),
                'disponibilidade':_disp(im)},
         imagemCapaId=fotos[0]['id'] if fotos else '', imagens=fotos,
@@ -247,6 +248,15 @@ def video_publico(linha):
     if gerar and quando == 'agendado' and not agendado:
         quando = 'agora'   # data perdida: publica assim que a página estiver no site
     return {'gerar': gerar, 'quando': quando if gerar else '', 'agendadoEm': agendado}
+
+
+def video_imovel(linha):
+    """5.2.0: no imóvel, o vídeo leva a narração do segundo slide (só com o vídeo marcado e o texto preenchido)."""
+    v = video_publico(linha)
+    narracao = str(linha.get('VIDEO_NARRACAO_2') or '').replace('\r\n', '\n').replace('\r', '\n').strip()
+    if v['gerar'] and narracao:
+        v['narracao2'] = narracao
+    return v
 
 
 def _ids_grupos(v):
