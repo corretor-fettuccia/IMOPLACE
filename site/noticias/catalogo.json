@@ -1,6 +1,41 @@
 {
   "artigos": [
     {
+      "id": "n6c86502181f3",
+      "slug": "contrato-digital-barrado-sp-registro-de-imoveis",
+      "codigo": "contrato-digital-barrado-sp-registro-de-imoveis-n6c86502181f3",
+      "titulo": "Contrato digital barrado em SP - fique atento!",
+      "resumo": "A Justiça manteve a recusa de registro de um compromisso de compra e venda assinado via D4Sign. Veja quais assinaturas cada participante pode usar e como preparar o PDF/A.",
+      "corpo": "Vai assinar o compromisso de compra e venda de um imóvel na planta e pretende registrá-lo na matrícula? Confira a modalidade de assinatura de cada participante antes de fechar o contrato. Em São Paulo, a Justiça manteve a recusa de registro de um compromisso assinado via **D4Sign** porque quatro signatários usaram apenas a autenticação interna da plataforma.\n\n## Por que o cartório recusou o contrato?\n**Sem choro nem mela**\nApenas uma das compradoras teve a assinatura reconhecida pelo e-Notariado. Para o outro comprador, o representante da incorporadora e as duas testemunhas, havia apenas registros de autenticação da D4Sign. Em 10 de dezembro de 2026, a 1ª Vara de Registros Públicos de São Paulo manteve a recusa do 4º Oficial de Registro de Imóveis. A trilha de auditoria e o pagamento das parcelas podiam demonstrar a relação contratual entre as partes, mas eram insuficientes para atender às exigências do registro.\n\nMesmo aberto recurso, a legislação que trata deste tema é clara, assim indeferimento do recurso foi o resultado.\n\n## Quais assinaturas o Registro de Imóveis aceita?\nO art. 208, § 1º, I, do Código Nacional de Normas do CNJ prevê, para essa forma de apresentação do documento nato-digital, que ele seja gerado em PDF/A e contenha assinaturas qualificadas ou avançadas admitidas para todos os signatários, inclusive as testemunhas. Nos compromissos emitidos por incorporadoras ou construtoras com empreendimento registrado, a ITN nº 02/2024 do ONR estabelece as seguintes modalidades.\n\n- Incorporadora ou construtora — ICP-Brasil, e-Notariado ou IdRC/ICP-RCPN.\n- Compradores e testemunhas, quando exigidas — modalidades admitidas na Lista de Serviços Eletrônicos Confiáveis do Registro de Imóveis (LSEC-RI).\n\n## O que conferir antes de protocolar?\nSe usar a D4Sign ou outra plataforma privada, confira qual modalidade será aplicada à assinatura de cada pessoa. Gere o PDF/A antes da primeira assinatura e protocole o mesmo arquivo final assinado. A conferência de autoria e integridade ajuda a preservar a rastreabilidade do documento e a prevenir fraudes. Uma inconsistência pode levar à devolução do título e impedir seu registro até a regularização.\n\n**Leia detalhadamente a matéria publicada sobre este assunto.**\nRegistro eletrônico PDF/A e assinaturas ICP-Brasil corrompidas: o que fazer? https://imoplace.com.br/noticias/pdf-a-assinatura-icp-brasil-registro-de-imoveis-nc1c2ee76dcc7/\n\n## O que muda para quem compra na planta?\nO compromisso pode produzir efeitos entre as partes e servir como título executivo quando preencher os requisitos legais. Para a compra na planta, o registro do compromisso confere direito real oponível a terceiros, nos termos do art. 32, § 2º, da Lei nº 4.591/1964.\n\nFonte — TJSP, 1ª Vara de Registros Públicos da Capital, processo nº 1020401-86.2026.8.26.0100. https://portaldori.com.br/2026/12/14/1avrp-sp-compromisso-de-compra-e-venda-nato-digital-assinado-em-plataforma-privada-nao-ingressa-no-registro-sem-assinatura-qualificada-ou-avancada-admitida-de-todos-os-signatarios-duvida-pr/\n\nNormas — https://atos.cnj.jus.br/atos/detalhar/5243 e https://registradores.onr.org.br/Downloads/ITN02.pdf",
+      "categoria": "Dicas",
+      "tags": [
+        "assinatura eletrônica no registro de imóveis",
+        "contrato digital",
+        "D4Sign",
+        "imóvel na planta",
+        "compromisso de compra e venda",
+        "ICP-Brasil",
+        "e-Notariado",
+        "PDF/A",
+        "CNJ",
+        "ONR",
+        "LSEC-RI"
+      ],
+      "autor": "Roberto de Paula Fettuccia",
+      "capa": "https://i.pinimg.com/736x/d5/fb/ef/d5fbefcc2a106379ce95e48600094eda.jpg",
+      "capaAlt": "Imagem de capa da matéria sobre contrato digital barrado no Registro de Imóveis",
+      "seoTitulo": "Contrato digital barrado em SP | Registro de Imóveis",
+      "seoDescricao": "TJSP manteve a recusa de registro de um contrato de imóvel na planta assinado via D4Sign. Veja quais assinaturas e qual formato o cartório exige.",
+      "publicadoEm": "2026-12-14T20:06:14.320Z",
+      "atualizadoEm": "2026-12-14T20:06:14.320Z",
+      "versao": 3,
+      "video": {
+        "gerar": true,
+        "quando": "agora",
+        "agendadoEm": ""
+      }
+    },
+    {
       "id": "n43d0d72e057f",
       "slug": "composicao-de-renda-financiamento-imobiliario",
       "codigo": "composicao-de-renda-financiamento-imobiliario-n43d0d72e057f",
