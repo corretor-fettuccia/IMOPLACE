@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-14T17:14:41+00:00",
+  "geradoEm": "2026-12-14T18:31:13+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -131,16 +131,16 @@
     {
       "caminho": "cidades/porto-alegre/",
       "tipo": "cidade",
-      "imoveis": 12,
+      "imoveis": 13,
       "indexar": true,
-      "lastmod": "2026-12-12T01:53:32+00:00"
+      "lastmod": "2026-12-14T18:29:59+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/auxiliadora/",
       "tipo": "bairro",
-      "imoveis": 1,
+      "imoveis": 2,
       "indexar": false,
-      "lastmod": "2026-12-11T19:52:44+00:00"
+      "lastmod": "2026-12-14T18:29:59+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/centro-historico/",
@@ -343,6 +343,17 @@
       "bairro": {
         "nome": "Centro",
         "caminho": "cidades/canoas/centro/"
+      }
+    },
+    "carlos-gomes-square-auxiliadora-porto-alegre-1066": {
+      "cidade": {
+        "nome": "Porto Alegre",
+        "uf": "RS",
+        "caminho": "cidades/porto-alegre/"
+      },
+      "bairro": {
+        "nome": "Auxiliadora",
+        "caminho": "cidades/porto-alegre/auxiliadora/"
       }
     },
     "apartamento-garden-2-suites-montserrat-1061": {
