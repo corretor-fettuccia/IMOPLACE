@@ -12,7 +12,7 @@ CONF = {'nome': 'Imoplace', 'urlPublica': 'https://imoplace.com.br', 'permitirIn
 
 HOME = ('<html><body><h1>x</h1><span><!--imoplace:contagem-->Carregando...<!--/imoplace:contagem--></span>'
         '<div class="grid" id="grid"><!--imoplace:destaques--><!--/imoplace:destaques--></div>'
-        '<!--imoplace:cidades--><!--/imoplace:cidades--></body></html>')
+        '<!--imoplace:atalhos--><!--/imoplace:atalhos--><!--imoplace:cidades--><!--/imoplace:cidades--></body></html>')
 
 
 def imovel(i, tipo='Apartamento', destaque=False, vendido=False, cidade=True, **extra):
@@ -52,6 +52,7 @@ class Home(unittest.TestCase):
         t = self.montar([imovel(1), imovel(2), imovel(3, vendido=True)])
         self.assertIn('<a href="/cidades/canoas/">Imóveis em Canoas <span>2</span></a>', t)
         self.assertIn('<h2 id="home-cidades-t">Imóveis à venda por cidade</h2>', t)
+        self.assertIn('<span>Buscar em:</span><a href="/cidades/canoas/">Canoas</a></nav>', t)
 
     def test_sem_pagina_de_cidade_nao_cria_bloco(self):
         t = self.montar([imovel(1)], com_pagina_cidade=False)
@@ -77,7 +78,9 @@ class Home(unittest.TestCase):
         for m in ('destaques', 'contagem', 'cidades'):
             self.assertIn(f'<!--imoplace:{m}-->', t)
             self.assertIn(f'<!--/imoplace:{m}-->', t)
-        self.assertIn('Imóveis à venda no Rio Grande do Sul</span> Seu próximo endereço começa aqui.</h1>', t)
+        self.assertIn('<h1>Casas, apartamentos e terrenos à venda em Canoas, Porto Alegre e região</h1>', t)
+        self.assertIn('CRECI 83599F', t)
+        self.assertIn('<!--imoplace:atalhos-->', t)
 
 
 class Anuncio(unittest.TestCase):

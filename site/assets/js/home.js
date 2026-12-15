@@ -108,7 +108,9 @@ pageButtons.addEventListener('click',e=>{
   render();
   $('#imoveis').scrollIntoView({behavior:'smooth',block:'start'});
 });
-toggle.addEventListener('click',()=>{const on=advanced.classList.toggle('open');toggle.setAttribute('aria-expanded',String(on));});
+toggle.addEventListener('click',()=>{const on=advanced.classList.toggle('open');toggle.setAttribute('aria-expanded',String(on));toggle.closest('.search')?.classList.toggle('aberta',on);});
+/* 5.3.1: no celular os filtros básicos ficam em Refinar; se já vierem preenchidos (link com filtro), abre a busca. */
+if(['#cod','#t','#p','#a'].some(id=>{const el=$(id);return el&&el.value&&el.value!=='Todos';}))toggle.closest('.search')?.classList.add('aberta');
 advanced.addEventListener('click',e=>{
   const chip=e.target.closest('.chip');if(!chip) return;
   const on=chip.getAttribute('aria-pressed')!=='true';

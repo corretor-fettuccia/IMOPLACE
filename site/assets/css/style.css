@@ -375,7 +375,27 @@ html:not(.js) .un-mais{display:none}
 .imovel-trilha li+li::before{content:'›';margin-right:4px}
 .imovel-trilha a{color:var(--muted);text-decoration:none}.imovel-trilha a:hover{color:var(--brand);text-decoration:underline}
 .imovel-trilha [aria-current]{color:var(--ink);font-weight:600}
-.hero h1 .hero-kicker{display:block;font:700 .8rem/1.4 var(--b,inherit);letter-spacing:.12em;text-transform:uppercase;color:#d3e2f5;margin:0 0 8px;max-width:none}
+.hero .hero-kicker{font:700 .78rem/1.4 var(--b,inherit);letter-spacing:.12em;text-transform:uppercase;color:#d3e2f5;margin:0 0 8px;max-width:none}
+/* 5.3.1: hero com mensagem concreta */
+.hero h1{max-width:22ch;font-size:clamp(1.55rem,1rem + 2.2vw,2.5rem);line-height:1.08}
+.hero h1,.hero p{text-shadow:0 1px 14px rgba(8,30,70,.55)}
+.hero p:not(.hero-kicker){max-width:58ch;line-height:1.45}
+.atalhos-cidades{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:10px 2px 2px;font-size:.88rem;color:var(--muted)}
+.atalhos-cidades a{padding:5px 12px;border:1px solid var(--line);border-radius:999px;color:var(--brand);font-weight:600;text-decoration:none;background:var(--surface)}
+.atalhos-cidades a:hover{border-color:var(--brand)}
+@media (max-width:560px){
+  /* busca enxuta no celular: só cidade/bairro + Buscar; o resto abre em Refinar */
+  .search:not(.aberta) .fields .field:not(.wide){display:none}
+  .fields .btn{grid-column:auto}
+  .hero svg.sky{opacity:.18}
+  .hero{padding-bottom:58px}
+  /* menu visível no celular: segunda linha rolável */
+  .bar .wrap{flex-wrap:wrap;height:auto;gap:0 12px;padding-top:7px}
+  .bar nav{display:flex;order:3;flex:1 0 100%;gap:20px;overflow-x:auto;padding:4px 0 8px;font-size:.95rem;scrollbar-width:none}
+  .bar nav::-webkit-scrollbar{display:none}
+  .bar .actions .btn,.bar .wrap>.btn{min-height:32px;padding:6px 12px;font-size:.85rem}
+  .bar .wrap>.btn{margin-left:auto}
+}
 .home-cidades{margin:40px 0 0}.home-cidades h2{font:700 1.25rem var(--h);margin:0 0 6px}.home-cidades>p{color:var(--muted);margin:0 0 14px}
 .home-cidades ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
 .home-cidades a{display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border:1px solid var(--line);border-radius:999px;color:var(--brand);font-weight:600;text-decoration:none;background:var(--surface)}

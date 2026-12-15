@@ -360,6 +360,11 @@ def home_estatica(site, entradas, conf):
     else:
         bloco = ''
     txt = _bloco(txt, 'cidades', bloco)
+    # 5.3.1: atalhos das cidades com mais imóveis, logo abaixo da busca.
+    top = sorted(cidades.items(), key=lambda x: (-x[1]['n'], localidades.chave(x[1]['nome'])))[:4]
+    atalhos = ('<nav class="atalhos-cidades" aria-label="Buscar por cidade"><span>Buscar em:</span>'
+               + ''.join(f'<a href="/{paginas.h(cam)}">{paginas.h(c["nome"])}</a>' for cam, c in top) + '</nav>') if top else ''
+    txt = _bloco(txt, 'atalhos', atalhos)
     gravar(home, txt)
     log('site', f'home: {min(total, HOME_DESTAQUES)} imóvel(is) e {len(cidades)} cidade(s) no HTML')
 
