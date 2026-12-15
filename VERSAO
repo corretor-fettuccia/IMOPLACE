@@ -1,4 +1,4 @@
-Imoplace 5.3.1 — motor GitHub
+Imoplace 5.3.2 — motor GitHub
 Fonte de verdade: branch main. CORE e Monitor são projetos Apps Script separados (fora deste repositório).
 Administração: /adm redireciona para a implantação do CORE.
 Workflow de publicação: .github/workflows/publicar.yml
@@ -6,3 +6,4 @@ Workflow de publicação: .github/workflows/publicar.yml
 5.2.0: narração do segundo slide do vídeo do imóvel (coluna VIDEO_NARRACAO_2 do CORE -> video.narracao2 no catalogo.json).
 5.3.0: SEO — home com destaques e links das cidades no HTML (gerador.home_estatica); H1 com palavra-chave na home e em Notícias; trilha visível no anúncio; terreno/lote sem dormitórios, banheiros e vagas (site e JSON-LD); marca única "Imoplace" nos títulos.
 5.3.1: hero da home com mensagem concreta (o que, onde, CRECI, financiamento/MCMV/simulador); atalhos de cidade abaixo da busca; no celular, busca enxuta (cidade + Buscar, demais filtros em Refinar) e menu visível em segunda linha.
+5.3.2: hero compacto (tipografia menor, peso 700) e texto justificado no computador e no celular; título sem hifenização, parágrafo com hifenização em pt-BR; busca e atalhos mais enxutos no celular.
