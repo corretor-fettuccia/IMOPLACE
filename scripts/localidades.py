@@ -302,7 +302,7 @@ def html(p, todas, conf):
 {voltar}
 {bairros_html}
 </main>
-<footer><div class="wrap"><span>© {h(conf.get('ano', '2026'))} Imoplace · imoplace.com.br</span><span>Informações sujeitas a confirmação com o anunciante.</span></div></footer>
+<footer><div class="wrap"><span>© {h(conf.get('ano', '2026'))} Imoplace · imoplace.com.br · Corretor credenciado CRECI 83599F</span><span>Informações sujeitas a confirmação com o anunciante.</span></div></footer>
 <script src="{_ativo("assets/js/protecao.js")}"></script>
 </body></html>
 '''

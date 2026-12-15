@@ -485,7 +485,7 @@ def pagina(item, conf, todos=None):
 <div class="actions"><a class="btn btn-accent" href="{RAIZ_REL}anunciar/">Anuncie seu imóvel</a></div>
 </div></header>
 <main class="wrap {estado_classe(item)}" id="det">{detalhe(item, todos)}</main>
-<footer><div class="wrap"><span>© {h(conf.get('ano', '2026'))} Imoplace · imoplace.com.br</span><span>Informações sujeitas a confirmação com o anunciante.</span></div></footer>
+<footer><div class="wrap"><span>© {h(conf.get('ano', '2026'))} Imoplace · imoplace.com.br · Corretor credenciado CRECI 83599F</span><span>Informações sujeitas a confirmação com o anunciante.</span></div></footer>
 <script src="{ativo("assets/js/protecao.js")}"></script>
 <script src="{ativo("assets/js/main.js")}"></script>
 <script src="{ativo("assets/js/midias.js")}"></script>

@@ -79,7 +79,9 @@ class Home(unittest.TestCase):
             self.assertIn(f'<!--imoplace:{m}-->', t)
             self.assertIn(f'<!--/imoplace:{m}-->', t)
         self.assertIn('<h1>Casas, apartamentos e terrenos à venda em Canoas, Porto Alegre e região</h1>', t)
-        self.assertIn('CRECI 83599F', t)
+        self.assertIn('simule a parcela no simulador localizado na parte inferior da página de cada imóvel', t)
+        self.assertIn('Corretor credenciado CRECI 83599F</span>', t.split('<footer')[1])
+        self.assertNotIn('CRECI', t.split('<footer')[0].split('</header>')[1])
         self.assertIn('<!--imoplace:atalhos-->', t)
 
 
