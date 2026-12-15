@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-15T16:13:38+00:00",
+  "geradoEm": "2026-12-15T17:10:50+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -85,6 +85,20 @@
       "imoveis": 1,
       "indexar": false,
       "lastmod": "2026-12-15T16:12:28+00:00"
+    },
+    {
+      "caminho": "cidades/gramado/",
+      "tipo": "cidade",
+      "imoveis": 1,
+      "indexar": false,
+      "lastmod": "2026-12-15T17:10:39+00:00"
+    },
+    {
+      "caminho": "cidades/gramado/varzea-grande/",
+      "tipo": "bairro",
+      "imoveis": 1,
+      "indexar": false,
+      "lastmod": "2026-12-15T17:10:39+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/",
@@ -221,6 +235,17 @@
     }
   ],
   "links": {
+    "residencial-boa-vista-gramado-mcmv-1073": {
+      "cidade": {
+        "nome": "Gramado",
+        "uf": "RS",
+        "caminho": "cidades/gramado/"
+      },
+      "bairro": {
+        "nome": "Várzea Grande",
+        "caminho": "cidades/gramado/varzea-grande/"
+      }
+    },
     "mrv-porto-chardonnay-estancia-velha-canoas-1070": {
       "cidade": {
         "nome": "Canoas",
