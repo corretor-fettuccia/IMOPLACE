@@ -77,7 +77,7 @@ class Home(unittest.TestCase):
         for m in ('destaques', 'contagem', 'cidades'):
             self.assertIn(f'<!--imoplace:{m}-->', t)
             self.assertIn(f'<!--/imoplace:{m}-->', t)
-        self.assertIn('Imóveis à venda no Rio Grande do Sul</span>Seu próximo endereço começa aqui.</h1>', t)
+        self.assertIn('Imóveis à venda no Rio Grande do Sul</span> Seu próximo endereço começa aqui.</h1>', t)
 
 
 class Anuncio(unittest.TestCase):
