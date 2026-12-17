@@ -184,7 +184,7 @@ def _fotos(im, rows, pendente=False):
 DISPONIBILIDADES = ('in_stock', 'out_of_stock', 'sold')
 COLUNAS_NOVAS_IMOVEIS = ('MIDIAS_JSON', 'LINKS_EXTERNOS_JSON', 'TARJA', 'TARJA_TEXTO', 'PRECO_ANTERIOR', 'VENDIDO_EM',
                          'GRUPOS_IDS', 'UNIDADE_NOME', 'VIDEO_GERAR', 'VIDEO_QUANDO', 'VIDEO_AGENDADO_EM',
-                         'VIDEO_NARRACAO_2')
+                         'VIDEO_NARRACAO_2', 'CEP')
 TARJAS = ('', 'black_friday', 'oportunidade', 'baixou_preco', 'lancamento', 'personalizada')
 
 
@@ -209,7 +209,8 @@ def _publico(im, imagens, site):
         suites=_numero(im.get('SUITES')),banheiros=_numero(im.get('BANHEIROS')),
         vagas=_numero(im.get('VAGAS')),areaTotal=_numero(im.get('AREA_TOTAL')),areaUtil=_numero(im.get('AREA_UTIL')),
         localizacao={'bairro':txt('BAIRRO',80),'cidade':txt('CIDADE',80),'uf':txt('UF',2).upper(),
-                     'endereco':txt('ENDERECO_PUBLICO',160),'lat':_numero(im.get('LAT')),'lng':_numero(im.get('LNG'))},
+                     'endereco':txt('ENDERECO_PUBLICO',160),'lat':_numero(im.get('LAT')),'lng':_numero(im.get('LNG')),
+                     'cep':re.sub(r'\D','',txt('CEP',12))[:8]},
         comodidades=_lista(im.get('COMODIDADES')),caracteristicasImovel=_lista(im.get('CARACT_IMOVEL')),
         caracteristicasCondominio=_lista(im.get('CARACT_CONDOMINIO')),
         anunciante={'nome':txt('ANUNCIANTE_NOME',80),'creci':txt('CRECI',30),'whatsapp':re.sub(r'\D','',txt('WHATSAPP'))[:15]},

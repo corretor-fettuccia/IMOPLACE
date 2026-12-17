@@ -443,9 +443,99 @@ def _item_feed(e, conf, meta):
             f'<g:product_type>{xml_esc("Imóveis > " + (e.get("tipo") or "Imóvel"))}</g:product_type></item>')
 
 
+# 5.5.0: feed da Meta no formato de imóveis (catálogo "home listings").
+META_TIPOS = {'apartamento': 'apartment', 'cobertura': 'apartment', 'casa': 'house', 'sobrado': 'house',
+              'terreno': 'land', 'comercial': 'other'}
+META_FOTOS = 10            # fotos por imóvel (a Meta aceita até 20)
+META_LARGURA = 1080        # JPG gerado só para o feed (a Meta não aceita WebP)
+
+
+def _foto_meta(f, site, base, usadas):
+    """URL de um JPG da foto para a Meta. Usa o JPG que já existe; senão gera em meta-fotos/, uma vez só."""
+    seo = paginas.imagem_seo(f)
+    if seo.lower().endswith(('.jpg', '.jpeg', '.png', '.gif')):
+        return f'{base}/{seo}'
+    from PIL import Image, ImageOps
+    src = site / f['arquivo']
+    nome = hashlib.sha256(src.read_bytes()).hexdigest()[:16] + '.jpg'
+    destino = site / 'meta-fotos' / nome
+    usadas.add(nome)
+    if not destino.is_file():
+        destino.parent.mkdir(parents=True, exist_ok=True)
+        with Image.open(src) as im:
+            im = ImageOps.exif_transpose(im).convert('RGB')
+            if im.width > META_LARGURA:
+                im = im.resize((META_LARGURA, round(im.height * META_LARGURA / im.width)), Image.Resampling.LANCZOS)
+            im.save(destino, 'JPEG', quality=84, optimize=True, progressive=True)
+    return f'{base}/meta-fotos/{nome}'
+
+
+def _num(v):
+    if isinstance(v, bool) or not isinstance(v, (int, float)):
+        return None
+    return int(v) if float(v).is_integer() else v
+
+
+def faltas_meta(e):
+    """Campos que a Meta exige e o cadastro não tem (o imóvel fica fora do feed até completar)."""
+    loc = e.get('localizacao') or {}
+    faltas = [n for n, ok in (('latitude', isinstance(loc.get('lat'), (int, float))),
+                              ('longitude', isinstance(loc.get('lng'), (int, float))),
+                              ('cidade', bool(loc.get('cidade'))), ('UF', bool(loc.get('uf'))))
+              if not ok]
+    return faltas
+
+
+def _listing_meta(e, conf, site, usadas):
+    base = conf['urlPublica']
+    loc = e.get('localizacao') or {}
+    disp = (e.get('feeds') or {}).get('disponibilidade') or 'in_stock'
+    disponibilidade = {'in_stock': 'for_sale', 'sold': 'recently_sold'}.get(disp, 'off_market')
+    tipo = str(e.get('tipo') or '').strip().lower()
+    desc = (paginas.descricao_simples(e.get('descricao')) or e['titulo'])[:5000]
+    comp = [('addr1', loc.get('endereco') or loc.get('bairro')), ('city', loc.get('cidade')), ('region', loc.get('uf')),
+            ('country', 'BR'), ('postal_code', loc.get('cep'))]
+    endereco = ''.join(f'<component name="{n}">{xml_esc(str(v))}</component>' for n, v in comp if v)
+    fotos = ''.join(f'<image><url>{xml_esc(_foto_meta(f, site, base, usadas))}</url></image>' for f in e['imagens'][:META_FOTOS])
+    campos = [('num_beds', _num(e.get('dormitorios'))), ('num_baths', _num(e.get('banheiros')))]
+    extras = ''.join(f'<{n}>{v}</{n}>' for n, v in campos if v is not None and not paginas.sem_comodos(e))
+    ano = e.get('anoConstrucao')
+    if isinstance(ano, (int, float)) and 1800 < ano < 2100:
+        extras += f'<year_built>{int(ano)}</year_built>'
+    return (f'<listing><home_listing_id>{xml_esc(str(e["id"]))}</home_listing_id><name>{xml_esc(e["titulo"][:150])}</name>'
+            f'<availability>{disponibilidade}</availability><description>{xml_esc(desc)}</description>'
+            f'<address format="simple">{endereco}</address><latitude>{loc["lat"]}</latitude><longitude>{loc["lng"]}</longitude>'
+            + (f'<neighborhood>{xml_esc(loc["bairro"])}</neighborhood>' if loc.get('bairro') else '')
+            + fotos
+            + f'<listing_type>{"new_construction" if e.get("categoria") == "lancamento" else "for_sale_by_agent"}</listing_type>'
+            f'{extras}<price>{round(e["preco"])} BRL</price><property_type>{META_TIPOS.get(tipo, "other")}</property_type>'
+            f'<url>{xml_esc(base + "/imoveis/" + e["codigo"] + "/")}</url></listing>')
+
+
+def gravar_feed_meta(entradas, site, conf):
+    """meta-produtos.xml no formato de imóveis da Meta. Entra imóvel marcado (PUBLICAR_META), com preço, foto e localização."""
+    marcados = [e for e in entradas if (e.get('feeds') or {}).get('meta') and isinstance(e.get('preco'), (int, float))
+                and e['preco'] > 0 and e['imagens']]
+    fora = {e['id']: faltas_meta(e) for e in marcados if faltas_meta(e)}
+    usadas = set()
+    corpo = '\n'.join(_listing_meta(e, conf, site, usadas) for e in marcados if e['id'] not in fora)
+    pasta = site / 'meta-fotos'
+    if pasta.is_dir():   # JPGs de imóveis que saíram do feed ou trocaram de foto
+        for arq in pasta.iterdir():
+            if arq.is_file() and arq.name not in usadas:
+                arq.unlink()
+    gravar(site / 'meta-produtos.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<listings>\n'
+           f'<title>{xml_esc(conf["nome"])}</title><link rel="self" href="{xml_esc(conf["urlPublica"])}/meta-produtos.xml"/>\n'
+           f'{corpo}\n</listings>\n')
+    log('feeds', f'meta-produtos.xml: {len(marcados) - len(fora)} imóvel(is) no formato de imóveis da Meta')
+    for i, faltas in sorted(fora.items()):
+        aviso(f'Meta: imóvel {i} marcado, mas fora do feed — falta {", ".join(faltas)} no cadastro')
+
+
 def gravar_feeds(entradas, site, conf):
-    """Google Merchant e Meta (RSS 2.0 com namespace g:). Entra só imóvel marcado, com preço e foto."""
-    for arquivo, chave, meta in (('merchant-produtos.xml', 'google', False), ('meta-produtos.xml', 'meta', True)):
+    """Google Merchant (RSS 2.0 com namespace g:) e Meta (imóveis). Entra só imóvel marcado, com preço e foto."""
+    gravar_feed_meta(entradas, site, conf)
+    for arquivo, chave, meta in (('merchant-produtos.xml', 'google', False),):
         itens = [e for e in entradas if (e.get('feeds') or {}).get(chave) and isinstance(e.get('preco'), (int, float))
                  and e['preco'] > 0 and e['imagens']]
         corpo = '\n'.join(_item_feed(e, conf, meta) for e in itens)

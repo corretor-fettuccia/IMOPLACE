@@ -150,7 +150,8 @@ class TestPublicacao(Base):
         gerador.gravar_feeds(cat['imoveis'], self.site, CONF)
         self.assertIn('casa-igara-1001', (self.site / 'sitemap.xml').read_text(encoding='utf-8'))
         self.assertIn('<g:price>550000.00 BRL</g:price>', (self.site / 'merchant-produtos.xml').read_text(encoding='utf-8'))
-        self.assertIn('in stock', (self.site / 'meta-produtos.xml').read_text(encoding='utf-8'))
+        # 5.5.0: feed da Meta em formato de imóveis; sem latitude/longitude o imóvel fica fora (aviso no log).
+        self.assertIn('<listings>', (self.site / 'meta-produtos.xml').read_text(encoding='utf-8'))
 
         # Segunda execução: só a sala muda (v2). Cozinha não é baixada de novo; sala v1 sai do site.
         sala2 = webp('sala-v2')
