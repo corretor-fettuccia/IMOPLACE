@@ -1,0 +1,30 @@
+{
+  "largura": 1376,
+  "altura": 659,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/terreno10x40-nova-santa-rita-rs-terreno-lote-1032/imagens/adaptativas/l540-9849bbdf793b5748/480.webp",
+        "largura": 480,
+        "altura": 230,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/terreno10x40-nova-santa-rita-rs-terreno-lote-1032/imagens/adaptativas/l540-9849bbdf793b5748/768.webp",
+        "largura": 768,
+        "altura": 368,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/terreno10x40-nova-santa-rita-rs-terreno-lote-1032/imagens/adaptativas/l540-9849bbdf793b5748/960.webp",
+        "largura": 960,
+        "altura": 460,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-9849bbdf793b5748",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

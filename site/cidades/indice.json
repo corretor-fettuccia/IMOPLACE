@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-17T18:17:12+00:00",
+  "geradoEm": "2026-12-17T18:19:38+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -7,7 +7,7 @@
       "tipo": "cidade",
       "imoveis": 31,
       "indexar": true,
-      "lastmod": "2026-12-17T14:56:28+00:00"
+      "lastmod": "2026-12-17T18:17:30+00:00"
     },
     {
       "caminho": "cidades/canoas/centro/",
@@ -21,7 +21,7 @@
       "tipo": "bairro",
       "imoveis": 5,
       "indexar": true,
-      "lastmod": "2026-12-15T16:12:53+00:00"
+      "lastmod": "2026-12-17T18:17:30+00:00"
     },
     {
       "caminho": "cidades/canoas/fatima/",
@@ -91,14 +91,14 @@
       "tipo": "cidade",
       "imoveis": 1,
       "indexar": false,
-      "lastmod": "2026-12-15T17:10:52+00:00"
+      "lastmod": "2026-12-17T18:16:43+00:00"
     },
     {
       "caminho": "cidades/gramado/varzea-grande/",
       "tipo": "bairro",
       "imoveis": 1,
       "indexar": false,
-      "lastmod": "2026-12-15T17:10:52+00:00"
+      "lastmod": "2026-12-17T18:16:43+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/",

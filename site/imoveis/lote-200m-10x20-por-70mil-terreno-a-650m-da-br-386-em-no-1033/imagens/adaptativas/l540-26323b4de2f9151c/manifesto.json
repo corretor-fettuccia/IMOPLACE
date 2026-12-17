@@ -1,0 +1,24 @@
+{
+  "largura": 960,
+  "altura": 1280,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/lote-200m-10x20-por-70mil-terreno-a-650m-da-br-386-em-no-1033/imagens/adaptativas/l540-26323b4de2f9151c/480.webp",
+        "largura": 480,
+        "altura": 640,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/lote-200m-10x20-por-70mil-terreno-a-650m-da-br-386-em-no-1033/imagens/adaptativas/l540-26323b4de2f9151c/768.webp",
+        "largura": 768,
+        "altura": 1024,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-26323b4de2f9151c",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

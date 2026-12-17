@@ -1,0 +1,30 @@
+{
+  "largura": 1600,
+  "altura": 1067,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/monet-bold-incorp-1024/imagens/adaptativas/l540-43ccdaf654fd3753/480.webp",
+        "largura": 480,
+        "altura": 320,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/monet-bold-incorp-1024/imagens/adaptativas/l540-43ccdaf654fd3753/768.webp",
+        "largura": 768,
+        "altura": 512,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/monet-bold-incorp-1024/imagens/adaptativas/l540-43ccdaf654fd3753/960.webp",
+        "largura": 960,
+        "altura": 640,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-43ccdaf654fd3753",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

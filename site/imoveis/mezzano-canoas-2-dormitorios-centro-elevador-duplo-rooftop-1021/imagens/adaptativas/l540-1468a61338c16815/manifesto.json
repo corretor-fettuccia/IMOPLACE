@@ -1,0 +1,30 @@
+{
+  "largura": 1671,
+  "altura": 941,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/mezzano-canoas-2-dormitorios-centro-elevador-duplo-rooftop-1021/imagens/adaptativas/l540-1468a61338c16815/480.webp",
+        "largura": 480,
+        "altura": 270,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/mezzano-canoas-2-dormitorios-centro-elevador-duplo-rooftop-1021/imagens/adaptativas/l540-1468a61338c16815/768.webp",
+        "largura": 768,
+        "altura": 432,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/mezzano-canoas-2-dormitorios-centro-elevador-duplo-rooftop-1021/imagens/adaptativas/l540-1468a61338c16815/960.webp",
+        "largura": 960,
+        "altura": 541,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-1468a61338c16815",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

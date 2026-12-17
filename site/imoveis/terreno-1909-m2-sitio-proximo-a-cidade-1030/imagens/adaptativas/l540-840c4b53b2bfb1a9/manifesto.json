@@ -1,0 +1,18 @@
+{
+  "largura": 814,
+  "altura": 611,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/terreno-1909-m2-sitio-proximo-a-cidade-1030/imagens/adaptativas/l540-840c4b53b2bfb1a9/480.webp",
+        "largura": 480,
+        "altura": 360,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-840c4b53b2bfb1a9",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

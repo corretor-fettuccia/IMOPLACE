@@ -1,0 +1,30 @@
+{
+  "largura": 1448,
+  "altura": 1086,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/galpao-comercial-niteroi-canoas-1034/imagens/adaptativas/l540-b4c8c571a6008e83/480.webp",
+        "largura": 480,
+        "altura": 360,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/galpao-comercial-niteroi-canoas-1034/imagens/adaptativas/l540-b4c8c571a6008e83/768.webp",
+        "largura": 768,
+        "altura": 576,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/galpao-comercial-niteroi-canoas-1034/imagens/adaptativas/l540-b4c8c571a6008e83/960.webp",
+        "largura": 960,
+        "altura": 720,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-b4c8c571a6008e83",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

@@ -1,0 +1,18 @@
+{
+  "largura": 900,
+  "altura": 675,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/area-rural-sentinela-do-sul-1019/imagens/adaptativas/l540-28a9ac4e50253caa/480.webp",
+        "largura": 480,
+        "altura": 360,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-28a9ac4e50253caa",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

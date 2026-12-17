@@ -1,0 +1,18 @@
+{
+  "largura": 900,
+  "altura": 675,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/sobrado-04dormitorios-reservas-do-lago-nova-santa-rita-1017/imagens/adaptativas/l540-a12dc6bc780eb842/480.webp",
+        "largura": 480,
+        "altura": 360,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-a12dc6bc780eb842",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

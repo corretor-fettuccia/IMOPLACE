@@ -1,0 +1,30 @@
+{
+  "largura": 1254,
+  "altura": 1254,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/novo-imovel-1027/imagens/adaptativas/l540-772ce9b3d3085823/480.webp",
+        "largura": 480,
+        "altura": 480,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/novo-imovel-1027/imagens/adaptativas/l540-772ce9b3d3085823/768.webp",
+        "largura": 768,
+        "altura": 768,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/novo-imovel-1027/imagens/adaptativas/l540-772ce9b3d3085823/960.webp",
+        "largura": 960,
+        "altura": 960,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-772ce9b3d3085823",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

@@ -1,0 +1,30 @@
+{
+  "largura": 1701,
+  "altura": 924,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/terreno-vale-do-sol-nova-santa-rita-1031/imagens/adaptativas/l540-c5c3d11250e4e352/480.webp",
+        "largura": 480,
+        "altura": 261,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/terreno-vale-do-sol-nova-santa-rita-1031/imagens/adaptativas/l540-c5c3d11250e4e352/768.webp",
+        "largura": 768,
+        "altura": 417,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/terreno-vale-do-sol-nova-santa-rita-1031/imagens/adaptativas/l540-c5c3d11250e4e352/960.webp",
+        "largura": 960,
+        "altura": 521,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-c5c3d11250e4e352",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

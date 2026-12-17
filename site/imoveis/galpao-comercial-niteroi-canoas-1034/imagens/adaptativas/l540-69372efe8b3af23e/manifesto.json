@@ -1,0 +1,18 @@
+{
+  "largura": 900,
+  "altura": 1200,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/galpao-comercial-niteroi-canoas-1034/imagens/adaptativas/l540-69372efe8b3af23e/480.webp",
+        "largura": 480,
+        "altura": 640,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-69372efe8b3af23e",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

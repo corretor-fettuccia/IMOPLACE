@@ -1,0 +1,30 @@
+{
+  "largura": 1174,
+  "altura": 675,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/lote-esquina-200m2-igara-canoas-1035/imagens/adaptativas/l540-b49658d843f52206/480.webp",
+        "largura": 480,
+        "altura": 276,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/lote-esquina-200m2-igara-canoas-1035/imagens/adaptativas/l540-b49658d843f52206/768.webp",
+        "largura": 768,
+        "altura": 442,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/lote-esquina-200m2-igara-canoas-1035/imagens/adaptativas/l540-b49658d843f52206/960.webp",
+        "largura": 960,
+        "altura": 552,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-b49658d843f52206",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}
