@@ -45,7 +45,9 @@ function faixaHTML(item){
   const x=item.localizacao||{};const nomes=['bairro','cidade','uf'].map(k=>String(x[k]??'').trim()).filter(Boolean);
   if(nomes.length)p.push(`<div class="fi fi-local">${icone(FAIXA_ICONES.local)}<b>${esc(nomes[0])}</b><span>${esc(nomes.slice(1).join(', '))}</span></div>`);
   const cat=CATEGORIAS[String(item.categoria??'').trim().toLowerCase()]||'';
-  p.push(`<div class="fi-valor">${precoHTML(item)}${cat?`<span>${esc(cat)}</span>`:''}</div>`);
+  /* 5.4.3: botão "Simule" abaixo do valor (âncora para o simulador; sem comercial e sem vendido, como o simulador). */
+  const simule=disponibilidade(item)==='sold'||/comercial/i.test(String(item.tipo??''))?'':'<a class="btn btn-accent btn-simule" href="#simulador">Simule</a>';
+  p.push(`<div class="fi-valor">${precoHTML(item)}${cat?`<span>${esc(cat)}</span>`:''}${simule}</div>`);
   const aviso=disponibilidade(item)==='sold'?'':'<p class="aviso-valores">Valores sujeitos a alteração sem aviso prévio. Consulte tabela com condições.</p>';
   return `<div class="faixa-info">${p.join('')}</div>${aviso}`;
 }
@@ -213,3 +215,13 @@ getCatalog().then(items=>{
  return fetch(cfg.url+'?imovel='+encodeURIComponent(id),{mode:'no-cors',credentials:'omit',cache:'no-store',keepalive:true});})
  .catch(()=>{});
 })();
+
+/* 5.4.3: "Simule" rola até o simulador; se a página não tiver simulador, o botão some. */
+document.addEventListener('click',e=>{
+  const b=e.target.closest&&e.target.closest('.btn-simule');if(!b)return;
+  const sim=document.getElementById('simulador');if(!sim)return;
+  e.preventDefault();
+  sim.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
+  history.replaceState(null,'','#simulador');
+});
+window.addEventListener('load',()=>setTimeout(()=>{if(!document.getElementById('simulador'))document.querySelectorAll('.btn-simule').forEach(b=>b.remove());},1500));

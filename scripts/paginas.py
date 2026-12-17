@@ -209,9 +209,16 @@ def _faixa(item):
     if nomes:
         partes.append(f'<div class="fi fi-local">{icone(FAIXA_ICONES["local"])}<b>{h(nomes[0])}</b><span>{h(", ".join(nomes[1:]))}</span></div>')
     cat = CATEGORIAS.get(str(item.get('categoria') or '').strip().lower(), '')
-    partes.append(f'<div class="fi-valor">{preco_html(item)}' + (f'<span>{h(cat)}</span>' if cat else '') + '</div>')
+    partes.append(f'<div class="fi-valor">{preco_html(item)}' + (f'<span>{h(cat)}</span>' if cat else '') + botao_simule(item) + '</div>')
     aviso = '' if disponibilidade(item) == 'sold' else f'<p class="aviso-valores">{h(AVISO_VALORES)}</p>'
     return '<div class="faixa-info">' + ''.join(partes) + '</div>' + aviso
+
+
+def botao_simule(item):
+    """5.4.3: botão abaixo do valor que leva ao simulador (mesmas regras do simulador: sem comercial e sem vendido)."""
+    if disponibilidade(item) == 'sold' or 'comercial' in str(item.get('tipo') or '').lower():
+        return ''
+    return '<a class="btn btn-accent btn-simule" href="#simulador">Simule</a>'
 
 
 def icone(caminho, tam=20, cls='ico'):

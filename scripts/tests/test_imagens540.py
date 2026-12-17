@@ -94,6 +94,13 @@ class Imagens540(unittest.TestCase):
             self.assertIn('loading="lazy"', resto)
         self.assertIn('fetchpriority="high"', paginas.picture({'arquivo': rel}, e, 0))   # galeria: 1ª foto continua prioritária
 
+    def test_botao_simule(self):
+        b = paginas.botao_simule
+        self.assertIn('href="#simulador"', b({'tipo': 'Apartamento'}))
+        self.assertIn('>Simule<', b({'tipo': 'Casa'}))
+        self.assertEqual(b({'tipo': 'Comercial'}), '')
+        self.assertEqual(b({'tipo': 'Casa', 'disponibilidade': 'sold'}), '')
+
     def test_subtitulo_sem_espaco(self):
         self.assertEqual(paginas.descricao_html('##MEDIDAS.\nTexto'), '<h4>MEDIDAS.</h4>\n<p>Texto</p>')
         self.assertEqual(paginas.descricao_html('##Condições de pagamento##'), '<h4>Condições de pagamento</h4>')

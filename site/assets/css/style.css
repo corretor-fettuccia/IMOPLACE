@@ -422,3 +422,7 @@ html:not(.js) .un-mais{display:none}
   .bar nav{padding:2px 0 6px;font-size:.88rem;gap:18px}
 }
 .hero h1{hyphens:manual;-webkit-hyphens:manual}
+/* 5.4.3: botão Simule abaixo do valor */
+.btn-simule{margin-top:8px;align-self:flex-end;min-height:40px;padding:8px 22px;text-decoration:none}
+@media(max-width:820px){.btn-simule{align-self:flex-start}}
+#simulador{scroll-margin-top:78px}
