@@ -1,8 +1,8 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-15T17:10:50.505060+00:00",
-  "total": 64,
+  "geradoEm": "2026-12-17T01:42:56.254335+00:00",
+  "total": 65,
   "imoveis": [
     {
       "id": "1073",
@@ -13,7 +13,7 @@
       "destaque": true,
       "tag": "Direto c/ construtora",
       "ordem": 0,
-      "atualizadoEm": "2026-12-15T17:10:39.440Z",
+      "atualizadoEm": "2026-12-15T17:10:52.357Z",
       "tipo": "Apartamento",
       "condicao": "Na planta",
       "titulo": "Residencial Boa Vista | Apartamentos de 1, 2 e 3 dormitórios na planta | 1º MCMV de Gramado | Várzea Grande, Gramado",
@@ -5712,6 +5712,224 @@
         "bairro": {
           "nome": "Bela Vista",
           "caminho": "cidades/porto-alegre/bela-vista/"
+        }
+      }
+    },
+    {
+      "id": "1063",
+      "codigo": "apartamento-203m2-mobiliado-tres-figueiras-capitulo-1-1063",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/apartamento-203m2-mobiliado-tres-figueiras-capitulo-1-1063/",
+      "destaque": false,
+      "tag": "Mobiliado",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-17T01:41:50.478Z",
+      "tipo": "Apartamento",
+      "condicao": "Usado",
+      "titulo": "Apartamento mobiliado de 3 dormitórios com automação | 203 m² | Capítulo 1 | Três Figueiras, Porto Alegre",
+      "descricao": "## Apartamento de 203 m² mobiliado no Capítulo 1\n\nApartamento à venda no Capítulo 1, na Rua Carlos Huber, bairro Três Figueiras, um dos endereços mais nobres de Porto Alegre. São 203 m² de área privativa, com 3 dormitórios e 3 vagas de garagem.\n\nO imóvel está totalmente mobiliado, com móveis fixos e sistema de automação residencial. Os móveis soltos também podem ser incluídos, dependendo da negociação.\n\n## Destaques\n- 203 m² de área privativa\n- 3 dormitórios\n- 3 vagas de garagem\n- Totalmente mobiliado, com móveis fixos\n- Sistema de automação residencial\n- Móveis soltos negociáveis\n- Condomínio aproximado de R$ 3.000/mês\n\n## Oportunidade disponível\nUm apartamento de alto padrão pronto para morar, no bairro Três Figueiras, com fácil acesso à Av. Nilo Peçanha e aos principais centros comerciais da região. Fale com a Imoplace e agende sua visita.",
+      "seo": {
+        "titulo": "Apartamento 203m² Mobiliado Três Figueiras | Capítulo 1",
+        "descricao": "Apartamento de 203 m² no Capítulo 1, Três Figueiras, Porto Alegre: 3 dormitórios, 3 vagas, totalmente mobiliado e com automação residencial."
+      },
+      "localizacao": {
+        "bairro": "Três Figueiras",
+        "cidade": "Porto Alegre",
+        "uf": "RS",
+        "endereco": "Rua Carlos Huber, 200 - Três Figueiras, Porto Alegre/RS",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 3650000.0,
+      "condominio": 3000.0,
+      "iptuAnual": null,
+      "financiamento": true,
+      "permuta": false,
+      "documentacaoEmDia": true,
+      "dormitorios": 3.0,
+      "suites": null,
+      "banheiros": null,
+      "vagas": 3.0,
+      "areaTotal": null,
+      "areaUtil": 203.0,
+      "comodidades": [
+        "Mobiliado"
+      ],
+      "caracteristicasImovel": [
+        "203 m² privativos",
+        "3 dormitórios",
+        "3 vagas de garagem",
+        "Totalmente mobiliado",
+        "Móveis fixos",
+        "Automação residencial",
+        "Móveis soltos negociáveis"
+      ],
+      "caracteristicasCondominio": [
+        "Edifício Capítulo 1",
+        "Alto padrão"
+      ],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": true,
+        "meta": false,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [],
+      "unidade": "",
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-17T08:00:00-03:00",
+        "narracao2": "Projeto arquitetônico marcante com 203 m² com 3 dormitórios e 3 vagas, pronto para morar e já mobiliado com automação."
+      },
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/apartamento-203m2-mobiliado-tres-figueiras-capitulo-1-1063/imagens/f1f653f1-8be1-4071-9046-027ef752a39e-ib79150926f.v1.webp",
+          "legenda": "Foto 1",
+          "alt": "Apartamento mobiliado de 3 dormitórios com automação | 203 m² | Capítulo 1 | Três Figueiras, Porto Alegre — foto 1"
+        },
+        {
+          "arquivo": "imoveis/apartamento-203m2-mobiliado-tres-figueiras-capitulo-1-1063/imagens/realty-thumbnail-5b15fe5e-8bb7-5039-89ac-id525941ea0.v1.webp",
+          "legenda": "Foto 2",
+          "alt": "Apartamento mobiliado de 3 dormitórios com automação | 203 m² | Capítulo 1 | Três Figueiras, Porto Alegre — foto 2"
+        },
+        {
+          "arquivo": "imoveis/apartamento-203m2-mobiliado-tres-figueiras-capitulo-1-1063/imagens/8e8a34f9-3055-4b8b-a7f4-a139cebf6b4f-id7c4562af8.v1.webp",
+          "legenda": "Foto 3",
+          "alt": "Apartamento mobiliado de 3 dormitórios com automação | 203 m² | Capítulo 1 | Três Figueiras, Porto Alegre — foto 3"
+        },
+        {
+          "arquivo": "imoveis/apartamento-203m2-mobiliado-tres-figueiras-capitulo-1-1063/imagens/ac6f7f37-dccb-4752-99ea-a5d57caeffb2-ib2e15f07b7.v1.webp",
+          "legenda": "Foto 4",
+          "alt": "Apartamento mobiliado de 3 dormitórios com automação | 203 m² | Capítulo 1 | Três Figueiras, Porto Alegre — foto 4"
+        },
+        {
+          "arquivo": "imoveis/apartamento-203m2-mobiliado-tres-figueiras-capitulo-1-1063/imagens/635edc6f-cf97-4031-944f-093ec89efc8f-i600adaa570.v1.webp",
+          "legenda": "Foto 5",
+          "alt": "Apartamento mobiliado de 3 dormitórios com automação | 203 m² | Capítulo 1 | Três Figueiras, Porto Alegre — foto 5"
+        },
+        {
+          "arquivo": "imoveis/apartamento-203m2-mobiliado-tres-figueiras-capitulo-1-1063/imagens/44779bb9-3cae-4d87-80d5-3c3c3abd5d43-i113fa9bff9.v1.webp",
+          "legenda": "Foto 6",
+          "alt": "Apartamento mobiliado de 3 dormitórios com automação | 203 m² | Capítulo 1 | Três Figueiras, Porto Alegre — foto 6"
+        },
+        {
+          "arquivo": "imoveis/apartamento-203m2-mobiliado-tres-figueiras-capitulo-1-1063/imagens/b8763516-1dd7-435e-99da-8f1115b04b63-i2480e3b4a4.v1.webp",
+          "legenda": "Foto 7",
+          "alt": "Apartamento mobiliado de 3 dormitórios com automação | 203 m² | Capítulo 1 | Três Figueiras, Porto Alegre — foto 7"
+        },
+        {
+          "arquivo": "imoveis/apartamento-203m2-mobiliado-tres-figueiras-capitulo-1-1063/imagens/bb885204-ea52-4da6-a02d-aec219a03e67-i8feaa44a2e.v1.webp",
+          "legenda": "Foto 8",
+          "alt": "Apartamento mobiliado de 3 dormitórios com automação | 203 m² | Capítulo 1 | Três Figueiras, Porto Alegre — foto 8"
+        },
+        {
+          "arquivo": "imoveis/apartamento-203m2-mobiliado-tres-figueiras-capitulo-1-1063/imagens/dfb3f0e8-81dd-4762-8500-074eef3567a9-i2cd0823155.v1.webp",
+          "legenda": "Foto 9",
+          "alt": "Apartamento mobiliado de 3 dormitórios com automação | 203 m² | Capítulo 1 | Três Figueiras, Porto Alegre — foto 9"
+        },
+        {
+          "arquivo": "imoveis/apartamento-203m2-mobiliado-tres-figueiras-capitulo-1-1063/imagens/3caca45d-75d9-402f-9802-e441a5eaab75-i71b7c947bb.v1.webp",
+          "legenda": "Foto 10",
+          "alt": "Apartamento mobiliado de 3 dormitórios com automação | 203 m² | Capítulo 1 | Três Figueiras, Porto Alegre — foto 10"
+        },
+        {
+          "arquivo": "imoveis/apartamento-203m2-mobiliado-tres-figueiras-capitulo-1-1063/imagens/5dc8e371-49cc-45d9-962a-c0080b1c7381-i879e7a8ead.v1.webp",
+          "legenda": "Foto 11",
+          "alt": "Apartamento mobiliado de 3 dormitórios com automação | 203 m² | Capítulo 1 | Três Figueiras, Porto Alegre — foto 11"
+        },
+        {
+          "arquivo": "imoveis/apartamento-203m2-mobiliado-tres-figueiras-capitulo-1-1063/imagens/5777afa3-575f-4a80-a7b9-49eb40e16bd6-id6fc365b5e.v1.webp",
+          "legenda": "Foto 12",
+          "alt": "Apartamento mobiliado de 3 dormitórios com automação | 203 m² | Capítulo 1 | Três Figueiras, Porto Alegre — foto 12"
+        },
+        {
+          "arquivo": "imoveis/apartamento-203m2-mobiliado-tres-figueiras-capitulo-1-1063/imagens/7e8b84a9-9c49-47c7-be31-4d823f7e6062-i28c1392dd5.v1.webp",
+          "legenda": "Foto 13",
+          "alt": "Apartamento mobiliado de 3 dormitórios com automação | 203 m² | Capítulo 1 | Três Figueiras, Porto Alegre — foto 13"
+        },
+        {
+          "arquivo": "imoveis/apartamento-203m2-mobiliado-tres-figueiras-capitulo-1-1063/imagens/7fd86c05-5a22-47ef-a180-d37e2ba94971-ib8f6d17e3e.v1.webp",
+          "legenda": "Foto 14",
+          "alt": "Apartamento mobiliado de 3 dormitórios com automação | 203 m² | Capítulo 1 | Três Figueiras, Porto Alegre — foto 14"
+        },
+        {
+          "arquivo": "imoveis/apartamento-203m2-mobiliado-tres-figueiras-capitulo-1-1063/imagens/fd805820-040b-4237-955a-2fd01177423c-id2e838c9ea.v1.webp",
+          "legenda": "Foto 15",
+          "alt": "Apartamento mobiliado de 3 dormitórios com automação | 203 m² | Capítulo 1 | Três Figueiras, Porto Alegre — foto 15"
+        },
+        {
+          "arquivo": "imoveis/apartamento-203m2-mobiliado-tres-figueiras-capitulo-1-1063/imagens/de97cb1a-b301-4f3b-b3ff-0f67326564be-i47184ebe32.v1.webp",
+          "legenda": "Foto 16",
+          "alt": "Apartamento mobiliado de 3 dormitórios com automação | 203 m² | Capítulo 1 | Três Figueiras, Porto Alegre — foto 16"
+        },
+        {
+          "arquivo": "imoveis/apartamento-203m2-mobiliado-tres-figueiras-capitulo-1-1063/imagens/268d48a8-8b25-427c-81dc-610f5e43a201-i261bdd089a.v1.webp",
+          "legenda": "Foto 17",
+          "alt": "Apartamento mobiliado de 3 dormitórios com automação | 203 m² | Capítulo 1 | Três Figueiras, Porto Alegre — foto 17"
+        },
+        {
+          "arquivo": "imoveis/apartamento-203m2-mobiliado-tres-figueiras-capitulo-1-1063/imagens/c8652069-3851-4272-9485-d10264bfef98-i92eeab2dde.v1.webp",
+          "legenda": "Foto 18",
+          "alt": "Apartamento mobiliado de 3 dormitórios com automação | 203 m² | Capítulo 1 | Três Figueiras, Porto Alegre — foto 18"
+        },
+        {
+          "arquivo": "imoveis/apartamento-203m2-mobiliado-tres-figueiras-capitulo-1-1063/imagens/realty-media-489e48f5-3fd1-5543-84b7-19d-i875f607293.v1.webp",
+          "legenda": "Foto 19",
+          "alt": "Apartamento mobiliado de 3 dormitórios com automação | 203 m² | Capítulo 1 | Três Figueiras, Porto Alegre — foto 19"
+        },
+        {
+          "arquivo": "imoveis/apartamento-203m2-mobiliado-tres-figueiras-capitulo-1-1063/imagens/realty-media-3aafd86e-a62e-541f-90fb-01b-i40967414b0.v1.webp",
+          "legenda": "Foto 20",
+          "alt": "Apartamento mobiliado de 3 dormitórios com automação | 203 m² | Capítulo 1 | Três Figueiras, Porto Alegre — foto 20"
+        },
+        {
+          "arquivo": "imoveis/apartamento-203m2-mobiliado-tres-figueiras-capitulo-1-1063/imagens/realty-media-0f1137b7-296c-5876-8d30-c3e-i4853bd22ed.v1.webp",
+          "legenda": "Foto 21",
+          "alt": "Apartamento mobiliado de 3 dormitórios com automação | 203 m² | Capítulo 1 | Três Figueiras, Porto Alegre — foto 21"
+        },
+        {
+          "arquivo": "imoveis/apartamento-203m2-mobiliado-tres-figueiras-capitulo-1-1063/imagens/realty-media-6c2bb0a6-070c-5d19-b750-a9a-i71f74ff694.v1.webp",
+          "legenda": "Foto 22",
+          "alt": "Apartamento mobiliado de 3 dormitórios com automação | 203 m² | Capítulo 1 | Três Figueiras, Porto Alegre — foto 22"
+        },
+        {
+          "arquivo": "imoveis/apartamento-203m2-mobiliado-tres-figueiras-capitulo-1-1063/imagens/realty-media-43aab7db-aad3-54d4-882b-6e3-i3f30b333b2.v1.webp",
+          "legenda": "Foto 23",
+          "alt": "Apartamento mobiliado de 3 dormitórios com automação | 203 m² | Capítulo 1 | Três Figueiras, Porto Alegre — foto 23"
+        },
+        {
+          "arquivo": "imoveis/apartamento-203m2-mobiliado-tres-figueiras-capitulo-1-1063/imagens/realty-media-6254a56d-3e19-5883-933a-56c-i17464386bb.v1.webp",
+          "legenda": "Foto 24",
+          "alt": "Apartamento mobiliado de 3 dormitórios com automação | 203 m² | Capítulo 1 | Três Figueiras, Porto Alegre — foto 24"
+        },
+        {
+          "arquivo": "imoveis/apartamento-203m2-mobiliado-tres-figueiras-capitulo-1-1063/imagens/realty-media-3533f149-4ee6-5e4c-96af-645-i25908eda62.v1.webp",
+          "legenda": "Foto 25",
+          "alt": "Apartamento mobiliado de 3 dormitórios com automação | 203 m² | Capítulo 1 | Três Figueiras, Porto Alegre — foto 25"
+        }
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Porto Alegre",
+          "uf": "RS",
+          "caminho": "cidades/porto-alegre/"
+        },
+        "bairro": {
+          "nome": "Três Figueiras",
+          "caminho": "cidades/porto-alegre/tres-figueiras/"
         }
       }
     },

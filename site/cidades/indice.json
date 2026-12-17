@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-15T17:10:50+00:00",
+  "geradoEm": "2026-12-17T01:42:56+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -91,14 +91,14 @@
       "tipo": "cidade",
       "imoveis": 1,
       "indexar": false,
-      "lastmod": "2026-12-15T17:10:39+00:00"
+      "lastmod": "2026-12-15T17:10:52+00:00"
     },
     {
       "caminho": "cidades/gramado/varzea-grande/",
       "tipo": "bairro",
       "imoveis": 1,
       "indexar": false,
-      "lastmod": "2026-12-15T17:10:39+00:00"
+      "lastmod": "2026-12-15T17:10:52+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/",
@@ -145,9 +145,9 @@
     {
       "caminho": "cidades/porto-alegre/",
       "tipo": "cidade",
-      "imoveis": 14,
+      "imoveis": 15,
       "indexar": true,
-      "lastmod": "2026-12-14T19:30:00+00:00"
+      "lastmod": "2026-12-17T01:41:50+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/auxiliadora/",
@@ -218,6 +218,13 @@
       "imoveis": 1,
       "indexar": false,
       "lastmod": "2026-12-11T19:57:17+00:00"
+    },
+    {
+      "caminho": "cidades/porto-alegre/tres-figueiras/",
+      "tipo": "bairro",
+      "imoveis": 1,
+      "indexar": false,
+      "lastmod": "2026-12-17T01:41:50+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/tristeza/",
@@ -397,6 +404,17 @@
       "bairro": {
         "nome": "Bela Vista",
         "caminho": "cidades/porto-alegre/bela-vista/"
+      }
+    },
+    "apartamento-203m2-mobiliado-tres-figueiras-capitulo-1-1063": {
+      "cidade": {
+        "nome": "Porto Alegre",
+        "uf": "RS",
+        "caminho": "cidades/porto-alegre/"
+      },
+      "bairro": {
+        "nome": "Três Figueiras",
+        "caminho": "cidades/porto-alegre/tres-figueiras/"
       }
     },
     "apartamento-garden-2-suites-montserrat-1061": {
