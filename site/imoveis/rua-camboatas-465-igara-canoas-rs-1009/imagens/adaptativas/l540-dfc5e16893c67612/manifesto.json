@@ -1,0 +1,30 @@
+{
+  "largura": 1536,
+  "altura": 1920,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/rua-camboatas-465-igara-canoas-rs-1009/imagens/adaptativas/l540-dfc5e16893c67612/480.webp",
+        "largura": 480,
+        "altura": 600,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/rua-camboatas-465-igara-canoas-rs-1009/imagens/adaptativas/l540-dfc5e16893c67612/768.webp",
+        "largura": 768,
+        "altura": 960,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/rua-camboatas-465-igara-canoas-rs-1009/imagens/adaptativas/l540-dfc5e16893c67612/960.webp",
+        "largura": 960,
+        "altura": 1200,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-dfc5e16893c67612",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

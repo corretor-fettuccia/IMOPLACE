@@ -1,0 +1,18 @@
+{
+  "largura": 900,
+  "altura": 1600,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/legano-multy-nova-santa-rita-1010/imagens/adaptativas/l540-61fc9825492e4e53/480.webp",
+        "largura": 480,
+        "altura": 853,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-61fc9825492e4e53",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

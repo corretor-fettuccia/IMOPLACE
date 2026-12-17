@@ -1,0 +1,30 @@
+{
+  "largura": 1774,
+  "altura": 886,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/varandas-trend-living-sacada-churrasqueira-monte-castelo-1013/imagens/adaptativas/l540-20c2eb219f863b82/480.webp",
+        "largura": 480,
+        "altura": 240,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/varandas-trend-living-sacada-churrasqueira-monte-castelo-1013/imagens/adaptativas/l540-20c2eb219f863b82/768.webp",
+        "largura": 768,
+        "altura": 384,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/varandas-trend-living-sacada-churrasqueira-monte-castelo-1013/imagens/adaptativas/l540-20c2eb219f863b82/960.webp",
+        "largura": 960,
+        "altura": 479,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-20c2eb219f863b82",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

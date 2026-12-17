@@ -1,0 +1,18 @@
+{
+  "largura": 900,
+  "altura": 656,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/novo-imovel-1016/imagens/adaptativas/l540-0915ecd4088b291b/480.webp",
+        "largura": 480,
+        "altura": 350,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-0915ecd4088b291b",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

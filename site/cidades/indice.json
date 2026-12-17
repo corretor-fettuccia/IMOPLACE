@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-17T18:19:38+00:00",
+  "geradoEm": "2026-12-17T18:26:16+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -7,7 +7,7 @@
       "tipo": "cidade",
       "imoveis": 31,
       "indexar": true,
-      "lastmod": "2026-12-17T18:17:30+00:00"
+      "lastmod": "2026-12-17T18:22:47+00:00"
     },
     {
       "caminho": "cidades/canoas/centro/",
@@ -28,7 +28,7 @@
       "tipo": "bairro",
       "imoveis": 4,
       "indexar": true,
-      "lastmod": "2026-12-11T20:05:49+00:00"
+      "lastmod": "2026-12-17T18:22:47+00:00"
     },
     {
       "caminho": "cidades/canoas/igara/",
@@ -147,7 +147,7 @@
       "tipo": "cidade",
       "imoveis": 15,
       "indexar": true,
-      "lastmod": "2026-12-17T01:41:50+00:00"
+      "lastmod": "2026-12-17T18:24:38+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/auxiliadora/",
@@ -224,7 +224,7 @@
       "tipo": "bairro",
       "imoveis": 1,
       "indexar": false,
-      "lastmod": "2026-12-17T01:41:50+00:00"
+      "lastmod": "2026-12-17T18:24:38+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/tristeza/",

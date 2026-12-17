@@ -1,0 +1,18 @@
+{
+  "largura": 900,
+  "altura": 674,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/sobrado-suite-piscina-vaga-park-shopping-canoas-1015/imagens/adaptativas/l540-9bcdeda877487a50/480.webp",
+        "largura": 480,
+        "altura": 359,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-9bcdeda877487a50",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

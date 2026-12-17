@@ -1,0 +1,30 @@
+{
+  "largura": 1600,
+  "altura": 900,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/legano-multy-nova-santa-rita-1010/imagens/adaptativas/l540-d0feffa63aef8736/480.webp",
+        "largura": 480,
+        "altura": 270,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/legano-multy-nova-santa-rita-1010/imagens/adaptativas/l540-d0feffa63aef8736/768.webp",
+        "largura": 768,
+        "altura": 432,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/legano-multy-nova-santa-rita-1010/imagens/adaptativas/l540-d0feffa63aef8736/960.webp",
+        "largura": 960,
+        "altura": 540,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-d0feffa63aef8736",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}
