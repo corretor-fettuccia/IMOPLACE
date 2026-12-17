@@ -1,0 +1,30 @@
+{
+  "largura": 1920,
+  "altura": 1440,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/apartamento-3-dormitorios-centro-historico-everest-1057/imagens/adaptativas/l540-fe0bb3491862540b/480.webp",
+        "largura": 480,
+        "altura": 360,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/apartamento-3-dormitorios-centro-historico-everest-1057/imagens/adaptativas/l540-fe0bb3491862540b/768.webp",
+        "largura": 768,
+        "altura": 576,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/apartamento-3-dormitorios-centro-historico-everest-1057/imagens/adaptativas/l540-fe0bb3491862540b/960.webp",
+        "largura": 960,
+        "altura": 720,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-fe0bb3491862540b",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

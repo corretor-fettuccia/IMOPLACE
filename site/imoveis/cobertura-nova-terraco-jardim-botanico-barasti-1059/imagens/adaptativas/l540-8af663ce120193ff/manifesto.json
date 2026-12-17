@@ -1,0 +1,30 @@
+{
+  "largura": 1920,
+  "altura": 1280,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/cobertura-nova-terraco-jardim-botanico-barasti-1059/imagens/adaptativas/l540-8af663ce120193ff/480.webp",
+        "largura": 480,
+        "altura": 320,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/cobertura-nova-terraco-jardim-botanico-barasti-1059/imagens/adaptativas/l540-8af663ce120193ff/768.webp",
+        "largura": 768,
+        "altura": 512,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/cobertura-nova-terraco-jardim-botanico-barasti-1059/imagens/adaptativas/l540-8af663ce120193ff/960.webp",
+        "largura": 960,
+        "altura": 640,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-8af663ce120193ff",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

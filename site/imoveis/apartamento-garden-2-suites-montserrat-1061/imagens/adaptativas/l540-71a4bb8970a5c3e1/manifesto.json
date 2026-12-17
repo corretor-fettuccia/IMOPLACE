@@ -1,0 +1,30 @@
+{
+  "largura": 1920,
+  "altura": 1280,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/apartamento-garden-2-suites-montserrat-1061/imagens/adaptativas/l540-71a4bb8970a5c3e1/480.webp",
+        "largura": 480,
+        "altura": 320,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/apartamento-garden-2-suites-montserrat-1061/imagens/adaptativas/l540-71a4bb8970a5c3e1/768.webp",
+        "largura": 768,
+        "altura": 512,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/apartamento-garden-2-suites-montserrat-1061/imagens/adaptativas/l540-71a4bb8970a5c3e1/960.webp",
+        "largura": 960,
+        "altura": 640,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-71a4bb8970a5c3e1",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

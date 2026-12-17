@@ -1,0 +1,24 @@
+{
+  "largura": 1086,
+  "altura": 1448,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/mahara-apartamento-de-2-dormitorios-com-sacada-e-vaga-cobert-1068/imagens/adaptativas/l540-7622ec8a9df2f4cd/480.webp",
+        "largura": 480,
+        "altura": 640,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/mahara-apartamento-de-2-dormitorios-com-sacada-e-vaga-cobert-1068/imagens/adaptativas/l540-7622ec8a9df2f4cd/768.webp",
+        "largura": 768,
+        "altura": 1024,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-7622ec8a9df2f4cd",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

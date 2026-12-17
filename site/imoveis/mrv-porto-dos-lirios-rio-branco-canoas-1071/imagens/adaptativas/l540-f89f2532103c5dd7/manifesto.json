@@ -1,0 +1,30 @@
+{
+  "largura": 5000,
+  "altura": 2813,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/mrv-porto-dos-lirios-rio-branco-canoas-1071/imagens/adaptativas/l540-f89f2532103c5dd7/480.webp",
+        "largura": 480,
+        "altura": 270,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/mrv-porto-dos-lirios-rio-branco-canoas-1071/imagens/adaptativas/l540-f89f2532103c5dd7/768.webp",
+        "largura": 768,
+        "altura": 432,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/mrv-porto-dos-lirios-rio-branco-canoas-1071/imagens/adaptativas/l540-f89f2532103c5dd7/960.webp",
+        "largura": 960,
+        "altura": 540,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-f89f2532103c5dd7",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

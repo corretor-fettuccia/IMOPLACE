@@ -1,0 +1,30 @@
+{
+  "largura": 1600,
+  "altura": 1066,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/apartamento-203m2-mobiliado-tres-figueiras-capitulo-1-1063/imagens/adaptativas/l540-13421590fbd7bfeb/480.webp",
+        "largura": 480,
+        "altura": 320,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/apartamento-203m2-mobiliado-tres-figueiras-capitulo-1-1063/imagens/adaptativas/l540-13421590fbd7bfeb/768.webp",
+        "largura": 768,
+        "altura": 512,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/apartamento-203m2-mobiliado-tres-figueiras-capitulo-1-1063/imagens/adaptativas/l540-13421590fbd7bfeb/960.webp",
+        "largura": 960,
+        "altura": 640,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-13421590fbd7bfeb",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

@@ -1,0 +1,30 @@
+{
+  "largura": 1326,
+  "altura": 1024,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/apartamento-3-dormitorios-sacada-santana-porto-alegre-1060/imagens/adaptativas/l540-b22409503c3cb54c/480.webp",
+        "largura": 480,
+        "altura": 371,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/apartamento-3-dormitorios-sacada-santana-porto-alegre-1060/imagens/adaptativas/l540-b22409503c3cb54c/768.webp",
+        "largura": 768,
+        "altura": 593,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/apartamento-3-dormitorios-sacada-santana-porto-alegre-1060/imagens/adaptativas/l540-b22409503c3cb54c/960.webp",
+        "largura": 960,
+        "altura": 741,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-b22409503c3cb54c",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

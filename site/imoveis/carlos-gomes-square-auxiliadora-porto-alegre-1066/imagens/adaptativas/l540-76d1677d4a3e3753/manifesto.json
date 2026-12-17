@@ -1,0 +1,30 @@
+{
+  "largura": 1920,
+  "altura": 1671,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/carlos-gomes-square-auxiliadora-porto-alegre-1066/imagens/adaptativas/l540-76d1677d4a3e3753/480.webp",
+        "largura": 480,
+        "altura": 418,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/carlos-gomes-square-auxiliadora-porto-alegre-1066/imagens/adaptativas/l540-76d1677d4a3e3753/768.webp",
+        "largura": 768,
+        "altura": 668,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/carlos-gomes-square-auxiliadora-porto-alegre-1066/imagens/adaptativas/l540-76d1677d4a3e3753/960.webp",
+        "largura": 960,
+        "altura": 836,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-76d1677d4a3e3753",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

@@ -1,0 +1,24 @@
+{
+  "largura": 1024,
+  "altura": 1536,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/sobrado-671m2-total-330m2-privativo-nova-santa-rita-1012/imagens/adaptativas/l540-be7f240c7d042921/480.webp",
+        "largura": 480,
+        "altura": 720,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/sobrado-671m2-total-330m2-privativo-nova-santa-rita-1012/imagens/adaptativas/l540-be7f240c7d042921/768.webp",
+        "largura": 768,
+        "altura": 1152,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-be7f240c7d042921",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

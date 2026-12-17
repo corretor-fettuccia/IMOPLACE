@@ -1,0 +1,30 @@
+{
+  "largura": 1920,
+  "altura": 1049,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/arte-cidade-nilo-bela-vista-porto-alegre-1064/imagens/adaptativas/l540-39af7282e7c4c21e/480.webp",
+        "largura": 480,
+        "altura": 262,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/arte-cidade-nilo-bela-vista-porto-alegre-1064/imagens/adaptativas/l540-39af7282e7c4c21e/768.webp",
+        "largura": 768,
+        "altura": 420,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/arte-cidade-nilo-bela-vista-porto-alegre-1064/imagens/adaptativas/l540-39af7282e7c4c21e/960.webp",
+        "largura": 960,
+        "altura": 524,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-39af7282e7c4c21e",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

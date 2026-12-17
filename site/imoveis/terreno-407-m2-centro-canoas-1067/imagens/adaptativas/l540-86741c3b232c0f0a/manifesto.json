@@ -1,0 +1,30 @@
+{
+  "largura": 1197,
+  "altura": 751,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/terreno-407-m2-centro-canoas-1067/imagens/adaptativas/l540-86741c3b232c0f0a/480.webp",
+        "largura": 480,
+        "altura": 301,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/terreno-407-m2-centro-canoas-1067/imagens/adaptativas/l540-86741c3b232c0f0a/768.webp",
+        "largura": 768,
+        "altura": 482,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/terreno-407-m2-centro-canoas-1067/imagens/adaptativas/l540-86741c3b232c0f0a/960.webp",
+        "largura": 960,
+        "altura": 602,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-86741c3b232c0f0a",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}
