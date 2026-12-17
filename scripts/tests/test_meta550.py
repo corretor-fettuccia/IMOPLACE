@@ -1,4 +1,5 @@
 """5.5.0: meta-produtos.xml no formato de imóveis da Meta (home listings)."""
+import os
 import tempfile
 import unittest
 import xml.etree.ElementTree as ET
@@ -30,13 +31,12 @@ class Meta550(unittest.TestCase):
             ents = [imovel(site), imovel(site, '8', meta=False), imovel(site, '9', lat=None),
                     imovel(site, '10', tipo='Terreno', categoria='lancamento', feeds={'meta': True, 'disponibilidade': 'sold'})]
             ents[3]['localizacao']['cep'] = '92010000'
-            with patch.object(gerador, 'aviso') as av:
+            with patch.object(gerador, 'aviso'), patch.object(gerador, '_geocodificar', return_value=None):
                 gerador.gravar_feed_meta(ents, site, CONF)
             raiz = ET.parse(site / 'meta-produtos.xml').getroot()
             self.assertEqual(raiz.tag, 'listings')
             ls = {x.findtext('home_listing_id'): x for x in raiz.findall('listing')}
-            self.assertEqual(sorted(ls), ['10', '7'])                       # 8 não marcado; 9 sem latitude
-            self.assertIn('9', av.call_args_list[0].args[0]); self.assertIn('latitude', av.call_args_list[0].args[0])
+            self.assertEqual(sorted(ls), ['10', '7', '9'])                  # 8 não marcado; 9 sem latitude: coordenada automática
             c = ls['7']
             self.assertEqual(c.findtext('availability'), 'for_sale')
             self.assertEqual(c.findtext('price'), '425532 BRL')
@@ -62,6 +62,39 @@ class Meta550(unittest.TestCase):
             with patch.object(gerador, 'aviso'):
                 gerador.gravar_feed_meta(ents, site, CONF)
             self.assertFalse(jpg.exists())
+
+    def test_coordenadas_automaticas(self):
+        """5.5.1: sem latitude/longitude, busca pelo endereço; depois bairro; por fim a sede da cidade (IBGE)."""
+        import json
+        with tempfile.TemporaryDirectory() as d:
+            site = Path(d)
+            rua = imovel(site, '7', lat=None, lng=None)                                  # endereço 'Rua A, 10'
+            bairro = imovel(site, '8', lat=None, lng=None); bairro['localizacao']['endereco'] = 'Centro, Canoas - RS'
+            longe = imovel(site, '9', lat=None, lng=None); longe['localizacao']['endereco'] = 'Rua B, 5'
+            consultas = []
+            def busca(consulta, s):
+                consultas.append(consulta)
+                return {'Rua A, 10, Canoas, RS, Brasil': [-29.91, -51.17], 'Rua B, 5, Canoas, RS, Brasil': [-23.5, -46.6],
+                        'Centro, Canoas, RS, Brasil': [-29.92, -51.18]}.get(consulta)
+            with patch.object(gerador, '_geocodificar', busca), patch.object(gerador, 'aviso'):
+                self.assertEqual(gerador.coordenadas_meta(rua, site), (-29.91, -51.17, 'endereco'))
+                self.assertEqual(gerador.coordenadas_meta(bairro, site), (-29.92, -51.18, 'bairro'))   # sem rua: bairro
+                self.assertEqual(gerador.coordenadas_meta(longe, site), (-29.92, -51.18, 'bairro'))    # fora da cidade: descarta
+            self.assertNotIn('Centro, Canoas - RS, Canoas, RS, Brasil', consultas)
+            sem = imovel(site, '10', lat=None, lng=None); sem['localizacao'].update(endereco='', bairro='')
+            self.assertEqual(gerador.coordenadas_meta(sem, site), (-29.9128, -51.1857, 'cidade'))
+            self.assertEqual(gerador.coordenadas_meta(imovel(site, '11'), site), (-29.92, -51.18, 'cadastro'))
+            # cache: a mesma consulta não vai ao serviço de novo, e o resultado fica gravado
+            gerador._GEO.update(cache=None)
+            resposta = type('R', (), {'read': lambda self: json.dumps([{'lat': '-29.9', 'lon': '-51.2'}]).encode(),
+                                      '__enter__': lambda self: self, '__exit__': lambda self, *a: None})()
+            with patch('urllib.request.urlopen', return_value=resposta) as net, patch('time.sleep'), patch.object(gerador, 'aviso'), \
+                    patch.dict(os.environ, {'IMOPLACE_GEOCODIFICAR': '1'}):
+                gerador.gravar_feed_meta([imovel(site, '12', lat=None, lng=None)], site, CONF)
+                gerador.gravar_feed_meta([imovel(site, '12', lat=None, lng=None)], site, CONF)
+            self.assertEqual(net.call_count, 1)
+            self.assertEqual(json.loads((site / 'meta-geo.json').read_text())['Rua A, 10, Canoas, RS, Brasil'], [-29.9, -51.2])
+            self.assertIn('<latitude>-29.9</latitude>', (site / 'meta-produtos.xml').read_text())
 
     def test_google_continua_igual(self):
         with tempfile.TemporaryDirectory() as d:

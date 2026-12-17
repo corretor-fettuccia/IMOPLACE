@@ -1,4 +1,4 @@
-Imoplace 5.5.0 — motor GitHub
+Imoplace 5.5.1 — motor GitHub
 Fonte de verdade: branch main. CORE e Monitor são projetos Apps Script separados (fora deste repositório).
 Administração: /adm redireciona para a implantação do CORE.
 Workflow de publicação: .github/workflows/publicar.yml
@@ -15,3 +15,4 @@ Workflow de publicação: .github/workflows/publicar.yml
 5.4.3: botão "Simule" abaixo do valor na página do imóvel: âncora #simulador com rolagem suave; não aparece em comercial nem vendido (como o simulador) e some se a página não tiver simulador.
 5.4.4: botão "Simule" pulsa entre um laranja mais claro (#ffb04d) e a cor base (1,6 s); para ao passar o mouse e fica parado para quem pede menos movimento.
 5.5.0: meta-produtos.xml no formato de imóveis da Meta (home listings): imóvel marcado em PUBLICAR_META, com preço, foto, latitude e longitude; fotos em JPG 1080 px em meta-fotos/ (até 10 por imóvel, geradas uma vez e apagadas quando saem do feed); CEP lido da coluna CEP, se existir; aviso no log para cada imóvel marcado que ficou de fora. Google Merchant sem mudança.
+5.5.1: feed da Meta com coordenadas automáticas quando LAT/LNG estão em branco: endereço público (OpenStreetMap/Nominatim, 1 consulta por segundo, até 25 por publicação, resultado guardado em site/meta-geo.json), depois bairro e cidade, por fim a sede do município (IBGE, scripts/municipios_coordenadas.json); resultado a mais de ~40 km da cidade é descartado. LAT/LNG do cadastro sempre têm prioridade. Busca ligada só na etapa [4/8] (IMOPLACE_GEOCODIFICAR=1).

@@ -462,11 +462,16 @@ def _foto_meta(f, site, base, usadas):
     usadas.add(nome)
     if not destino.is_file():
         destino.parent.mkdir(parents=True, exist_ok=True)
-        with Image.open(src) as im:
-            im = ImageOps.exif_transpose(im).convert('RGB')
-            if im.width > META_LARGURA:
-                im = im.resize((META_LARGURA, round(im.height * META_LARGURA / im.width)), Image.Resampling.LANCZOS)
-            im.save(destino, 'JPEG', quality=84, optimize=True, progressive=True)
+        try:
+            with Image.open(src) as im:
+                im = ImageOps.exif_transpose(im).convert('RGB')
+                if im.width > META_LARGURA:
+                    im = im.resize((META_LARGURA, round(im.height * META_LARGURA / im.width)), Image.Resampling.LANCZOS)
+                im.save(destino, 'JPEG', quality=84, optimize=True, progressive=True)
+        except Exception as exc:
+            destino.unlink(missing_ok=True); usadas.discard(nome)
+            log('feeds', f'Meta: foto não convertida para JPG ({f["arquivo"]}: {type(exc).__name__})')
+            return None
     return f'{base}/meta-fotos/{nome}'
 
 
@@ -476,11 +481,93 @@ def _num(v):
     return int(v) if float(v).is_integer() else v
 
 
-def faltas_meta(e):
+_MUNICIPIOS = None
+
+
+def coordenadas_cidade(cidade, uf):
+    """5.5.1: sede do município (IBGE) para quando o imóvel não tem latitude e longitude no cadastro."""
+    global _MUNICIPIOS
+    if _MUNICIPIOS is None:
+        import json
+        from pathlib import Path
+        _MUNICIPIOS = json.loads((Path(__file__).with_name('municipios_coordenadas.json')).read_text(encoding='utf-8'))
+    import unicodedata
+    nome = ''.join(c for c in unicodedata.normalize('NFD', str(cidade or '')) if not unicodedata.combining(c)).lower().strip()
+    return (_MUNICIPIOS.get(str(uf or '').upper().strip()) or {}).get(nome)
+
+
+# 5.5.1: busca de coordenadas no OpenStreetMap (Nominatim), gratuita. Regras do serviço: no máximo 1 consulta por
+# segundo, identificação no User-Agent e resultado guardado (site/meta-geo.json), para não consultar de novo.
+GEO_URL = 'https://nominatim.openstreetmap.org/search'
+GEO_AGENTE = 'Imoplace/5.5 (+https://imoplace.com.br)'
+GEO_MAX_POR_EXECUCAO = 25
+_GEO = {'cache': None, 'site': None, 'feitas': 0, 'mudou': False}
+
+
+def _geo_cache(site):
+    if _GEO['cache'] is None or _GEO['site'] != site:
+        _GEO.update(cache=ler_json(site / 'meta-geo.json', {}) or {}, site=site, feitas=0, mudou=False)
+    return _GEO['cache']
+
+
+def _geocodificar(consulta, site):
+    """[lat, lng] da consulta, ou None. Resultado (inclusive 'não achou') fica guardado."""
+    cache = _geo_cache(site)
+    if consulta in cache:
+        return cache[consulta]
+    if _GEO['feitas'] >= GEO_MAX_POR_EXECUCAO or os.environ.get('IMOPLACE_GEOCODIFICAR') != '1':   # ligado só na publicação
+        return None
+    import json, time, urllib.parse, urllib.request
+    if _GEO['feitas']:
+        time.sleep(1.1)
+    _GEO['feitas'] += 1
+    url = GEO_URL + '?' + urllib.parse.urlencode({'q': consulta, 'format': 'json', 'limit': 1, 'countrycodes': 'br'})
+    try:
+        req = urllib.request.Request(url, headers={'User-Agent': GEO_AGENTE, 'Accept-Language': 'pt-BR'})
+        with urllib.request.urlopen(req, timeout=10) as r:
+            dados = json.loads(r.read().decode('utf-8'))
+        achou = [round(float(dados[0]['lat']), 6), round(float(dados[0]['lon']), 6)] if dados else None
+    except Exception as exc:   # sem rede ou serviço fora: tenta de novo na próxima publicação
+        log('feeds', f'Meta: busca de coordenadas falhou ({type(exc).__name__}); tento na próxima publicação')
+        return None
+    cache[consulta] = achou; _GEO['mudou'] = True
+    return achou
+
+
+def _dentro_da_cidade(c, cidade_c):
+    """Descarta resultado a mais de ~40 km da sede da cidade (endereço ambíguo ou de outra cidade)."""
+    return bool(c and cidade_c and abs(c[0] - cidade_c[0]) < 0.36 and abs(c[1] - cidade_c[1]) < 0.42)
+
+
+def coordenadas_meta(e, site=None):
+    """(lat, lng, origem). Ordem: cadastro; endereço público; bairro e cidade; sede da cidade (IBGE)."""
+    loc = e.get('localizacao') or {}
+    if isinstance(loc.get('lat'), (int, float)) and isinstance(loc.get('lng'), (int, float)):
+        return loc['lat'], loc['lng'], 'cadastro'
+    cidade, uf, bairro = loc.get('cidade'), loc.get('uf'), str(loc.get('bairro') or '').strip()
+    sede = coordenadas_cidade(cidade, uf)
+    if site is not None and cidade and uf:
+        endereco = str(loc.get('endereco') or '').strip()
+        so_bairro = {x.strip().lower() for x in (bairro, cidade, f'{bairro}, {cidade} - {uf}', f'{cidade} - {uf}') if x}
+        tentativas = []
+        tem_rua = any(ch.isdigit() for ch in endereco) or endereco.lower().startswith(
+            ('rua', 'r.', 'av', 'estrada', 'rodovia', 'travessa', 'alameda', 'praça', 'praca', 'largo'))
+        if endereco and endereco.lower() not in so_bairro and tem_rua:
+            tentativas.append(('endereco', f'{endereco}, {cidade}, {uf}, Brasil'))
+        if bairro:
+            tentativas.append(('bairro', f'{bairro}, {cidade}, {uf}, Brasil'))
+        for origem, consulta in tentativas:
+            c = _geocodificar(consulta, site)
+            if _dentro_da_cidade(c, sede):
+                return c[0], c[1], origem
+    return (sede[0], sede[1], 'cidade') if sede else (None, None, None)
+
+
+def faltas_meta(e, site=None):
     """Campos que a Meta exige e o cadastro não tem (o imóvel fica fora do feed até completar)."""
     loc = e.get('localizacao') or {}
-    faltas = [n for n, ok in (('latitude', isinstance(loc.get('lat'), (int, float))),
-                              ('longitude', isinstance(loc.get('lng'), (int, float))),
+    lat = coordenadas_meta(e, site)[0]
+    faltas = [n for n, ok in (('latitude/longitude (nem a cidade foi encontrada)', lat is not None),
                               ('cidade', bool(loc.get('cidade'))), ('UF', bool(loc.get('uf'))))
               if not ok]
     return faltas
@@ -492,11 +579,15 @@ def _listing_meta(e, conf, site, usadas):
     disp = (e.get('feeds') or {}).get('disponibilidade') or 'in_stock'
     disponibilidade = {'in_stock': 'for_sale', 'sold': 'recently_sold'}.get(disp, 'off_market')
     tipo = str(e.get('tipo') or '').strip().lower()
+    lat, lng, _ = coordenadas_meta(e, site)
     desc = (paginas.descricao_simples(e.get('descricao')) or e['titulo'])[:5000]
     comp = [('addr1', loc.get('endereco') or loc.get('bairro')), ('city', loc.get('cidade')), ('region', loc.get('uf')),
             ('country', 'BR'), ('postal_code', loc.get('cep'))]
     endereco = ''.join(f'<component name="{n}">{xml_esc(str(v))}</component>' for n, v in comp if v)
-    fotos = ''.join(f'<image><url>{xml_esc(_foto_meta(f, site, base, usadas))}</url></image>' for f in e['imagens'][:META_FOTOS])
+    urls = [u for u in (_foto_meta(f, site, base, usadas) for f in e['imagens'][:META_FOTOS]) if u]
+    if not urls:
+        return ''
+    fotos = ''.join(f'<image><url>{xml_esc(u)}</url></image>' for u in urls)
     campos = [('num_beds', _num(e.get('dormitorios'))), ('num_baths', _num(e.get('banheiros')))]
     extras = ''.join(f'<{n}>{v}</{n}>' for n, v in campos if v is not None and not paginas.sem_comodos(e))
     ano = e.get('anoConstrucao')
@@ -504,7 +595,7 @@ def _listing_meta(e, conf, site, usadas):
         extras += f'<year_built>{int(ano)}</year_built>'
     return (f'<listing><home_listing_id>{xml_esc(str(e["id"]))}</home_listing_id><name>{xml_esc(e["titulo"][:150])}</name>'
             f'<availability>{disponibilidade}</availability><description>{xml_esc(desc)}</description>'
-            f'<address format="simple">{endereco}</address><latitude>{loc["lat"]}</latitude><longitude>{loc["lng"]}</longitude>'
+            f'<address format="simple">{endereco}</address><latitude>{lat}</latitude><longitude>{lng}</longitude>'
             + (f'<neighborhood>{xml_esc(loc["bairro"])}</neighborhood>' if loc.get('bairro') else '')
             + fotos
             + f'<listing_type>{"new_construction" if e.get("categoria") == "lancamento" else "for_sale_by_agent"}</listing_type>'
@@ -516,9 +607,10 @@ def gravar_feed_meta(entradas, site, conf):
     """meta-produtos.xml no formato de imóveis da Meta. Entra imóvel marcado (PUBLICAR_META), com preço, foto e localização."""
     marcados = [e for e in entradas if (e.get('feeds') or {}).get('meta') and isinstance(e.get('preco'), (int, float))
                 and e['preco'] > 0 and e['imagens']]
-    fora = {e['id']: faltas_meta(e) for e in marcados if faltas_meta(e)}
+    origem = {e['id']: coordenadas_meta(e, site)[2] for e in marcados}
+    fora = {e['id']: faltas_meta(e, site) for e in marcados if faltas_meta(e, site)}
     usadas = set()
-    corpo = '\n'.join(_listing_meta(e, conf, site, usadas) for e in marcados if e['id'] not in fora)
+    corpo = '\n'.join(x for x in (_listing_meta(e, conf, site, usadas) for e in marcados if e['id'] not in fora) if x)
     pasta = site / 'meta-fotos'
     if pasta.is_dir():   # JPGs de imóveis que saíram do feed ou trocaram de foto
         for arq in pasta.iterdir():
@@ -527,7 +619,13 @@ def gravar_feed_meta(entradas, site, conf):
     gravar(site / 'meta-produtos.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<listings>\n'
            f'<title>{xml_esc(conf["nome"])}</title><link rel="self" href="{xml_esc(conf["urlPublica"])}/meta-produtos.xml"/>\n'
            f'{corpo}\n</listings>\n')
-    log('feeds', f'meta-produtos.xml: {len(marcados) - len(fora)} imóvel(is) no formato de imóveis da Meta')
+    if _GEO['mudou']:
+        gravar_json(site / 'meta-geo.json', dict(sorted(_GEO['cache'].items())))
+    nomes = {'cadastro': 'do cadastro', 'endereco': 'pelo endereço', 'bairro': 'pelo bairro', 'cidade': 'pela sede da cidade'}
+    resumo = ', '.join(f'{nomes[o]}: {sum(1 for i, x in origem.items() if x == o and i not in fora)}' for o in nomes
+                       if any(x == o and i not in fora for i, x in origem.items()))
+    log('feeds', f'meta-produtos.xml: {len(marcados) - len(fora)} imóvel(is) no formato de imóveis da Meta'
+        + (f' (coordenadas {resumo})' if resumo else ''))
     for i, faltas in sorted(fora.items()):
         aviso(f'Meta: imóvel {i} marcado, mas fora do feed — falta {", ".join(faltas)} no cadastro')
 

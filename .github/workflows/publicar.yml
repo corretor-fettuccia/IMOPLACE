@@ -97,6 +97,8 @@ jobs:
         run: python -u scripts/montar_imoveis.py
       - name: '[4/8] Gerar sitemap e feeds'
         if: steps.fila.outputs.tem == 'true'
+        env:
+          IMOPLACE_GEOCODIFICAR: '1'   # 5.5.1: coordenadas automáticas (OpenStreetMap) para o feed da Meta
         run: python -u scripts/montar_extras.py
       - name: Construir notícias e configuração pública de avisos
         id: noticias
