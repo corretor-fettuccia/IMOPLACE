@@ -83,6 +83,17 @@ class Imagens540(unittest.TestCase):
         import inspect
         self.assertIn("bindCards(document.querySelector('.loc-grid'))", inspect.getsource(localidades.html))
 
+    def test_capa_do_card_carrega_na_hora(self):
+        with tempfile.TemporaryDirectory() as d:
+            site = Path(d); rel = foto_legada(site)
+            e = {'codigo': 'casa-7', 'titulo': 'Casa', 'tipo': 'Casa', 'localizacao': {},
+                 'imagens': [{'arquivo': rel}, {'arquivo': rel}]}
+            html = localidades._card(e)
+            capa, resto = html.split('<template>', 1)
+            self.assertIn('loading="eager"', capa); self.assertNotIn('fetchpriority', capa)
+            self.assertIn('loading="lazy"', resto)
+        self.assertIn('fetchpriority="high"', paginas.picture({'arquivo': rel}, e, 0))   # galeria: 1ª foto continua prioritária
+
     def test_subtitulo_sem_espaco(self):
         self.assertEqual(paginas.descricao_html('##MEDIDAS.\nTexto'), '<h4>MEDIDAS.</h4>\n<p>Texto</p>')
         self.assertEqual(paginas.descricao_html('##Condições de pagamento##'), '<h4>Condições de pagamento</h4>')

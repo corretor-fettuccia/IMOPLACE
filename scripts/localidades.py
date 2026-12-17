@@ -163,7 +163,8 @@ def _card(e):
     """Card igual ao da home (5.4.1): até 5 fotos no carrossel (2ª a 5ª só carregam no hover), pontos e favorito."""
     fotos = (e.get('imagens') or [])[:5]
     if fotos:
-        pics = [paginas.picture(f, e, 1, CARD_SIZES).replace(paginas.RAIZ_REL + 'imoveis/', '/imoveis/') for f in fotos]
+        pics = [paginas.picture(f, e, 'eager' if k == 0 else 1, CARD_SIZES).replace(paginas.RAIZ_REL + 'imoveis/', '/imoveis/')
+                for k, f in enumerate(fotos)]   # 5.4.2: capa do card carrega na hora
     else:
         pics = [f'<img src="/assets/img/sem-imagem.svg" alt="{h(e["titulo"])}" loading="lazy" width="640" height="400">']
     slides = ''.join(f'<div class="sl{" on" if k == 0 else ""}">{p if k == 0 else f"<template>{p}</template>"}</div>'

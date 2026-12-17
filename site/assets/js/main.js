@@ -109,7 +109,8 @@ function cardHTML(item) {
   const pics = (item.imagens || []).slice(0,5);
   const first = pics.length ? pics : [{arquivo:'',alt:'Imagem indisponível',legenda:'Sem imagem'}];
   /* 5.4.0: só a 1ª foto carrega com a página; as outras ficam em <template> até o carrossel começar. */
-  const slides = first.map((img,j) => { const pic = typeof ImoplaceMidias!=='undefined'?ImoplaceMidias.picture(img,item,1,'',CARD_SIZES):`<img src="${esc(assetURL(img.arquivo))}" alt="${esc(img.alt||item.titulo)}" loading="lazy" width="640" height="400">`;
+  /* 5.4.2: a capa de cada card carrega na hora (eager), sem esperar chegar perto da tela. */
+  const slides = first.map((img,j) => { const pic = typeof ImoplaceMidias!=='undefined'?ImoplaceMidias.picture(img,item,j===0?'eager':1,'',CARD_SIZES):`<img src="${esc(assetURL(img.arquivo))}" alt="${esc(img.alt||item.titulo)}" loading="${j===0?'eager':'lazy'}" width="640" height="400">`;
     return `<div class="sl${j===0?' on':''}">${j===0?pic:`<template>${pic}</template>`}</div>`; }).join('');
   return `<article class="card ${estadoClasse(item)}" data-codigo="${esc(item.codigo)}">
   <div class="thumb">
