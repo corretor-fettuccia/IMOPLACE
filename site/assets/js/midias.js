@@ -14,7 +14,8 @@ const ImoplaceMidias=(()=>{
   return '';
  }
  function picture(f,item,k,cls='',sizes='(max-width: 768px) 100vw, 60vw'){
-  const d=f.adaptativas||{},formats=d.formatos||{},fallback=formats.jpg||formats.png||[];
+  const d=f.adaptativas||{},formats={...(d.formatos||{})},fallback=formats.jpg||formats.png||[];
+  if(d.incluirOriginal&&formats.webp?.length)formats.webp=[...formats.webp,{arquivo:f.arquivo,largura:Number(d.largura)||960}];
   const path=x=>esc(assetURL(x));
   const set=rows=>rows.map(x=>path(x.arquivo)+' '+Number(x.largura)+'w').join(', ');
   const preferred=(d.preferido||'webp').toLowerCase();

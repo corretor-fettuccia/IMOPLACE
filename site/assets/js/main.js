@@ -21,7 +21,7 @@ function detailURL(item) {
 let catalogPromise;
 function getCatalog() {
   if (!catalogPromise) {
-    catalogPromise = fetch(new URL(SITE_ROOT + 'catalogo.json', document.baseURI), {cache:'no-store'})
+    catalogPromise = fetch(new URL(SITE_ROOT + 'catalogo.json', document.baseURI), {cache:'no-cache'})
       .then(res => {if (!res.ok) throw Error(`HTTP ${res.status}`); return res.json();})
       .then(data => {
         if (!data || !Array.isArray(data.imoveis)) throw Error('Formato inválido do catálogo');
@@ -93,10 +93,24 @@ function unidadesHTML(item,items){
 /* 5.3.0: terreno/lote não exibe cômodos (igual ao motor: paginas.sem_comodos). */
 const TIPOS_SEM_COMODOS = new Set(['terreno','lote','area','área','area rural','área rural']);
 const semComodos = item => TIPOS_SEM_COMODOS.has(String(item.tipo ?? '').trim().toLowerCase());
+/* 5.4.0: card só com o que foi cadastrado. Vazio some; zero digitado aparece. Área: útil ou, sem ela, total. */
+const CARD_SIZES = '(max-width: 820px) 50vw, (max-width: 1100px) 33vw, 330px';
+const preenchido = v => v !== null && v !== undefined && v !== '';
+const areaCard = item => [item.areaUtil, item.areaTotal].map(Number).find(n => Number.isFinite(n) && n > 0);
+const numCard = v => { const n = Number(v); return Number.isInteger(n) ? String(n) : String(v).replace('.', ','); };
+function specsHTML(item) {
+  const partes = semComodos(item) ? [] : [['dormitorios','dorm.'],['banheiros','banh.'],['vagas','vagas']]
+    .filter(([k]) => preenchido(item[k])).map(([k,r]) => `<span><b>${esc(numCard(item[k]))}</b> ${r}</span>`);
+  const area = areaCard(item);
+  if (area) partes.push(`<span><b>${esc(numCard(area))}</b> m²</span>`);
+  return partes.join('');
+}
 function cardHTML(item) {
   const pics = (item.imagens || []).slice(0,5);
   const first = pics.length ? pics : [{arquivo:'',alt:'Imagem indisponível',legenda:'Sem imagem'}];
-  const slides = first.map((img,j) => `<div class="sl${j===0?' on':''}">${typeof ImoplaceMidias!=='undefined'?ImoplaceMidias.picture(img,item,1):`<img src="${esc(assetURL(img.arquivo))}" alt="${esc(img.alt||item.titulo)}" loading="lazy" width="640" height="400">`}</div>`).join('');
+  /* 5.4.0: só a 1ª foto carrega com a página; as outras ficam em <template> até o carrossel começar. */
+  const slides = first.map((img,j) => { const pic = typeof ImoplaceMidias!=='undefined'?ImoplaceMidias.picture(img,item,1,'',CARD_SIZES):`<img src="${esc(assetURL(img.arquivo))}" alt="${esc(img.alt||item.titulo)}" loading="lazy" width="640" height="400">`;
+    return `<div class="sl${j===0?' on':''}">${j===0?pic:`<template>${pic}</template>`}</div>`; }).join('');
   return `<article class="card ${estadoClasse(item)}" data-codigo="${esc(item.codigo)}">
   <div class="thumb">
     ${item.tag?`<span class="tag">${esc(item.tag)}</span>`:''}${tarjaHTML(item)}
@@ -106,7 +120,7 @@ function cardHTML(item) {
   <div class="body"><div class="price">${precoHTML(item,'price-v')}</div>
     <a class="title" href="${esc(detailURL(item))}">${esc(item.tipo)} · ${esc(item.titulo)}</a>
     <div class="where">${esc(local(item))}</div>
-    <div class="specs">${semComodos(item)?'':`<span><b>${esc(item.dormitorios ?? '—')}</b> dorm.</span><span><b>${esc(item.banheiros ?? '—')}</b> banh.</span><span><b>${esc(item.vagas ?? '—')}</b> vagas</span>`}<span><b>${esc(item.areaTotal ?? '—')}</b> m²</span></div>
+    ${(x=>x?`<div class="specs">${x}</div>`:'')(specsHTML(item))}
   </div></article>`;
 }
 const REDUCED_MOTION = matchMedia('(prefers-reduced-motion: reduce)');
@@ -132,8 +146,10 @@ function bindCards(root) {
       dots.forEach((d,j)=>d.classList.toggle('on',j===k));
       label.textContent=k ? `Imagem ${k+1} de ${slides.length}` : '';
     };
+    const hydrate = () => slides.forEach(s => { const t=s.querySelector('template'); if (t) t.replaceWith(t.content); });
     const begin = () => {
       if (REDUCED_MOTION.matches || timer || slides.length<2) return;
+      hydrate();
       show(1); timer=setInterval(()=>show((current+1)%slides.length),1500);
     };
     const end = () => {clearInterval(timer); timer=0;show(0);};

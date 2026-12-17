@@ -158,7 +158,7 @@ def _ativo(rel):
 def _card(e):
     fotos = e.get('imagens') or []
     if fotos:
-        img = paginas.picture(fotos[0], e, 1, '(max-width: 560px) 100vw, (max-width: 1100px) 50vw, 25vw').replace(paginas.RAIZ_REL + 'imoveis/', '/imoveis/')
+        img = paginas.picture(fotos[0], e, 1, CARD_SIZES).replace(paginas.RAIZ_REL + 'imoveis/', '/imoveis/')
     else:
         img = f'<img src="/assets/img/sem-imagem.svg" alt="{h(e["titulo"])}" loading="lazy" width="640" height="400">'
     s = paginas.selo(e)
@@ -168,21 +168,38 @@ def _card(e):
     def v(x):
         if isinstance(x, float) and x.is_integer():
             x = int(x)
-        return h(x) if x is not None and x != '' else '—'
+        return h(str(x).replace('.', ',')) if isinstance(x, float) else h(x)
+    specs = especs(e, v)
     return (f'<article class="card {paginas.estado_classe(e)}" data-codigo="{h(e["codigo"])}"><div class="thumb">{tag}{tarja}'
             f'<div class="sl on">{img}</div></div><div class="body"><div class="price">{preco}</div>'
             f'<a class="title" href="/imoveis/{h(e["codigo"])}/">{h(e.get("tipo"))} · {h(e["titulo"])}</a>'
             f'<div class="where">{h(paginas.local(e))}</div>'
-            f'<div class="specs">{especs(e, v)}</div></div></article>')
+            + (f'<div class="specs">{specs}</div>' if specs else '') + '</div></article>')
+
+
+CARD_SIZES = '(max-width: 820px) 50vw, (max-width: 1100px) 33vw, 330px'   # 5.4.0: tamanho real do card
+
+
+def area_card(e):
+    """Área do card: útil ou, sem ela, total (5.4.0). None quando nenhuma foi cadastrada."""
+    for k in ('areaUtil', 'areaTotal'):
+        x = e.get(k)
+        if isinstance(x, (int, float)) and not isinstance(x, bool) and x > 0:
+            return x
+    return None
 
 
 def especs(e, v):
-    """Specs do card; terreno mostra só a área (5.3.0)."""
-    area = f'<span><b>{v(e.get("areaTotal"))}</b> m²</span>'
-    if paginas.sem_comodos(e):
-        return area
-    return (f'<span><b>{v(e.get("dormitorios"))}</b> dorm.</span><span><b>{v(e.get("banheiros"))}</b> banh.</span>'
-            f'<span><b>{v(e.get("vagas"))}</b> vagas</span>' + area)
+    """Specs do card; terreno mostra só a área (5.3.0). 5.4.0: campo vazio some (sem "—"); zero digitado aparece."""
+    partes = []
+    if not paginas.sem_comodos(e):
+        for k, r in (('dormitorios', 'dorm.'), ('banheiros', 'banh.'), ('vagas', 'vagas')):
+            if e.get(k) is not None and e.get(k) != '':
+                partes.append(f'<span><b>{v(e.get(k))}</b> {r}</span>')
+    area = area_card(e)
+    if area:
+        partes.append(f'<span><b>{v(area)}</b> m²</span>')
+    return ''.join(partes)
 
 
 def _tipos(lista):

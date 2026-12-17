@@ -39,6 +39,17 @@ def _linha_vazia(raw: str) -> bool:
     return not raw.strip().strip(INVISIVEIS).strip()
 
 
+RE_SUBTITULO = re.compile(r'^#{2,3}\s*(.*?)\s*#*$')
+
+
+def subtitulo(linha):
+    """5.4.0: '## Texto', '##Texto' e '##Texto##' viram subtítulo (antes só com espaço depois de ##)."""
+    if not linha.startswith('##'):
+        return None
+    m = RE_SUBTITULO.match(linha)
+    return m.group(1) if m and m.group(1) else None
+
+
 def descricao_html(texto: str) -> str:
     out, paragrafo, lista = [], [], False
 
@@ -62,9 +73,9 @@ def descricao_html(texto: str) -> str:
             continue
         if lista:
             out.append('</ul>'); lista = False
-        if linha.startswith('## '):
+        if subtitulo(linha) is not None:
             fechar_paragrafo()
-            out.append('<h4>' + linha[3:].strip() + '</h4>')
+            out.append('<h4>' + subtitulo(linha) + '</h4>')
         else:
             paragrafo.append(linha)
     fechar_paragrafo()
@@ -80,8 +91,8 @@ def descricao_simples(texto: str) -> str:
         if _linha_vazia(raw):
             continue
         linha = raw.strip()
-        if linha.startswith('## '):
-            linha = linha[3:].strip()
+        if subtitulo(linha) is not None:
+            linha = subtitulo(linha)
         elif linha.startswith('- '):
             linha = linha[2:].strip()
         linhas.append(linha.replace('**', ''))
@@ -511,6 +522,8 @@ def redirecionamento(destino_rel: str, conf) -> str:
 
 def picture(f,item,k,sizes="(max-width: 768px) 100vw, 60vw"):
     data=f.get('adaptativas') or {};fmts=data.get('formatos') or {}
+    if data.get('incluirOriginal') and fmts.get('webp'):   # 5.4.0: a foto original é o maior candidato
+        fmts={**fmts,'webp':fmts['webp']+[{'arquivo':f['arquivo'],'largura':data.get('largura',960),'mime':'image/webp'}]}
     fallback=fmts.get('jpg') or fmts.get('png') or []
     src=RAIZ_REL+(fallback[-1]['arquivo'] if fallback else f['arquivo'])
     sources=''.join('<source type="'+rows[0]['mime']+'" srcset="'+h(', '.join(RAIZ_REL+x['arquivo']+' '+str(x['largura'])+'w' for x in rows))+'" sizes="'+sizes+'">' for ext in ordem_formatos(fmts,data.get('preferido','webp')) for rows in [fmts[ext]])

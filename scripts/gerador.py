@@ -7,6 +7,7 @@ Regras:
 - Pastas e fotos que nenhum imóvel do catálogo usa são removidas; URL antiga de slug trocado deixa de existir (404).
 """
 import hashlib
+import os
 import re
 import shutil
 from datetime import datetime, timezone
@@ -283,6 +284,13 @@ def limpar(entradas, site, conf):
                 for arquivo in imgs.iterdir():
                     if arquivo.is_file() and arquivo.name not in refs:
                         arquivo.unlink()
+                # 5.4.0: versões de variantes que nenhuma foto do anúncio usa mais (troca de foto ou de versão do gerador).
+                adapt = imgs / 'adaptativas'
+                if adapt.is_dir() and os.environ.get('IMOPLACE_IMAGENS_ADAPTATIVAS') != '0':
+                    em_uso = {str((f.get('adaptativas') or {}).get('versaoConteudo') or '') for f in usados[pasta.name]['imagens']}
+                    for versao in adapt.iterdir():
+                        if versao.is_dir() and versao.name not in em_uso:
+                            shutil.rmtree(versao)
             for extra in pasta.iterdir():
                 if extra.name not in ('index.html', 'imagens'):
                     shutil.rmtree(extra) if extra.is_dir() else extra.unlink()

@@ -36,7 +36,7 @@ function matches(item) {
   if (search && !clean([item.titulo,item.tipo,item.descricao,local(item)].join(' ')).includes(search)) return false;
   if ($('#t').value!=='Todos' && item.tipo!==$('#t').value) return false;
   if ($('#p').value && $('#p').value!=='Sem limite' && Number(item.preco)>Number($('#p').value)) return false;
-  if ($('#a').value && $('#a').value!=='Qualquer' && Number(item.areaTotal)<Number($('#a').value)) return false;
+  if ($('#a').value && $('#a').value!=='Qualquer' && !((areaCard(item)||0)>=Number($('#a').value))) return false;
   if (Number(item.dormitorios||0)<minChoice(groupByTitle('Dormitórios'))) return false;
   if (Number(item.banheiros||0)<minChoice(groupByTitle('Banheiros'))) return false;
   if (Number(item.vagas||0)<minChoice(groupByTitle('Vagas de garagem'))) return false;
