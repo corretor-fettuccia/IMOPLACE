@@ -138,6 +138,12 @@ jobs:
           fi
       # Publicação manual de ajustes visuais, quando nenhum imóvel precisa sincronizar.
       # Não reserva nem confirma versões de imóveis; mantém intacto o catálogo já publicado.
+      # 5.5.2: os feeds (Merchant e Meta) também são refeitos sem fila, a partir do catálogo já publicado.
+      - name: Atualizar feeds sem fila
+        if: steps.fila.outputs.tem != 'true' && (steps.noticias.outputs.mudou == 'true' || (github.event_name == 'workflow_dispatch' || github.event_name == 'push'))
+        env:
+          IMOPLACE_GEOCODIFICAR: '1'
+        run: python -u scripts/montar_feeds.py
       - name: Validar site estático sem fila
         if: steps.fila.outputs.tem != 'true' && (steps.noticias.outputs.mudou == 'true' || (github.event_name == 'workflow_dispatch' || github.event_name == 'push'))
         run: python -u scripts/validar.py
