@@ -1,0 +1,24 @@
+{
+  "largura": 1086,
+  "altura": 1448,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/apartamento-243m2-vista-guaiba-petropolis-1062/imagens/adaptativas/l540-04fe0cb555133bbb/480.webp",
+        "largura": 480,
+        "altura": 640,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/apartamento-243m2-vista-guaiba-petropolis-1062/imagens/adaptativas/l540-04fe0cb555133bbb/768.webp",
+        "largura": 768,
+        "altura": 1024,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-04fe0cb555133bbb",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

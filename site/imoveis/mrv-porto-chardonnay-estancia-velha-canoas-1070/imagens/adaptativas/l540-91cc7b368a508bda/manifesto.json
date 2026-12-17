@@ -1,0 +1,24 @@
+{
+  "largura": 1024,
+  "altura": 576,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/mrv-porto-chardonnay-estancia-velha-canoas-1070/imagens/adaptativas/l540-91cc7b368a508bda/480.webp",
+        "largura": 480,
+        "altura": 270,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/mrv-porto-chardonnay-estancia-velha-canoas-1070/imagens/adaptativas/l540-91cc7b368a508bda/768.webp",
+        "largura": 768,
+        "altura": 432,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-91cc7b368a508bda",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

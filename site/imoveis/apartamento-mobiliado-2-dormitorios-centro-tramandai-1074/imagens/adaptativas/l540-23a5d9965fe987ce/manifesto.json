@@ -1,0 +1,24 @@
+{
+  "largura": 1115,
+  "altura": 1411,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/apartamento-mobiliado-2-dormitorios-centro-tramandai-1074/imagens/adaptativas/l540-23a5d9965fe987ce/480.webp",
+        "largura": 480,
+        "altura": 607,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/apartamento-mobiliado-2-dormitorios-centro-tramandai-1074/imagens/adaptativas/l540-23a5d9965fe987ce/768.webp",
+        "largura": 768,
+        "altura": 972,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-23a5d9965fe987ce",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

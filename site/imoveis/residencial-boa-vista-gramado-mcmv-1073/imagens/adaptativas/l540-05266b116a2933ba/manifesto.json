@@ -1,0 +1,30 @@
+{
+  "largura": 1919,
+  "altura": 1078,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/residencial-boa-vista-gramado-mcmv-1073/imagens/adaptativas/l540-05266b116a2933ba/480.webp",
+        "largura": 480,
+        "altura": 270,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/residencial-boa-vista-gramado-mcmv-1073/imagens/adaptativas/l540-05266b116a2933ba/768.webp",
+        "largura": 768,
+        "altura": 431,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/residencial-boa-vista-gramado-mcmv-1073/imagens/adaptativas/l540-05266b116a2933ba/960.webp",
+        "largura": 960,
+        "altura": 539,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-05266b116a2933ba",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

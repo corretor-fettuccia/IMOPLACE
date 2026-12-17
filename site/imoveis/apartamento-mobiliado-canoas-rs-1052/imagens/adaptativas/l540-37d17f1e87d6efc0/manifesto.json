@@ -1,0 +1,30 @@
+{
+  "largura": 1628,
+  "altura": 966,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/apartamento-mobiliado-canoas-rs-1052/imagens/adaptativas/l540-37d17f1e87d6efc0/480.webp",
+        "largura": 480,
+        "altura": 285,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/apartamento-mobiliado-canoas-rs-1052/imagens/adaptativas/l540-37d17f1e87d6efc0/768.webp",
+        "largura": 768,
+        "altura": 456,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/apartamento-mobiliado-canoas-rs-1052/imagens/adaptativas/l540-37d17f1e87d6efc0/960.webp",
+        "largura": 960,
+        "altura": 570,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-37d17f1e87d6efc0",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

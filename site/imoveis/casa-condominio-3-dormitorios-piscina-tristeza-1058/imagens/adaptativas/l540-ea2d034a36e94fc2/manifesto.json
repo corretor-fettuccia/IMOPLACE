@@ -1,0 +1,30 @@
+{
+  "largura": 1535,
+  "altura": 1024,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/casa-condominio-3-dormitorios-piscina-tristeza-1058/imagens/adaptativas/l540-ea2d034a36e94fc2/480.webp",
+        "largura": 480,
+        "altura": 320,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/casa-condominio-3-dormitorios-piscina-tristeza-1058/imagens/adaptativas/l540-ea2d034a36e94fc2/768.webp",
+        "largura": 768,
+        "altura": 512,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/casa-condominio-3-dormitorios-piscina-tristeza-1058/imagens/adaptativas/l540-ea2d034a36e94fc2/960.webp",
+        "largura": 960,
+        "altura": 640,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-ea2d034a36e94fc2",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

@@ -1,0 +1,24 @@
+{
+  "largura": 1024,
+  "altura": 1024,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/sala-comercial-mobiliada-menino-deus-getulio-vargas-1054/imagens/adaptativas/l540-e017511c79c99dc7/480.webp",
+        "largura": 480,
+        "altura": 480,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/sala-comercial-mobiliada-menino-deus-getulio-vargas-1054/imagens/adaptativas/l540-e017511c79c99dc7/768.webp",
+        "largura": 768,
+        "altura": 768,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-e017511c79c99dc7",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

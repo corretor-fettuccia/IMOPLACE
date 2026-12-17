@@ -1,0 +1,30 @@
+{
+  "largura": 1920,
+  "altura": 1280,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/cobertura-2-dormitorios-terraco-menino-deus-1056/imagens/adaptativas/l540-f28b45773621cc1f/480.webp",
+        "largura": 480,
+        "altura": 320,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/cobertura-2-dormitorios-terraco-menino-deus-1056/imagens/adaptativas/l540-f28b45773621cc1f/768.webp",
+        "largura": 768,
+        "altura": 512,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/cobertura-2-dormitorios-terraco-menino-deus-1056/imagens/adaptativas/l540-f28b45773621cc1f/960.webp",
+        "largura": 960,
+        "altura": 640,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-f28b45773621cc1f",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

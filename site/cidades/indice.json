@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-17T01:42:56+00:00",
+  "geradoEm": "2026-12-17T14:03:06+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -239,9 +239,34 @@
       "imoveis": 1,
       "indexar": false,
       "lastmod": "2026-12-12T00:52:30+00:00"
+    },
+    {
+      "caminho": "cidades/tramandai/",
+      "tipo": "cidade",
+      "imoveis": 1,
+      "indexar": false,
+      "lastmod": "2026-12-17T14:00:55+00:00"
+    },
+    {
+      "caminho": "cidades/tramandai/centro/",
+      "tipo": "bairro",
+      "imoveis": 1,
+      "indexar": false,
+      "lastmod": "2026-12-17T14:00:55+00:00"
     }
   ],
   "links": {
+    "apartamento-mobiliado-2-dormitorios-centro-tramandai-1074": {
+      "cidade": {
+        "nome": "Tramandaí",
+        "uf": "RS",
+        "caminho": "cidades/tramandai/"
+      },
+      "bairro": {
+        "nome": "Centro",
+        "caminho": "cidades/tramandai/centro/"
+      }
+    },
     "residencial-boa-vista-gramado-mcmv-1073": {
       "cidade": {
         "nome": "Gramado",

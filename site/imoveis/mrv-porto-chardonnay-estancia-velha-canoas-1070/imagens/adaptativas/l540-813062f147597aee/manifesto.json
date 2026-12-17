@@ -1,0 +1,18 @@
+{
+  "largura": 820,
+  "altura": 1024,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/mrv-porto-chardonnay-estancia-velha-canoas-1070/imagens/adaptativas/l540-813062f147597aee/480.webp",
+        "largura": 480,
+        "altura": 599,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-813062f147597aee",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}
