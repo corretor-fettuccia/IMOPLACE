@@ -155,12 +155,22 @@ def _ativo(rel):
     return '/' + paginas.ativo(rel)[len(paginas.RAIZ_REL):]
 
 
+FAV_SVG = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.6-9.3-9.2C1.3 8.6 3.2 5 6.6 5c2 0 3.6 1.1 5.4 3 '
+           '1.8-1.9 3.4-3 5.4-3 3.4 0 5.3 3.6 3.9 6.8C19 16.4 12 21 12 21z"/></svg>')
+
+
 def _card(e):
-    fotos = e.get('imagens') or []
+    """Card igual ao da home (5.4.1): até 5 fotos no carrossel (2ª a 5ª só carregam no hover), pontos e favorito."""
+    fotos = (e.get('imagens') or [])[:5]
     if fotos:
-        img = paginas.picture(fotos[0], e, 1, CARD_SIZES).replace(paginas.RAIZ_REL + 'imoveis/', '/imoveis/')
+        pics = [paginas.picture(f, e, 1, CARD_SIZES).replace(paginas.RAIZ_REL + 'imoveis/', '/imoveis/') for f in fotos]
     else:
-        img = f'<img src="/assets/img/sem-imagem.svg" alt="{h(e["titulo"])}" loading="lazy" width="640" height="400">'
+        pics = [f'<img src="/assets/img/sem-imagem.svg" alt="{h(e["titulo"])}" loading="lazy" width="640" height="400">']
+    slides = ''.join(f'<div class="sl{" on" if k == 0 else ""}">{p if k == 0 else f"<template>{p}</template>"}</div>'
+                     for k, p in enumerate(pics))
+    pontos = ''.join('<i class="on"></i>' if k == 0 else '<i></i>' for k in range(len(pics)))
+    fav = (f'<button class="fav" type="button" aria-pressed="false" aria-label="Salvar {h(e["titulo"])}" '
+           f'title="Favorito neste navegador">{FAV_SVG}</button>')
     s = paginas.selo(e)
     tarja = f'<span class="tarja tarja--{h(s[0])}">{h(s[1])}</span>' if s else ''
     tag = f'<span class="tag">{h(e["tag"])}</span>' if e.get('tag') else ''
@@ -171,7 +181,8 @@ def _card(e):
         return h(str(x).replace('.', ',')) if isinstance(x, float) else h(x)
     specs = especs(e, v)
     return (f'<article class="card {paginas.estado_classe(e)}" data-codigo="{h(e["codigo"])}"><div class="thumb">{tag}{tarja}'
-            f'<div class="sl on">{img}</div></div><div class="body"><div class="price">{preco}</div>'
+            f'{fav}{slides}<span class="plb"></span><div class="dots" aria-hidden="true">{pontos}</div></div>'
+            f'<div class="body"><div class="price">{preco}</div>'
             f'<a class="title" href="/imoveis/{h(e["codigo"])}/">{h(e.get("tipo"))} · {h(e["titulo"])}</a>'
             f'<div class="where">{h(paginas.local(e))}</div>'
             + (f'<div class="specs">{specs}</div>' if specs else '') + '</div></article>')
@@ -321,6 +332,8 @@ def html(p, todas, conf):
 </main>
 <footer><div class="wrap"><span>© {h(conf.get('ano', '2026'))} Imoplace · imoplace.com.br · Corretor credenciado CRECI 83599F</span><span>Informações sujeitas a confirmação com o anunciante.</span></div></footer>
 <script src="{_ativo("assets/js/protecao.js")}"></script>
+<script src="{_ativo("assets/js/main.js")}"></script>
+<script>bindCards(document.querySelector('.loc-grid'));</script>
 </body></html>
 '''
 

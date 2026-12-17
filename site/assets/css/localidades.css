@@ -5,7 +5,7 @@
 .loc-trilha a{color:var(--muted);text-decoration:none}.loc-trilha a:hover{color:var(--brand);text-decoration:underline}
 .loc-trilha a[aria-current]{color:var(--ink);font-weight:600}
 .loc-h1{font:800 1.5rem/1.15 var(--h);letter-spacing:-.02em;margin:0;display:inline}
-.loc-texto{max-width:860px;margin:0 0 18px;line-height:1.6;color:var(--ink)}
+.loc-texto{max-width:none;margin:0 0 18px;line-height:1.6;color:var(--ink)}
 .loc-texto p{text-align:justify;-webkit-hyphens:auto;hyphens:auto}
 .loc-texto h2,.loc-texto h3{font:700 1.1rem var(--h);margin:16px 0 6px}
 .loc-voltar{margin:22px 0 0}.loc-voltar a,.loc-bairros a{color:var(--brand);font-weight:600;text-decoration:none}

@@ -73,6 +73,16 @@ class Imagens540(unittest.TestCase):
         self.assertEqual(localidades.area_card({'areaUtil': 54.0, 'areaTotal': 70}), 54.0)
         self.assertNotIn('—', localidades._card({'codigo': 'x-1', 'titulo': 'X', 'tipo': 'Casa', 'localizacao': {}, 'imagens': []}))
 
+    def test_card_da_cidade_com_carrossel(self):
+        e = {'codigo': 'casa-7', 'titulo': 'Casa', 'tipo': 'Casa', 'localizacao': {},
+             'imagens': [{'arquivo': f'imoveis/casa-7/imagens/f{k}.webp'} for k in range(7)]}
+        html = localidades._card(e)
+        self.assertEqual(html.count('class="sl'), 5)                    # até 5 fotos, como na home
+        self.assertEqual(html.count('<template>'), 4)                   # 2ª a 5ª só carregam no hover
+        self.assertIn('class="fav"', html); self.assertIn('class="plb"', html); self.assertEqual(html.count('<i>') + html.count('<i class="on">'), 5)
+        import inspect
+        self.assertIn("bindCards(document.querySelector('.loc-grid'))", inspect.getsource(localidades.html))
+
     def test_subtitulo_sem_espaco(self):
         self.assertEqual(paginas.descricao_html('##MEDIDAS.\nTexto'), '<h4>MEDIDAS.</h4>\n<p>Texto</p>')
         self.assertEqual(paginas.descricao_html('##Condições de pagamento##'), '<h4>Condições de pagamento</h4>')
