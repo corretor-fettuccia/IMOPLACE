@@ -1,0 +1,30 @@
+{
+  "largura": 1920,
+  "altura": 1280,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/apartamento-2-dormitorios-teresopolis-sy-condominio-praca-1055/imagens/adaptativas/l540-e7d612fd8acd16b5/480.webp",
+        "largura": 480,
+        "altura": 320,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/apartamento-2-dormitorios-teresopolis-sy-condominio-praca-1055/imagens/adaptativas/l540-e7d612fd8acd16b5/768.webp",
+        "largura": 768,
+        "altura": 512,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/apartamento-2-dormitorios-teresopolis-sy-condominio-praca-1055/imagens/adaptativas/l540-e7d612fd8acd16b5/960.webp",
+        "largura": 960,
+        "altura": 640,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-e7d612fd8acd16b5",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

@@ -1,0 +1,24 @@
+{
+  "largura": 1042,
+  "altura": 1509,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/apartamento-2-dormitorios-nossa-senhora-das-gracas-canoas-1036/imagens/adaptativas/l540-f50d8b419f8a86ba/480.webp",
+        "largura": 480,
+        "altura": 695,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/apartamento-2-dormitorios-nossa-senhora-das-gracas-canoas-1036/imagens/adaptativas/l540-f50d8b419f8a86ba/768.webp",
+        "largura": 768,
+        "altura": 1112,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-f50d8b419f8a86ba",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

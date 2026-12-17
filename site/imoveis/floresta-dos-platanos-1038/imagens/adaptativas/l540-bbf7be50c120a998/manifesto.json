@@ -1,0 +1,18 @@
+{
+  "largura": 900,
+  "altura": 600,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/floresta-dos-platanos-1038/imagens/adaptativas/l540-bbf7be50c120a998/480.webp",
+        "largura": 480,
+        "altura": 320,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-bbf7be50c120a998",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

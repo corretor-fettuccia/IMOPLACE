@@ -1,0 +1,18 @@
+{
+  "largura": 900,
+  "altura": 506,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/galpao-armazem-pavilhao-em-canoas-centro-br116-1051/imagens/adaptativas/l540-d261a811f718e04d/480.webp",
+        "largura": 480,
+        "altura": 270,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-d261a811f718e04d",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

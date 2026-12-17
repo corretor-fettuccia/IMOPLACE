@@ -1,0 +1,30 @@
+{
+  "largura": 1672,
+  "altura": 941,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/casa-terrea-2-dormitorios-niteroi-canoas-1037/imagens/adaptativas/l540-6baa6e176f4d82c1/480.webp",
+        "largura": 480,
+        "altura": 270,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/casa-terrea-2-dormitorios-niteroi-canoas-1037/imagens/adaptativas/l540-6baa6e176f4d82c1/768.webp",
+        "largura": 768,
+        "altura": 432,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/casa-terrea-2-dormitorios-niteroi-canoas-1037/imagens/adaptativas/l540-6baa6e176f4d82c1/960.webp",
+        "largura": 960,
+        "altura": 540,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-6baa6e176f4d82c1",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

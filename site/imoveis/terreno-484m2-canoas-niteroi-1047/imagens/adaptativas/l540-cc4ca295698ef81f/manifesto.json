@@ -1,0 +1,18 @@
+{
+  "largura": 900,
+  "altura": 616,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/terreno-484m2-canoas-niteroi-1047/imagens/adaptativas/l540-cc4ca295698ef81f/480.webp",
+        "largura": 480,
+        "altura": 329,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-cc4ca295698ef81f",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

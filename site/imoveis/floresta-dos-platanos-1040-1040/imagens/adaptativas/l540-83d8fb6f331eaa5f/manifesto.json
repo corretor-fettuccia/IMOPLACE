@@ -1,0 +1,30 @@
+{
+  "largura": 1448,
+  "altura": 1086,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/floresta-dos-platanos-1040-1040/imagens/adaptativas/l540-83d8fb6f331eaa5f/480.webp",
+        "largura": 480,
+        "altura": 360,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/floresta-dos-platanos-1040-1040/imagens/adaptativas/l540-83d8fb6f331eaa5f/768.webp",
+        "largura": 768,
+        "altura": 576,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/floresta-dos-platanos-1040-1040/imagens/adaptativas/l540-83d8fb6f331eaa5f/960.webp",
+        "largura": 960,
+        "altura": 720,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-83d8fb6f331eaa5f",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

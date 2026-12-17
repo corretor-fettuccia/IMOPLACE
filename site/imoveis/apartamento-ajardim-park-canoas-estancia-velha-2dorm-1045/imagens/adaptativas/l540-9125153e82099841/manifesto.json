@@ -1,0 +1,24 @@
+{
+  "largura": 1000,
+  "altura": 540,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/apartamento-ajardim-park-canoas-estancia-velha-2dorm-1045/imagens/adaptativas/l540-9125153e82099841/480.webp",
+        "largura": 480,
+        "altura": 259,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/apartamento-ajardim-park-canoas-estancia-velha-2dorm-1045/imagens/adaptativas/l540-9125153e82099841/768.webp",
+        "largura": 768,
+        "altura": 415,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-9125153e82099841",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

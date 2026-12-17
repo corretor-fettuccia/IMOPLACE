@@ -1,0 +1,18 @@
+{
+  "largura": 900,
+  "altura": 529,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/terreno-510m2-estancia-velha-canoas-1046/imagens/adaptativas/l540-a3c95237a000ea76/480.webp",
+        "largura": 480,
+        "altura": 282,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-a3c95237a000ea76",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

@@ -1,0 +1,18 @@
+{
+  "largura": 900,
+  "altura": 506,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/terreno-fatima-canoas-1048/imagens/adaptativas/l540-0044bb83cb6ab2e3/480.webp",
+        "largura": 480,
+        "altura": 270,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-0044bb83cb6ab2e3",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

@@ -1,0 +1,24 @@
+{
+  "largura": 1024,
+  "altura": 608,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/sala-comercial-auxiliadora-porto-alegre-time-tower-1053/imagens/adaptativas/l540-3d8288d185788272/480.webp",
+        "largura": 480,
+        "altura": 285,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/sala-comercial-auxiliadora-porto-alegre-time-tower-1053/imagens/adaptativas/l540-3d8288d185788272/768.webp",
+        "largura": 768,
+        "altura": 456,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-3d8288d185788272",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

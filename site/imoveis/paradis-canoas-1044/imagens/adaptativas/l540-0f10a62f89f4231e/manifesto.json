@@ -1,0 +1,30 @@
+{
+  "largura": 1280,
+  "altura": 719,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/paradis-canoas-1044/imagens/adaptativas/l540-0f10a62f89f4231e/480.webp",
+        "largura": 480,
+        "altura": 270,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/paradis-canoas-1044/imagens/adaptativas/l540-0f10a62f89f4231e/768.webp",
+        "largura": 768,
+        "altura": 431,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/paradis-canoas-1044/imagens/adaptativas/l540-0f10a62f89f4231e/960.webp",
+        "largura": 960,
+        "altura": 539,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-0f10a62f89f4231e",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}
