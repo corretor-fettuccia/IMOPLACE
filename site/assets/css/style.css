@@ -426,3 +426,8 @@ html:not(.js) .un-mais{display:none}
 .btn-simule{margin-top:8px;align-self:flex-end;min-height:40px;padding:8px 22px;text-decoration:none}
 @media(max-width:820px){.btn-simule{align-self:flex-start}}
 #simulador{scroll-margin-top:78px}
+/* 5.4.4: Simule pulsa entre um laranja mais claro e a cor base */
+.btn-simule{animation:simule-pulsa 1.6s ease-in-out infinite}
+.btn-simule:hover,.btn-simule:focus-visible{animation-play-state:paused}
+@keyframes simule-pulsa{0%,100%{background:var(--accent)}50%{background:#ffb04d}}
+@media (prefers-reduced-motion:reduce){.btn-simule{animation:none}}

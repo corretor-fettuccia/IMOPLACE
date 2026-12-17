@@ -1,4 +1,4 @@
-Imoplace 5.4.3 — motor GitHub
+Imoplace 5.4.4 — motor GitHub
 Fonte de verdade: branch main. CORE e Monitor são projetos Apps Script separados (fora deste repositório).
 Administração: /adm redireciona para a implantação do CORE.
 Workflow de publicação: .github/workflows/publicar.yml
@@ -13,3 +13,4 @@ Workflow de publicação: .github/workflows/publicar.yml
 5.4.1: cards das páginas de cidade e bairro iguais aos da home: carrossel de até 5 fotos no hover (2ª a 5ª só carregam ao passar o mouse), pontos, rótulo e favorito (main.js + bindCards); texto de apresentação da cidade e do bairro na largura toda, alinhado à 4ª coluna de fotos.
 5.4.2: a foto de capa de cada card (home, paginação, cidades e bairros) carrega na hora (loading="eager", sem fetchpriority); as fotos 2 a 5 continuam só no hover.
 5.4.3: botão "Simule" abaixo do valor na página do imóvel: âncora #simulador com rolagem suave; não aparece em comercial nem vendido (como o simulador) e some se a página não tiver simulador.
+5.4.4: botão "Simule" pulsa entre um laranja mais claro (#ffb04d) e a cor base (1,6 s); para ao passar o mouse e fica parado para quem pede menos movimento.
