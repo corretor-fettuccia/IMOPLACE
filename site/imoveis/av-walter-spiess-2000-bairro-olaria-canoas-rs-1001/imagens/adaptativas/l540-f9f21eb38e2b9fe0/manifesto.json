@@ -1,0 +1,18 @@
+{
+  "largura": 900,
+  "altura": 1600,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/av-walter-spiess-2000-bairro-olaria-canoas-rs-1001/imagens/adaptativas/l540-f9f21eb38e2b9fe0/480.webp",
+        "largura": 480,
+        "altura": 853,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-f9f21eb38e2b9fe0",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

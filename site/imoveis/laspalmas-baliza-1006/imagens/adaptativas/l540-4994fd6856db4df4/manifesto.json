@@ -1,0 +1,30 @@
+{
+  "largura": 1920,
+  "altura": 640,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/laspalmas-baliza-1006/imagens/adaptativas/l540-4994fd6856db4df4/480.webp",
+        "largura": 480,
+        "altura": 160,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/laspalmas-baliza-1006/imagens/adaptativas/l540-4994fd6856db4df4/768.webp",
+        "largura": 768,
+        "altura": 256,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/laspalmas-baliza-1006/imagens/adaptativas/l540-4994fd6856db4df4/960.webp",
+        "largura": 960,
+        "altura": 320,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-4994fd6856db4df4",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

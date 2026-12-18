@@ -1,0 +1,30 @@
+{
+  "largura": 1485,
+  "altura": 1059,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/av-walter-spiess-2000-bairro-olaria-canoas-rs-1001/imagens/adaptativas/l540-ac7e2fd63cf21e89/480.webp",
+        "largura": 480,
+        "altura": 342,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/av-walter-spiess-2000-bairro-olaria-canoas-rs-1001/imagens/adaptativas/l540-ac7e2fd63cf21e89/768.webp",
+        "largura": 768,
+        "altura": 548,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/av-walter-spiess-2000-bairro-olaria-canoas-rs-1001/imagens/adaptativas/l540-ac7e2fd63cf21e89/960.webp",
+        "largura": 960,
+        "altura": 685,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-ac7e2fd63cf21e89",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

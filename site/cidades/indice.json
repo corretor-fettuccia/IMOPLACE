@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-17T18:26:16+00:00",
+  "geradoEm": "2026-12-18T15:16:53+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -105,7 +105,7 @@
       "tipo": "cidade",
       "imoveis": 14,
       "indexar": true,
-      "lastmod": "2026-12-13T01:57:14+00:00"
+      "lastmod": "2026-12-18T15:15:33+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/caju/",
@@ -147,7 +147,7 @@
       "tipo": "cidade",
       "imoveis": 15,
       "indexar": true,
-      "lastmod": "2026-12-17T18:24:38+00:00"
+      "lastmod": "2026-12-17T18:40:35+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/auxiliadora/",
@@ -224,7 +224,7 @@
       "tipo": "bairro",
       "imoveis": 1,
       "indexar": false,
-      "lastmod": "2026-12-17T18:24:38+00:00"
+      "lastmod": "2026-12-17T18:40:35+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/tristeza/",

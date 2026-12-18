@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-17T18:26:16.781130+00:00",
+  "geradoEm": "2026-12-18T15:16:53.239137+00:00",
   "total": 66,
   "imoveis": [
     {
@@ -6351,7 +6351,7 @@
       "destaque": true,
       "tag": "4 suítes - Impecável",
       "ordem": 1,
-      "atualizadoEm": "2026-12-11T02:02:32.504Z",
+      "atualizadoEm": "2026-12-18T15:15:33.288Z",
       "tipo": "Sobrado",
       "condicao": "Usado",
       "titulo": "Reservas Do Lago Sobrado 1011",
@@ -6392,6 +6392,7 @@
       "caracteristicasImovel": [
         "4 suítes",
         "Suíte master",
+        "Terreno 12 x 29.84",
         "Escritório",
         "Cozinha integrada",
         "Churrasqueira",
@@ -12540,7 +12541,7 @@
       "destaque": false,
       "tag": "Mobiliado",
       "ordem": 0,
-      "atualizadoEm": "2026-12-17T18:24:38.917Z",
+      "atualizadoEm": "2026-12-17T18:40:35.947Z",
       "tipo": "Apartamento",
       "condicao": "Usado",
       "titulo": "Apartamento mobiliado de 3 dormitórios com automação | 203 m² | Capítulo 1 | Três Figueiras, Porto Alegre",
@@ -33211,42 +33212,282 @@
         {
           "arquivo": "imoveis/laspalmas-baliza-1006/imagens/meio1d-salalaspalmas-mcmv-rs-com-i6544cec77d.v1.webp",
           "legenda": "Foto 15",
-          "alt": "𝗥𝗘𝗦𝗜𝗗𝗘𝗡𝗖𝗜𝗔𝗟 𝗟𝗔𝗦 𝗣𝗔𝗟𝗠𝗔𝗦 𝗖𝗔𝗡𝗢𝗔𝗦 | Mato Grande | Canoas | Baliza — foto 15"
+          "alt": "𝗥𝗘𝗦𝗜𝗗𝗘𝗡𝗖𝗜𝗔𝗟 𝗟𝗔𝗦 𝗣𝗔𝗟𝗠𝗔𝗦 𝗖𝗔𝗡𝗢𝗔𝗦 | Mato Grande | Canoas | Baliza — foto 15",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/laspalmas-baliza-1006/imagens/adaptativas/l540-1607783828bc97be/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/laspalmas-baliza-1006/imagens/adaptativas/l540-1607783828bc97be/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/laspalmas-baliza-1006/imagens/adaptativas/l540-1607783828bc97be/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-1607783828bc97be",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/laspalmas-baliza-1006/imagens/meio2d-1laspalmas-mcmv-rs-com-i6be0054ce4.v1.webp",
           "legenda": "Foto 16",
-          "alt": "𝗥𝗘𝗦𝗜𝗗𝗘𝗡𝗖𝗜𝗔𝗟 𝗟𝗔𝗦 𝗣𝗔𝗟𝗠𝗔𝗦 𝗖𝗔𝗡𝗢𝗔𝗦 | Mato Grande | Canoas | Baliza — foto 16"
+          "alt": "𝗥𝗘𝗦𝗜𝗗𝗘𝗡𝗖𝗜𝗔𝗟 𝗟𝗔𝗦 𝗣𝗔𝗟𝗠𝗔𝗦 𝗖𝗔𝗡𝗢𝗔𝗦 | Mato Grande | Canoas | Baliza — foto 16",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/laspalmas-baliza-1006/imagens/adaptativas/l540-8c34767b711c5621/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/laspalmas-baliza-1006/imagens/adaptativas/l540-8c34767b711c5621/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/laspalmas-baliza-1006/imagens/adaptativas/l540-8c34767b711c5621/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-8c34767b711c5621",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/laspalmas-baliza-1006/imagens/meio2d-plantalaspalmas-mcmv-rs-com-i0459cc6dc7.v1.webp",
           "legenda": "Foto 17",
-          "alt": "𝗥𝗘𝗦𝗜𝗗𝗘𝗡𝗖𝗜𝗔𝗟 𝗟𝗔𝗦 𝗣𝗔𝗟𝗠𝗔𝗦 𝗖𝗔𝗡𝗢𝗔𝗦 | Mato Grande | Canoas | Baliza — foto 17"
+          "alt": "𝗥𝗘𝗦𝗜𝗗𝗘𝗡𝗖𝗜𝗔𝗟 𝗟𝗔𝗦 𝗣𝗔𝗟𝗠𝗔𝗦 𝗖𝗔𝗡𝗢𝗔𝗦 | Mato Grande | Canoas | Baliza — foto 17",
+          "adaptativas": {
+            "largura": 1649,
+            "altura": 954,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/laspalmas-baliza-1006/imagens/adaptativas/l540-5f304866e634d9db/480.webp",
+                  "largura": 480,
+                  "altura": 278,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/laspalmas-baliza-1006/imagens/adaptativas/l540-5f304866e634d9db/768.webp",
+                  "largura": 768,
+                  "altura": 444,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/laspalmas-baliza-1006/imagens/adaptativas/l540-5f304866e634d9db/960.webp",
+                  "largura": 960,
+                  "altura": 555,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-5f304866e634d9db",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/laspalmas-baliza-1006/imagens/pdi-gerallaspalmas-mcmv-rs-com-i5e15226c89.v1.webp",
           "legenda": "Foto 18",
-          "alt": "𝗥𝗘𝗦𝗜𝗗𝗘𝗡𝗖𝗜𝗔𝗟 𝗟𝗔𝗦 𝗣𝗔𝗟𝗠𝗔𝗦 𝗖𝗔𝗡𝗢𝗔𝗦 | Mato Grande | Canoas | Baliza — foto 18"
+          "alt": "𝗥𝗘𝗦𝗜𝗗𝗘𝗡𝗖𝗜𝗔𝗟 𝗟𝗔𝗦 𝗣𝗔𝗟𝗠𝗔𝗦 𝗖𝗔𝗡𝗢𝗔𝗦 | Mato Grande | Canoas | Baliza — foto 18",
+          "adaptativas": {
+            "largura": 1484,
+            "altura": 1060,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/laspalmas-baliza-1006/imagens/adaptativas/l540-7d5d8639032808d2/480.webp",
+                  "largura": 480,
+                  "altura": 343,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/laspalmas-baliza-1006/imagens/adaptativas/l540-7d5d8639032808d2/768.webp",
+                  "largura": 768,
+                  "altura": 549,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/laspalmas-baliza-1006/imagens/adaptativas/l540-7d5d8639032808d2/960.webp",
+                  "largura": 960,
+                  "altura": 686,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-7d5d8639032808d2",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/laspalmas-baliza-1006/imagens/plantas-torrelaspalmas-mcmv-rs-com-iacf1a48529.v1.webp",
           "legenda": "Foto 19",
-          "alt": "𝗥𝗘𝗦𝗜𝗗𝗘𝗡𝗖𝗜𝗔𝗟 𝗟𝗔𝗦 𝗣𝗔𝗟𝗠𝗔𝗦 𝗖𝗔𝗡𝗢𝗔𝗦 | Mato Grande | Canoas | Baliza — foto 19"
+          "alt": "𝗥𝗘𝗦𝗜𝗗𝗘𝗡𝗖𝗜𝗔𝗟 𝗟𝗔𝗦 𝗣𝗔𝗟𝗠𝗔𝗦 𝗖𝗔𝗡𝗢𝗔𝗦 | Mato Grande | Canoas | Baliza — foto 19",
+          "adaptativas": {
+            "largura": 1920,
+            "altura": 640,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/laspalmas-baliza-1006/imagens/adaptativas/l540-4994fd6856db4df4/480.webp",
+                  "largura": 480,
+                  "altura": 160,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/laspalmas-baliza-1006/imagens/adaptativas/l540-4994fd6856db4df4/768.webp",
+                  "largura": 768,
+                  "altura": 256,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/laspalmas-baliza-1006/imagens/adaptativas/l540-4994fd6856db4df4/960.webp",
+                  "largura": 960,
+                  "altura": 320,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-4994fd6856db4df4",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/laspalmas-baliza-1006/imagens/plantas-torrelaspalmas3143-mcmv-rs-com-ic90efb73b6.v1.webp",
           "legenda": "Foto 20",
-          "alt": "𝗥𝗘𝗦𝗜𝗗𝗘𝗡𝗖𝗜𝗔𝗟 𝗟𝗔𝗦 𝗣𝗔𝗟𝗠𝗔𝗦 𝗖𝗔𝗡𝗢𝗔𝗦 | Mato Grande | Canoas | Baliza — foto 20"
+          "alt": "𝗥𝗘𝗦𝗜𝗗𝗘𝗡𝗖𝗜𝗔𝗟 𝗟𝗔𝗦 𝗣𝗔𝗟𝗠𝗔𝗦 𝗖𝗔𝗡𝗢𝗔𝗦 | Mato Grande | Canoas | Baliza — foto 20",
+          "adaptativas": {
+            "largura": 1920,
+            "altura": 601,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/laspalmas-baliza-1006/imagens/adaptativas/l540-eb10733b41e92cba/480.webp",
+                  "largura": 480,
+                  "altura": 150,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/laspalmas-baliza-1006/imagens/adaptativas/l540-eb10733b41e92cba/768.webp",
+                  "largura": 768,
+                  "altura": 240,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/laspalmas-baliza-1006/imagens/adaptativas/l540-eb10733b41e92cba/960.webp",
+                  "largura": 960,
+                  "altura": 300,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-eb10733b41e92cba",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/laspalmas-baliza-1006/imagens/plantas-torrelaspalmas4087-mcmv-rs-com-i0760b4423c.v1.webp",
           "legenda": "Foto 21",
-          "alt": "𝗥𝗘𝗦𝗜𝗗𝗘𝗡𝗖𝗜𝗔𝗟 𝗟𝗔𝗦 𝗣𝗔𝗟𝗠𝗔𝗦 𝗖𝗔𝗡𝗢𝗔𝗦 | Mato Grande | Canoas | Baliza — foto 21"
+          "alt": "𝗥𝗘𝗦𝗜𝗗𝗘𝗡𝗖𝗜𝗔𝗟 𝗟𝗔𝗦 𝗣𝗔𝗟𝗠𝗔𝗦 𝗖𝗔𝗡𝗢𝗔𝗦 | Mato Grande | Canoas | Baliza — foto 21",
+          "adaptativas": {
+            "largura": 1920,
+            "altura": 601,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/laspalmas-baliza-1006/imagens/adaptativas/l540-984684c44c2eac2c/480.webp",
+                  "largura": 480,
+                  "altura": 150,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/laspalmas-baliza-1006/imagens/adaptativas/l540-984684c44c2eac2c/768.webp",
+                  "largura": 768,
+                  "altura": 240,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/laspalmas-baliza-1006/imagens/adaptativas/l540-984684c44c2eac2c/960.webp",
+                  "largura": 960,
+                  "altura": 300,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-984684c44c2eac2c",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/laspalmas-baliza-1006/imagens/plantas-torrelaspalmas4219-mcmv-rs-com-i096531ef52.v1.webp",
           "legenda": "Foto 22",
-          "alt": "𝗥𝗘𝗦𝗜𝗗𝗘𝗡𝗖𝗜𝗔𝗟 𝗟𝗔𝗦 𝗣𝗔𝗟𝗠𝗔𝗦 𝗖𝗔𝗡𝗢𝗔𝗦 | Mato Grande | Canoas | Baliza — foto 22"
+          "alt": "𝗥𝗘𝗦𝗜𝗗𝗘𝗡𝗖𝗜𝗔𝗟 𝗟𝗔𝗦 𝗣𝗔𝗟𝗠𝗔𝗦 𝗖𝗔𝗡𝗢𝗔𝗦 | Mato Grande | Canoas | Baliza — foto 22",
+          "adaptativas": {
+            "largura": 1920,
+            "altura": 601,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/laspalmas-baliza-1006/imagens/adaptativas/l540-80eeb2500c8e2d8e/480.webp",
+                  "largura": 480,
+                  "altura": 150,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/laspalmas-baliza-1006/imagens/adaptativas/l540-80eeb2500c8e2d8e/768.webp",
+                  "largura": 768,
+                  "altura": 240,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/laspalmas-baliza-1006/imagens/adaptativas/l540-80eeb2500c8e2d8e/960.webp",
+                  "largura": 960,
+                  "altura": 300,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-80eeb2500c8e2d8e",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         }
       ],
       "paginasLocal": {
@@ -33361,97 +33602,667 @@
         {
           "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/superior-convertido-if7b56b1455.v1.webp",
           "legenda": "Napoles Clube residencial",
-          "alt": "infra completa"
+          "alt": "infra completa",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-360e51c0b12d4500/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-360e51c0b12d4500/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-360e51c0b12d4500/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-360e51c0b12d4500",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/academia-convertido-i7d481e1c49.v1.webp",
           "legenda": "Academia",
-          "alt": "Fitness"
+          "alt": "Fitness",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-3536b93fa101fb5e/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-3536b93fa101fb5e/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-3536b93fa101fb5e/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-3536b93fa101fb5e",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/coworking-convertido-i964704c3e3.v1.webp",
           "legenda": "Espaço Coworking",
-          "alt": "Trabalhar de casa com escritório"
+          "alt": "Trabalhar de casa com escritório",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-30e6b08933b4ffaf/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-30e6b08933b4ffaf/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-30e6b08933b4ffaf/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-30e6b08933b4ffaf",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/fachada1-convertido-i9120490ce4.v1.webp",
           "legenda": "Av Santos Ferreira",
-          "alt": "Napoles - Apartamento com 2 Dormitórios, Sacada e Churrasqueira em Canoas | Parcelas a partir de R$ 2.000/mês — foto 4"
+          "alt": "Napoles - Apartamento com 2 Dormitórios, Sacada e Churrasqueira em Canoas | Parcelas a partir de R$ 2.000/mês — foto 4",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-8a508e9f78a36060/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-8a508e9f78a36060/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-8a508e9f78a36060/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-8a508e9f78a36060",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/fachada-convertido-i6f21449381.v1.webp",
           "legenda": "Na fachada Lojas",
-          "alt": "comodidade"
+          "alt": "comodidade",
+          "adaptativas": {
+            "largura": 1671,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-eacfbcd3484d52cc/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-eacfbcd3484d52cc/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-eacfbcd3484d52cc/960.webp",
+                  "largura": 960,
+                  "altura": 541,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-eacfbcd3484d52cc",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/garagem-convertido-i92c41eb62e.v1.webp",
           "legenda": "Edificio Garagem - Opção vaga coberta.",
-          "alt": "garagem coberta e descoberta individual"
+          "alt": "garagem coberta e descoberta individual",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-011ffbb6f7440fab/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-011ffbb6f7440fab/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-011ffbb6f7440fab/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-011ffbb6f7440fab",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/hall-convertido-ib3792a2f25.v1.webp",
           "legenda": "Hall",
-          "alt": "hall de acesso"
+          "alt": "hall de acesso",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-558a3fa8bc9c9057/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-558a3fa8bc9c9057/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-558a3fa8bc9c9057/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-558a3fa8bc9c9057",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/implantacao-convertido-ibe0bed93e0.v1.webp",
           "legenda": "Implantação",
-          "alt": "PDI"
+          "alt": "PDI",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-1b6b804a68b3b31c/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-1b6b804a68b3b31c/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-1b6b804a68b3b31c/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-1b6b804a68b3b31c",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/kids-convertido-ia9c21b583b.v1.webp",
           "legenda": "Brinquedoteca",
-          "alt": "play kids"
+          "alt": "play kids",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-934658bc20b10d2c/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-934658bc20b10d2c/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-934658bc20b10d2c/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-934658bc20b10d2c",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/lounge-convertido-ifa1911c4d9.v1.webp",
           "legenda": "Lounge externo",
-          "alt": "cadeiras"
+          "alt": "cadeiras",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-1406ed2798b8e3d0/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-1406ed2798b8e3d0/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-1406ed2798b8e3d0/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-1406ed2798b8e3d0",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/market-convertido-iafba44692f.v1.webp",
           "legenda": "Mini mercado",
-          "alt": "mercadinho interno"
+          "alt": "mercadinho interno",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-d0001794e6f82e59/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-d0001794e6f82e59/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-d0001794e6f82e59/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-d0001794e6f82e59",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/pet-convertido-ie5b6c35a0e.v1.webp",
           "legenda": "Espaço Pet",
-          "alt": "Permite animais"
+          "alt": "Permite animais",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-28ffdea423d9793c/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-28ffdea423d9793c/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-28ffdea423d9793c/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-28ffdea423d9793c",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/piscina-convertido-id32a2771d5.v1.webp",
           "legenda": "Piscina",
-          "alt": "Piscina adulto e infantil"
+          "alt": "Piscina adulto e infantil",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-fff55378fa0ca3be/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-fff55378fa0ca3be/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-fff55378fa0ca3be/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-fff55378fa0ca3be",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/play-convertido-i55b43e3156.v1.webp",
           "legenda": "Playground",
-          "alt": "Parquinho"
+          "alt": "Parquinho",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-4bcd06aedc829b3a/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-4bcd06aedc829b3a/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-4bcd06aedc829b3a/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-4bcd06aedc829b3a",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/quaddra-convertido-i2fff51fe27.v1.webp",
           "legenda": "Quadra de esportes",
-          "alt": "Quadra poliesportiva"
+          "alt": "Quadra poliesportiva",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-6254e13e5401875a/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-6254e13e5401875a/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-6254e13e5401875a/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-6254e13e5401875a",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/quiosque-convertido-ie52d19b9f7.v1.webp",
           "legenda": "Quiosque com churrasqueira",
-          "alt": "Churrasqueira com quiosque"
+          "alt": "Churrasqueira com quiosque",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-8572b015dacf798e/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-8572b015dacf798e/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-8572b015dacf798e/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-8572b015dacf798e",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/salaofestas-convertido-i039134ce30.v1.webp",
           "legenda": "Salão de festas",
-          "alt": "Party"
+          "alt": "Party",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-da7a7daa03e747bd/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-da7a7daa03e747bd/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-da7a7daa03e747bd/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-da7a7daa03e747bd",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/napoles-planta-43-m-convertido-i9e56c2847d.v1.webp",
           "legenda": "Unidade 43m²",
-          "alt": "2 dormitórios | 43m²"
+          "alt": "2 dormitórios | 43m²",
+          "adaptativas": {
+            "largura": 1920,
+            "altura": 1559,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-3d3c3b9ceec69c66/480.webp",
+                  "largura": 480,
+                  "altura": 390,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-3d3c3b9ceec69c66/768.webp",
+                  "largura": 768,
+                  "altura": 624,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-3d3c3b9ceec69c66/960.webp",
+                  "largura": 960,
+                  "altura": 780,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-3d3c3b9ceec69c66",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/napoles-planta-47-m-convertido-i36972e44e9.v1.webp",
           "legenda": "Unidade 47m²",
-          "alt": "2 dormitórios | 47m²"
+          "alt": "2 dormitórios | 47m²",
+          "adaptativas": {
+            "largura": 1920,
+            "altura": 1790,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-6d652a7dbd00fd64/480.webp",
+                  "largura": 480,
+                  "altura": 448,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-6d652a7dbd00fd64/768.webp",
+                  "largura": 768,
+                  "altura": 716,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-6d652a7dbd00fd64/960.webp",
+                  "largura": 960,
+                  "altura": 895,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-6d652a7dbd00fd64",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         }
       ],
       "paginasLocal": {
@@ -33571,47 +34382,317 @@
         {
           "arquivo": "imoveis/ora-lottici-1003/imagens/fin-01-07-ora-mcmv-rs-com-br-i262042a12a.v1.webp",
           "legenda": "Sala",
-          "alt": "ORA Lottici - 2 e 3 Dormitórios — foto 1"
+          "alt": "ORA Lottici - 2 e 3 Dormitórios — foto 1",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/ora-lottici-1003/imagens/adaptativas/l540-50b36e69154808f5/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/ora-lottici-1003/imagens/adaptativas/l540-50b36e69154808f5/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/ora-lottici-1003/imagens/adaptativas/l540-50b36e69154808f5/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-50b36e69154808f5",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/ora-lottici-1003/imagens/3fin-01-07-ora-mcmv-rs-com-br-i922d923a4c.v1.webp",
           "legenda": "Dormitório",
-          "alt": "ORA Lottici - 2 e 3 Dormitórios — foto 2"
+          "alt": "ORA Lottici - 2 e 3 Dormitórios — foto 2",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/ora-lottici-1003/imagens/adaptativas/l540-c6d7725cb0d5349a/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/ora-lottici-1003/imagens/adaptativas/l540-c6d7725cb0d5349a/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/ora-lottici-1003/imagens/adaptativas/l540-c6d7725cb0d5349a/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-c6d7725cb0d5349a",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/ora-lottici-1003/imagens/4fin-01-07-ora-mcmv-rs-com-br-iccd296a472.v1.webp",
           "legenda": "Dormitório que vira escritório",
-          "alt": "ORA Lottici - 2 e 3 Dormitórios — foto 3"
+          "alt": "ORA Lottici - 2 e 3 Dormitórios — foto 3",
+          "adaptativas": {
+            "largura": 1254,
+            "altura": 1254,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/ora-lottici-1003/imagens/adaptativas/l540-5884cd25547a08b6/480.webp",
+                  "largura": 480,
+                  "altura": 480,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/ora-lottici-1003/imagens/adaptativas/l540-5884cd25547a08b6/768.webp",
+                  "largura": 768,
+                  "altura": 768,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/ora-lottici-1003/imagens/adaptativas/l540-5884cd25547a08b6/960.webp",
+                  "largura": 960,
+                  "altura": 960,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-5884cd25547a08b6",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/ora-lottici-1003/imagens/infra-piscina-ora-mcmv-rs-com-br-i304cc4dfb2.v1.webp",
           "legenda": "Piscina no condomínio",
-          "alt": "ORA Lottici - 2 e 3 Dormitórios — foto 4"
+          "alt": "ORA Lottici - 2 e 3 Dormitórios — foto 4",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/ora-lottici-1003/imagens/adaptativas/l540-7cd663ee601e2e31/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/ora-lottici-1003/imagens/adaptativas/l540-7cd663ee601e2e31/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/ora-lottici-1003/imagens/adaptativas/l540-7cd663ee601e2e31/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-7cd663ee601e2e31",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/ora-lottici-1003/imagens/infra-pdi-ora-mcmv-rs-com-br-idbe093034a.v1.webp",
           "legenda": "Infra completa",
-          "alt": "ORA Lottici - 2 e 3 Dormitórios — foto 5"
+          "alt": "ORA Lottici - 2 e 3 Dormitórios — foto 5",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/ora-lottici-1003/imagens/adaptativas/l540-5a66aede2643c739/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/ora-lottici-1003/imagens/adaptativas/l540-5a66aede2643c739/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/ora-lottici-1003/imagens/adaptativas/l540-5a66aede2643c739/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-5a66aede2643c739",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/ora-lottici-1003/imagens/infra-playground-ora-mcmv-rs-com-br-i77eaa69a6e.v1.webp",
           "legenda": "Playground",
-          "alt": "ORA Lottici - 2 e 3 Dormitórios — foto 6"
+          "alt": "ORA Lottici - 2 e 3 Dormitórios — foto 6",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/ora-lottici-1003/imagens/adaptativas/l540-fbb71d2d2158c336/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/ora-lottici-1003/imagens/adaptativas/l540-fbb71d2d2158c336/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/ora-lottici-1003/imagens/adaptativas/l540-fbb71d2d2158c336/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-fbb71d2d2158c336",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/ora-lottici-1003/imagens/infra-salao-ora-mcmv-rs-com-br-i43e6c093c2.v1.webp",
           "legenda": "Salão de festas",
-          "alt": "ORA Lottici - 2 e 3 Dormitórios — foto 7"
+          "alt": "ORA Lottici - 2 e 3 Dormitórios — foto 7",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/ora-lottici-1003/imagens/adaptativas/l540-6abd0e11519d64f3/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/ora-lottici-1003/imagens/adaptativas/l540-6abd0e11519d64f3/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/ora-lottici-1003/imagens/adaptativas/l540-6abd0e11519d64f3/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-6abd0e11519d64f3",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/ora-lottici-1003/imagens/infra-sjogos-ora-mcmv-rs-com-br-id812d7d970.v1.webp",
           "legenda": "Sala de jogos",
-          "alt": "ORA Lottici - 2 e 3 Dormitórios — foto 8"
+          "alt": "ORA Lottici - 2 e 3 Dormitórios — foto 8",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/ora-lottici-1003/imagens/adaptativas/l540-41a40652e4f03375/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/ora-lottici-1003/imagens/adaptativas/l540-41a40652e4f03375/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/ora-lottici-1003/imagens/adaptativas/l540-41a40652e4f03375/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-41a40652e4f03375",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/ora-lottici-1003/imagens/infra-vista-torre-ora-mcmv-rs-com-br-i10d1ddcc0e.v1.webp",
           "legenda": "Área arborizada no condomínio",
-          "alt": "ORA Lottici - 2 e 3 Dormitórios — foto 9"
+          "alt": "ORA Lottici - 2 e 3 Dormitórios — foto 9",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/ora-lottici-1003/imagens/adaptativas/l540-ee050200885b4db2/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/ora-lottici-1003/imagens/adaptativas/l540-ee050200885b4db2/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/ora-lottici-1003/imagens/adaptativas/l540-ee050200885b4db2/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-ee050200885b4db2",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         }
       ],
       "paginasLocal": {
@@ -33711,47 +34792,275 @@
         {
           "arquivo": "imoveis/av-walter-spiess-2000-bairro-olaria-canoas-rs-1001/imagens/whatsapp-image-2026-11-06-at-15-25-04-2-ie2c782e592.v1.webp",
           "legenda": "dormitório principal",
-          "alt": "MY HOUSE - OLARIA 2 DORMITÓRIOS — foto 1"
+          "alt": "MY HOUSE - OLARIA 2 DORMITÓRIOS — foto 1",
+          "adaptativas": {
+            "largura": 1086,
+            "altura": 1448,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/av-walter-spiess-2000-bairro-olaria-canoas-rs-1001/imagens/adaptativas/l540-ec2d67abc6c86547/480.webp",
+                  "largura": 480,
+                  "altura": 640,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/av-walter-spiess-2000-bairro-olaria-canoas-rs-1001/imagens/adaptativas/l540-ec2d67abc6c86547/768.webp",
+                  "largura": 768,
+                  "altura": 1024,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-ec2d67abc6c86547",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/av-walter-spiess-2000-bairro-olaria-canoas-rs-1001/imagens/a1c71a4c-dc21-4454-a82c-1948023ada29-ic2f7711e15.v1.webp",
           "legenda": "Fachada do bloco",
-          "alt": "MY HOUSE - OLARIA 2 DORMITÓRIOS — foto 2"
+          "alt": "MY HOUSE - OLARIA 2 DORMITÓRIOS — foto 2",
+          "adaptativas": {
+            "largura": 1485,
+            "altura": 1059,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/av-walter-spiess-2000-bairro-olaria-canoas-rs-1001/imagens/adaptativas/l540-ac7e2fd63cf21e89/480.webp",
+                  "largura": 480,
+                  "altura": 342,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/av-walter-spiess-2000-bairro-olaria-canoas-rs-1001/imagens/adaptativas/l540-ac7e2fd63cf21e89/768.webp",
+                  "largura": 768,
+                  "altura": 548,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/av-walter-spiess-2000-bairro-olaria-canoas-rs-1001/imagens/adaptativas/l540-ac7e2fd63cf21e89/960.webp",
+                  "largura": 960,
+                  "altura": 685,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-ac7e2fd63cf21e89",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/av-walter-spiess-2000-bairro-olaria-canoas-rs-1001/imagens/50b8c79f-6307-45ea-878b-97af268b32f1-iab04d45d79.v1.webp",
           "legenda": "Sacada com churrasqueira",
-          "alt": "MY HOUSE - OLARIA 2 DORMITÓRIOS — foto 3"
+          "alt": "MY HOUSE - OLARIA 2 DORMITÓRIOS — foto 3",
+          "adaptativas": {
+            "largura": 1086,
+            "altura": 1448,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/av-walter-spiess-2000-bairro-olaria-canoas-rs-1001/imagens/adaptativas/l540-af5f23aa2493dcb1/480.webp",
+                  "largura": 480,
+                  "altura": 640,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/av-walter-spiess-2000-bairro-olaria-canoas-rs-1001/imagens/adaptativas/l540-af5f23aa2493dcb1/768.webp",
+                  "largura": 768,
+                  "altura": 1024,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-af5f23aa2493dcb1",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/av-walter-spiess-2000-bairro-olaria-canoas-rs-1001/imagens/whatsapp-image-2026-11-06-at-15-25-30-1-iadaf00846d.v1.webp",
           "legenda": "dormitorio2",
-          "alt": "MY HOUSE - OLARIA 2 DORMITÓRIOS — foto 4"
+          "alt": "MY HOUSE - OLARIA 2 DORMITÓRIOS — foto 4",
+          "adaptativas": {
+            "largura": 1086,
+            "altura": 1448,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/av-walter-spiess-2000-bairro-olaria-canoas-rs-1001/imagens/adaptativas/l540-a090c41437739983/480.webp",
+                  "largura": 480,
+                  "altura": 640,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/av-walter-spiess-2000-bairro-olaria-canoas-rs-1001/imagens/adaptativas/l540-a090c41437739983/768.webp",
+                  "largura": 768,
+                  "altura": 1024,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-a090c41437739983",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/av-walter-spiess-2000-bairro-olaria-canoas-rs-1001/imagens/whatsapp-image-2026-11-06-at-15-25-i4f53b637f8.v1.webp",
           "legenda": "banheiro",
-          "alt": "MY HOUSE - OLARIA 2 DORMITÓRIOS — foto 5"
+          "alt": "MY HOUSE - OLARIA 2 DORMITÓRIOS — foto 5",
+          "adaptativas": {
+            "largura": 1086,
+            "altura": 1448,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/av-walter-spiess-2000-bairro-olaria-canoas-rs-1001/imagens/adaptativas/l540-5a665393a72bd4a9/480.webp",
+                  "largura": 480,
+                  "altura": 640,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/av-walter-spiess-2000-bairro-olaria-canoas-rs-1001/imagens/adaptativas/l540-5a665393a72bd4a9/768.webp",
+                  "largura": 768,
+                  "altura": 1024,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-5a665393a72bd4a9",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/av-walter-spiess-2000-bairro-olaria-canoas-rs-1001/imagens/whatsapp-image-2026-11-06-at-15-25-04-1-i60500be8a9.v1.webp",
           "legenda": "Salão de festas",
-          "alt": "MY HOUSE - OLARIA 2 DORMITÓRIOS — foto 6"
+          "alt": "MY HOUSE - OLARIA 2 DORMITÓRIOS — foto 6",
+          "adaptativas": {
+            "largura": 1449,
+            "altura": 1085,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/av-walter-spiess-2000-bairro-olaria-canoas-rs-1001/imagens/adaptativas/l540-f3e7ef9e7e26bc1c/480.webp",
+                  "largura": 480,
+                  "altura": 359,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/av-walter-spiess-2000-bairro-olaria-canoas-rs-1001/imagens/adaptativas/l540-f3e7ef9e7e26bc1c/768.webp",
+                  "largura": 768,
+                  "altura": 575,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/av-walter-spiess-2000-bairro-olaria-canoas-rs-1001/imagens/adaptativas/l540-f3e7ef9e7e26bc1c/960.webp",
+                  "largura": 960,
+                  "altura": 719,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-f3e7ef9e7e26bc1c",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/av-walter-spiess-2000-bairro-olaria-canoas-rs-1001/imagens/whatsapp-image-2026-11-06-at-15-25-i05e7cb21ab.v1.webp",
           "legenda": "Pergolado",
-          "alt": "MY HOUSE - OLARIA 2 DORMITÓRIOS — foto 7"
+          "alt": "MY HOUSE - OLARIA 2 DORMITÓRIOS — foto 7",
+          "adaptativas": {
+            "largura": 1449,
+            "altura": 1085,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/av-walter-spiess-2000-bairro-olaria-canoas-rs-1001/imagens/adaptativas/l540-35cfab45b612d2ac/480.webp",
+                  "largura": 480,
+                  "altura": 359,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/av-walter-spiess-2000-bairro-olaria-canoas-rs-1001/imagens/adaptativas/l540-35cfab45b612d2ac/768.webp",
+                  "largura": 768,
+                  "altura": 575,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/av-walter-spiess-2000-bairro-olaria-canoas-rs-1001/imagens/adaptativas/l540-35cfab45b612d2ac/960.webp",
+                  "largura": 960,
+                  "altura": 719,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-35cfab45b612d2ac",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/av-walter-spiess-2000-bairro-olaria-canoas-rs-1001/imagens/whatsapp-image-2026-11-06-at-15-25-03-1-ie9a0bffa75.v1.webp",
           "legenda": "Fachada torre",
-          "alt": "MY HOUSE - OLARIA 2 DORMITÓRIOS — foto 8"
+          "alt": "MY HOUSE - OLARIA 2 DORMITÓRIOS — foto 8",
+          "adaptativas": {
+            "largura": 900,
+            "altura": 1600,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/av-walter-spiess-2000-bairro-olaria-canoas-rs-1001/imagens/adaptativas/l540-f9f21eb38e2b9fe0/480.webp",
+                  "largura": 480,
+                  "altura": 853,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-f9f21eb38e2b9fe0",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         },
         {
           "arquivo": "imoveis/av-walter-spiess-2000-bairro-olaria-canoas-rs-1001/imagens/whatsapp-image-2026-11-06-at-15-25-ia41770e205.v1.webp",
           "legenda": "Cozinha",
-          "alt": "MY HOUSE - OLARIA 2 DORMITÓRIOS — foto 9"
+          "alt": "MY HOUSE - OLARIA 2 DORMITÓRIOS — foto 9",
+          "adaptativas": {
+            "largura": 1086,
+            "altura": 1448,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/av-walter-spiess-2000-bairro-olaria-canoas-rs-1001/imagens/adaptativas/l540-d48fbb4d1c9b2690/480.webp",
+                  "largura": 480,
+                  "altura": 640,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/av-walter-spiess-2000-bairro-olaria-canoas-rs-1001/imagens/adaptativas/l540-d48fbb4d1c9b2690/768.webp",
+                  "largura": 768,
+                  "altura": 1024,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-d48fbb4d1c9b2690",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         }
       ],
       "paginasLocal": {

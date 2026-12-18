@@ -1,0 +1,30 @@
+{
+  "largura": 1920,
+  "altura": 1790,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-6d652a7dbd00fd64/480.webp",
+        "largura": 480,
+        "altura": 448,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-6d652a7dbd00fd64/768.webp",
+        "largura": 768,
+        "altura": 716,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/avenida-santos-ferreira-4200-bairro-estancia-velha-canoas-rs-1005/imagens/adaptativas/l540-6d652a7dbd00fd64/960.webp",
+        "largura": 960,
+        "altura": 895,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-6d652a7dbd00fd64",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}
