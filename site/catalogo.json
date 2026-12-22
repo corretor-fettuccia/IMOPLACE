@@ -1,9 +1,521 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-22T19:49:39.878502+00:00",
-  "total": 67,
+  "geradoEm": "2026-12-22T20:30:23.719336+00:00",
+  "total": 68,
   "imoveis": [
+    {
+      "id": "1078",
+      "codigo": "terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/",
+      "destaque": true,
+      "tag": "",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-22T20:29:21.695Z",
+      "tipo": "Terreno",
+      "condicao": "Novo",
+      "titulo": "Terreno à venda | Residencial Jardins | Centro, Nova Santa Rita - 1078",
+      "descricao": "Viver no Residencial Jardins é ter a liberdade de construir a casa que combina com a sua família, em uma paisagem que convida a desacelerar. No Centro de Nova Santa Rita, o bairro planejado reúne a tranquilidade de um ambiente residencial, espaços de lazer ao ar livre e a conveniência de estar próximo aos serviços essenciais da cidade.\n\nEm região alta, livre de enchente o Jardins se destaca pela visa e por do sol marcante, com duas praças com lagos, pontos de encontro no verão para piqueniques.\n\n## Características \n- Terreno meio de quadra\n- Frente 11m\n- Laterais 31m\n- Aceita financiamento de aquisição e construção\n- Aceita proposta\n\n## Negocial\n- A vista rola desconto, estuda proposta.\n\n## Natureza, horizonte e pôr do sol\nImagine terminar o dia caminhando pelas ruas do residencial, contemplar o reflexo do céu no lago e acompanhar o pôr do sol em meio às áreas verdes. A praça arborizada, os decks e os espaços de convivência valorizam o contato com a natureza e proporcionam cenários agradáveis para passeios em família. Nas áreas mais elevadas do loteamento, a paisagem se abre para o horizonte; a vista e a incidência solar de cada terreno dependem de sua posição e do entorno.\n\n## Um bairro planejado para viver ao ar livre\nO Residencial Jardins foi concebido em duas etapas, com 393 lotes de diferentes metragens. É um loteamento aberto, com ruas pavimentadas em blocos intertravados, iluminação pública e espaços destinados ao lazer e à convivência.\n- Praça arborizada e lago paisagístico;\n- Decks de madeira, pergolados e quiosque;\n- Espaços de recreação infantil;\n- Academia ao ar livre e áreas para atividades esportivas;\n- Espaços para caminhadas, corridas e passeios de bicicleta;\n- Ruas com nomes inspirados em flores e plantas.\n\n## Localização e conveniência\nCom acesso pela Avenida Santa Rita, o residencial está integrado à região central do município, facilitando o deslocamento a supermercados, padarias, farmácias, escolas, unidades de saúde, comércio e demais serviços locais. Nova Santa Rita também conta com conexões rodoviárias pela BR-386 e BR-448, favorecendo o acesso a Canoas e à Região Metropolitana de Porto Alegre.\n\n## Liberdade para planejar seu novo lar\nAdquirir um terreno permite desenvolver um projeto de acordo com as necessidades da família: casa térrea ou sobrado, integração entre a sala e o jardim, varanda, espaço gourmet, quintal e ambientes que aproveitem a orientação solar. É possível avaliar a modalidade de aquisição de terreno e construção, que reúne as duas etapas em um único financiamento, conforme documentação, avaliação do imóvel, projeto e aprovação de crédito.\n\n## Pontos Próximos.\n- Escola Notre Dame (ensino privado)\n- Escola Fazenda\n\nAgende uma visita para conhecer o residencial, caminhar pelas áreas de lazer e avaliar o terreno pessoalmente. Descubra como é possível morar perto da natureza sem abrir mão da praticidade da cidade.",
+      "seo": {
+        "titulo": "Terreno de amplo no Residencial Jardins | Nova Santa Rita",
+        "descricao": "Terreno à venda no Residencial Jardins, no Centro de Nova Santa Rita. Lazer ao ar livre, lago, natureza e liberdade para construir sua casa. 11x31 seus 351m²"
+      },
+      "localizacao": {
+        "bairro": "Centro",
+        "cidade": "Nova Santa Rita",
+        "uf": "RS",
+        "endereco": "Residencial Jardins - Avenida Santa Rita, Centro",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 170000.0,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": true,
+      "permuta": true,
+      "documentacaoEmDia": true,
+      "dormitorios": null,
+      "suites": null,
+      "banheiros": null,
+      "vagas": null,
+      "areaTotal": 351.0,
+      "areaUtil": null,
+      "comodidades": [],
+      "caracteristicasImovel": [
+        "Medidas 11x31",
+        "alto",
+        "plano."
+      ],
+      "caracteristicasCondominio": [
+        "Loteamento aberto",
+        "praça arborizada",
+        "lago",
+        "decks",
+        "ciclovia",
+        "pergolados",
+        "quiosque",
+        "academia ao ar livre",
+        "recreação infantil",
+        "áreas esportivas",
+        "iluminação pública",
+        "pavimentação"
+      ],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": true,
+        "meta": true,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G9",
+          "nome": "Bairro planejado",
+          "tipo": "Bairro",
+          "titulo": ""
+        },
+        {
+          "id": "G4",
+          "nome": "Loteamento",
+          "tipo": "Loteamento",
+          "titulo": ""
+        },
+        {
+          "id": "G21",
+          "nome": "Residencial Jardins",
+          "tipo": "Loteamento",
+          "titulo": "Residencial Jardins | Nova Santa Rita"
+        }
+      ],
+      "unidade": "",
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-23T07:24:00-03:00",
+        "narracao2": "Para quem deseja casa com pátio sem precisar dividir espaço, a escolha é esta!"
+      },
+      "midias": [
+        {
+          "tipo": "iframe",
+          "url": "https://www.google.com/maps/embed?pb=!4v1797971272669!6m8!1m7!1ssiWpnl07M6tsT8bRwM3xWQ!2m2!1d-29.86464482850619!2d-51.27644344533515!3f179.88826445797002!4f-2.8664836987883717!5f0.7820865974627469",
+          "titulo": "Ver mídia",
+          "descricao": "",
+          "ordem": 1.0,
+          "visivel": true,
+          "proporcao": "",
+          "capa": ""
+        }
+      ],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/d0f8e53e-8247-4f19-a59d-c0cc56e05223-i90c3b09262.v1.webp",
+          "legenda": "Foto 1",
+          "alt": "Terreno à venda | Residencial Jardins | Centro, Nova Santa Rita - 1078 — foto 1",
+          "adaptativas": {
+            "largura": 1870,
+            "altura": 841,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/adaptativas/l540-6c2965fd5c185da4/480.webp",
+                  "largura": 480,
+                  "altura": 216,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/adaptativas/l540-6c2965fd5c185da4/768.webp",
+                  "largura": 768,
+                  "altura": 345,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/adaptativas/l540-6c2965fd5c185da4/960.webp",
+                  "largura": 960,
+                  "altura": 432,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-6c2965fd5c185da4",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/f159904a-109d-4628-a64e-014b75e135b8-i04f67b66d5.v1.webp",
+          "legenda": "Foto 2",
+          "alt": "Terreno à venda | Residencial Jardins | Centro, Nova Santa Rita - 1078 — foto 2",
+          "adaptativas": {
+            "largura": 1870,
+            "altura": 841,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/adaptativas/l540-0b13643989700540/480.webp",
+                  "largura": 480,
+                  "altura": 216,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/adaptativas/l540-0b13643989700540/768.webp",
+                  "largura": 768,
+                  "altura": 345,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/adaptativas/l540-0b13643989700540/960.webp",
+                  "largura": 960,
+                  "altura": 432,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-0b13643989700540",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/b8509c58-b3ca-4cb3-b72a-612c55517ec3-ibd12cdc8bb.v1.webp",
+          "legenda": "Foto 3",
+          "alt": "Terreno à venda | Residencial Jardins | Centro, Nova Santa Rita - 1078 — foto 3",
+          "adaptativas": {
+            "largura": 1870,
+            "altura": 841,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/adaptativas/l540-24deb73f2778e850/480.webp",
+                  "largura": 480,
+                  "altura": 216,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/adaptativas/l540-24deb73f2778e850/768.webp",
+                  "largura": 768,
+                  "altura": 345,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/adaptativas/l540-24deb73f2778e850/960.webp",
+                  "largura": 960,
+                  "altura": 432,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-24deb73f2778e850",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/598c8967-5458-47e4-ac11-1d4a74798de7-i6fbf0f4063.v1.webp",
+          "legenda": "Foto 4",
+          "alt": "Terreno à venda | Residencial Jardins | Centro, Nova Santa Rita - 1078 — foto 4",
+          "adaptativas": {
+            "largura": 1870,
+            "altura": 841,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/adaptativas/l540-eb25c55d33239490/480.webp",
+                  "largura": 480,
+                  "altura": 216,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/adaptativas/l540-eb25c55d33239490/768.webp",
+                  "largura": 768,
+                  "altura": 345,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/adaptativas/l540-eb25c55d33239490/960.webp",
+                  "largura": 960,
+                  "altura": 432,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-eb25c55d33239490",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/5f176f95-818b-4d28-9513-eeccaadba551-iedcc3fe3af.v1.webp",
+          "legenda": "Foto 5",
+          "alt": "Terreno à venda | Residencial Jardins | Centro, Nova Santa Rita - 1078 — foto 5",
+          "adaptativas": {
+            "largura": 1870,
+            "altura": 841,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/adaptativas/l540-0659e9b79ebf649b/480.webp",
+                  "largura": 480,
+                  "altura": 216,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/adaptativas/l540-0659e9b79ebf649b/768.webp",
+                  "largura": 768,
+                  "altura": 345,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/adaptativas/l540-0659e9b79ebf649b/960.webp",
+                  "largura": 960,
+                  "altura": 432,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-0659e9b79ebf649b",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/e299c819-1c93-4a15-a61e-9e40f612f646-i11724fd0b5.v1.webp",
+          "legenda": "Foto 6",
+          "alt": "Terreno à venda | Residencial Jardins | Centro, Nova Santa Rita - 1078 — foto 6",
+          "adaptativas": {
+            "largura": 1870,
+            "altura": 841,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/adaptativas/l540-ec27369ce867d5d0/480.webp",
+                  "largura": 480,
+                  "altura": 216,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/adaptativas/l540-ec27369ce867d5d0/768.webp",
+                  "largura": 768,
+                  "altura": 345,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/adaptativas/l540-ec27369ce867d5d0/960.webp",
+                  "largura": 960,
+                  "altura": 432,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-ec27369ce867d5d0",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/56e82850-34fa-4a31-814e-cbd4f6e12320-ied71205185.v1.webp",
+          "legenda": "Foto 7",
+          "alt": "Terreno à venda | Residencial Jardins | Centro, Nova Santa Rita - 1078 — foto 7",
+          "adaptativas": {
+            "largura": 1870,
+            "altura": 841,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/adaptativas/l540-ac0886fd0d387650/480.webp",
+                  "largura": 480,
+                  "altura": 216,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/adaptativas/l540-ac0886fd0d387650/768.webp",
+                  "largura": 768,
+                  "altura": 345,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/adaptativas/l540-ac0886fd0d387650/960.webp",
+                  "largura": 960,
+                  "altura": 432,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-ac0886fd0d387650",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/aab503a3-b3e3-404f-bc05-1aa05f7bfa9c-i39dec5fa69.v1.webp",
+          "legenda": "Foto 8",
+          "alt": "Terreno à venda | Residencial Jardins | Centro, Nova Santa Rita - 1078 — foto 8",
+          "adaptativas": {
+            "largura": 1870,
+            "altura": 841,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/adaptativas/l540-4b92132791f7a979/480.webp",
+                  "largura": 480,
+                  "altura": 216,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/adaptativas/l540-4b92132791f7a979/768.webp",
+                  "largura": 768,
+                  "altura": 345,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/adaptativas/l540-4b92132791f7a979/960.webp",
+                  "largura": 960,
+                  "altura": 432,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-4b92132791f7a979",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/ba5950df-500f-46d6-a227-f7a8257f51c3-if0420c8205.v1.webp",
+          "legenda": "Foto 9",
+          "alt": "Terreno à venda | Residencial Jardins | Centro, Nova Santa Rita - 1078 — foto 9",
+          "adaptativas": {
+            "largura": 1870,
+            "altura": 841,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/adaptativas/l540-8ac84e0de516f572/480.webp",
+                  "largura": 480,
+                  "altura": 216,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/adaptativas/l540-8ac84e0de516f572/768.webp",
+                  "largura": 768,
+                  "altura": 345,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/adaptativas/l540-8ac84e0de516f572/960.webp",
+                  "largura": 960,
+                  "altura": 432,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-8ac84e0de516f572",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/31b0be5f-e8be-4054-9bc2-556077aca93d-i1edb9e9868.v1.webp",
+          "legenda": "Foto 10",
+          "alt": "Terreno à venda | Residencial Jardins | Centro, Nova Santa Rita - 1078 — foto 10",
+          "adaptativas": {
+            "largura": 1870,
+            "altura": 841,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/adaptativas/l540-e85076e0e71c5c37/480.webp",
+                  "largura": 480,
+                  "altura": 216,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/adaptativas/l540-e85076e0e71c5c37/768.webp",
+                  "largura": 768,
+                  "altura": 345,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/adaptativas/l540-e85076e0e71c5c37/960.webp",
+                  "largura": 960,
+                  "altura": 432,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-e85076e0e71c5c37",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/2846061e-4e91-4192-b0f4-4fa5816a5c58-ide8d7e8bef.v1.webp",
+          "legenda": "Foto 11",
+          "alt": "Terreno à venda | Residencial Jardins | Centro, Nova Santa Rita - 1078 — foto 11",
+          "adaptativas": {
+            "largura": 1870,
+            "altura": 841,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/adaptativas/l540-f54b7218c0afec73/480.webp",
+                  "largura": 480,
+                  "altura": 216,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/adaptativas/l540-f54b7218c0afec73/768.webp",
+                  "largura": 768,
+                  "altura": 345,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078/imagens/adaptativas/l540-f54b7218c0afec73/960.webp",
+                  "largura": 960,
+                  "altura": 432,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-f54b7218c0afec73",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        }
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Nova Santa Rita",
+          "uf": "RS",
+          "caminho": "cidades/nova-santa-rita/"
+        },
+        "bairro": {
+          "nome": "Centro",
+          "caminho": "cidades/nova-santa-rita/centro/"
+        }
+      }
+    },
     {
       "id": "1077",
       "codigo": "terreno-a-venda-residencial-jardins-centro-nova-santa-rita-c-1077",
