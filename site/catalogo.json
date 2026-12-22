@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-22T20:48:47.913567+00:00",
+  "geradoEm": "2026-12-22T20:52:33.646355+00:00",
   "total": 69,
   "imoveis": [
     {
@@ -24375,7 +24375,7 @@
       "destaque": false,
       "tag": "Mini Sítio",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T01:49:24.708Z",
+      "atualizadoEm": "2026-12-22T20:51:33.714Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "Terreno de 1.909 m² à venda | 30 m de frente | Ideal para sítio próximo à cidade",
@@ -24421,7 +24421,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -24439,9 +24439,10 @@
       ],
       "unidade": "",
       "video": {
-        "gerar": false,
-        "quando": "",
-        "agendadoEm": ""
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-24T11:30:00-03:00",
+        "narracao2": "Excelente propriedade a venda, pode comprar ainda financiando o terreno e a casa juntos."
       },
       "midias": [],
       "links_externos": [],
