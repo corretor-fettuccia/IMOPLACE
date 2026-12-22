@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-22T16:41:54+00:00",
+  "geradoEm": "2026-12-22T19:49:39+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -103,9 +103,9 @@
     {
       "caminho": "cidades/nova-santa-rita/",
       "tipo": "cidade",
-      "imoveis": 14,
+      "imoveis": 15,
       "indexar": true,
-      "lastmod": "2026-12-18T15:15:33+00:00"
+      "lastmod": "2026-12-22T19:48:37+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/caju/",
@@ -117,9 +117,9 @@
     {
       "caminho": "cidades/nova-santa-rita/centro/",
       "tipo": "bairro",
-      "imoveis": 2,
-      "indexar": false,
-      "lastmod": "2026-12-11T20:10:13+00:00"
+      "imoveis": 3,
+      "indexar": true,
+      "lastmod": "2026-12-22T19:48:37+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/sanga-funda/",
@@ -256,6 +256,17 @@
     }
   ],
   "links": {
+    "terreno-a-venda-residencial-jardins-centro-nova-santa-rita-c-1077": {
+      "cidade": {
+        "nome": "Nova Santa Rita",
+        "uf": "RS",
+        "caminho": "cidades/nova-santa-rita/"
+      },
+      "bairro": {
+        "nome": "Centro",
+        "caminho": "cidades/nova-santa-rita/centro/"
+      }
+    },
     "apartamento-mobiliado-2-dormitorios-centro-tramandai-1074": {
       "cidade": {
         "nome": "Tramandaí",
