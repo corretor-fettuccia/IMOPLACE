@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-22T20:30:23+00:00",
+  "geradoEm": "2026-12-22T20:48:47+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -103,9 +103,9 @@
     {
       "caminho": "cidades/nova-santa-rita/",
       "tipo": "cidade",
-      "imoveis": 16,
+      "imoveis": 17,
       "indexar": true,
-      "lastmod": "2026-12-22T20:29:21+00:00"
+      "lastmod": "2026-12-22T20:47:16+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/caju/",
@@ -117,9 +117,9 @@
     {
       "caminho": "cidades/nova-santa-rita/centro/",
       "tipo": "bairro",
-      "imoveis": 4,
+      "imoveis": 5,
       "indexar": true,
-      "lastmod": "2026-12-22T20:29:21+00:00"
+      "lastmod": "2026-12-22T20:47:16+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/sanga-funda/",
@@ -256,6 +256,17 @@
     }
   ],
   "links": {
+    "terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1079": {
+      "cidade": {
+        "nome": "Nova Santa Rita",
+        "uf": "RS",
+        "caminho": "cidades/nova-santa-rita/"
+      },
+      "bairro": {
+        "nome": "Centro",
+        "caminho": "cidades/nova-santa-rita/centro/"
+      }
+    },
     "terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1078": {
       "cidade": {
         "nome": "Nova Santa Rita",

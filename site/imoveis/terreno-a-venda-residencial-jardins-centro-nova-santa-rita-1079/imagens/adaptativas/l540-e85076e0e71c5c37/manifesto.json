@@ -1,0 +1,30 @@
+{
+  "largura": 1870,
+  "altura": 841,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1079/imagens/adaptativas/l540-e85076e0e71c5c37/480.webp",
+        "largura": 480,
+        "altura": 216,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1079/imagens/adaptativas/l540-e85076e0e71c5c37/768.webp",
+        "largura": 768,
+        "altura": 345,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1079/imagens/adaptativas/l540-e85076e0e71c5c37/960.webp",
+        "largura": 960,
+        "altura": 432,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-e85076e0e71c5c37",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}
