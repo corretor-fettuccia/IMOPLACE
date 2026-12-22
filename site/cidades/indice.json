@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-22T16:39:49+00:00",
+  "geradoEm": "2026-12-22T16:41:54+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -7,7 +7,7 @@
       "tipo": "cidade",
       "imoveis": 31,
       "indexar": true,
-      "lastmod": "2026-12-22T16:38:41+00:00"
+      "lastmod": "2026-12-22T16:40:57+00:00"
     },
     {
       "caminho": "cidades/canoas/centro/",
@@ -63,7 +63,7 @@
       "tipo": "bairro",
       "imoveis": 3,
       "indexar": true,
-      "lastmod": "2026-12-11T20:08:35+00:00"
+      "lastmod": "2026-12-22T16:40:57+00:00"
     },
     {
       "caminho": "cidades/canoas/olaria/",

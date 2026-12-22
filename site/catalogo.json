@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-22T16:39:49.642739+00:00",
+  "geradoEm": "2026-12-22T16:41:54.826846+00:00",
   "total": 66,
   "imoveis": [
     {
@@ -21241,7 +21241,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T01:44:02.894Z",
+      "atualizadoEm": "2026-12-22T16:40:57.301Z",
       "tipo": "Apartamento",
       "condicao": "Usado",
       "titulo": "Solar dos Imigrantes no bairro Nossa Senhora das Graças, Canoas",
@@ -21320,9 +21320,10 @@
       ],
       "unidade": "",
       "video": {
-        "gerar": false,
-        "quando": "",
-        "agendadoEm": ""
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-23T07:04:00-03:00",
+        "narracao2": "Quando a oportunidade vai além do preço!"
       },
       "midias": [],
       "links_externos": [],
