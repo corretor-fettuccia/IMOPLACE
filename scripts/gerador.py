@@ -64,7 +64,8 @@ def _entrada(item, fotos):
         'ordem': item.get('ordem') or 0, 'atualizadoEm': item.get('atualizadoEm') or '',
         'tipo': item.get('tipo') or '', 'condicao': item.get('condicao') or '', 'titulo': item['titulo'],
         'descricao': item.get('descricao') or '', 'seo': item.get('seo') or {},
-        'localizacao': {k: loc.get(k) for k in ('bairro', 'cidade', 'uf', 'endereco', 'lat', 'lng')},
+        'localizacao': {**{k: loc.get(k) for k in ('bairro', 'cidade', 'uf', 'endereco', 'lat', 'lng')},
+                        **({'cep': loc['cep']} if loc.get('cep') else {})},   # 5.6.0: CEP do cadastro, quando preenchido
         'preco': item.get('preco'), 'condominio': item.get('condominio'), 'iptuAnual': item.get('iptuAnual'),
         'financiamento': bool(item.get('financiamento')), 'permuta': bool(item.get('permuta')),
         'documentacaoEmDia': bool(item.get('documentacaoEmDia')),
@@ -641,6 +642,11 @@ def gravar_feeds(entradas, site, conf):
                f'<channel><title>{xml_esc(conf["nome"])}</title><link>{xml_esc(conf["urlPublica"])}/</link>'
                f'<description>Imóveis {xml_esc(conf["nome"])}</description>\n{corpo}\n</channel></rss>\n')
         log('feeds', f'{arquivo}: {len(itens)} imóvel(is)')
+    from feed_creci import gravar_feed_creci   # 5.6.0: Portal CRECI, mesma marcação do marketplace
+    try:
+        gravar_feed_creci(entradas, site, conf)
+    except Exception as exc:   # feed paralelo: nunca derruba a publicação nem os outros feeds
+        aviso(f'CRECI: feed não atualizado ({type(exc).__name__}: {exc}); mantido o anterior')
 
 
 def arquivo_valido(nome: str) -> bool:

@@ -111,7 +111,7 @@ Acesse `http://localhost:8000/`. O site deve ser testado em HTTP, e não com `fi
 - `https://imoplace.com.br/anunciar/`: formulário público.
 - `/imoveis/<codigo>/`: página individual, galeria, compartilhar/salvar e mapa Google.
 - **Home:** seleção de 10, 20, 50 ou 100 anúncios por página, 10 por padrão, navegação Anterior/Próximo e números das páginas.
-- Verifique `robots.txt`, `sitemap.xml`, `merchant-produtos.xml` e `meta-produtos.xml` se presentes e correspondentes às regras do site.
+- Verifique `robots.txt`, `sitemap.xml`, `merchant-produtos.xml`, `meta-produtos.xml` e `feed-creci-org.xml` se presentes e correspondentes às regras do site.
 - Verifique na planilha `RESULTADOS` e `VERSAO_PUBLICADA` somente depois do deploy com fila.
 
 **Nota:** com menos de 10 imóveis publicados, a página exibirá apenas os imóveis existentes. As opções de paginação não criam imóveis adicionais.

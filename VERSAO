@@ -1,4 +1,4 @@
-Imoplace 5.5.2 — motor GitHub
+Imoplace 5.6.0 — motor GitHub
 Fonte de verdade: branch main. CORE e Monitor são projetos Apps Script separados (fora deste repositório).
 Administração: /adm redireciona para a implantação do CORE.
 Workflow de publicação: .github/workflows/publicar.yml
@@ -17,3 +17,4 @@ Workflow de publicação: .github/workflows/publicar.yml
 5.5.0: meta-produtos.xml no formato de imóveis da Meta (home listings): imóvel marcado em PUBLICAR_META, com preço, foto, latitude e longitude; fotos em JPG 1080 px em meta-fotos/ (até 10 por imóvel, geradas uma vez e apagadas quando saem do feed); CEP lido da coluna CEP, se existir; aviso no log para cada imóvel marcado que ficou de fora. Google Merchant sem mudança.
 5.5.1: feed da Meta com coordenadas automáticas quando LAT/LNG estão em branco: endereço público (OpenStreetMap/Nominatim, 1 consulta por segundo, até 25 por publicação, resultado guardado em site/meta-geo.json), depois bairro e cidade, por fim a sede do município (IBGE, scripts/municipios_coordenadas.json); resultado a mais de ~40 km da cidade é descartado. LAT/LNG do cadastro sempre têm prioridade. Busca ligada só na etapa [4/8] (IMOPLACE_GEOCODIFICAR=1).
 5.5.2: feeds (Merchant e Meta) também refeitos na publicação sem fila (scripts/montar_feeds.py), a partir do catálogo publicado, sem ler a planilha.
+5.6.0: feed-creci-org.xml no padrão do Portal CRECI (scripts/feed_creci.py): imóvel marcado para o marketplace (PUBLICAR_META) e disponível entra também neste feed; CEP obrigatório vem do cadastro, do endereço público ou da rua (ViaCEP, guardado em site/creci-cep.json); aviso no log para cada imóvel que ficou de fora. Feeds do Google e da Meta sem mudança.
