@@ -1,0 +1,24 @@
+{
+  "largura": 1085,
+  "altura": 1450,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-53523eead8df69e5/480.webp",
+        "largura": 480,
+        "altura": 641,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-53523eead8df69e5/768.webp",
+        "largura": 768,
+        "altura": 1026,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-53523eead8df69e5",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

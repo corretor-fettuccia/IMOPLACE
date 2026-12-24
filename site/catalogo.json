@@ -1,9 +1,689 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-22T20:52:33.646355+00:00",
-  "total": 69,
+  "geradoEm": "2026-12-24T01:21:34.523070+00:00",
+  "total": 70,
   "imoveis": [
+    {
+      "id": "1080",
+      "codigo": "mondrian-art-residences-bold-estancia-velha-canoas-1080",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/",
+      "destaque": true,
+      "tag": "",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-24T01:20:22.036Z",
+      "tipo": "Apartamento",
+      "condicao": "Na planta",
+      "titulo": "Mondrian Art Residences | 3 dormitórios com suíte | Estância Velha, Canoas",
+      "descricao": "O Mondrian Art Residences, da Bold Incorporadora, apresenta uma proposta residencial que combina arquitetura contemporânea, privacidade e praticidade no bairro Estância Velha, em Canoas. Localizado na Rua da Sabedoria, 45, é uma opção para quem busca um apartamento de três dormitórios em um empreendimento de escala mais reservada.\n\n## Plantas e tipologias\n- 78,2 m² privativos: a partir de R$ 1.180.781\n- 84,6 m² privativos: a partir de R$ 1.328.446\n- 99,2 m² privativos: a partir de R$ 1.589.432\n\nAs tipologias anunciadas possuem três dormitórios, sendo uma suíte, duas vagas de garagem e dois a três banheiros, conforme a unidade.\n\n## Sobre o empreendimento\nO projeto reúne 28 unidades distribuídas em um edifício de nove pavimentos. Lançado em abril de 2025, encontra-se em construção, com previsão de entrega em abril de 2028.\n\n## Localização e atendimento\nEstância Velha é um bairro residencial de Canoas que permite conciliar a tranquilidade do endereço com a rotina urbana. Consulte as plantas, a disponibilidade, as condições comerciais e a documentação da incorporação antes de decidir.\n\nValores de referência consultados em dezembro de 2026, sujeitos a alteração e disponibilidade.",
+      "seo": {
+        "titulo": "Mondrian Art Residences | 3 dormitórios em Canoas",
+        "descricao": "Mondrian Art Residences, Bold: apartamentos de 78,2 a 99,2 m², 3 dormitórios, suíte e 2 vagas na Estância Velha, Canoas. Entrega prevista em 2028."
+      },
+      "localizacao": {
+        "bairro": "Estância Velha",
+        "cidade": "Canoas",
+        "uf": "RS",
+        "endereco": "Rua da Sabedoria, 45",
+        "lat": -29.918699,
+        "lng": -51.153828
+      },
+      "preco": 1180781.0,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": true,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": 3.0,
+      "suites": 1.0,
+      "banheiros": 2.0,
+      "vagas": 2.0,
+      "areaTotal": null,
+      "areaUtil": 78.2,
+      "comodidades": [],
+      "caracteristicasImovel": [
+        "3 dormitórios",
+        "1 suíte",
+        "2 vagas de garagem"
+      ],
+      "caracteristicasCondominio": [
+        "Rooftop",
+        "piscina",
+        "solarium",
+        "espaço gourmet com churrasqueira",
+        "salão de festas",
+        "academia",
+        "brinquedoteca",
+        "coworking",
+        "lounge de convivência",
+        "paisagismo",
+        "garagem coberta."
+      ],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": true,
+        "meta": true,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "personalizada",
+      "tarjaTexto": "Últimas unidades",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G19",
+          "nome": "Apartamento na planta",
+          "tipo": "Condomínio",
+          "titulo": ""
+        }
+      ],
+      "unidade": "",
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-24T09:00:00-03:00",
+        "narracao2": "Entrada a partir de 19mil planos de pagamento flexíveis, agende sua visita!"
+      },
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/clipboard-i531448cabd.v1.webp",
+          "legenda": "Foto 1",
+          "alt": "Mondrian Art Residences | 3 dormitórios com suíte | Estância Velha, Canoas — foto 1",
+          "adaptativas": {
+            "largura": 1085,
+            "altura": 1450,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-53523eead8df69e5/480.webp",
+                  "largura": 480,
+                  "altura": 641,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-53523eead8df69e5/768.webp",
+                  "largura": 768,
+                  "altura": 1026,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-53523eead8df69e5",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/clipboard-ica42aedd16.v1.webp",
+          "legenda": "Foto 2",
+          "alt": "Mondrian Art Residences | 3 dormitórios com suíte | Estância Velha, Canoas — foto 2",
+          "adaptativas": {
+            "largura": 1674,
+            "altura": 940,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-6c660be2b972125b/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-6c660be2b972125b/768.webp",
+                  "largura": 768,
+                  "altura": 431,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-6c660be2b972125b/960.webp",
+                  "largura": 960,
+                  "altura": 539,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-6c660be2b972125b",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/clipboard-i91b23583e4.v1.webp",
+          "legenda": "Foto 3",
+          "alt": "Mondrian Art Residences | 3 dormitórios com suíte | Estância Velha, Canoas — foto 3",
+          "adaptativas": {
+            "largura": 1674,
+            "altura": 940,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-62b24d088bf5926f/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-62b24d088bf5926f/768.webp",
+                  "largura": 768,
+                  "altura": 431,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-62b24d088bf5926f/960.webp",
+                  "largura": 960,
+                  "altura": 539,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-62b24d088bf5926f",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/clipboard-i7a75181247.v1.webp",
+          "legenda": "Foto 4",
+          "alt": "Mondrian Art Residences | 3 dormitórios com suíte | Estância Velha, Canoas — foto 4",
+          "adaptativas": {
+            "largura": 1674,
+            "altura": 940,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-95ff5318c39ecaff/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-95ff5318c39ecaff/768.webp",
+                  "largura": 768,
+                  "altura": 431,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-95ff5318c39ecaff/960.webp",
+                  "largura": 960,
+                  "altura": 539,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-95ff5318c39ecaff",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/clipboard-i9603b5d054.v1.webp",
+          "legenda": "Foto 5",
+          "alt": "Mondrian Art Residences | 3 dormitórios com suíte | Estância Velha, Canoas — foto 5",
+          "adaptativas": {
+            "largura": 1085,
+            "altura": 1449,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-353bca802829a1bb/480.webp",
+                  "largura": 480,
+                  "altura": 641,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-353bca802829a1bb/768.webp",
+                  "largura": 768,
+                  "altura": 1026,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-353bca802829a1bb",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/clipboard-i83260312a0.v1.webp",
+          "legenda": "Foto 6",
+          "alt": "Mondrian Art Residences | 3 dormitórios com suíte | Estância Velha, Canoas — foto 6",
+          "adaptativas": {
+            "largura": 1673,
+            "altura": 940,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-6185579b573d12c8/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-6185579b573d12c8/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-6185579b573d12c8/960.webp",
+                  "largura": 960,
+                  "altura": 539,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-6185579b573d12c8",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/clipboard-i4bbffdaf43.v1.webp",
+          "legenda": "Foto 7",
+          "alt": "Mondrian Art Residences | 3 dormitórios com suíte | Estância Velha, Canoas — foto 7",
+          "adaptativas": {
+            "largura": 1674,
+            "altura": 940,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-09f039bb3255ceae/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-09f039bb3255ceae/768.webp",
+                  "largura": 768,
+                  "altura": 431,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-09f039bb3255ceae/960.webp",
+                  "largura": 960,
+                  "altura": 539,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-09f039bb3255ceae",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/clipboard-i4a6ba3eee0.v1.webp",
+          "legenda": "Foto 8",
+          "alt": "Mondrian Art Residences | 3 dormitórios com suíte | Estância Velha, Canoas — foto 8",
+          "adaptativas": {
+            "largura": 1674,
+            "altura": 940,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-9751ba58d10b2e26/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-9751ba58d10b2e26/768.webp",
+                  "largura": 768,
+                  "altura": 431,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-9751ba58d10b2e26/960.webp",
+                  "largura": 960,
+                  "altura": 539,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-9751ba58d10b2e26",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/clipboard-i47e8bd3b5c.v1.webp",
+          "legenda": "Foto 9",
+          "alt": "Mondrian Art Residences | 3 dormitórios com suíte | Estância Velha, Canoas — foto 9",
+          "adaptativas": {
+            "largura": 1674,
+            "altura": 940,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-d18dafccb764634f/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-d18dafccb764634f/768.webp",
+                  "largura": 768,
+                  "altura": 431,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-d18dafccb764634f/960.webp",
+                  "largura": 960,
+                  "altura": 539,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-d18dafccb764634f",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/clipboard-ib26d9f0325.v1.webp",
+          "legenda": "Foto 10",
+          "alt": "Mondrian Art Residences | 3 dormitórios com suíte | Estância Velha, Canoas — foto 10",
+          "adaptativas": {
+            "largura": 1085,
+            "altura": 1449,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-4d25a2f1eb0309bf/480.webp",
+                  "largura": 480,
+                  "altura": 641,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-4d25a2f1eb0309bf/768.webp",
+                  "largura": 768,
+                  "altura": 1026,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-4d25a2f1eb0309bf",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/clipboard-i1bb75696cc.v1.webp",
+          "legenda": "Foto 11",
+          "alt": "Mondrian Art Residences | 3 dormitórios com suíte | Estância Velha, Canoas — foto 11",
+          "adaptativas": {
+            "largura": 1674,
+            "altura": 940,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-84d8cd9c3d9895fc/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-84d8cd9c3d9895fc/768.webp",
+                  "largura": 768,
+                  "altura": 431,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-84d8cd9c3d9895fc/960.webp",
+                  "largura": 960,
+                  "altura": 539,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-84d8cd9c3d9895fc",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/clipboard-i8c4498d285.v1.webp",
+          "legenda": "Foto 12",
+          "alt": "Mondrian Art Residences | 3 dormitórios com suíte | Estância Velha, Canoas — foto 12",
+          "adaptativas": {
+            "largura": 1674,
+            "altura": 940,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-98399bb6726a9497/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-98399bb6726a9497/768.webp",
+                  "largura": 768,
+                  "altura": 431,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-98399bb6726a9497/960.webp",
+                  "largura": 960,
+                  "altura": 539,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-98399bb6726a9497",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/clipboard-ic16376591f.v1.webp",
+          "legenda": "Foto 13",
+          "alt": "Mondrian Art Residences | 3 dormitórios com suíte | Estância Velha, Canoas — foto 13",
+          "adaptativas": {
+            "largura": 1674,
+            "altura": 940,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-c35e70cff12e3e6a/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-c35e70cff12e3e6a/768.webp",
+                  "largura": 768,
+                  "altura": 431,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-c35e70cff12e3e6a/960.webp",
+                  "largura": 960,
+                  "altura": 539,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-c35e70cff12e3e6a",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/clipboard-i435ea664d8.v1.webp",
+          "legenda": "Foto 14",
+          "alt": "Mondrian Art Residences | 3 dormitórios com suíte | Estância Velha, Canoas — foto 14",
+          "adaptativas": {
+            "largura": 1673,
+            "altura": 940,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-88791ae23151f99d/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-88791ae23151f99d/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-88791ae23151f99d/960.webp",
+                  "largura": 960,
+                  "altura": 539,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-88791ae23151f99d",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/clipboard-i057de52030.v1.webp",
+          "legenda": "Foto 15",
+          "alt": "Mondrian Art Residences | 3 dormitórios com suíte | Estância Velha, Canoas — foto 15",
+          "adaptativas": {
+            "largura": 1674,
+            "altura": 940,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-e4a8cc0d8feb3002/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-e4a8cc0d8feb3002/768.webp",
+                  "largura": 768,
+                  "altura": 431,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-e4a8cc0d8feb3002/960.webp",
+                  "largura": 960,
+                  "altura": 539,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-e4a8cc0d8feb3002",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/clipboard-ic4ea7899a9.v1.webp",
+          "legenda": "Foto 16",
+          "alt": "Mondrian Art Residences | 3 dormitórios com suíte | Estância Velha, Canoas — foto 16",
+          "adaptativas": {
+            "largura": 1674,
+            "altura": 940,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-7b5663f9cd32634b/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-7b5663f9cd32634b/768.webp",
+                  "largura": 768,
+                  "altura": 431,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-7b5663f9cd32634b/960.webp",
+                  "largura": 960,
+                  "altura": 539,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-7b5663f9cd32634b",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/clipboard-i2516bc9549.v1.webp",
+          "legenda": "Foto 17",
+          "alt": "Mondrian Art Residences | 3 dormitórios com suíte | Estância Velha, Canoas — foto 17",
+          "adaptativas": {
+            "largura": 1674,
+            "altura": 940,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-072cb8b0531f0f25/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-072cb8b0531f0f25/768.webp",
+                  "largura": 768,
+                  "altura": 431,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/mondrian-art-residences-bold-estancia-velha-canoas-1080/imagens/adaptativas/l540-072cb8b0531f0f25/960.webp",
+                  "largura": 960,
+                  "altura": 539,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-072cb8b0531f0f25",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        }
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        },
+        "bairro": {
+          "nome": "Estância Velha",
+          "caminho": "cidades/canoas/estancia-velha/"
+        }
+      }
+    },
     {
       "id": "1079",
       "codigo": "terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1079",

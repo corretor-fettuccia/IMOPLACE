@@ -1,13 +1,13 @@
 {
-  "geradoEm": "2026-12-22T20:52:33+00:00",
+  "geradoEm": "2026-12-24T01:21:34+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
       "caminho": "cidades/canoas/",
       "tipo": "cidade",
-      "imoveis": 31,
+      "imoveis": 32,
       "indexar": true,
-      "lastmod": "2026-12-22T16:40:57+00:00"
+      "lastmod": "2026-12-24T01:20:22+00:00"
     },
     {
       "caminho": "cidades/canoas/centro/",
@@ -19,9 +19,9 @@
     {
       "caminho": "cidades/canoas/estancia-velha/",
       "tipo": "bairro",
-      "imoveis": 5,
+      "imoveis": 6,
       "indexar": true,
-      "lastmod": "2026-12-17T18:17:30+00:00"
+      "lastmod": "2026-12-24T01:20:22+00:00"
     },
     {
       "caminho": "cidades/canoas/fatima/",
@@ -256,6 +256,17 @@
     }
   ],
   "links": {
+    "mondrian-art-residences-bold-estancia-velha-canoas-1080": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Estância Velha",
+        "caminho": "cidades/canoas/estancia-velha/"
+      }
+    },
     "terreno-a-venda-residencial-jardins-centro-nova-santa-rita-1079": {
       "cidade": {
         "nome": "Nova Santa Rita",
