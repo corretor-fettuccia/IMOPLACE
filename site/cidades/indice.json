@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-24T19:29:14+00:00",
+  "geradoEm": "2026-12-24T19:31:33+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -7,14 +7,14 @@
       "tipo": "cidade",
       "imoveis": 38,
       "indexar": true,
-      "lastmod": "2026-12-24T19:26:54+00:00"
+      "lastmod": "2026-12-24T19:29:57+00:00"
     },
     {
       "caminho": "cidades/canoas/centro/",
       "tipo": "bairro",
       "imoveis": 4,
       "indexar": true,
-      "lastmod": "2026-12-24T19:14:11+00:00"
+      "lastmod": "2026-12-24T19:29:57+00:00"
     },
     {
       "caminho": "cidades/canoas/estancia-velha/",
@@ -42,7 +42,7 @@
       "tipo": "bairro",
       "imoveis": 4,
       "indexar": true,
-      "lastmod": "2026-12-24T12:59:31+00:00"
+      "lastmod": "2026-12-24T19:29:23+00:00"
     },
     {
       "caminho": "cidades/canoas/mato-grande/",
@@ -112,7 +112,7 @@
       "tipo": "cidade",
       "imoveis": 17,
       "indexar": true,
-      "lastmod": "2026-12-24T19:28:24+00:00"
+      "lastmod": "2026-12-24T19:31:12+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/caju/",
@@ -126,14 +126,14 @@
       "tipo": "bairro",
       "imoveis": 5,
       "indexar": true,
-      "lastmod": "2026-12-22T20:47:16+00:00"
+      "lastmod": "2026-12-24T19:30:30+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/sanga-funda/",
       "tipo": "bairro",
       "imoveis": 2,
       "indexar": false,
-      "lastmod": "2026-12-11T20:11:21+00:00"
+      "lastmod": "2026-12-24T19:31:12+00:00"
     },
     {
       "caminho": "cidades/osorio/",
@@ -245,7 +245,7 @@
       "tipo": "cidade",
       "imoveis": 1,
       "indexar": false,
-      "lastmod": "2026-12-12T00:52:30+00:00"
+      "lastmod": "2026-12-24T19:30:16+00:00"
     },
     {
       "caminho": "cidades/tramandai/",

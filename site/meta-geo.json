@@ -3,6 +3,7 @@
     -30.022934,
     -51.184197
   ],
+  "Av. Dr. Sezefredo Azambuja Vieira, 2171 - Mal. Rondon, Canoas - RS, 92031-040, Canoas, RS, Brasil": null,
   "Av. Encantado, 333 - Petrópolis, Porto Alegre/RS, Porto Alegre, RS, Brasil": [
     -30.03752,
     -51.1819
@@ -46,6 +47,10 @@
     -51.157105
   ],
   "Linha Peixoto, 1405, Osorio - RS, Osório, RS, Brasil": null,
+  "Marechal Rondon, Canoas, RS, Brasil": [
+    -29.922326,
+    -51.163007
+  ],
   "Mato Grande, Canoas, RS, Brasil": [
     -29.928915,
     -51.195455
@@ -96,6 +101,10 @@
     -29.945802,
     -51.185653
   ],
+  "Rua Domingos Martins, 584, Canoas, RS, Brasil": [
+    -29.915639,
+    -51.178326
+  ],
   "Rua Duque de Caxias, 1361 - Centro Histórico, Porto Alegre/RS, Porto Alegre, RS, Brasil": [
     -30.033373,
     -51.228298
@@ -104,9 +113,17 @@
     -30.104417,
     -51.250987
   ],
+  "Rua Guilherme Morsch, 116, Canoas, RS, Brasil": [
+    -29.921811,
+    -51.182677
+  ],
   "Rua Jacob Vontobel, 350 - Jardim Botânico, Porto Alegre/RS, Porto Alegre, RS, Brasil": [
     -30.057887,
     -51.180538
+  ],
+  "Rua Manoel Silveira, Nova Santa Rita, RS, Brasil": [
+    -29.847291,
+    -51.284134
   ],
   "Rua Miguel Couto, 197 - Menino Deus, Porto Alegre/RS, Porto Alegre, RS, Brasil": [
     -30.064776,
@@ -135,6 +152,11 @@
     -51.189175
   ],
   "Rua das Violetas, esquina com Rua da Erva-Mate, Igara, Canoas - RS, CEP 92410-700, Canoas, RS, Brasil": null,
+  "Rural, Sentinela do Sul, RS, Brasil": null,
+  "Sanga Funda, Nova Santa Rita, RS, Brasil": [
+    -29.820389,
+    -51.2851
+  ],
   "Várzea Grande, Gramado, RS, Brasil": [
     -29.418385,
     -50.869779

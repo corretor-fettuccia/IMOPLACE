@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-24T19:29:14.224786+00:00",
+  "geradoEm": "2026-12-24T19:31:33.505126+00:00",
   "total": 77,
   "imoveis": [
     {
@@ -29562,7 +29562,7 @@
       "destaque": false,
       "tag": "PROMOCAO",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T20:06:45.417Z",
+      "atualizadoEm": "2026-12-24T19:29:23.719Z",
       "tipo": "Apartamento",
       "condicao": "Usado",
       "titulo": "Grand Park Moinhos | 2 e 3 dormitórios e gardens | Canoas",
@@ -29613,7 +29613,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -29800,7 +29800,7 @@
       "destaque": false,
       "tag": "Pronto para morar.",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T01:53:50.031Z",
+      "atualizadoEm": "2026-12-24T19:29:41.159Z",
       "tipo": "Apartamento",
       "condicao": "Novo",
       "titulo": "Monet | 2 e 3 dormitórios com lazer no rooftop | Centro de Canoas",
@@ -29855,7 +29855,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -30489,7 +30489,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T20:04:54.923Z",
+      "atualizadoEm": "2026-12-24T19:29:57.850Z",
       "tipo": "Apartamento",
       "condicao": "Na planta",
       "titulo": "Mezzano Domingos Martins | 2 dormitórios com suíte e rooftop | Centro de Canoas",
@@ -30541,7 +30541,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -30966,7 +30966,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-12T00:52:30.884Z",
+      "atualizadoEm": "2026-12-24T19:30:16.980Z",
       "tipo": "Terreno",
       "condicao": "Usado",
       "titulo": "Área rural de 8,1 hectares a 1,3 km do Centro | Sentinela do Sul",
@@ -31012,7 +31012,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -31492,7 +31492,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T01:56:22.875Z",
+      "atualizadoEm": "2026-12-24T19:30:30.809Z",
       "tipo": "Casa",
       "condicao": "Usado",
       "titulo": "Casa semimobiliada de 3 dormitórios e 100 m² | Centro de Nova Santa Rita",
@@ -31539,7 +31539,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -32342,7 +32342,7 @@
       "destaque": false,
       "tag": "DESTAQUE",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T01:57:14.192Z",
+      "atualizadoEm": "2026-12-24T19:30:53.668Z",
       "tipo": "Casa",
       "condicao": "Novo",
       "titulo": "Reservas do Lago | Casa de 240 m² com 4 dormitórios | Nova Santa Rita",
@@ -32388,7 +32388,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -32970,7 +32970,7 @@
       "destaque": false,
       "tag": "Nunca Habitado",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T20:11:21.559Z",
+      "atualizadoEm": "2026-12-24T19:31:12.943Z",
       "tipo": "Sobrado",
       "condicao": "Novo",
       "titulo": "Reservas do Lago | Sobrado de 234 m² com 3 suítes | Nova Santa Rita",
@@ -33024,7 +33024,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
