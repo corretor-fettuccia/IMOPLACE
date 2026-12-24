@@ -1,0 +1,24 @@
+{
+  "largura": 1085,
+  "altura": 1449,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/nomad-caza-studios-apartamentos-marechal-rondon-canoas-1085/imagens/adaptativas/l540-e36d874213119112/480.webp",
+        "largura": 480,
+        "altura": 641,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/nomad-caza-studios-apartamentos-marechal-rondon-canoas-1085/imagens/adaptativas/l540-e36d874213119112/768.webp",
+        "largura": 768,
+        "altura": 1026,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-e36d874213119112",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}
