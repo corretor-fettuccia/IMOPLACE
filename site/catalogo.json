@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-24T18:38:33.904467+00:00",
+  "geradoEm": "2026-12-24T19:13:38.653287+00:00",
   "total": 77,
   "imoveis": [
     {
@@ -14703,7 +14703,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-15T16:12:28.639Z",
+      "atualizadoEm": "2026-12-24T19:12:41.699Z",
       "tipo": "Apartamento",
       "condicao": "Na planta",
       "titulo": "MRV - Apartamento 2 dormitórios | Churrasqueira e pet place | Rio Branco | Canoas",
@@ -14763,7 +14763,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -15131,7 +15131,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-14T17:13:42.291Z",
+      "atualizadoEm": "2026-12-24T19:13:19.929Z",
       "tipo": "Terreno",
       "condicao": "Usado",
       "titulo": "Terreno para construção financiada, com 225 m² no Mato Grande, Canoas.",
@@ -15178,7 +15178,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
