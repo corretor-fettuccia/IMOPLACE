@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-24T19:20:20+00:00",
+  "geradoEm": "2026-12-24T19:22:56+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -7,7 +7,7 @@
       "tipo": "cidade",
       "imoveis": 38,
       "indexar": true,
-      "lastmod": "2026-12-24T19:14:11+00:00"
+      "lastmod": "2026-12-24T19:22:21+00:00"
     },
     {
       "caminho": "cidades/canoas/centro/",
@@ -21,14 +21,14 @@
       "tipo": "bairro",
       "imoveis": 6,
       "indexar": true,
-      "lastmod": "2026-12-24T01:20:22+00:00"
+      "lastmod": "2026-12-24T19:22:21+00:00"
     },
     {
       "caminho": "cidades/canoas/fatima/",
       "tipo": "bairro",
       "imoveis": 4,
       "indexar": true,
-      "lastmod": "2026-12-17T18:22:47+00:00"
+      "lastmod": "2026-12-24T19:21:26+00:00"
     },
     {
       "caminho": "cidades/canoas/igara/",
@@ -56,7 +56,7 @@
       "tipo": "bairro",
       "imoveis": 3,
       "indexar": true,
-      "lastmod": "2026-12-22T16:38:41+00:00"
+      "lastmod": "2026-12-24T19:21:51+00:00"
     },
     {
       "caminho": "cidades/canoas/nossa-senhora-das-gracas/",
@@ -154,14 +154,14 @@
       "tipo": "cidade",
       "imoveis": 15,
       "indexar": true,
-      "lastmod": "2026-12-24T19:20:02+00:00"
+      "lastmod": "2026-12-24T19:20:17+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/auxiliadora/",
       "tipo": "bairro",
       "imoveis": 2,
       "indexar": false,
-      "lastmod": "2026-12-24T19:14:36+00:00"
+      "lastmod": "2026-12-24T19:20:17+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/bela-vista/",

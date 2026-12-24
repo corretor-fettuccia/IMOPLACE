@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-24T19:20:20.453484+00:00",
+  "geradoEm": "2026-12-24T19:22:56.630418+00:00",
   "total": 77,
   "imoveis": [
     {
@@ -9834,7 +9834,7 @@
       "destaque": true,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T01:29:40.412Z",
+      "atualizadoEm": "2026-12-24T19:20:35.932Z",
       "tipo": "Apartamento",
       "condicao": "Usado",
       "titulo": "Apartamento Mobiliado com vaga dupla coberta| Canoas | 230m da Estação Mathias | Av Rio Grande do Sul",
@@ -9880,7 +9880,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -21622,7 +21622,7 @@
       "destaque": false,
       "tag": "Oportunidade",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T19:52:44.153Z",
+      "atualizadoEm": "2026-12-24T19:20:17.926Z",
       "tipo": "Comercial",
       "condicao": "Usado",
       "titulo": "Sala comercial de 42,74 m² | Edifício Time Tower | Auxiliadora, Porto Alegre",
@@ -21677,7 +21677,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -22165,7 +22165,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T01:31:16.297Z",
+      "atualizadoEm": "2026-12-24T19:21:02.975Z",
       "tipo": "Apartamento",
       "condicao": "Usado",
       "titulo": "Apartamento de 3 dormitórios | Rossi Ideal Jardim Figueira | Fátima, Canoas | R$ 230 mil",
@@ -22204,7 +22204,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -22663,7 +22663,7 @@
       "destaque": false,
       "tag": "Oportunidade",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T01:32:11.193Z",
+      "atualizadoEm": "2026-12-24T19:21:26.503Z",
       "tipo": "Terreno",
       "condicao": "Usado",
       "titulo": "Terreno urbano de 360 m² | Fátima, Canoas",
@@ -22704,7 +22704,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -22774,7 +22774,7 @@
       "destaque": false,
       "tag": "Oportunidade",
       "ordem": 0,
-      "atualizadoEm": "2026-12-22T16:38:41.297Z",
+      "atualizadoEm": "2026-12-24T19:21:51.069Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "Terreno para Aquisição e construção 484 m² | Niterói - Canoas",
@@ -22819,7 +22819,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -22913,7 +22913,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T01:34:18.807Z",
+      "atualizadoEm": "2026-12-24T19:22:21.456Z",
       "tipo": "Terreno",
       "condicao": "Usado",
       "titulo": "Terreno de 510 m² próximo à Av. Santos Ferreira | Estância Velha, Canoas",
@@ -22959,7 +22959,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
