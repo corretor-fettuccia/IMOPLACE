@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-24T19:22:56.630418+00:00",
+  "geradoEm": "2026-12-24T19:25:07.474436+00:00",
   "total": 77,
   "imoveis": [
     {
@@ -23052,7 +23052,7 @@
       "destaque": false,
       "tag": "Aceita financiamento",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T01:35:28.278Z",
+      "atualizadoEm": "2026-12-24T19:23:23.770Z",
       "tipo": "Apartamento",
       "condicao": "Usado",
       "titulo": "Apartamento de 2 dormitórios | Jardim Park Canoas | Estância Velha, Canoas",
@@ -23111,7 +23111,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -23573,7 +23573,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-12T00:46:44.959Z",
+      "atualizadoEm": "2026-12-24T19:23:37.466Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "Paradis Canoas | Lotes a partir de 200 m² em bairro planejado - L11-Q B10",
@@ -23623,7 +23623,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -23915,7 +23915,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T01:37:58.441Z",
+      "atualizadoEm": "2026-12-24T19:23:59.176Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "Paradis Canoas | Lotes a partir de 200 m² em bairro planejado (cópia)",
@@ -23965,7 +23965,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -24257,7 +24257,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T20:09:10.908Z",
+      "atualizadoEm": "2026-12-24T19:24:22.536Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "Paradis Canoas | Lotes a partir de 200 m² em bairro planejado",
@@ -24307,7 +24307,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -24599,7 +24599,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-12T00:48:01.352Z",
+      "atualizadoEm": "2026-12-24T19:24:40.239Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "Floresta dos platanos - 1041",
@@ -24652,7 +24652,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -24960,7 +24960,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T21:09:48.879Z",
+      "atualizadoEm": "2026-12-24T19:24:55.039Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "Floresta dos platanos - 1040",
@@ -25013,7 +25013,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
