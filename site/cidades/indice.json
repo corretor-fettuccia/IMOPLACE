@@ -1,13 +1,13 @@
 {
-  "geradoEm": "2026-12-24T12:31:30+00:00",
+  "geradoEm": "2026-12-24T12:47:53+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
       "caminho": "cidades/canoas/",
       "tipo": "cidade",
-      "imoveis": 34,
+      "imoveis": 35,
       "indexar": true,
-      "lastmod": "2026-12-24T12:30:29+00:00"
+      "lastmod": "2026-12-24T12:46:58+00:00"
     },
     {
       "caminho": "cidades/canoas/centro/",
@@ -40,9 +40,9 @@
     {
       "caminho": "cidades/canoas/marechal-rondon/",
       "tipo": "bairro",
-      "imoveis": 2,
-      "indexar": false,
-      "lastmod": "2026-12-24T02:09:27+00:00"
+      "imoveis": 3,
+      "indexar": true,
+      "lastmod": "2026-12-24T12:46:58+00:00"
     },
     {
       "caminho": "cidades/canoas/mato-grande/",
@@ -256,6 +256,17 @@
     }
   ],
   "links": {
+    "nomad-studios-e-apartamentos-no-marechal-rondon-canoas-copia-1086": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Marechal Rondon",
+        "caminho": "cidades/canoas/marechal-rondon/"
+      }
+    },
     "hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082": {
       "cidade": {
         "nome": "Canoas",

@@ -1,0 +1,24 @@
+{
+  "largura": 1085,
+  "altura": 1449,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/nomad-studios-e-apartamentos-no-marechal-rondon-canoas-copia-1086/imagens/adaptativas/l540-3cf735642c0f5efa/480.webp",
+        "largura": 480,
+        "altura": 641,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/nomad-studios-e-apartamentos-no-marechal-rondon-canoas-copia-1086/imagens/adaptativas/l540-3cf735642c0f5efa/768.webp",
+        "largura": 768,
+        "altura": 1026,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-3cf735642c0f5efa",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}
