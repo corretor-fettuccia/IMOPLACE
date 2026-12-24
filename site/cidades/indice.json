@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-24T19:48:47+00:00",
+  "geradoEm": "2026-12-24T19:50:57+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -217,7 +217,7 @@
       "tipo": "bairro",
       "imoveis": 1,
       "indexar": false,
-      "lastmod": "2026-12-12T00:45:16+00:00"
+      "lastmod": "2026-12-24T19:18:27+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/teresopolis/",

@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-24T19:48:47.406721+00:00",
+  "geradoEm": "2026-12-24T19:50:57.577046+00:00",
   "total": 77,
   "imoveis": [
     {
@@ -19386,7 +19386,7 @@
       "destaque": false,
       "tag": "Oportunidade",
       "ordem": 0,
-      "atualizadoEm": "2026-12-12T00:45:16.444Z",
+      "atualizadoEm": "2026-12-24T19:18:27.696Z",
       "tipo": "Apartamento",
       "condicao": "Usado",
       "titulo": "Apartamento de 3 dormitórios com sacada | 119,16 m² | Santana, Porto Alegre",
@@ -19438,7 +19438,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
