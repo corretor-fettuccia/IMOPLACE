@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-24T19:27:02.946590+00:00",
+  "geradoEm": "2026-12-24T19:29:14.224786+00:00",
   "total": 77,
   "imoveis": [
     {
@@ -27350,7 +27350,7 @@
       "destaque": false,
       "tag": "Black Friday",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T01:46:44.243Z",
+      "atualizadoEm": "2026-12-24T19:27:15.082Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "Lote 200m² (10x20) por R$70.000 | Terreno a 650m da BR-386 em Nova Santa Rita",
@@ -27395,7 +27395,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -27646,7 +27646,7 @@
       "destaque": false,
       "tag": "Black Friday",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T01:47:34.744Z",
+      "atualizadoEm": "2026-12-24T19:27:37.521Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "Lote 400m² (10x40) por R$120.000 | Terreno a 650m da BR-386 em Nova Santa Rita",
@@ -27691,7 +27691,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -27942,7 +27942,7 @@
       "destaque": false,
       "tag": "BLACK FRIDAY",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T21:10:16.205Z",
+      "atualizadoEm": "2026-12-24T19:27:57.428Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "Terreno plano de 250 m² à venda | Vale do Sol, Nova Santa Rita",
@@ -27992,7 +27992,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "sold"
       },
       "disponibilidade": "sold",
@@ -28374,7 +28374,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T01:50:16.418Z",
+      "atualizadoEm": "2026-12-24T19:28:24.463Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "Aura Legano | Terrenos em condomínio-clube | Nova Santa Rita",
@@ -28425,7 +28425,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -28656,7 +28656,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-12T00:49:25.245Z",
+      "atualizadoEm": "2026-12-24T19:28:50.270Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "NAU Marina & Moradas | Terrenos com acesso náutico em Osório",
@@ -28707,7 +28707,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -29110,7 +29110,7 @@
       "destaque": false,
       "tag": "Aceita Parcelamento direto",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T19:54:47.206Z",
+      "atualizadoEm": "2026-12-24T19:29:06.982Z",
       "tipo": "Apartamento",
       "condicao": "Novo",
       "titulo": "Grand Park Lindóia | 2 e 3 dormitórios | Zona Norte de Porto Alegre",
@@ -29165,7 +29165,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",

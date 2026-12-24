@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-24T19:27:02+00:00",
+  "geradoEm": "2026-12-24T19:29:14+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -112,7 +112,7 @@
       "tipo": "cidade",
       "imoveis": 17,
       "indexar": true,
-      "lastmod": "2026-12-24T19:25:30+00:00"
+      "lastmod": "2026-12-24T19:28:24+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/caju/",
@@ -140,21 +140,21 @@
       "tipo": "cidade",
       "imoveis": 1,
       "indexar": false,
-      "lastmod": "2026-12-12T00:49:25+00:00"
+      "lastmod": "2026-12-24T19:28:50+00:00"
     },
     {
       "caminho": "cidades/osorio/palmital/",
       "tipo": "bairro",
       "imoveis": 1,
       "indexar": false,
-      "lastmod": "2026-12-12T00:49:25+00:00"
+      "lastmod": "2026-12-24T19:28:50+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/",
       "tipo": "cidade",
       "imoveis": 15,
       "indexar": true,
-      "lastmod": "2026-12-24T19:20:17+00:00"
+      "lastmod": "2026-12-24T19:29:06+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/auxiliadora/",
@@ -189,7 +189,7 @@
       "tipo": "bairro",
       "imoveis": 1,
       "indexar": false,
-      "lastmod": "2026-12-11T19:54:47+00:00"
+      "lastmod": "2026-12-24T19:29:06+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/menino-deus/",
