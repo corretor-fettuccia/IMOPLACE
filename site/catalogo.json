@@ -1,9 +1,505 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-24T13:17:20.500225+00:00",
-  "total": 76,
+  "geradoEm": "2026-12-24T18:38:33.904467+00:00",
+  "total": 77,
   "imoveis": [
+    {
+      "id": "1087",
+      "codigo": "view-place-horizon-gramado-dwell-1087",
+      "categoria": "lancamento",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/view-place-horizon-gramado-dwell-1087/",
+      "destaque": true,
+      "tag": "Em construção",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-24T18:36:58.080Z",
+      "tipo": "Apartamento",
+      "condicao": "Na planta",
+      "titulo": "View Place Horizon | Apartamentos de 2 dormitórios com suíte no Centro de Gramado",
+      "descricao": "Entre as ruas charmosas do Centro de Gramado e o cenário característico da Serra Gaúcha, o View Place Horizon propõe uma maneira especial de aproveitar a cidade: ter um endereço residencial acolhedor, com fácil acesso ao que faz de Gramado um dos destinos mais queridos do Brasil.\n\n## Um endereço para viver Gramado em todas as estações\n\nNa Rua Prefeito Nelson Dinnebier, 990, o empreendimento está inserido na região central, próxima ao comércio, aos restaurantes, cafés, serviços e atrações da cidade. A Rua Coberta, a Igreja São Pedro e o entorno da Avenida Borges de Medeiros integram a experiência de morar ou passar temporadas em Gramado. No inverno, o clima frio convida a desfrutar ambientes acolhedores; na primavera e no verão, a natureza serrana transforma os passeios e o cotidiano.\n\nA localização permite conciliar a conveniência de estar próximo da vida urbana com a possibilidade de descobrir os parques, lagos, trilhas e experiências gastronômicas da região. O percurso efetivo até cada ponto depende da rota e do meio de deslocamento.\n\n## Plantas que valorizam o conforto e a funcionalidade\n\nCom apenas 35 apartamentos, o projeto da Dwell reúne opções de 60 a 74 m² privativos, com dois dormitórios, sendo uma suíte, banheiro social e uma vaga de garagem. As diferentes plantas oferecem alternativas para quem busca uma moradia permanente, uma segunda residência na Serra ou um imóvel para temporadas.\n\nA churrasqueira, o forro em gesso e a infraestrutura para ar-condicionado contribuem para o conforto diário. A escolha da unidade deve considerar posição solar, pavimento, planta e vista, pois essas características variam entre os apartamentos.\n\n## Espaços para conviver e aproveitar o clima da Serra\n\n- Academia;\n- Salão de festas;\n- Estar externo com pergolado;\n- Lareira ao ar livre (pit fire);\n- Bicicletário;\n- Elevador social e gás central;\n- Condomínio fechado com portaria.\n\n## Um projeto em construção, com entrega prevista para dezembro de 2027\n\nO View Place Horizon é uma oportunidade de conhecer a proposta da Dwell em Gramado antes da conclusão das obras. A previsão de entrega, preço, documentação e disponibilidade devem ser confirmados com a incorporadora. As imagens são perspectivas ilustrativas do projeto, tratadas para aprimorar a apresentação; decoração e itens de mobiliário não integram necessariamente a unidade.\n\nQuer conhecer as plantas, analisar a localização e receber informações atualizadas sobre o empreendimento? Fale com o Imoplace para um atendimento personalizado.",
+      "seo": {
+        "titulo": "View Place Horizon | Apartamentos no Centro de Gramado",
+        "descricao": "Conheça o View Place Horizon da Dwell em Gramado: apartamentos de 60 a 74 m², 2 dormitórios com suíte, vaga e lazer. Entrega prevista em dezembro de 2027."
+      },
+      "localizacao": {
+        "bairro": "Centro",
+        "cidade": "Gramado",
+        "uf": "RS",
+        "endereco": "Rua Prefeito Nelson Dinnebier, 990 – Centro, Gramado/RS",
+        "lat": -29.380629,
+        "lng": -50.882995
+      },
+      "preco": 780000.0,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": true,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": 2.0,
+      "suites": 1.0,
+      "banheiros": 2.0,
+      "vagas": 1.0,
+      "areaTotal": null,
+      "areaUtil": 60.0,
+      "comodidades": [
+        "Churrasqueira",
+        "Academia",
+        "Elevador",
+        "Salão de festas"
+      ],
+      "caracteristicasImovel": [
+        "2 dormitórios",
+        "1 suíte",
+        "banheiro social",
+        "churrasqueira",
+        "espera para ar-condicionado",
+        "forro em gesso",
+        "1 vaga de garagem"
+      ],
+      "caracteristicasCondominio": [
+        "Academia",
+        "bicicletário",
+        "elevador social",
+        "lareira ao ar livre",
+        "estar externo",
+        "pergolado",
+        "portaria",
+        "salão de festas",
+        "condomínio fechado",
+        "gás central"
+      ],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": true,
+        "meta": true,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "lancamento",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G2",
+          "nome": "Condomínio de apartamento",
+          "tipo": "Condomínio",
+          "titulo": "Condomínio de apartamento"
+        }
+      ],
+      "unidade": "",
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2027-01-11T08:00:00-03:00",
+        "narracao2": "Imagine ter seu próprio endereço em Gramado, perto dos cafés, restaurantes e do charme da Serra Gaúcha.  Chame agora!"
+      },
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/clipboard-ice4988c687.v1.webp",
+          "legenda": "Fachada ao entardecer — perspectiva ilustrativa",
+          "alt": "Fachada ao entardecer do View Place Horizon, Dwell, Centro de Gramado — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1674,
+            "altura": 939,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/adaptativas/l540-d075530347faccb9/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/adaptativas/l540-d075530347faccb9/768.webp",
+                  "largura": 768,
+                  "altura": 431,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/adaptativas/l540-d075530347faccb9/960.webp",
+                  "largura": 960,
+                  "altura": 538,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-d075530347faccb9",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/clipboard-i53f8c3e628.v1.webp",
+          "legenda": "Lareira externa (pit fire) — perspectiva ilustrativa",
+          "alt": "Lareira externa (pit fire) do View Place Horizon, Dwell, Centro de Gramado — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1674,
+            "altura": 940,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/adaptativas/l540-0fe7f858de52590c/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/adaptativas/l540-0fe7f858de52590c/768.webp",
+                  "largura": 768,
+                  "altura": 431,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/adaptativas/l540-0fe7f858de52590c/960.webp",
+                  "largura": 960,
+                  "altura": 539,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-0fe7f858de52590c",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/clipboard-ie149c95c2d.v1.webp",
+          "legenda": "Cozinha integrada — perspectiva ilustrativa",
+          "alt": "Cozinha integrada do View Place Horizon, Dwell, Centro de Gramado — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1674,
+            "altura": 940,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/adaptativas/l540-5e40b568ab51d4af/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/adaptativas/l540-5e40b568ab51d4af/768.webp",
+                  "largura": 768,
+                  "altura": 431,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/adaptativas/l540-5e40b568ab51d4af/960.webp",
+                  "largura": 960,
+                  "altura": 539,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-5e40b568ab51d4af",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/clipboard-i28e35d84af.v1.webp",
+          "legenda": "Living integrado — perspectiva ilustrativa",
+          "alt": "Living integrado do View Place Horizon, Dwell, Centro de Gramado — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1674,
+            "altura": 940,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/adaptativas/l540-6a475bc2da031452/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/adaptativas/l540-6a475bc2da031452/768.webp",
+                  "largura": 768,
+                  "altura": 431,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/adaptativas/l540-6a475bc2da031452/960.webp",
+                  "largura": 960,
+                  "altura": 539,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-6a475bc2da031452",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/clipboard-idc147b122a.v1.webp",
+          "legenda": "Dormitório — perspectiva ilustrativa",
+          "alt": "Dormitório do View Place Horizon, Dwell, Centro de Gramado — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1674,
+            "altura": 940,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/adaptativas/l540-4fbdb61c726f61ed/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/adaptativas/l540-4fbdb61c726f61ed/768.webp",
+                  "largura": 768,
+                  "altura": 431,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/adaptativas/l540-4fbdb61c726f61ed/960.webp",
+                  "largura": 960,
+                  "altura": 539,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-4fbdb61c726f61ed",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/clipboard-ifca18cc011.v1.webp",
+          "legenda": "Living com lareira decorativa — perspectiva ilustrativa",
+          "alt": "Living com lareira decorativa do View Place Horizon, Dwell, Centro de Gramado — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1674,
+            "altura": 940,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/adaptativas/l540-03839bb0de132477/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/adaptativas/l540-03839bb0de132477/768.webp",
+                  "largura": 768,
+                  "altura": 431,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/adaptativas/l540-03839bb0de132477/960.webp",
+                  "largura": 960,
+                  "altura": 539,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-03839bb0de132477",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/clipboard-i6a5b188682.v1.webp",
+          "legenda": "Banheiro — perspectiva ilustrativa",
+          "alt": "Banheiro do View Place Horizon, Dwell, Centro de Gramado — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1243,
+            "altura": 1265,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/adaptativas/l540-74defd52ec0dbd77/480.webp",
+                  "largura": 480,
+                  "altura": 488,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/adaptativas/l540-74defd52ec0dbd77/768.webp",
+                  "largura": 768,
+                  "altura": 782,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/adaptativas/l540-74defd52ec0dbd77/960.webp",
+                  "largura": 960,
+                  "altura": 977,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-74defd52ec0dbd77",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/clipboard-ib8b9bac65e.v1.webp",
+          "legenda": "Hall de entrada — perspectiva ilustrativa",
+          "alt": "Hall de entrada do View Place Horizon, Dwell, Centro de Gramado — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1674,
+            "altura": 940,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/adaptativas/l540-5f5f04326f13a527/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/adaptativas/l540-5f5f04326f13a527/768.webp",
+                  "largura": 768,
+                  "altura": 431,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/adaptativas/l540-5f5f04326f13a527/960.webp",
+                  "largura": 960,
+                  "altura": 539,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-5f5f04326f13a527",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/clipboard-i9ae58c0bfb.v1.webp",
+          "legenda": "Academia — perspectiva ilustrativa",
+          "alt": "Academia do View Place Horizon, Dwell, Centro de Gramado — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1674,
+            "altura": 940,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/adaptativas/l540-7f5fa838e31e0df0/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/adaptativas/l540-7f5fa838e31e0df0/768.webp",
+                  "largura": 768,
+                  "altura": 431,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/adaptativas/l540-7f5fa838e31e0df0/960.webp",
+                  "largura": 960,
+                  "altura": 539,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-7f5fa838e31e0df0",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/clipboard-i3d1717b6ee.v1.webp",
+          "legenda": "Salão de festas — perspectiva ilustrativa",
+          "alt": "Salão de festas do View Place Horizon, Dwell, Centro de Gramado — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1674,
+            "altura": 940,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/adaptativas/l540-123e8edd2f3a07a6/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/adaptativas/l540-123e8edd2f3a07a6/768.webp",
+                  "largura": 768,
+                  "altura": 431,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/adaptativas/l540-123e8edd2f3a07a6/960.webp",
+                  "largura": 960,
+                  "altura": 539,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-123e8edd2f3a07a6",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/clipboard-ib479b1608e.v1.webp",
+          "legenda": "Pergolado e jardim — perspectiva ilustrativa",
+          "alt": "Pergolado e jardim do View Place Horizon, Dwell, Centro de Gramado — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1674,
+            "altura": 940,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/adaptativas/l540-54d54a115bca2f47/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/adaptativas/l540-54d54a115bca2f47/768.webp",
+                  "largura": 768,
+                  "altura": 431,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/adaptativas/l540-54d54a115bca2f47/960.webp",
+                  "largura": 960,
+                  "altura": 539,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-54d54a115bca2f47",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        }
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Gramado",
+          "uf": "RS",
+          "caminho": "cidades/gramado/"
+        },
+        "bairro": {
+          "nome": "Centro",
+          "caminho": "cidades/gramado/centro/"
+        }
+      }
+    },
     {
       "id": "1086",
       "codigo": "nomad-studios-e-apartamentos-no-marechal-rondon-canoas-copia-1086",

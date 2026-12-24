@@ -1,0 +1,30 @@
+{
+  "largura": 1674,
+  "altura": 939,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/adaptativas/l540-d075530347faccb9/480.webp",
+        "largura": 480,
+        "altura": 269,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/adaptativas/l540-d075530347faccb9/768.webp",
+        "largura": 768,
+        "altura": 431,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/view-place-horizon-gramado-dwell-1087/imagens/adaptativas/l540-d075530347faccb9/960.webp",
+        "largura": 960,
+        "altura": 538,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-d075530347faccb9",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

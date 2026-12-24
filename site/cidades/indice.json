@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-24T13:17:20+00:00",
+  "geradoEm": "2026-12-24T18:38:33+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -89,9 +89,16 @@
     {
       "caminho": "cidades/gramado/",
       "tipo": "cidade",
+      "imoveis": 2,
+      "indexar": false,
+      "lastmod": "2026-12-24T18:36:58+00:00"
+    },
+    {
+      "caminho": "cidades/gramado/centro/",
+      "tipo": "bairro",
       "imoveis": 1,
       "indexar": false,
-      "lastmod": "2026-12-17T18:16:43+00:00"
+      "lastmod": "2026-12-24T18:36:58+00:00"
     },
     {
       "caminho": "cidades/gramado/varzea-grande/",
@@ -256,6 +263,17 @@
     }
   ],
   "links": {
+    "view-place-horizon-gramado-dwell-1087": {
+      "cidade": {
+        "nome": "Gramado",
+        "uf": "RS",
+        "caminho": "cidades/gramado/"
+      },
+      "bairro": {
+        "nome": "Centro",
+        "caminho": "cidades/gramado/centro/"
+      }
+    },
     "nomad-studios-e-apartamentos-no-marechal-rondon-canoas-copia-1086": {
       "cidade": {
         "nome": "Canoas",
