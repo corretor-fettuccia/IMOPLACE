@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-24T19:34:56+00:00",
+  "geradoEm": "2026-12-24T19:38:09+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -7,7 +7,7 @@
       "tipo": "cidade",
       "imoveis": 38,
       "indexar": true,
-      "lastmod": "2026-12-24T19:34:05+00:00"
+      "lastmod": "2026-12-24T19:37:14+00:00"
     },
     {
       "caminho": "cidades/canoas/centro/",
@@ -21,7 +21,7 @@
       "tipo": "bairro",
       "imoveis": 6,
       "indexar": true,
-      "lastmod": "2026-12-24T19:31:30+00:00"
+      "lastmod": "2026-12-24T19:36:25+00:00"
     },
     {
       "caminho": "cidades/canoas/fatima/",
@@ -35,7 +35,7 @@
       "tipo": "bairro",
       "imoveis": 4,
       "indexar": true,
-      "lastmod": "2026-12-24T19:33:29+00:00"
+      "lastmod": "2026-12-24T19:37:14+00:00"
     },
     {
       "caminho": "cidades/canoas/marechal-rondon/",
