@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-24T19:31:33+00:00",
+  "geradoEm": "2026-12-24T19:34:56+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -7,7 +7,7 @@
       "tipo": "cidade",
       "imoveis": 38,
       "indexar": true,
-      "lastmod": "2026-12-24T19:29:57+00:00"
+      "lastmod": "2026-12-24T19:34:05+00:00"
     },
     {
       "caminho": "cidades/canoas/centro/",
@@ -21,21 +21,21 @@
       "tipo": "bairro",
       "imoveis": 6,
       "indexar": true,
-      "lastmod": "2026-12-24T19:23:23+00:00"
+      "lastmod": "2026-12-24T19:31:30+00:00"
     },
     {
       "caminho": "cidades/canoas/fatima/",
       "tipo": "bairro",
       "imoveis": 4,
       "indexar": true,
-      "lastmod": "2026-12-24T19:21:26+00:00"
+      "lastmod": "2026-12-24T19:31:54+00:00"
     },
     {
       "caminho": "cidades/canoas/igara/",
       "tipo": "bairro",
       "imoveis": 4,
       "indexar": true,
-      "lastmod": "2026-12-24T19:26:32+00:00"
+      "lastmod": "2026-12-24T19:33:29+00:00"
     },
     {
       "caminho": "cidades/canoas/marechal-rondon/",
@@ -63,7 +63,7 @@
       "tipo": "bairro",
       "imoveis": 4,
       "indexar": true,
-      "lastmod": "2026-12-24T19:26:03+00:00"
+      "lastmod": "2026-12-24T19:34:05+00:00"
     },
     {
       "caminho": "cidades/canoas/olaria/",
@@ -112,7 +112,7 @@
       "tipo": "cidade",
       "imoveis": 17,
       "indexar": true,
-      "lastmod": "2026-12-24T19:31:12+00:00"
+      "lastmod": "2026-12-24T19:33:09+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/caju/",
@@ -126,7 +126,7 @@
       "tipo": "bairro",
       "imoveis": 5,
       "indexar": true,
-      "lastmod": "2026-12-24T19:30:30+00:00"
+      "lastmod": "2026-12-24T19:32:33+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/sanga-funda/",
@@ -154,7 +154,7 @@
       "tipo": "cidade",
       "imoveis": 15,
       "indexar": true,
-      "lastmod": "2026-12-24T19:29:06+00:00"
+      "lastmod": "2026-12-24T19:33:46+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/auxiliadora/",
@@ -210,7 +210,7 @@
       "tipo": "bairro",
       "imoveis": 2,
       "indexar": false,
-      "lastmod": "2026-12-24T19:15:16+00:00"
+      "lastmod": "2026-12-24T19:33:46+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/santana/",

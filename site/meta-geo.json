@@ -12,6 +12,7 @@
     -30.048525,
     -51.221549
   ],
+  "Av. Protásio Alves, 7738, no Alto Petrópolis, Porto Alegre, RS, Brasil": null,
   "Av. do Nazário, 2100, no bairro Estância Velha, Canoas, RS, Brasil": null,
   "Avenida Assis Brasil, 3966 , Jardim Lindóia, Porto Alegre - RS, Porto Alegre, RS, Brasil": [
     -30.010442,
@@ -63,11 +64,23 @@
     -29.951238,
     -51.164879
   ],
+  "Nossa Senhora das Graças, Canoas, RS, Brasil": [
+    -29.930443,
+    -51.170959
+  ],
   "Palmital, Osório, RS, Brasil": [
     -29.814777,
     -50.15119
   ],
+  "Petrópolis, Porto Alegre, RS, Brasil": [
+    -30.039405,
+    -51.183021
+  ],
   "R. Havai Ltm Central Park, 218 - Mato Grande, Canoas - RS, 92323-050, Canoas, RS, Brasil": null,
+  "Reservas do lago, Nova Santa Rita, RS, Brasil": [
+    -29.830782,
+    -51.278301
+  ],
   "Rio Branco, Canoas, RS, Brasil": [
     -29.957934,
     -51.182525
@@ -87,6 +100,7 @@
   ],
   "Rua Barão de Santo Ângelo - Centro, Canoas/RS, Canoas, RS, Brasil": null,
   "Rua Boa Esperança, 2115, no bairro Rio Branco, Canoas, RS, Brasil": null,
+  "Rua Camboatás, 465, bairro Igara, Canoas – RS., Canoas, RS, Brasil": null,
   "Rua Carazinho, 577 - Bela Vista, Porto Alegre/RS, Porto Alegre, RS, Brasil": null,
   "Rua Carlos Huber, 200 - Três Figueiras, Porto Alegre/RS, Porto Alegre, RS, Brasil": [
     -30.03579,
@@ -105,6 +119,7 @@
     -29.915639,
     -51.178326
   ],
+  "Rua Dr. Lourenço Zacaro, 258, no Centro de Nova Santa Rita - RS, Nova Santa Rita, RS, Brasil": null,
   "Rua Duque de Caxias, 1361 - Centro Histórico, Porto Alegre/RS, Porto Alegre, RS, Brasil": [
     -30.033373,
     -51.228298
@@ -129,6 +144,10 @@
     -30.064776,
     -51.2278
   ],
+  "Rua Monte Castelo, 235 - Nossa Senhora das Graças, Canoas/RS., Canoas, RS, Brasil": [
+    -29.927947,
+    -51.167281
+  ],
   "Rua Nestor Lain, Várzea Grande, Gramado/RS, Gramado, RS, Brasil": null,
   "Rua Padre Anchieta 129 - Nossa Senhora das Graças, Canoas/RS, Canoas, RS, Brasil": [
     -29.934863,
@@ -151,6 +170,7 @@
     -29.942108,
     -51.189175
   ],
+  "Rua das Bromélias, Loteamento Bela Vista III, Canoas-RS, Canoas, RS, Brasil": null,
   "Rua das Violetas, esquina com Rua da Erva-Mate, Igara, Canoas - RS, CEP 92410-700, Canoas, RS, Brasil": null,
   "Rural, Sentinela do Sul, RS, Brasil": null,
   "Sanga Funda, Nova Santa Rita, RS, Brasil": [
