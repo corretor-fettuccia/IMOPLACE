@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-24T19:15:52+00:00",
+  "geradoEm": "2026-12-24T19:20:20+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -154,7 +154,7 @@
       "tipo": "cidade",
       "imoveis": 15,
       "indexar": true,
-      "lastmod": "2026-12-24T19:15:40+00:00"
+      "lastmod": "2026-12-24T19:20:02+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/auxiliadora/",
@@ -175,14 +175,14 @@
       "tipo": "bairro",
       "imoveis": 1,
       "indexar": false,
-      "lastmod": "2026-12-11T19:53:41+00:00"
+      "lastmod": "2026-12-24T19:19:16+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/jardim-botanico/",
       "tipo": "bairro",
       "imoveis": 1,
       "indexar": false,
-      "lastmod": "2026-12-11T19:54:11+00:00"
+      "lastmod": "2026-12-24T19:18:49+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/jardim-lindoia/",
@@ -196,7 +196,7 @@
       "tipo": "bairro",
       "imoveis": 2,
       "indexar": false,
-      "lastmod": "2026-12-11T19:55:20+00:00"
+      "lastmod": "2026-12-24T19:20:02+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/mont-serrat/",
@@ -224,7 +224,7 @@
       "tipo": "bairro",
       "imoveis": 1,
       "indexar": false,
-      "lastmod": "2026-12-11T19:57:17+00:00"
+      "lastmod": "2026-12-24T19:19:44+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/tres-figueiras/",
@@ -238,7 +238,7 @@
       "tipo": "bairro",
       "imoveis": 1,
       "indexar": false,
-      "lastmod": "2026-12-11T19:58:14+00:00"
+      "lastmod": "2026-12-24T19:19:03+00:00"
     },
     {
       "caminho": "cidades/sentinela-do-sul/",

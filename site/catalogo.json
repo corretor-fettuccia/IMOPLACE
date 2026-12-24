@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-24T19:15:52.317480+00:00",
+  "geradoEm": "2026-12-24T19:20:20.453484+00:00",
   "total": 77,
   "imoveis": [
     {
@@ -7813,7 +7813,7 @@
       "destaque": true,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T19:58:14.973Z",
+      "atualizadoEm": "2026-12-24T19:19:03.617Z",
       "tipo": "Casa",
       "condicao": "Usado",
       "titulo": "Casa em condomínio com 3 dormitórios e piscina no terraço | 153 m² mobiliada | Tristeza, Porto Alegre",
@@ -7874,7 +7874,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -8586,7 +8586,7 @@
       "destaque": true,
       "tag": "Cobertura",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T17:32:49.171Z",
+      "atualizadoEm": "2026-12-24T19:19:29.170Z",
       "tipo": "Cobertura",
       "condicao": "Usado",
       "titulo": "Cobertura de 2 dormitórios com terraço e vista para o Guaíba | 154,9 m² | Menino Deus, Porto Alegre",
@@ -8641,7 +8641,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -9464,7 +9464,7 @@
       "destaque": true,
       "tag": "Mobiliada",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T19:55:20.227Z",
+      "atualizadoEm": "2026-12-24T19:20:02.252Z",
       "tipo": "Comercial",
       "condicao": "Usado",
       "titulo": "Sala comercial mobiliada de 34,48 m² com vaga | Getúlio Vargas Prime Offices | Menino Deus, Porto Alegre",
@@ -9513,7 +9513,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -19565,7 +19565,7 @@
       "destaque": false,
       "tag": "Nova",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T19:54:11.519Z",
+      "atualizadoEm": "2026-12-24T19:18:49.881Z",
       "tipo": "Cobertura",
       "condicao": "Novo",
       "titulo": "Cobertura nova com terraço em frente à PUC | 105,23 m² | Barasti 350 | Jardim Botânico, Porto Alegre",
@@ -19626,7 +19626,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -20115,7 +20115,7 @@
       "destaque": false,
       "tag": "Oportunidade",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T19:53:41.246Z",
+      "atualizadoEm": "2026-12-24T19:19:16.115Z",
       "tipo": "Apartamento",
       "condicao": "Usado",
       "titulo": "Apartamento de 3 dormitórios (2 suítes) | 159,3 m² | Edifício Everest | Centro Histórico, Porto Alegre",
@@ -20171,7 +20171,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -20918,7 +20918,7 @@
       "destaque": false,
       "tag": "Oportunidade",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T19:57:17.311Z",
+      "atualizadoEm": "2026-12-24T19:19:44.895Z",
       "tipo": "Apartamento",
       "condicao": "Usado",
       "titulo": "Apartamento de 2 dormitórios | 59,91 m² | SY Condomínio Praça | Teresópolis, Porto Alegre",
@@ -20980,7 +20980,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
