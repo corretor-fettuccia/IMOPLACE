@@ -1,13 +1,13 @@
 {
-  "geradoEm": "2026-12-24T13:10:59+00:00",
+  "geradoEm": "2026-12-24T13:17:20+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
       "caminho": "cidades/canoas/",
       "tipo": "cidade",
-      "imoveis": 37,
+      "imoveis": 38,
       "indexar": true,
-      "lastmod": "2026-12-24T13:09:50+00:00"
+      "lastmod": "2026-12-24T13:16:03+00:00"
     },
     {
       "caminho": "cidades/canoas/centro/",
@@ -33,9 +33,9 @@
     {
       "caminho": "cidades/canoas/igara/",
       "tipo": "bairro",
-      "imoveis": 3,
+      "imoveis": 4,
       "indexar": true,
-      "lastmod": "2026-12-11T20:06:25+00:00"
+      "lastmod": "2026-12-24T13:16:03+00:00"
     },
     {
       "caminho": "cidades/canoas/marechal-rondon/",
@@ -283,6 +283,17 @@
         "nome": "Canoas",
         "uf": "RS",
         "caminho": "cidades/canoas/"
+      }
+    },
+    "quartiere-giardino-condominio-fechado-lotes-igara-canoas-1083": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Igara",
+        "caminho": "cidades/canoas/igara/"
       }
     },
     "hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082": {

@@ -1,0 +1,18 @@
+{
+  "largura": 659,
+  "altura": 659,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/quartiere-giardino-condominio-fechado-lotes-igara-canoas-1083/imagens/adaptativas/l540-5da9415be5385368/480.webp",
+        "largura": 480,
+        "altura": 480,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-5da9415be5385368",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}
