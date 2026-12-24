@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-24T03:06:43.205165+00:00",
+  "geradoEm": "2026-12-24T12:31:30.981443+00:00",
   "total": 72,
   "imoveis": [
     {
@@ -19786,7 +19786,7 @@
       "destaque": false,
       "tag": "Oportunidade",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T01:30:27.582Z",
+      "atualizadoEm": "2026-12-24T12:30:29.139Z",
       "tipo": "Comercial",
       "condicao": "Usado",
       "titulo": "Pavilhão de esquina com a BR-116 | 380 m² construídos | Centro, Canoas",
@@ -19834,7 +19834,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -19850,7 +19850,16 @@
         "agendadoEm": ""
       },
       "midias": [],
-      "links_externos": [],
+      "links_externos": [
+        {
+          "tipo": "site_externo",
+          "url": "https://www.instagram.com/reel/DU9NkrkEjxw/?hvrq=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+          "titulo": "Instagram",
+          "descricao": "",
+          "ordem": 1.0,
+          "visivel": true
+        }
+      ],
       "imagens": [
         {
           "arquivo": "imoveis/galpao-armazem-pavilhao-em-canoas-centro-br116-1051/imagens/big-8832a21dffd3d0d7afd6b587b80cb5df-i6e88e4e70d.v1.webp",

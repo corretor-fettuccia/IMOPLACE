@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-24T03:06:43+00:00",
+  "geradoEm": "2026-12-24T12:31:30+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -7,14 +7,14 @@
       "tipo": "cidade",
       "imoveis": 34,
       "indexar": true,
-      "lastmod": "2026-12-24T03:05:30+00:00"
+      "lastmod": "2026-12-24T12:30:29+00:00"
     },
     {
       "caminho": "cidades/canoas/centro/",
       "tipo": "bairro",
       "imoveis": 4,
       "indexar": true,
-      "lastmod": "2026-12-12T00:42:48+00:00"
+      "lastmod": "2026-12-24T12:30:29+00:00"
     },
     {
       "caminho": "cidades/canoas/estancia-velha/",

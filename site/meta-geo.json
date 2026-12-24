@@ -1,5 +1,9 @@
 {
   "Av. do Nazário, 2100, no bairro Estância Velha, Canoas, RS, Brasil": null,
+  "Centro, Canoas, RS, Brasil": [
+    -29.916215,
+    -51.184502
+  ],
   "Centro, Nova Santa Rita, RS, Brasil": null,
   "Centro, Tramandaí, RS, Brasil": [
     -29.985324,
@@ -9,6 +13,7 @@
     -29.916946,
     -51.143515
   ],
+  "Rua Barão de Santo Ângelo - Centro, Canoas/RS, Canoas, RS, Brasil": null,
   "Rua Carlos Huber, 200 - Três Figueiras, Porto Alegre/RS, Porto Alegre, RS, Brasil": [
     -30.03579,
     -51.171127
