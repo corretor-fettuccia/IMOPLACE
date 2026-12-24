@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-24T19:25:07.474436+00:00",
+  "geradoEm": "2026-12-24T19:27:02.946590+00:00",
   "total": 77,
   "imoveis": [
     {
@@ -25321,7 +25321,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T21:09:48.033Z",
+      "atualizadoEm": "2026-12-24T19:25:14.732Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "Floresta dos platanos - 1039",
@@ -25374,7 +25374,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -25682,7 +25682,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T21:09:47.183Z",
+      "atualizadoEm": "2026-12-24T19:25:30.479Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "Floresta dos platanos",
@@ -25735,7 +25735,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -26043,7 +26043,7 @@
       "destaque": false,
       "tag": "Sem condomínio",
       "ordem": 0,
-      "atualizadoEm": "2026-12-17T14:56:28.894Z",
+      "atualizadoEm": "2026-12-24T19:25:47.494Z",
       "tipo": "Casa",
       "condicao": "Usado",
       "titulo": "Casa térrea de 2 dormitórios em condomínio no Niterói, Canoas-RS",
@@ -26097,7 +26097,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -26576,7 +26576,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-22T16:40:57.301Z",
+      "atualizadoEm": "2026-12-24T19:26:03.642Z",
       "tipo": "Apartamento",
       "condicao": "Usado",
       "titulo": "Solar dos Imigrantes no bairro Nossa Senhora das Graças, Canoas",
@@ -26637,7 +26637,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -26958,7 +26958,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T01:44:54.284Z",
+      "atualizadoEm": "2026-12-24T19:26:32.053Z",
       "tipo": "Terreno",
       "condicao": "Usado",
       "titulo": "Terreno de esquina de 200 m² à venda no Igara, Canoas",
@@ -27003,7 +27003,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -27124,7 +27124,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-12T00:51:12.089Z",
+      "atualizadoEm": "2026-12-24T19:26:54.169Z",
       "tipo": "Comercial",
       "condicao": "Usado",
       "titulo": "Galpão à venda em Niterói, Canoas | Estacionamento e acesso para caminhões",
@@ -27175,7 +27175,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",

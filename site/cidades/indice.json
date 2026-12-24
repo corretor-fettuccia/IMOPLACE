@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-24T19:25:07+00:00",
+  "geradoEm": "2026-12-24T19:27:02+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -7,7 +7,7 @@
       "tipo": "cidade",
       "imoveis": 38,
       "indexar": true,
-      "lastmod": "2026-12-24T19:24:22+00:00"
+      "lastmod": "2026-12-24T19:26:54+00:00"
     },
     {
       "caminho": "cidades/canoas/centro/",
@@ -35,7 +35,7 @@
       "tipo": "bairro",
       "imoveis": 4,
       "indexar": true,
-      "lastmod": "2026-12-24T13:16:03+00:00"
+      "lastmod": "2026-12-24T19:26:32+00:00"
     },
     {
       "caminho": "cidades/canoas/marechal-rondon/",
@@ -56,14 +56,14 @@
       "tipo": "bairro",
       "imoveis": 3,
       "indexar": true,
-      "lastmod": "2026-12-24T19:21:51+00:00"
+      "lastmod": "2026-12-24T19:26:54+00:00"
     },
     {
       "caminho": "cidades/canoas/nossa-senhora-das-gracas/",
       "tipo": "bairro",
       "imoveis": 4,
       "indexar": true,
-      "lastmod": "2026-12-24T03:05:30+00:00"
+      "lastmod": "2026-12-24T19:26:03+00:00"
     },
     {
       "caminho": "cidades/canoas/olaria/",
@@ -112,14 +112,14 @@
       "tipo": "cidade",
       "imoveis": 17,
       "indexar": true,
-      "lastmod": "2026-12-24T19:24:55+00:00"
+      "lastmod": "2026-12-24T19:25:30+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/caju/",
       "tipo": "bairro",
       "imoveis": 4,
       "indexar": true,
-      "lastmod": "2026-12-24T19:24:55+00:00"
+      "lastmod": "2026-12-24T19:25:30+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/centro/",
