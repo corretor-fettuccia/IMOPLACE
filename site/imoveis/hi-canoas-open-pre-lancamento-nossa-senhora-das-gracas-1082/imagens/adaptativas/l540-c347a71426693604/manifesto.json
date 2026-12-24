@@ -1,0 +1,18 @@
+{
+  "largura": 750,
+  "altura": 442,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-c347a71426693604/480.webp",
+        "largura": 480,
+        "altura": 283,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-c347a71426693604",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

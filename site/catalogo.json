@@ -1,9 +1,570 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-24T02:10:40.514709+00:00",
-  "total": 71,
+  "geradoEm": "2026-12-24T03:06:43.205165+00:00",
+  "total": 72,
   "imoveis": [
+    {
+      "id": "1082",
+      "codigo": "hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082",
+      "categoria": "lancamento",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/",
+      "destaque": true,
+      "tag": "Breve lançamento",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-24T03:05:30.550Z",
+      "tipo": "Apartamento",
+      "condicao": "Na planta",
+      "titulo": "Hi Canoas | Pré-lançamento Open | 2 e 3 dormitórios | Nossa Senhora das Graças",
+      "descricao": "O Hi Canoas é o novo projeto da Construtora Open na Rua Bandeirantes, 313, no bairro Nossa Senhora das Graças, em Canoas. Uma proposta para quem deseja conciliar a conquista do imóvel próprio com uma localização que facilita a vida cotidiana: serviços próximos, acesso à região central e uma estrutura de lazer planejada para diferentes momentos da família.\n\n## Uma localização que faz diferença todos os dias\nA Rua Bandeirantes está inserida em uma região residencial consolidada, próxima da Avenida Santos Ferreira e da Avenida Inconfidência, com comércio de bairro, mercados, farmácias, serviços de saúde, instituições de ensino e alternativas de transporte público. É o tipo de endereço que permite resolver pequenas tarefas da rotina sem depender de grandes deslocamentos.\n\n- Comércio na própria Rua Bandeirantes: minimercado e opções de conveniência; supermercados Vida Viva e Viezzer na Rua Monte Castelo.\n- Educação: Colégio ULBRA Cristo Redentor, EMEI Vó Babali e outras instituições de ensino na região.\n- Saúde: Hospital Nossa Senhora das Graças e clínicas próximas, além de farmácias e serviços de atendimento no entorno.\n- Compras, gastronomia e lazer: ParkShopping Canoas, opções de restaurantes, padarias, áreas de convivência e serviços do bairro.\n- Mobilidade: pontos de ônibus nas proximidades e acesso à região central de Canoas, incluindo a estação Canoas/La Salle do Trensurb.\n\nComo referência, consultas cartográficas indicam comércio e pontos de ônibus a poucas centenas de metros, o Colégio Cristo Redentor a aproximadamente 350–450 m, o ParkShopping Canoas e o Hospital Nossa Senhora das Graças a cerca de 1 km e a estação Canoas/La Salle a aproximadamente 1,2 km. São distâncias indicativas, que podem variar conforme o trajeto.\n\n## Apartamentos de 2 e 3 dormitórios\n- Tipologia de 43 m² privativos: 2 dormitórios, 1 banheiro.\n- Tipologia de 53 m² privativos: 3 dormitórios, sendo 1 suíte, 2 banheiros e 1 vaga de garagem, conforme planta.\n- Churrasqueira no apartamento, conforme especificações do projeto.\n- Até uma vaga de garagem, dependendo da tipologia e disponibilidade futura.\n\n## Lazer para aproveitar a vida em casa\nO Hi Canoas terá uma estrutura de lazer que contempla piscina adulto com deck molhado, playground, quadra poliesportiva, brinquedoteca, salão de festas, espaço gourmet interno e externo, churrasqueira condominial, lounge, jardim, pet place, bicicletário, elevador social e portaria. A proposta é ampliar as possibilidades de convivência sem sair do condomínio.\n\n## Crédito associativo CAIXA: uma forma de planejar a compra na planta\nO projeto está previsto para operar no modelo de crédito associativo com financiamento habitacional pela CAIXA. Nessa modalidade, após a estruturação e aprovação do empreendimento e da análise individual do comprador, a contratação do financiamento da unidade pode ocorrer ainda na fase de construção. A parcela do preço não coberta pelo financiamento pode ser negociada com a incorporadora e, conforme o fluxo comercial a ser divulgado, parcelada durante a obra.\n\nPara quem busca organizar a aquisição da primeira moradia, a possibilidade de distribuir a entrada ao longo da construção pode reduzir a necessidade de desembolsar todo esse valor de uma única vez. É importante avaliar também eventuais encargos da fase de obra, os recursos próprios, o FGTS quando elegível e a capacidade de pagamento. As condições, valores, prazos, enquadramento em programas habitacionais e aprovação de crédito dependem das regras vigentes da CAIXA e da Construtora Open.\n\n## Pré-lançamento\nLançamento previsto para janeiro de 2027 e entrega estimada para janeiro de 2030. A apresentação é exclusivamente informativa, sem preço, sem reserva, sem oferta de venda e sem compromisso de aquisição. A comercialização está condicionada ao registro da incorporação, à divulgação das condições comerciais e à disponibilidade das unidades. Imagens e plantas ilustrativas, sujeitas ao projeto aprovado e memorial descritivo. **Quer ser o primeiro a saber os detalhes do Hi Canoas?** Chame agora o Imoplace e acompanhe em primeira mão as novidades do empreendimento, as informações de lançamento e as condições comerciais quando forem oficialmente divulgadas.",
+      "seo": {
+        "titulo": "Hi Canoas | Pré-lançamento Open | 2 e 3 dormitórios",
+        "descricao": "Hi Canoas, pré-lançamento Open na Rua Bandeirantes: apartamentos de 43 a 53 m², lazer completo e crédito associativo CAIXA. Conheça o projeto."
+      },
+      "localizacao": {
+        "bairro": "Nossa Senhora das Graças",
+        "cidade": "Canoas",
+        "uf": "RS",
+        "endereco": "Rua Bandeirantes, 313",
+        "lat": -29.92491,
+        "lng": -51.17124
+      },
+      "preco": null,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": true,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": 2.0,
+      "suites": null,
+      "banheiros": 1.0,
+      "vagas": null,
+      "areaTotal": null,
+      "areaUtil": 43.0,
+      "comodidades": [
+        "Piscina",
+        "Churrasqueira",
+        "Elevador",
+        "Aceita pets",
+        "Salão de festas",
+        "Playground",
+        "Perto do metrô"
+      ],
+      "caracteristicasImovel": [
+        "Apartamentos de 43 a 53 m²",
+        "2 ou 3 dormitórios",
+        "suíte na planta de 3 dormitórios",
+        "churrasqueira",
+        "até 1 vaga de garagem"
+      ],
+      "caracteristicasCondominio": [
+        "Bicicletário",
+        "churrasqueira condominial",
+        "deck molhado",
+        "elevador social",
+        "espaço gourmet",
+        "espaço gourmet externo",
+        "jardim",
+        "lounge",
+        "piscina adulto",
+        "playground",
+        "portaria",
+        "quadra poliesportiva",
+        "segurança",
+        "brinquedoteca",
+        "salão de festas",
+        "pet place"
+      ],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": true,
+        "meta": true,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "personalizada",
+      "tarjaTexto": "PRÉ-LANÇAMENTO",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G19",
+          "nome": "Apartamento na planta",
+          "tipo": "Condomínio",
+          "titulo": ""
+        }
+      ],
+      "unidade": "",
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-26T08:00:00-03:00",
+        "narracao2": "Quer ser o primeiro a saber os detalhes? Chame agora!"
+      },
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/clipboard-i1df5d83fae.v1.webp",
+          "legenda": "Fachada principal — perspectiva ilustrativa",
+          "alt": "Fachada principal do Hi Canoas, Construtora Open, em Canoas — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-26f39d07ccaee1b9/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-26f39d07ccaee1b9/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-26f39d07ccaee1b9/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-26f39d07ccaee1b9",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/clipboard-i2f5a844e72.v1.webp",
+          "legenda": "Fachada e acesso ao entardecer — perspectiva ilustrativa",
+          "alt": "Fachada e acesso ao entardecer do Hi Canoas, Construtora Open, em Canoas — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-46a68cc11f25dd3a/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-46a68cc11f25dd3a/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-46a68cc11f25dd3a/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-46a68cc11f25dd3a",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/clipboard-ie6431020aa.v1.webp",
+          "legenda": "Detalhe da fachada — perspectiva ilustrativa",
+          "alt": "Detalhe da fachada do Hi Canoas, Construtora Open, em Canoas — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-00cf3017c5093067/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-00cf3017c5093067/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-00cf3017c5093067/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-00cf3017c5093067",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/clipboard-i424cf9d120.v1.webp",
+          "legenda": "Portaria e acesso — perspectiva ilustrativa",
+          "alt": "Portaria e acesso do Hi Canoas, Construtora Open, em Canoas — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-3a9332ad47d3cc0e/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-3a9332ad47d3cc0e/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-3a9332ad47d3cc0e/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-3a9332ad47d3cc0e",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/clipboard-i7b5a7836ce.v1.webp",
+          "legenda": "Espaço gourmet — perspectiva ilustrativa",
+          "alt": "Espaço gourmet do Hi Canoas, Construtora Open, em Canoas — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-110f983ab1be5287/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-110f983ab1be5287/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-110f983ab1be5287/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-110f983ab1be5287",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/clipboard-i68decf3ee9.v1.webp",
+          "legenda": "Bicicletário e jardim — perspectiva ilustrativa",
+          "alt": "Bicicletário e jardim do Hi Canoas, Construtora Open, em Canoas — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-d54e22a08cb6231c/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-d54e22a08cb6231c/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-d54e22a08cb6231c/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-d54e22a08cb6231c",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/clipboard-id4921fba79.v1.webp",
+          "legenda": "Churrasqueira externa — perspectiva ilustrativa",
+          "alt": "Churrasqueira externa do Hi Canoas, Construtora Open, em Canoas — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-d0f3b7f6ce37feab/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-d0f3b7f6ce37feab/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-d0f3b7f6ce37feab/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-d0f3b7f6ce37feab",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/clipboard-i922b511a68.v1.webp",
+          "legenda": "Redário e espaço gourmet externo — perspectiva ilustrativa",
+          "alt": "Redário e espaço gourmet externo do Hi Canoas, Construtora Open, em Canoas — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-b877690300127d3b/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-b877690300127d3b/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-b877690300127d3b/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-b877690300127d3b",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/clipboard-icdda836317.v1.webp",
+          "legenda": "Quadra poliesportiva — perspectiva ilustrativa",
+          "alt": "Quadra poliesportiva do Hi Canoas, Construtora Open, em Canoas — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-f5e742c4abe0faff/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-f5e742c4abe0faff/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-f5e742c4abe0faff/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-f5e742c4abe0faff",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/clipboard-ic5121bb547.v1.webp",
+          "legenda": "Playground — perspectiva ilustrativa",
+          "alt": "Playground do Hi Canoas, Construtora Open, em Canoas — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-e06d7a338c3e4894/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-e06d7a338c3e4894/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-e06d7a338c3e4894/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-e06d7a338c3e4894",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/clipboard-iea27a6ec01.v1.webp",
+          "legenda": "Piscina e deck — perspectiva ilustrativa",
+          "alt": "Piscina e deck do Hi Canoas, Construtora Open, em Canoas — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-a74676b3bc482026/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-a74676b3bc482026/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-a74676b3bc482026/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-a74676b3bc482026",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/clipboard-iaf5307d0ae.v1.webp",
+          "legenda": "Vista aérea da área de lazer — perspectiva ilustrativa",
+          "alt": "Vista aérea da área de lazer do Hi Canoas, Construtora Open, em Canoas — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 2098,
+            "altura": 750,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-dbd8e2e2fd857823/480.webp",
+                  "largura": 480,
+                  "altura": 172,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-dbd8e2e2fd857823/768.webp",
+                  "largura": 768,
+                  "altura": 275,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-dbd8e2e2fd857823/960.webp",
+                  "largura": 960,
+                  "altura": 343,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-dbd8e2e2fd857823",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/image-i37d105760a.v1.webp",
+          "legenda": "Foto 13",
+          "alt": "Hi Canoas | Pré-lançamento Open | 2 e 3 dormitórios | Nossa Senhora das Graças — foto 13",
+          "adaptativas": {
+            "largura": 750,
+            "altura": 442,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-c347a71426693604/480.webp",
+                  "largura": 480,
+                  "altura": 283,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-c347a71426693604",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        }
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        },
+        "bairro": {
+          "nome": "Nossa Senhora das Graças",
+          "caminho": "cidades/canoas/nossa-senhora-das-gracas/"
+        }
+      }
+    },
     {
       "id": "1081",
       "codigo": "casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081",

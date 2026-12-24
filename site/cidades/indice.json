@@ -1,13 +1,13 @@
 {
-  "geradoEm": "2026-12-24T02:10:40+00:00",
+  "geradoEm": "2026-12-24T03:06:43+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
       "caminho": "cidades/canoas/",
       "tipo": "cidade",
-      "imoveis": 33,
+      "imoveis": 34,
       "indexar": true,
-      "lastmod": "2026-12-24T02:09:27+00:00"
+      "lastmod": "2026-12-24T03:05:30+00:00"
     },
     {
       "caminho": "cidades/canoas/centro/",
@@ -61,9 +61,9 @@
     {
       "caminho": "cidades/canoas/nossa-senhora-das-gracas/",
       "tipo": "bairro",
-      "imoveis": 3,
+      "imoveis": 4,
       "indexar": true,
-      "lastmod": "2026-12-22T16:40:57+00:00"
+      "lastmod": "2026-12-24T03:05:30+00:00"
     },
     {
       "caminho": "cidades/canoas/olaria/",
@@ -256,6 +256,17 @@
     }
   ],
   "links": {
+    "hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Nossa Senhora das Graças",
+        "caminho": "cidades/canoas/nossa-senhora-das-gracas/"
+      }
+    },
     "casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081": {
       "cidade": {
         "nome": "Canoas",

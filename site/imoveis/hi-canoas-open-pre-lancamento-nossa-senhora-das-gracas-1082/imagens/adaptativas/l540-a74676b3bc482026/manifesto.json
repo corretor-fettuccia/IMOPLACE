@@ -1,0 +1,30 @@
+{
+  "largura": 1672,
+  "altura": 941,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-a74676b3bc482026/480.webp",
+        "largura": 480,
+        "altura": 270,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-a74676b3bc482026/768.webp",
+        "largura": 768,
+        "altura": 432,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082/imagens/adaptativas/l540-a74676b3bc482026/960.webp",
+        "largura": 960,
+        "altura": 540,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-a74676b3bc482026",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}
