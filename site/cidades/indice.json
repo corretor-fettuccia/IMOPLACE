@@ -1,13 +1,13 @@
 {
-  "geradoEm": "2026-12-24T13:00:33+00:00",
+  "geradoEm": "2026-12-24T13:10:59+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
       "caminho": "cidades/canoas/",
       "tipo": "cidade",
-      "imoveis": 36,
+      "imoveis": 37,
       "indexar": true,
-      "lastmod": "2026-12-24T12:59:31+00:00"
+      "lastmod": "2026-12-24T13:09:50+00:00"
     },
     {
       "caminho": "cidades/canoas/centro/",
@@ -276,6 +276,13 @@
       "bairro": {
         "nome": "Marechal Rondon",
         "caminho": "cidades/canoas/marechal-rondon/"
+      }
+    },
+    "essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
       }
     },
     "hi-canoas-open-pre-lancamento-nossa-senhora-das-gracas-1082": {

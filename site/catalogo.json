@@ -1,8 +1,8 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-24T13:00:33.831930+00:00",
-  "total": 74,
+  "geradoEm": "2026-12-24T13:10:59.431176+00:00",
+  "total": 75,
   "imoveis": [
     {
       "id": "1086",
@@ -625,6 +625,436 @@
         "bairro": {
           "nome": "Marechal Rondon",
           "caminho": "cidades/canoas/marechal-rondon/"
+        }
+      }
+    },
+    {
+      "id": "1084",
+      "codigo": "essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084",
+      "categoria": "lancamento",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084/",
+      "destaque": true,
+      "tag": "Condomínio clube",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-24T13:09:50.625Z",
+      "tipo": "Terreno",
+      "condicao": "Na planta",
+      "titulo": "Essence Condomínio Clube | Lotes no São José, Canoas",
+      "descricao": "Mais do que escolher um terreno, escolher o lugar onde sua família vai viver é imaginar uma rotina inteira. No Essence Condomínio Clube, da Ábaco Urbanizadora, a liberdade de construir uma casa com sua identidade se encontra com a estrutura de um condomínio pensado para aproveitar a vida ao ar livre.\n\n## Terreno para construir por construção financiada.\nPreste atenção, imagine ter carta branca para você construir a casa dos sonhos, exatamente como imaginou más não encontrou.!\nEssence permite comprar o terreno e construir sua casa por financiamento, inclusive pelo minha casa minha vida Faixa 4.\n\n## Um endereço para criar raízes em Canoas\nNa Rua Vanilda Favieiro, 2210, no bairro São José, o Essence está inserido em uma região residencial em transformação, com acesso à BR-116, à BR-448 e às conexões com os demais bairros de Canoas. A região permite conciliar a tranquilidade de morar em um condomínio fechado com o acesso à rede de comércio, serviços e educação da cidade, incluindo o campus Canoas do IFRS, no Igara, e a Universidade Luterana do Brasil (ULBRA), no São José. Uma localização interessante para quem valoriza espaço e qualidade de vida sem deixar de lado a conveniência urbana.\n\n## Dois momentos, um mesmo conceito\nO projeto reúne duas fases, Água e Terra, com lotes residenciais de diferentes dimensões. A primeira fase possui metragens divulgadas entre 177 e 274 m²; a segunda, entre 160 e 350 m². Há opções para diferentes necessidades, desde uma casa térrea bem planejada até projetos com maior área de convivência e jardim. A disponibilidade das metragens e a viabilidade do projeto arquitetônico devem ser consultadas individualmente.\n\n## Fase Água: lazer para todos os dias\nUma estrutura planejada para momentos de descanso e convívio, com prainha artificial, piscina interna aquecida, espaços esportivos, sport bars, academia, salão de festas e club house. Um convite para transformar os fins de semana em momentos de lazer sem precisar sair de casa.\n\n## Fase Terra: natureza e novos espaços de convivência\nO paisagismo, o lago e os espaços coletivos reforçam a proposta de uma vida mais próxima da natureza. O projeto prevê salões gourmet, beach tennis, campo de futebol recreativo, pickleball, playground e espaço pet, além de lotes selecionados com vista para o lago.\n\n## A liberdade de construir o seu próprio lar\nComprar um terreno abre a possibilidade de planejar cada etapa da construção e dimensionar o investimento de acordo com seu projeto. O Imoplace pode orientar sobre a aquisição do lote, as condições comerciais e as possibilidades de aquisição de terreno e construção, conforme o enquadramento do cliente, a documentação e a viabilidade do financiamento.\n\n**Conheça o Essence com o Imoplace.** Solicite as opções disponíveis em cada fase e descubra o terreno que faz sentido para os seus planos.\n\nPerspectivas ilustrativas; características, implantação, prazos e condições sujeitos à confirmação com a incorporadora. Registros de incorporação divulgados: R.10-181.157 e R.8-181.160, Ofício de Registros Públicos de Canoas/RS.",
+      "seo": {
+        "titulo": "Essence Condomínio Clube | Lotes em Canoas - Imoplace",
+        "descricao": "Conheça o Essence da Ábaco, no São José em Canoas: terrenos em condomínio clube, lazer, lago e liberdade para construir. Consulte o Imoplace."
+      },
+      "localizacao": {
+        "bairro": "São José",
+        "cidade": "Canoas",
+        "uf": "RS",
+        "endereco": "Rua Vanilda Favieiro, 2210, São José, Canoas – RS",
+        "lat": -29.891562,
+        "lng": -51.14511
+      },
+      "preco": 277470.0,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": true,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": null,
+      "suites": null,
+      "banheiros": null,
+      "vagas": null,
+      "areaTotal": 160.3,
+      "areaUtil": 160.3,
+      "comodidades": [
+        "Piscina",
+        "Churrasqueira",
+        "Academia",
+        "Aceita pets",
+        "Salão de festas",
+        "Playground"
+      ],
+      "caracteristicasImovel": [
+        "Lotes residenciais",
+        "metragens variadas",
+        "possibilidade de projeto personalizado"
+      ],
+      "caracteristicasCondominio": [
+        "Condomínio fechado",
+        "portaria",
+        "CFTV",
+        "lago",
+        "paisagismo",
+        "prainha artificial",
+        "piscina interna aquecida",
+        "clube",
+        "sport bars",
+        "academia",
+        "salão de festas",
+        "salão gourmet",
+        "churrasqueira",
+        "sala de jogos",
+        "brinquedoteca",
+        "beach tennis",
+        "campo de futebol recreativo",
+        "pickleball",
+        "playground",
+        "pet place"
+      ],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": true,
+        "meta": true,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "oportunidade",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G3",
+          "nome": "Condomínio de casas",
+          "tipo": "Condomínio",
+          "titulo": ""
+        }
+      ],
+      "unidade": "",
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-28T08:00:00-03:00",
+        "narracao2": "Casa em condomínio onde você pode financiar o imóvel na planta com projeto personalizado, chame para saber mais."
+      },
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084/imagens/clipboard-iecdab14738.v1.webp",
+          "legenda": "Prainha e área de lazer em vista elevada — perspectiva ilustrativa",
+          "alt": "Prainha e área de lazer em vista elevada do Essence Condomínio Clube, São José, Canoas — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084/imagens/adaptativas/l540-8992f5f52875a449/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084/imagens/adaptativas/l540-8992f5f52875a449/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084/imagens/adaptativas/l540-8992f5f52875a449/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-8992f5f52875a449",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084/imagens/clipboard-i79260ab336.v1.webp",
+          "legenda": "Portaria do condomínio — perspectiva ilustrativa",
+          "alt": "Portaria do condomínio do Essence Condomínio Clube, São José, Canoas — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084/imagens/adaptativas/l540-e68b93a0ee3b2eb3/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084/imagens/adaptativas/l540-e68b93a0ee3b2eb3/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084/imagens/adaptativas/l540-e68b93a0ee3b2eb3/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-e68b93a0ee3b2eb3",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084/imagens/clipboard-i0b8fa01606.v1.webp",
+          "legenda": "Portaria em vista elevada — perspectiva ilustrativa",
+          "alt": "Portaria em vista elevada do Essence Condomínio Clube, São José, Canoas — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084/imagens/adaptativas/l540-6b26b961281b077d/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084/imagens/adaptativas/l540-6b26b961281b077d/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084/imagens/adaptativas/l540-6b26b961281b077d/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-6b26b961281b077d",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084/imagens/clipboard-i5a590fc2f6.v1.webp",
+          "legenda": "Via interna e exemplos de casas não inclusas na venda — perspectiva ilustrativa",
+          "alt": "Via interna e exemplos de casas não inclusas na venda do Essence Condomínio Clube, São José, Canoas — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084/imagens/adaptativas/l540-e19dc53fe514a5e1/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084/imagens/adaptativas/l540-e19dc53fe514a5e1/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084/imagens/adaptativas/l540-e19dc53fe514a5e1/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-e19dc53fe514a5e1",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084/imagens/clipboard-ibded934cd3.v1.webp",
+          "legenda": "Piscina interna aquecida — perspectiva ilustrativa",
+          "alt": "Piscina interna aquecida do Essence Condomínio Clube, São José, Canoas — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084/imagens/adaptativas/l540-465e228159c008e5/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084/imagens/adaptativas/l540-465e228159c008e5/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084/imagens/adaptativas/l540-465e228159c008e5/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-465e228159c008e5",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084/imagens/clipboard-i5a5f230e76.v1.webp",
+          "legenda": "Prainha ao entardecer — perspectiva ilustrativa",
+          "alt": "Prainha ao entardecer do Essence Condomínio Clube, São José, Canoas — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084/imagens/adaptativas/l540-da5c89a3cc1f8ca4/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084/imagens/adaptativas/l540-da5c89a3cc1f8ca4/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084/imagens/adaptativas/l540-da5c89a3cc1f8ca4/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-da5c89a3cc1f8ca4",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084/imagens/clipboard-i8bd9b6b547.v1.webp",
+          "legenda": "Fitness Place — perspectiva ilustrativa",
+          "alt": "Fitness Place do Essence Condomínio Clube, São José, Canoas — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084/imagens/adaptativas/l540-d31b2bee767afc6a/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084/imagens/adaptativas/l540-d31b2bee767afc6a/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084/imagens/adaptativas/l540-d31b2bee767afc6a/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-d31b2bee767afc6a",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084/imagens/clipboard-i3bd49fefcd.v1.webp",
+          "legenda": "Salão de festas — perspectiva ilustrativa",
+          "alt": "Salão de festas do Essence Condomínio Clube, São José, Canoas — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084/imagens/adaptativas/l540-21bcf9ac17ca392e/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084/imagens/adaptativas/l540-21bcf9ac17ca392e/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084/imagens/adaptativas/l540-21bcf9ac17ca392e/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-21bcf9ac17ca392e",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084/imagens/clipboard-i61a3858bdd.v1.webp",
+          "legenda": "Brinquedoteca — perspectiva ilustrativa",
+          "alt": "Brinquedoteca do Essence Condomínio Clube, São José, Canoas — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084/imagens/adaptativas/l540-2051826f0e50ee5b/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084/imagens/adaptativas/l540-2051826f0e50ee5b/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/essence-abaco-condominio-clube-lotes-sao-jose-canoas-1084/imagens/adaptativas/l540-2051826f0e50ee5b/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-2051826f0e50ee5b",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        }
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
         }
       }
     },
