@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-24T19:13:38.653287+00:00",
+  "geradoEm": "2026-12-24T19:15:52.317480+00:00",
   "total": 77,
   "imoveis": [
     {
@@ -6860,7 +6860,7 @@
       "destaque": true,
       "tag": "Alto padrão",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T01:19:49.414Z",
+      "atualizadoEm": "2026-12-24T19:15:16.937Z",
       "tipo": "Apartamento",
       "condicao": "Usado",
       "titulo": "Apartamento de 243 m² com vista para o Guaíba e 3 vagas | Av. Encantado | Petrópolis, Porto Alegre",
@@ -6921,7 +6921,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -15671,7 +15671,7 @@
       "destaque": false,
       "tag": "Exclusividade",
       "ordem": 0,
-      "atualizadoEm": "2026-12-12T00:42:48.187Z",
+      "atualizadoEm": "2026-12-24T19:14:11.307Z",
       "tipo": "Terreno",
       "condicao": "Usado",
       "titulo": "Terreno de 407 m² no Centro de Canoas | Rua Vasco da Gama",
@@ -15718,7 +15718,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -15864,7 +15864,7 @@
       "destaque": false,
       "tag": "Studios e lofts",
       "ordem": 0,
-      "atualizadoEm": "2026-12-14T18:29:59.403Z",
+      "atualizadoEm": "2026-12-24T19:14:36.232Z",
       "tipo": "Apartamento",
       "condicao": "Novo",
       "titulo": "Carlos Gomes Square | Apartamentos compactos e lofts de 26 a 161 m² | Auxiliadora, Porto Alegre",
@@ -15922,8 +15922,8 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
-        "meta": false,
+        "google": true,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -17118,7 +17118,7 @@
       "destaque": false,
       "tag": "Lançamento",
       "ordem": 0,
-      "atualizadoEm": "2026-12-14T19:30:00.667Z",
+      "atualizadoEm": "2026-12-24T19:14:52.932Z",
       "tipo": "Apartamento",
       "condicao": "Na planta",
       "titulo": "Arte Cidade Nilo | Melnick | Residências de 273 a 330 m² com 3 e 4 dormitórios | Bela Vista, Porto Alegre",
@@ -17178,7 +17178,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -18787,7 +18787,7 @@
       "destaque": false,
       "tag": "Garden",
       "ordem": 0,
-      "atualizadoEm": "2026-12-11T19:55:48.308Z",
+      "atualizadoEm": "2026-12-24T19:15:40.830Z",
       "tipo": "Apartamento",
       "condicao": "Usado",
       "titulo": "Apartamento garden com 2 suítes e 2 vagas | 114,05 m² | Mont'Serrat, Porto Alegre",
@@ -18843,7 +18843,7 @@
       },
       "feeds": {
         "google": true,
-        "meta": false,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",

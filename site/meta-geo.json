@@ -1,5 +1,17 @@
 {
+  "Av. Carlos Gomes, 1130 - Auxiliadora, Porto Alegre/RS, Porto Alegre, RS, Brasil": [
+    -30.022934,
+    -51.184197
+  ],
+  "Av. Encantado, 333 - Petrópolis, Porto Alegre/RS, Porto Alegre, RS, Brasil": [
+    -30.03752,
+    -51.1819
+  ],
   "Av. do Nazário, 2100, no bairro Estância Velha, Canoas, RS, Brasil": null,
+  "Bela Vista, Porto Alegre, RS, Brasil": [
+    -30.035317,
+    -51.190351
+  ],
   "Centro, Canoas, RS, Brasil": [
     -29.916215,
     -51.184502
@@ -17,6 +29,10 @@
     -29.928915,
     -51.195455
   ],
+  "Mont'Serrat, Porto Alegre, RS, Brasil": [
+    -30.028687,
+    -51.190591
+  ],
   "R. Havai Ltm Central Park, 218 - Mato Grande, Canoas - RS, 92323-050, Canoas, RS, Brasil": null,
   "Rio Branco, Canoas, RS, Brasil": [
     -29.957934,
@@ -24,11 +40,17 @@
   ],
   "Rua Barão de Santo Ângelo - Centro, Canoas/RS, Canoas, RS, Brasil": null,
   "Rua Boa Esperança, 2115, no bairro Rio Branco, Canoas, RS, Brasil": null,
+  "Rua Carazinho, 577 - Bela Vista, Porto Alegre/RS, Porto Alegre, RS, Brasil": null,
   "Rua Carlos Huber, 200 - Três Figueiras, Porto Alegre/RS, Porto Alegre, RS, Brasil": [
     -30.03579,
     -51.171127
   ],
   "Rua Nestor Lain, Várzea Grande, Gramado/RS, Gramado, RS, Brasil": null,
+  "Rua Tenente Coronel Fabrício Pillar, 151 - Mont'Serrat, Porto Alegre/RS, Porto Alegre, RS, Brasil": null,
+  "Rua Vasco da Gama, 263 - Centro, Canoas - RS, Canoas, RS, Brasil": [
+    -29.916412,
+    -51.18793
+  ],
   "Rua Vinte e Quatro de Outubro, 67, Canoas, RS, Brasil": [
     -29.942108,
     -51.189175
