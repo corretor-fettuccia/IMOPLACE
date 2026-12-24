@@ -1,0 +1,30 @@
+{
+  "largura": 1675,
+  "altura": 939,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081/imagens/adaptativas/l540-a9f99428f1983268/480.webp",
+        "largura": 480,
+        "altura": 269,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081/imagens/adaptativas/l540-a9f99428f1983268/768.webp",
+        "largura": 768,
+        "altura": 431,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081/imagens/adaptativas/l540-a9f99428f1983268/960.webp",
+        "largura": 960,
+        "altura": 538,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-a9f99428f1983268",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

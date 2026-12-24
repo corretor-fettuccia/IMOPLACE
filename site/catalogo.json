@@ -1,9 +1,414 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-24T01:21:34.523070+00:00",
-  "total": 70,
+  "geradoEm": "2026-12-24T02:10:40.514709+00:00",
+  "total": 71,
   "imoveis": [
+    {
+      "id": "1081",
+      "codigo": "casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081/",
+      "destaque": true,
+      "tag": "",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-24T02:09:27.603Z",
+      "tipo": "Casa",
+      "condicao": "Na planta",
+      "titulo": "Casa Tua Santos Ferreira | Casas de 3 e 4 dormitórios com terraço | Marechal Rondon, Canoas",
+      "descricao": "O Casa Tua Santos Ferreira, da Encorp, é um condomínio fechado de 121 casas na Avenida Santos Ferreira, 3511, no bairro Marechal Rondon, em Canoas. A proposta combina a liberdade de morar em uma casa com pátio privativo, a privacidade de diferentes pavimentos e as possibilidades de lazer de uma infraestrutura de clube.\n\n## Casas de 3 e 4 dormitórios\n- Casas de 3 dormitórios: área privativa total de 157,51 a 170,74 m², a partir de R$ 735.500.\n- Casas de 4 dormitórios: área privativa total de 176,30 a 210,51 m², a partir de R$ 879.200.\n- Terraço, duas vagas de garagem e pátio privativo com churrasqueira.\n- Duas suítes, com possibilidade de configuração adicional de suíte ou estar íntimo, conforme planta.\n- Espaço previsto para lareira e possibilidade de piscina ou spa, conforme memorial e configuração.\n\nO cadastro comercial do Órulo indica unidades de referência de 96,2 m² e 116 m², com 3 e 4 dormitórios, respectivamente. A incorporadora divulga as áreas privativas totais acima; consulte a discriminação das áreas de cada unidade e suas opções de planta no memorial descritivo.\n\n## Lazer e convivência\nO Club House reúne academia, brinquedoteca, piscinas adulta e infantil, spa, sala de massagem, sauna, salão de festas, sala de jogos e espaço gourmet. O lazer ao ar livre inclui miniquadra recreativa, recanto da fogueira, playground, pet place e horta. A ficha comercial também informa portaria, segurança e market.\n\n## Localização\nA Avenida Santos Ferreira permite acesso a diferentes pontos de Canoas, com serviços e referências na região como ParkShopping Canoas, Bourbon Shopping, Parque Getúlio Vargas, Hospital Nossa Senhora das Graças e Universidade La Salle.\n\n## Condições comerciais\nLançamento em agosto de 2026, com previsão de entrega em julho de 2029. Valores de referência do Órulo, atualizados em 23/12/2026, sujeitos à disponibilidade e alteração. Consulte condições de pagamento, documentação e memorial descritivo com a incorporadora. Imagens ilustrativas do projeto.",
+      "seo": {
+        "titulo": "Casa Tua Santos Ferreira | Casas em condomínio em Canoas",
+        "descricao": "Condomínio Casa Tua Santos Ferreira, Encorp: casas de 3 e 4 dormitórios, terraço, pátio e lazer completo no Marechal Rondon, Canoas."
+      },
+      "localizacao": {
+        "bairro": "Marechal Rondon",
+        "cidade": "Canoas",
+        "uf": "RS",
+        "endereco": "Avenida Santos Ferreira, 3511",
+        "lat": -29.926062,
+        "lng": -51.144676
+      },
+      "preco": 735500.0,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": true,
+      "permuta": false,
+      "documentacaoEmDia": true,
+      "dormitorios": 3.0,
+      "suites": 3.0,
+      "banheiros": 4.0,
+      "vagas": 2.0,
+      "areaTotal": 157.51,
+      "areaUtil": 96.2,
+      "comodidades": [
+        "Piscina",
+        "Churrasqueira",
+        "Academia",
+        "Aceita pets",
+        "Salão de festas",
+        "Playground",
+        "Quintal"
+      ],
+      "caracteristicasImovel": [
+        "Terraço",
+        "pátio privativo",
+        "churrasqueira",
+        "espaço para lareira",
+        "previsão para piscina ou spa",
+        "duas vagas",
+        "opção de estar íntimo"
+      ],
+      "caracteristicasCondominio": [
+        "Condomínio fechado",
+        "portaria",
+        "segurança",
+        "Club House",
+        "academia",
+        "espaço gourmet",
+        "piscina adulta",
+        "piscina infantil",
+        "playground",
+        "sauna",
+        "terraço",
+        "salão de festas",
+        "sala de jogos",
+        "pet place",
+        "market",
+        "brinquedoteca",
+        "spa",
+        "sala de massagem",
+        "miniquadra recreativa",
+        "recanto da fogueira",
+        "horta"
+      ],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": true,
+        "meta": true,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "lancamento",
+      "tarjaTexto": "90% financiado",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G3",
+          "nome": "Condomínio de casas",
+          "tipo": "Condomínio",
+          "titulo": ""
+        }
+      ],
+      "unidade": "",
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-25T08:53:00-03:00",
+        "narracao2": "tipologias com 3 e 4 dormitórios, agora se pensou em financiar 90%?\ndesconto associativo de até 50mil!  Chame agora para saber mais!"
+      },
+      "midias": [
+        {
+          "tipo": "video",
+          "url": "https://www.encorp.com.br/wp-content/uploads/2026/09/casa-tua-sf-lancamento-20260916-hero-loop-4k24-web-4fddd3db.mp4",
+          "titulo": "Tua Casa Santos Ferreira",
+          "descricao": "",
+          "ordem": 1.0,
+          "visivel": true,
+          "proporcao": "",
+          "capa": "https://www.encorp.com.br/wp-content/uploads/2026/09/casa-tua-sf-lancamento-20260916-hero-first-frame-0a3575d6.png"
+        }
+      ],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081/imagens/clipboard-i59da67c5a3.v1.webp",
+          "legenda": "Fachada — perspectiva ilustrativa",
+          "alt": "Fachadas das casas do Casa Tua Santos Ferreira ao entardecer, perspectiva ilustrativa tratada",
+          "adaptativas": {
+            "largura": 1122,
+            "altura": 1402,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081/imagens/adaptativas/l540-6be50062fc59cc44/480.webp",
+                  "largura": 480,
+                  "altura": 600,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081/imagens/adaptativas/l540-6be50062fc59cc44/768.webp",
+                  "largura": 768,
+                  "altura": 960,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-6be50062fc59cc44",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081/imagens/clipboard-i29b443334c.v1.webp",
+          "legenda": "Rua principal — perspectiva ilustrativa",
+          "alt": "Rua interna do condomínio Casa Tua Santos Ferreira, perspectiva ilustrativa tratada",
+          "adaptativas": {
+            "largura": 1153,
+            "altura": 1364,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081/imagens/adaptativas/l540-a7ae0b522ba225ad/480.webp",
+                  "largura": 480,
+                  "altura": 568,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081/imagens/adaptativas/l540-a7ae0b522ba225ad/768.webp",
+                  "largura": 768,
+                  "altura": 909,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081/imagens/adaptativas/l540-a7ae0b522ba225ad/960.webp",
+                  "largura": 960,
+                  "altura": 1136,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-a7ae0b522ba225ad",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081/imagens/clipboard-i796e919032.v1.webp",
+          "legenda": "Terraço com opção de spa — perspectiva ilustrativa",
+          "alt": "Terraço privativo com spa opcional, perspectiva ilustrativa tratada",
+          "adaptativas": {
+            "largura": 1254,
+            "altura": 1254,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081/imagens/adaptativas/l540-252ffffa14b73aed/480.webp",
+                  "largura": 480,
+                  "altura": 480,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081/imagens/adaptativas/l540-252ffffa14b73aed/768.webp",
+                  "largura": 768,
+                  "altura": 768,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081/imagens/adaptativas/l540-252ffffa14b73aed/960.webp",
+                  "largura": 960,
+                  "altura": 960,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-252ffffa14b73aed",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081/imagens/clipboard-i5d656654e5.v1.webp",
+          "legenda": "Salão de festas — perspectiva ilustrativa",
+          "alt": "Salão de festas com mesas, espaço gourmet e lareira, perspectiva ilustrativa tratada",
+          "adaptativas": {
+            "largura": 1675,
+            "altura": 939,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081/imagens/adaptativas/l540-4498185b1d4eb10b/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081/imagens/adaptativas/l540-4498185b1d4eb10b/768.webp",
+                  "largura": 768,
+                  "altura": 431,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081/imagens/adaptativas/l540-4498185b1d4eb10b/960.webp",
+                  "largura": 960,
+                  "altura": 538,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-4498185b1d4eb10b",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081/imagens/clipboard-i7e78aa7490.v1.webp",
+          "legenda": "Recanto da fogueira — perspectiva ilustrativa",
+          "alt": "Recanto da fogueira com pergolado e paisagismo, perspectiva ilustrativa tratada",
+          "adaptativas": {
+            "largura": 1675,
+            "altura": 939,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081/imagens/adaptativas/l540-bdb297d5937c356d/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081/imagens/adaptativas/l540-bdb297d5937c356d/768.webp",
+                  "largura": 768,
+                  "altura": 431,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081/imagens/adaptativas/l540-bdb297d5937c356d/960.webp",
+                  "largura": 960,
+                  "altura": 538,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-bdb297d5937c356d",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081/imagens/clipboard-i4c63931356.v1.webp",
+          "legenda": "Piscina infantil — perspectiva ilustrativa",
+          "alt": "Piscina infantil e área de lazer do condomínio, perspectiva ilustrativa tratada",
+          "adaptativas": {
+            "largura": 1675,
+            "altura": 939,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081/imagens/adaptativas/l540-fa3da8038bb803b9/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081/imagens/adaptativas/l540-fa3da8038bb803b9/768.webp",
+                  "largura": 768,
+                  "altura": 431,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081/imagens/adaptativas/l540-fa3da8038bb803b9/960.webp",
+                  "largura": 960,
+                  "altura": 538,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-fa3da8038bb803b9",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081/imagens/clipboard-i6a2fa14a16.v1.webp",
+          "legenda": "Estar do salão — perspectiva ilustrativa",
+          "alt": "Espaço de estar com lareira no salão de festas, perspectiva ilustrativa tratada",
+          "adaptativas": {
+            "largura": 1675,
+            "altura": 939,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081/imagens/adaptativas/l540-a9f99428f1983268/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081/imagens/adaptativas/l540-a9f99428f1983268/768.webp",
+                  "largura": 768,
+                  "altura": 431,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081/imagens/adaptativas/l540-a9f99428f1983268/960.webp",
+                  "largura": 960,
+                  "altura": 538,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-a9f99428f1983268",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081/imagens/image-i026dc6cf45.v1.webp",
+          "legenda": "Planta 3 dormitórios - térreo",
+          "alt": "Casa Tua Santos Ferreira | Casas de 3 e 4 dormitórios com terraço | Marechal Rondon, Canoas — foto 8"
+        },
+        {
+          "arquivo": "imoveis/casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081/imagens/image-i132f49a98c.v1.webp",
+          "legenda": "Planta 3 dormitórios - 1 piso",
+          "alt": "Casa Tua Santos Ferreira | Casas de 3 e 4 dormitórios com terraço | Marechal Rondon, Canoas — foto 9"
+        },
+        {
+          "arquivo": "imoveis/casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081/imagens/image-i3fe20afbd4.v1.webp",
+          "legenda": "Planta 3 dormitórios - 2 piso",
+          "alt": "Casa Tua Santos Ferreira | Casas de 3 e 4 dormitórios com terraço | Marechal Rondon, Canoas — foto 10"
+        },
+        {
+          "arquivo": "imoveis/casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081/imagens/image-i6831604f3b.v1.webp",
+          "legenda": "Planta 4 dormitórios - térreo",
+          "alt": "Casa Tua Santos Ferreira | Casas de 3 e 4 dormitórios com terraço | Marechal Rondon, Canoas — foto 11"
+        },
+        {
+          "arquivo": "imoveis/casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081/imagens/image-i7084f9cab2.v1.webp",
+          "legenda": "Planta 4 dormitórios - 1 piso",
+          "alt": "Casa Tua Santos Ferreira | Casas de 3 e 4 dormitórios com terraço | Marechal Rondon, Canoas — foto 12"
+        },
+        {
+          "arquivo": "imoveis/casa-tua-santos-ferreira-encorp-marechal-rondon-canoas-1081/imagens/image-i71774d84ad.v1.webp",
+          "legenda": "Planta 4 dormitórios - 2 piso",
+          "alt": "Casa Tua Santos Ferreira | Casas de 3 e 4 dormitórios com terraço | Marechal Rondon, Canoas — foto 13"
+        }
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        },
+        "bairro": {
+          "nome": "Marechal Rondon",
+          "caminho": "cidades/canoas/marechal-rondon/"
+        }
+      }
+    },
     {
       "id": "1080",
       "codigo": "mondrian-art-residences-bold-estancia-velha-canoas-1080",
