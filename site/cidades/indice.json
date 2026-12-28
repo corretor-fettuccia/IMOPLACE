@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-28T22:37:57+00:00",
+  "geradoEm": "2026-12-28T22:43:31+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -112,14 +112,14 @@
       "tipo": "cidade",
       "imoveis": 20,
       "indexar": true,
-      "lastmod": "2026-12-28T22:36:38+00:00"
+      "lastmod": "2026-12-28T22:41:38+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/berto-cirio/",
       "tipo": "bairro",
       "imoveis": 1,
       "indexar": false,
-      "lastmod": "2026-12-28T22:36:38+00:00"
+      "lastmod": "2026-12-28T22:41:38+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/caju/",

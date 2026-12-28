@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-28T22:37:57.768344+00:00",
+  "geradoEm": "2026-12-28T22:43:31.516904+00:00",
   "total": 80,
   "imoveis": [
     {
@@ -15235,14 +15235,14 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-28T22:36:38.945Z",
+      "atualizadoEm": "2026-12-28T22:41:38.054Z",
       "tipo": "Casa",
       "condicao": "Novo",
       "titulo": "Residencial Harmonia | Casa nova com 2 dormitórios e pátio em Nova Santa Rita",
       "descricao": "Imoplace vende **casas térreas novas de 2 dormitórios** no Residencial Harmonia, na Rua Onze de Abril, bairro Berto Círio, em Nova Santa Rita/RS.\n\nCada casa tem pátio privativo, churrasqueira e uma vaga individual. A sala e a cozinha integradas aproveitam bem a planta, que varia de **41 a 45 m² de área construída** em terreno de aproximadamente 80 m².\n\n## Valor e financiamento\n- Valor de venda de **R$ 225.000**\n- Parcela estimada de **R$ 1.500 por mês**\n- Possibilidade de compra **sem entrada** pelo Minha Casa Minha Vida\n\nA entrada e o valor das parcelas dependem da renda familiar, do enquadramento no programa e da aprovação de crédito. As primeiras unidades já estão concluídas e prontas para financiamento.\n\n## Acabamentos\nAs casas são de alvenaria, com laje de concreto armado e telhas cerâmicas, que ajudam no conforto térmico. As aberturas externas são de alumínio. Os ambientes têm piso cerâmico e pintura acrílica. O banheiro social conta com box e revestimento até o teto. Cada unidade tem medidor individual de energia.\n\n## Condomínio com 21 casas térreas individuais\n- Playground e áreas verdes\n- Ruas internas e iluminação das áreas comuns\n- Estacionamento para visitantes\n- Rede de esgoto e drenagem pluvial\n\nO residencial fica em uma cota mais alta que as imediações. A taxa condominial estimada é de **R$ 60 a R$ 80 mensais** e cobre iluminação das áreas comuns, jardinagem e despesas gerais.\n\nFale com a Imoplace para simular o financiamento e agendar uma visita às casas prontas.",
       "seo": {
         "titulo": "Residencial Harmonia | Casa nova em Nova Santa Rita, RS",
-        "descricao": "Casa nova de 2 dormitórios no Berto Círio, com pátio, churrasqueira e garagem por R$ 225 mil. Consulte a possibilidade de compra sem entrada pelo Minha Casa Minha Vida."
+        "descricao": "Casa nova de 2 dormitórios no Berto Círio, com pátio, churrasqueira e garagem por R$ 225 mil. Consulte compra sem entrada pelo Minha Casa Minha Vida."
       },
       "localizacao": {
         "bairro": "Berto Círio",
@@ -15290,8 +15290,8 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
-        "meta": false,
+        "google": true,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -15309,9 +15309,10 @@
       ],
       "unidade": "",
       "video": {
-        "gerar": false,
-        "quando": "",
-        "agendadoEm": ""
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2027-01-04T08:00:00-03:00",
+        "narracao2": "Parcela R$1.500,00 Sem Entrada, chame agora para saber mais!"
       },
       "midias": [],
       "links_externos": [],
