@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-28T19:13:28+00:00",
+  "geradoEm": "2026-12-28T19:26:50+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -110,9 +110,9 @@
     {
       "caminho": "cidades/nova-santa-rita/",
       "tipo": "cidade",
-      "imoveis": 17,
+      "imoveis": 18,
       "indexar": true,
-      "lastmod": "2026-12-24T19:33:09+00:00"
+      "lastmod": "2026-12-28T19:25:28+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/caju/",
@@ -124,9 +124,9 @@
     {
       "caminho": "cidades/nova-santa-rita/centro/",
       "tipo": "bairro",
-      "imoveis": 5,
+      "imoveis": 6,
       "indexar": true,
-      "lastmod": "2026-12-24T19:32:33+00:00"
+      "lastmod": "2026-12-28T19:25:28+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/sanga-funda/",
@@ -263,6 +263,17 @@
     }
   ],
   "links": {
+    "loteamento-do-parque-terrenos-centro-nova-santa-rita-1088": {
+      "cidade": {
+        "nome": "Nova Santa Rita",
+        "uf": "RS",
+        "caminho": "cidades/nova-santa-rita/"
+      },
+      "bairro": {
+        "nome": "Centro",
+        "caminho": "cidades/nova-santa-rita/centro/"
+      }
+    },
     "view-place-horizon-gramado-dwell-1087": {
       "cidade": {
         "nome": "Gramado",

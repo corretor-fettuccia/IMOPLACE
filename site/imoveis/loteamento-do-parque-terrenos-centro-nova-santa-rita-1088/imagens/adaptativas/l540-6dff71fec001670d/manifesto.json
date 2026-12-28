@@ -1,0 +1,24 @@
+{
+  "largura": 1086,
+  "altura": 1448,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/adaptativas/l540-6dff71fec001670d/480.webp",
+        "largura": 480,
+        "altura": 640,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/adaptativas/l540-6dff71fec001670d/768.webp",
+        "largura": 768,
+        "altura": 1024,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-6dff71fec001670d",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

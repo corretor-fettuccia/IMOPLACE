@@ -1,9 +1,541 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-28T19:13:28.463924+00:00",
-  "total": 77,
+  "geradoEm": "2026-12-28T19:26:50.193849+00:00",
+  "total": 78,
   "imoveis": [
+    {
+      "id": "1088",
+      "codigo": "loteamento-do-parque-terrenos-centro-nova-santa-rita-1088",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/",
+      "destaque": true,
+      "tag": "",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-28T19:25:28.362Z",
+      "tipo": "Terreno",
+      "condicao": "Novo",
+      "titulo": "Loteamento do Parque | Terrenos à venda no Centro de Nova Santa Rita",
+      "descricao": "Imoplace vende terrenos no **Loteamento do Parque**, no Centro de Nova Santa Rita, em uma região muito valorizada pela localização e pela vista que se abre do alto da colina.\n\n## Qual vai ser a vista da sua sala?\nAo visitar os lotes, imagine onde ficariam as janelas da sala, a varanda ou a mesa do café da manhã. Nos pontos mais altos, o olhar alcança o verde e o horizonte. É uma das vantagens de escolher o terreno antes de definir a planta da casa.\n\nO relevo muda de uma quadra para outra. Há lotes de **305,25 m²**, com 11,10 m de frente por 27,50 m de profundidade, e opções de **360 m²**, com 14,40 m de frente por 25 m. Uma frente mais larga pode facilitar o projeto para quem sonha com uma casa térrea, garagem lado a lado e passagem lateral para o pátio.\n\n## A rotina no Centro, com espaço para aproveitar ao ar livre\nA ciclovia, o lago e as áreas verdes convidam a sair de casa no fim da tarde. Na colina, a Capela Vista do Lago é um dos pontos que dão identidade ao bairro.\n\nPara quem tem filhos, o loteamento já abriga a **Escola Notre Dame**, complexo escolar privado com Educação Infantil e Ensino Fundamental. O projeto também prevê a instalação do **novo Centro Administrativo da Prefeitura de Nova Santa Rita** dentro do loteamento.\n\n## Duas formas de comprar\n**Terreno e construção** : Você pode financiar a compra do lote e a obra em um único contrato. Assim, escolhe o perfil de imóvel que realmente precisa. Pode ser uma casa térrea com pátio para as crianças ou um sobrado com escritório e varanda voltada para a vista. A operação depende da aprovação do crédito, do terreno e do projeto pelo banco.\n\n**Financiamento direto** : Se prefere garantir o terreno agora e planejar a obra com calma, consulte as condições de entrada e parcelamento diretamente com a loteadora.\n\n**Não deixe essa oportunidade passar.** Chame a Imoplace no WhatsApp e agende uma visita. Vamos comparar a vista, a posição solar e as medidas dos terrenos disponíveis para encontrar o que melhor se encaixa no seu projeto.",
+      "seo": {
+        "titulo": "Loteamento do Parque | Terrenos em Nova Santa Rita, RS",
+        "descricao": "Terrenos no Centro de Nova Santa Rita, com vista para o verde e Escola Notre Dame no loteamento. Consulte financiamento direto ou de terreno e construção."
+      },
+      "localizacao": {
+        "bairro": "Centro",
+        "cidade": "Nova Santa Rita",
+        "uf": "RS",
+        "endereco": "Loteamento do Parque, Centro, Nova Santa Rita – RS",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 321000.0,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": true,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": null,
+      "suites": null,
+      "banheiros": null,
+      "vagas": null,
+      "areaTotal": 305.0,
+      "areaUtil": null,
+      "comodidades": [],
+      "caracteristicasImovel": [
+        "Lotes com diferentes metragens",
+        "Vista panorâmica conforme a posição do lote",
+        "Ciclovia",
+        "Lago",
+        "Áreas verdes",
+        "Capela Vista do Lago",
+        "Escola Notre Dame no loteamento"
+      ],
+      "caracteristicasCondominio": [],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": true,
+        "meta": true,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G9",
+          "nome": "Bairro planejado",
+          "tipo": "Bairro",
+          "titulo": ""
+        },
+        {
+          "id": "G4",
+          "nome": "Loteamento",
+          "tipo": "Loteamento",
+          "titulo": ""
+        }
+      ],
+      "unidade": "",
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-28T18:00:00-03:00",
+        "narracao2": "Agenda visita para conferir essa vista! Lote alto e aceita financiamento do terreno e da obra juntos, chame agora para saber mais."
+      },
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/7a2a0c04-bab4-4472-8190-974bab1d05d6-i2f16bb7551.v1.webp",
+          "legenda": "Foto 1",
+          "alt": "Loteamento do Parque | Terrenos à venda no Centro de Nova Santa Rita — foto 1",
+          "adaptativas": {
+            "largura": 1448,
+            "altura": 1086,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/adaptativas/l540-cb1b81ce18037ca1/480.webp",
+                  "largura": 480,
+                  "altura": 360,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/adaptativas/l540-cb1b81ce18037ca1/768.webp",
+                  "largura": 768,
+                  "altura": 576,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/adaptativas/l540-cb1b81ce18037ca1/960.webp",
+                  "largura": 960,
+                  "altura": 720,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-cb1b81ce18037ca1",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/9bbf13d6-d747-4459-9c4b-e4c2f602dc6c-ib95d5c499b.v1.webp",
+          "legenda": "Foto 2",
+          "alt": "Loteamento do Parque | Terrenos à venda no Centro de Nova Santa Rita — foto 2",
+          "adaptativas": {
+            "largura": 1086,
+            "altura": 1448,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/adaptativas/l540-6dff71fec001670d/480.webp",
+                  "largura": 480,
+                  "altura": 640,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/adaptativas/l540-6dff71fec001670d/768.webp",
+                  "largura": 768,
+                  "altura": 1024,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-6dff71fec001670d",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/338a5e4c-e866-48d6-b014-be553ceb1c6f-iab92fbe575.v1.webp",
+          "legenda": "Foto 3",
+          "alt": "Loteamento do Parque | Terrenos à venda no Centro de Nova Santa Rita — foto 3",
+          "adaptativas": {
+            "largura": 1448,
+            "altura": 1086,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/adaptativas/l540-2c3252d5dcee4e01/480.webp",
+                  "largura": 480,
+                  "altura": 360,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/adaptativas/l540-2c3252d5dcee4e01/768.webp",
+                  "largura": 768,
+                  "altura": 576,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/adaptativas/l540-2c3252d5dcee4e01/960.webp",
+                  "largura": 960,
+                  "altura": 720,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-2c3252d5dcee4e01",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/a9d53f8e-c933-4606-a1ce-a9769e6cd2d1-i77b5ccd6b1.v1.webp",
+          "legenda": "Foto 4",
+          "alt": "Loteamento do Parque | Terrenos à venda no Centro de Nova Santa Rita — foto 4",
+          "adaptativas": {
+            "largura": 1448,
+            "altura": 1086,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/adaptativas/l540-683f2353935ae5ac/480.webp",
+                  "largura": 480,
+                  "altura": 360,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/adaptativas/l540-683f2353935ae5ac/768.webp",
+                  "largura": 768,
+                  "altura": 576,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/adaptativas/l540-683f2353935ae5ac/960.webp",
+                  "largura": 960,
+                  "altura": 720,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-683f2353935ae5ac",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/capela-id546dbcb7a.v1.webp",
+          "legenda": "Foto 5",
+          "alt": "Loteamento do Parque | Terrenos à venda no Centro de Nova Santa Rita — foto 5",
+          "adaptativas": {
+            "largura": 1448,
+            "altura": 1086,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/adaptativas/l540-ce059a1035b45687/480.webp",
+                  "largura": 480,
+                  "altura": 360,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/adaptativas/l540-ce059a1035b45687/768.webp",
+                  "largura": 768,
+                  "altura": 576,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/adaptativas/l540-ce059a1035b45687/960.webp",
+                  "largura": 960,
+                  "altura": 720,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-ce059a1035b45687",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/academia-ao-ar-livre-junto-ao-lago-i0fd63d7478.v1.webp",
+          "legenda": "Foto 6",
+          "alt": "Loteamento do Parque | Terrenos à venda no Centro de Nova Santa Rita — foto 6",
+          "adaptativas": {
+            "largura": 1448,
+            "altura": 1086,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/adaptativas/l540-11ac9cd5e007d7e1/480.webp",
+                  "largura": 480,
+                  "altura": 360,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/adaptativas/l540-11ac9cd5e007d7e1/768.webp",
+                  "largura": 768,
+                  "altura": 576,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/adaptativas/l540-11ac9cd5e007d7e1/960.webp",
+                  "largura": 960,
+                  "altura": 720,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-11ac9cd5e007d7e1",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/c3419e7b-7238-4d4a-bb64-d82ee0f4d4df-i0914b55343.v1.webp",
+          "legenda": "Foto 7",
+          "alt": "Loteamento do Parque | Terrenos à venda no Centro de Nova Santa Rita — foto 7",
+          "adaptativas": {
+            "largura": 1086,
+            "altura": 1448,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/adaptativas/l540-9032c16da4a9b2b7/480.webp",
+                  "largura": 480,
+                  "altura": 640,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/adaptativas/l540-9032c16da4a9b2b7/768.webp",
+                  "largura": 768,
+                  "altura": 1024,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-9032c16da4a9b2b7",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/dcd2caa8-299a-40f5-8cb1-e8883c452d19-icb94ecb6bd.v1.webp",
+          "legenda": "Foto 8",
+          "alt": "Loteamento do Parque | Terrenos à venda no Centro de Nova Santa Rita — foto 8",
+          "adaptativas": {
+            "largura": 1448,
+            "altura": 1086,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/adaptativas/l540-5b6f65b603aa56ff/480.webp",
+                  "largura": 480,
+                  "altura": 360,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/adaptativas/l540-5b6f65b603aa56ff/768.webp",
+                  "largura": 768,
+                  "altura": 576,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/adaptativas/l540-5b6f65b603aa56ff/960.webp",
+                  "largura": 960,
+                  "altura": 720,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-5b6f65b603aa56ff",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/e25307ec-139f-40c5-91c6-344051e6bdd9-i9a9cb34e07.v1.webp",
+          "legenda": "Foto 9",
+          "alt": "Loteamento do Parque | Terrenos à venda no Centro de Nova Santa Rita — foto 9",
+          "adaptativas": {
+            "largura": 941,
+            "altura": 1672,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/adaptativas/l540-dc8e7087ce5e2cf5/480.webp",
+                  "largura": 480,
+                  "altura": 853,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/adaptativas/l540-dc8e7087ce5e2cf5/768.webp",
+                  "largura": 768,
+                  "altura": 1365,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-dc8e7087ce5e2cf5",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/44df941c-2aa8-4a4e-a5dc-8a664a328b60-if62c582ce3.v1.webp",
+          "legenda": "Foto 10",
+          "alt": "Loteamento do Parque | Terrenos à venda no Centro de Nova Santa Rita — foto 10",
+          "adaptativas": {
+            "largura": 1448,
+            "altura": 1086,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/adaptativas/l540-4ca0b33429771a0e/480.webp",
+                  "largura": 480,
+                  "altura": 360,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/adaptativas/l540-4ca0b33429771a0e/768.webp",
+                  "largura": 768,
+                  "altura": 576,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/adaptativas/l540-4ca0b33429771a0e/960.webp",
+                  "largura": 960,
+                  "altura": 720,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-4ca0b33429771a0e",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/img-0336-convertido-i6f1e393ed0.v1.webp",
+          "legenda": "Foto 11",
+          "alt": "Loteamento do Parque | Terrenos à venda no Centro de Nova Santa Rita — foto 11",
+          "adaptativas": {
+            "largura": 4032,
+            "altura": 3024,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/adaptativas/l540-add55b3cabc29936/480.webp",
+                  "largura": 480,
+                  "altura": 360,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/adaptativas/l540-add55b3cabc29936/768.webp",
+                  "largura": 768,
+                  "altura": 576,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/adaptativas/l540-add55b3cabc29936/960.webp",
+                  "largura": 960,
+                  "altura": 720,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-add55b3cabc29936",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/a536e0b3-e882-40f3-97fc-3154bfd5e590-ibd44189280.v1.webp",
+          "legenda": "Foto 12",
+          "alt": "Loteamento do Parque | Terrenos à venda no Centro de Nova Santa Rita — foto 12",
+          "adaptativas": {
+            "largura": 1086,
+            "altura": 1448,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/adaptativas/l540-ee532698ea8ba0a8/480.webp",
+                  "largura": 480,
+                  "altura": 640,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/adaptativas/l540-ee532698ea8ba0a8/768.webp",
+                  "largura": 768,
+                  "altura": 1024,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-ee532698ea8ba0a8",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/pdi-loteamentoparque-i6977263e34.v1.webp",
+          "legenda": "Foto 13",
+          "alt": "Loteamento do Parque | Terrenos à venda no Centro de Nova Santa Rita — foto 13",
+          "adaptativas": {
+            "largura": 2827,
+            "altura": 1988,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/adaptativas/l540-45ea8b24c875cd32/480.webp",
+                  "largura": 480,
+                  "altura": 338,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/adaptativas/l540-45ea8b24c875cd32/768.webp",
+                  "largura": 768,
+                  "altura": 540,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/loteamento-do-parque-terrenos-centro-nova-santa-rita-1088/imagens/adaptativas/l540-45ea8b24c875cd32/960.webp",
+                  "largura": 960,
+                  "altura": 675,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-45ea8b24c875cd32",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        }
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Nova Santa Rita",
+          "uf": "RS",
+          "caminho": "cidades/nova-santa-rita/"
+        },
+        "bairro": {
+          "nome": "Centro",
+          "caminho": "cidades/nova-santa-rita/centro/"
+        }
+      }
+    },
     {
       "id": "1087",
       "codigo": "view-place-horizon-gramado-dwell-1087",
