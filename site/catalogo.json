@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-28T22:17:02.084765+00:00",
+  "geradoEm": "2026-12-28T22:19:01.830693+00:00",
   "total": 79,
   "imoveis": [
     {
@@ -15235,7 +15235,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-28T22:15:44.583Z",
+      "atualizadoEm": "2026-12-28T22:17:09.011Z",
       "tipo": "Casa",
       "condicao": "Usado",
       "titulo": "Casa com 4 dormitórios e terreno de 1.125 m² em Nova Santa Rita",
@@ -15273,8 +15273,8 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
-        "meta": false,
+        "google": true,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",

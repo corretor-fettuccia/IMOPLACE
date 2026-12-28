@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-28T22:17:02+00:00",
+  "geradoEm": "2026-12-28T22:19:01+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -112,7 +112,7 @@
       "tipo": "cidade",
       "imoveis": 19,
       "indexar": true,
-      "lastmod": "2026-12-28T22:15:44+00:00"
+      "lastmod": "2026-12-28T22:17:09+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/caju/",
