@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-28T22:48:31.215698+00:00",
+  "geradoEm": "2026-12-28T23:40:41.960080+00:00",
   "total": 81,
   "imoveis": [
     {
@@ -15235,7 +15235,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-28T22:47:21.579Z",
+      "atualizadoEm": "2026-12-28T23:39:28.245Z",
       "tipo": "Terreno",
       "condicao": "Usado",
       "titulo": "Terreno de 300 m² na Rua Bartolomeu Dias | Nossa Senhora das Graças, Canoas",
@@ -15277,8 +15277,8 @@
         "whatsapp": "5551998111078"
       },
       "feeds": {
-        "google": false,
-        "meta": false,
+        "google": true,
+        "meta": true,
         "disponibilidade": "in_stock"
       },
       "disponibilidade": "in_stock",
@@ -15293,7 +15293,18 @@
         "quando": "",
         "agendadoEm": ""
       },
-      "midias": [],
+      "midias": [
+        {
+          "tipo": "iframe",
+          "url": "https://www.google.com/maps/embed?pb=!4v1798501113452!6m8!1m7!1s2MBa24oi_oRx8ErIBI5agA!2m2!1d-29.93064301470458!2d-51.16112314613761!3f302.58529104984507!4f-2.4424151924824145!5f0.7820865974627469",
+          "titulo": "vista rua.",
+          "descricao": "",
+          "ordem": 1.0,
+          "visivel": true,
+          "proporcao": "600/450",
+          "capa": ""
+        }
+      ],
       "links_externos": [],
       "imagens": [
         {
