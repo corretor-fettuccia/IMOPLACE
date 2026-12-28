@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-28T17:42:30.241410+00:00",
+  "geradoEm": "2026-12-28T19:09:46.614119+00:00",
   "total": 77,
   "imoveis": [
     {
@@ -28656,7 +28656,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-28T17:41:33.851Z",
+      "atualizadoEm": "2026-12-28T19:08:34.277Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "NAU Marina & Moradas | Terrenos com acesso náutico em Osório",
@@ -28673,7 +28673,7 @@
         "lat": null,
         "lng": null
       },
-      "preco": 300000.0,
+      "preco": 236000.0,
       "condominio": null,
       "iptuAnual": null,
       "financiamento": true,
