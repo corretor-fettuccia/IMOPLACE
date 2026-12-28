@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-28T23:40:41.960080+00:00",
+  "geradoEm": "2026-12-28T23:43:18.082299+00:00",
   "total": 81,
   "imoveis": [
     {
@@ -15235,7 +15235,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-28T23:39:28.245Z",
+      "atualizadoEm": "2026-12-28T23:42:37.994Z",
       "tipo": "Terreno",
       "condicao": "Usado",
       "titulo": "Terreno de 300 m² na Rua Bartolomeu Dias | Nossa Senhora das Graças, Canoas",
@@ -15286,12 +15286,20 @@
       "tarja": "",
       "tarjaTexto": "",
       "precoAnterior": null,
-      "grupos": [],
+      "grupos": [
+        {
+          "id": "G4",
+          "nome": "Loteamento",
+          "tipo": "Loteamento",
+          "titulo": ""
+        }
+      ],
       "unidade": "",
       "video": {
-        "gerar": false,
-        "quando": "",
-        "agendadoEm": ""
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2027-01-05T08:00:00-03:00",
+        "narracao2": "Já pensou em tirar do papel sua casa dos sonhos, aproveite esta oportunidade na modalidade aquisição de terreno e construção, chame para saber mais."
       },
       "midias": [
         {
