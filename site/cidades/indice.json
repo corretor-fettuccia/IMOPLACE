@@ -1,13 +1,13 @@
 {
-  "geradoEm": "2026-12-28T22:43:31+00:00",
+  "geradoEm": "2026-12-28T22:48:31+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
       "caminho": "cidades/canoas/",
       "tipo": "cidade",
-      "imoveis": 38,
+      "imoveis": 39,
       "indexar": true,
-      "lastmod": "2026-12-26T15:25:18+00:00"
+      "lastmod": "2026-12-28T22:47:21+00:00"
     },
     {
       "caminho": "cidades/canoas/centro/",
@@ -61,9 +61,9 @@
     {
       "caminho": "cidades/canoas/nossa-senhora-das-gracas/",
       "tipo": "bairro",
-      "imoveis": 4,
+      "imoveis": 5,
       "indexar": true,
-      "lastmod": "2026-12-26T15:25:18+00:00"
+      "lastmod": "2026-12-28T22:47:21+00:00"
     },
     {
       "caminho": "cidades/canoas/olaria/",
@@ -505,6 +505,17 @@
         "nome": "Nova Santa Rita",
         "uf": "RS",
         "caminho": "cidades/nova-santa-rita/"
+      }
+    },
+    "terreno-300-m2-rua-bartolomeu-dias-canoas-1091": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Nossa Senhora das Graças",
+        "caminho": "cidades/canoas/nossa-senhora-das-gracas/"
       }
     },
     "residencial-harmonia-casa-nova-berto-cirio-nova-santa-rita-1090": {

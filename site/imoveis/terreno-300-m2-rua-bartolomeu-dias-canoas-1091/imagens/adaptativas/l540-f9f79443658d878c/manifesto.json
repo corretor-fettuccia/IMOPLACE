@@ -1,0 +1,30 @@
+{
+  "largura": 1215,
+  "altura": 724,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/terreno-300-m2-rua-bartolomeu-dias-canoas-1091/imagens/adaptativas/l540-f9f79443658d878c/480.webp",
+        "largura": 480,
+        "altura": 286,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/terreno-300-m2-rua-bartolomeu-dias-canoas-1091/imagens/adaptativas/l540-f9f79443658d878c/768.webp",
+        "largura": 768,
+        "altura": 458,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/terreno-300-m2-rua-bartolomeu-dias-canoas-1091/imagens/adaptativas/l540-f9f79443658d878c/960.webp",
+        "largura": 960,
+        "altura": 572,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-f9f79443658d878c",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}
