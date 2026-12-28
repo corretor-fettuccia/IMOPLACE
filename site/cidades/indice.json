@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-28T19:09:46+00:00",
+  "geradoEm": "2026-12-28T19:13:28+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -140,14 +140,14 @@
       "tipo": "cidade",
       "imoveis": 1,
       "indexar": false,
-      "lastmod": "2026-12-28T19:08:34+00:00"
+      "lastmod": "2026-12-28T19:12:11+00:00"
     },
     {
       "caminho": "cidades/osorio/palmital/",
       "tipo": "bairro",
       "imoveis": 1,
       "indexar": false,
-      "lastmod": "2026-12-28T19:08:34+00:00"
+      "lastmod": "2026-12-28T19:12:11+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/",
