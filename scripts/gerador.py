@@ -265,7 +265,7 @@ def montar(feed_itens, pendencias, site, conf, aguardando=frozenset(), locais=No
 
 
 def limpar(entradas, site, conf):
-    """Limpa imagens órfãs; remove pastas de slugs antigos; elimina anúncios despublicados.
+    """Limpa imagens órfãs; redireciona slugs antigos; elimina anúncios despublicados.
 
     Nunca altera arquivos fora da pasta controlada imoveis/.
     """
@@ -296,14 +296,19 @@ def limpar(entradas, site, conf):
                 if extra.name not in ('index.html', 'imagens'):
                     shutil.rmtree(extra) if extra.is_dir() else extra.unlink()
             continue
-        # Slug trocado: o endereço antigo deixa de existir (404), sem página de aviso nem redirecionamento.
-        # O sitemap passa a listar só o endereço novo.
+        # O ID permanece quando muda o título. Sempre aponte direto para a
+        # página atual, inclusive depois de várias trocas de endereço.
         m = RE_PASTA_ID.search(pasta.name)
         novo = por_id.get(m.group(1)) if m else None
-        shutil.rmtree(pasta)
         if novo:
-            log('limpeza', f'{pasta.name}: slug trocado para {novo["codigo"]}; endereço antigo removido')
+            destino = f'imoveis/{novo["codigo"]}/'
+            aviso_html = paginas.redirecionamento(destino, conf)
+            if set(pasta.iterdir()) != {pasta / 'index.html'}:
+                shutil.rmtree(pasta)
+            if gravar(pasta / 'index.html', aviso_html):
+                log('limpeza', f'{pasta.name}: redirecionado para {destino}')
         else:
+            shutil.rmtree(pasta)
             log('limpeza', f'{pasta.name}: despublicado e removido')
 
 

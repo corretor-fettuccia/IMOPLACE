@@ -355,6 +355,8 @@ def trilha_html(item):
 
 
 def detalhe(item, todos=None):
+    info = identificacao(item, todos)
+    resumo = f'<p class="ref-imovel">{h(info)}</p>' if info else ''
     def m2(v):
         return f'{v} m²' if v is not None else None
     valores = [(comodo(item, 'dormitorios'), 'Dormitórios', 'dormitorios'), (comodo(item, 'suites'), 'Suítes', 'suites'),
@@ -404,7 +406,7 @@ def detalhe(item, todos=None):
 {_galeria(item)}
 {stats}
 {_faixa(item)}
-<div class="dhead"><h1 class="dt">{h(item['titulo'])}</h1></div>
+<div class="dhead"><h1 class="dt">{h(item['titulo'])}</h1></div>{resumo}
 <div class="imovel-layout">
 <div class="box imovel-sobre"><h3>Sobre o imóvel</h3><div class="imovel-texto">{descricao_html(item.get('descricao')) or '<p>Descrição não cadastrada.</p>'}</div></div>
 {valores_box}
@@ -464,12 +466,30 @@ def dados_estruturados(item, conf, url, descricao):
     return {'@context': 'https://schema.org', '@graph': [anuncio, trilha]}
 
 
+def _titulo_seo(item):
+    return (item.get('seo') or {}).get('titulo') or item['titulo']
+
+
+def identificacao(item, todos):
+    """Distingue anúncios com o mesmo título SEO sem inventar dados de unidade."""
+    titulo = _titulo_seo(item)
+    if not any(e.get('id') != item.get('id') and _titulo_seo(e) == titulo for e in (todos or [])):
+        return ''
+    util = item.get('areaUtil')
+    area = util or item.get('areaTotal')
+    tipo = 'útil' if util else 'total'
+    metragem = f'{area:g}'.replace('.', ',') + f' m² de área {tipo} · ' if isinstance(area, (int, float)) and area > 0 else ''
+    return metragem + f'Ref. {item["id"]}'
+
+
 def pagina(item, conf, todos=None):
     base = conf['urlPublica']
     url = f'{base}/imoveis/{item["codigo"]}/'
     seo = item.get('seo') or {}
-    titulo = f'{seo.get("titulo") or item["titulo"]} | {conf["nome"]}'
-    descricao = (seo.get('descricao') or descricao_simples(item.get('descricao')) or f'{item.get("tipo", "")} em {local(item)}').strip()[:160]
+    info = identificacao(item, todos)
+    titulo = ' | '.join(filter(None, [_titulo_seo(item), info, conf['nome']]))
+    descricao = (seo.get('descricao') or descricao_simples(item.get('descricao')) or f'{item.get("tipo", "")} em {local(item)}').strip()
+    descricao = ((info + '. ' if info else '') + descricao)[:160]
     indexar = conf['permitirIndexacao']
     fotos = item.get('imagens') or []
     og = f'\n<meta property="og:image" content="{h(base + "/" + imagem_social(fotos[0]))}">' if fotos else ''

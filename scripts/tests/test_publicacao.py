@@ -329,7 +329,7 @@ class TestPublicacao(Base):
         with mock.patch.object(validar, 'LIMITE_BYTES', total - 1):
             self.assertTrue(any('limite de 1 GB' in p for p in validar.validar(self.site, CONF)))
 
-    def test_despublicar_remove_e_troca_de_slug_sem_redirecionamento(self):
+    def test_despublicar_remove_e_troca_de_slug_com_redirecionamento(self):
         foto = webp('x')
         a = item_feed('1003', 'Casa Velha', [{'id': 'i00000000dd', 'arquivo': 'a-i00000000dd.v1.webp', 'versao': 1}])
         b = item_feed('1004', 'Some Daqui', [{'id': 'i00000000ee', 'arquivo': 'b-i00000000ee.v1.webp', 'versao': 1}])
@@ -345,8 +345,12 @@ class TestPublicacao(Base):
                 {'imovelId': '1004', 'versao': 7, 'status': 'baixado', 'imagens': [img_pend('i00000000ee', 'b', 1, foto, operacao='', publicada=1)]}]
         rel = gerador.montar([novo], pend, self.site, CONF)
         self.assertFalse((self.site / 'imoveis/some-daqui-1004').exists())
-        # Troca de slug: endereço antigo some por completo (404), sem página de redirecionamento.
-        self.assertFalse((self.site / 'imoveis/casa-velha-1003').exists())
+        antiga = self.site / 'imoveis/casa-velha-1003'
+        self.assertEqual(list(antiga.iterdir()), [antiga / 'index.html'])
+        html = (antiga / 'index.html').read_text(encoding='utf-8')
+        destino = CONF['urlPublica'] + '/imoveis/casa-reformada-1003/'
+        self.assertIn(f'http-equiv="refresh" content="0; url={destino}"', html)
+        self.assertIn(f'rel="canonical" href="{destino}"', html)
         self.assertTrue((self.site / 'imoveis/casa-reformada-1003/index.html').is_file())
         conf_1004 = [i for i in rel['confirmar']['imoveis'] if i['imovelId'] == '1004'][0]
         self.assertFalse(conf_1004['noSite'])
@@ -399,6 +403,32 @@ class TestOrquestrador(Base):
         ack = json.loads((integ / 'saida-confirmar.json').read_text())
         self.assertEqual(ack['imoveis'], [{'imovelId': '1010', 'versao': 2, 'noSite': True}])
         self.assertEqual(ack['transferidas'], 1)
+
+
+class TestEnderecosSEO(unittest.TestCase):
+    def test_trocas_sucessivas_e_baixa(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            site = Path(tmp)
+            antiga = site / 'imoveis/casa-1003/index.html'
+            antiga.parent.mkdir(parents=True)
+            antiga.write_text('original', encoding='utf-8')
+            for codigo in ('reforma-1003', 'casa-final-1003'):
+                atual = site / 'imoveis' / codigo / 'index.html'
+                atual.parent.mkdir()
+                atual.write_text('atual', encoding='utf-8')
+                gerador.limpar([{'id': '1003', 'codigo': codigo, 'imagens': []}], site, CONF)
+                for pagina in (site / 'imoveis').glob('*/index.html'):
+                    if pagina != atual:
+                        self.assertIn('/imoveis/' + codigo + '/', pagina.read_text(encoding='utf-8'))
+            gerador.limpar([], site, CONF)
+            self.assertFalse(list((site / 'imoveis').iterdir()))
+
+    def test_titulo_repetido(self):
+        import paginas
+        a = {'id': '1039', 'titulo': 'Terreno', 'areaTotal': 200}
+        b = dict(a, id='1041', areaTotal=150)
+        self.assertEqual(paginas.identificacao(a, [a]), '')
+        self.assertEqual(paginas.identificacao(a, [a, b]), '200 m² de área total · Ref. 1039')
 
 
 if __name__ == '__main__':
