@@ -1,8 +1,8 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-28T19:26:50.193849+00:00",
-  "total": 78,
+  "geradoEm": "2026-12-28T22:17:02.084765+00:00",
+  "total": 79,
   "imoveis": [
     {
       "id": "1088",
@@ -15216,6 +15216,122 @@
               "mime": "image/jpeg"
             }
           }
+        }
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Nova Santa Rita",
+          "uf": "RS",
+          "caminho": "cidades/nova-santa-rita/"
+        }
+      }
+    },
+    {
+      "id": "1089",
+      "codigo": "casa-terreno-1125-m2-nova-santa-rita-rs-1089",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/casa-terreno-1125-m2-nova-santa-rita-rs-1089/",
+      "destaque": false,
+      "tag": "",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-28T22:15:44.583Z",
+      "tipo": "Casa",
+      "condicao": "Usado",
+      "titulo": "Casa com 4 dormitórios e terreno de 1.125 m² em Nova Santa Rita",
+      "descricao": "Imoplace vende casa em **Nova Santa Rita/RS**, em terreno de **1.125 m² com 25 metros de frente**. O terreno começa a aproximadamente 45 metros da calçada, o que dá mais privacidade a quem mora ali.\n\n## A casa\nSão aproximadamente 66 m² de área construída, com **4 dormitórios** e um banheiro. A casa mede 7 x 6,50 m e conta com duas áreas abertas de cerca de 3 x 7 m cada.\n\n## O terreno\nA lateral esquerda mede 45 m e faz divisa com a Igreja Assembleia. À direita, são 40 m junto à linha férrea. As duas laterais se encontram, sem uma divisa de fundos separada.\n\n## Condições de venda\n**Não aceita financiamento.** Também não aceita troca por casa em outra cidade.\n\nAgende uma visita com a Imoplace para conhecer a casa e conferir de perto o acesso e os limites do terreno.",
+      "seo": {
+        "titulo": "Casa com 4 dormitórios à venda em Nova Santa Rita, RS",
+        "descricao": "Casa com 4 dormitórios, 1 banheiro e duas áreas abertas em terreno de 1.125 m² com 25 m de frente em Nova Santa Rita, RS. Não aceita financiamento."
+      },
+      "localizacao": {
+        "bairro": "",
+        "cidade": "Nova Santa Rita",
+        "uf": "RS",
+        "endereco": "",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 155000.0,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": false,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": 4.0,
+      "suites": null,
+      "banheiros": 1.0,
+      "vagas": null,
+      "areaTotal": 1125.0,
+      "areaUtil": null,
+      "comodidades": [],
+      "caracteristicasImovel": [],
+      "caracteristicasCondominio": [],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": false,
+        "meta": false,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G6",
+          "nome": "Casa de bairro",
+          "tipo": "Outro",
+          "titulo": ""
+        }
+      ],
+      "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/casa-terreno-1125-m2-nova-santa-rita-rs-1089/imagens/image-i2f2b9c14ef.v1.webp",
+          "legenda": "Foto 1",
+          "alt": "Casa com 4 dormitórios e terreno de 1.125 m² em Nova Santa Rita — foto 1",
+          "adaptativas": {
+            "largura": 960,
+            "altura": 433,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-terreno-1125-m2-nova-santa-rita-rs-1089/imagens/adaptativas/l540-a9c715222d555143/480.webp",
+                  "largura": 480,
+                  "altura": 216,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/casa-terreno-1125-m2-nova-santa-rita-rs-1089/imagens/adaptativas/l540-a9c715222d555143/768.webp",
+                  "largura": 768,
+                  "altura": 346,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-a9c715222d555143",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/casa-terreno-1125-m2-nova-santa-rita-rs-1089/imagens/image-i671d5ef2cd.v1.webp",
+          "legenda": "Foto 2",
+          "alt": "Casa com 4 dormitórios e terreno de 1.125 m² em Nova Santa Rita — foto 2"
         }
       ],
       "paginasLocal": {

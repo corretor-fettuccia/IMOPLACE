@@ -1,0 +1,24 @@
+{
+  "largura": 960,
+  "altura": 433,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/casa-terreno-1125-m2-nova-santa-rita-rs-1089/imagens/adaptativas/l540-a9c715222d555143/480.webp",
+        "largura": 480,
+        "altura": 216,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/casa-terreno-1125-m2-nova-santa-rita-rs-1089/imagens/adaptativas/l540-a9c715222d555143/768.webp",
+        "largura": 768,
+        "altura": 346,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-a9c715222d555143",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}
