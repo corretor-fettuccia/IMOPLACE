@@ -1,0 +1,30 @@
+{
+  "largura": 1370,
+  "altura": 689,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/residencial-harmonia-casa-nova-berto-cirio-nova-santa-rita-1090/imagens/adaptativas/l540-9cb68a982c7627f0/480.webp",
+        "largura": 480,
+        "altura": 241,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/residencial-harmonia-casa-nova-berto-cirio-nova-santa-rita-1090/imagens/adaptativas/l540-9cb68a982c7627f0/768.webp",
+        "largura": 768,
+        "altura": 386,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/residencial-harmonia-casa-nova-berto-cirio-nova-santa-rita-1090/imagens/adaptativas/l540-9cb68a982c7627f0/960.webp",
+        "largura": 960,
+        "altura": 483,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-9cb68a982c7627f0",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

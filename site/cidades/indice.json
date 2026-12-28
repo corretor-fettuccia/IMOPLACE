@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-28T22:19:01+00:00",
+  "geradoEm": "2026-12-28T22:37:57+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -110,9 +110,16 @@
     {
       "caminho": "cidades/nova-santa-rita/",
       "tipo": "cidade",
-      "imoveis": 19,
+      "imoveis": 20,
       "indexar": true,
-      "lastmod": "2026-12-28T22:17:09+00:00"
+      "lastmod": "2026-12-28T22:36:38+00:00"
+    },
+    {
+      "caminho": "cidades/nova-santa-rita/berto-cirio/",
+      "tipo": "bairro",
+      "imoveis": 1,
+      "indexar": false,
+      "lastmod": "2026-12-28T22:36:38+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/caju/",
@@ -498,6 +505,17 @@
         "nome": "Nova Santa Rita",
         "uf": "RS",
         "caminho": "cidades/nova-santa-rita/"
+      }
+    },
+    "residencial-harmonia-casa-nova-berto-cirio-nova-santa-rita-1090": {
+      "cidade": {
+        "nome": "Nova Santa Rita",
+        "uf": "RS",
+        "caminho": "cidades/nova-santa-rita/"
+      },
+      "bairro": {
+        "nome": "Berto Círio",
+        "caminho": "cidades/nova-santa-rita/berto-cirio/"
       }
     },
     "casa-terreno-1125-m2-nova-santa-rita-rs-1089": {
