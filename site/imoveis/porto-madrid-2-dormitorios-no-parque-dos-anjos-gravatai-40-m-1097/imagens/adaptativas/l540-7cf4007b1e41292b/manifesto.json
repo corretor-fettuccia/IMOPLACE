@@ -1,0 +1,18 @@
+{
+  "largura": 648,
+  "altura": 480,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/porto-madrid-2-dormitorios-no-parque-dos-anjos-gravatai-40-m-1097/imagens/adaptativas/l540-7cf4007b1e41292b/480.webp",
+        "largura": 480,
+        "altura": 356,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-7cf4007b1e41292b",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

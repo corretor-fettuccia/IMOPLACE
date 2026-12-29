@@ -1,8 +1,8 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-29T01:28:58.176241+00:00",
-  "total": 86,
+  "geradoEm": "2026-12-29T01:31:34.165394+00:00",
+  "total": 87,
   "imoveis": [
     {
       "id": "1092",
@@ -15745,6 +15745,155 @@
           "nome": "Nova Santa Rita",
           "uf": "RS",
           "caminho": "cidades/nova-santa-rita/"
+        }
+      }
+    },
+    {
+      "id": "1097",
+      "codigo": "porto-madrid-2-dormitorios-no-parque-dos-anjos-gravatai-40-m-1097",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/porto-madrid-2-dormitorios-no-parque-dos-anjos-gravatai-40-m-1097/",
+      "destaque": false,
+      "tag": "",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-29T01:29:47.457Z",
+      "tipo": "Apartamento",
+      "condicao": "Usado",
+      "titulo": "Porto Madrid | 2 dormitórios no Parque dos Anjos, Gravataí | 40 m²",
+      "descricao": "Imoplace vende apartamento de dois dormitórios no Residencial Porto Madrid, na Avenida Ely Corrêa, no Parque dos Anjos, em Gravataí. A planta de 40 m² permite usar o segundo quarto como dormitório ou organizar ali um espaço de trabalho. A unidade está pronta para morar e dispõe de uma vaga de garagem.\n\n## Detalhes do imóvel\n- 40 m² de área do apartamento\n- 2 dormitórios\n- 1 banheiro\n- 1 vaga de garagem\n\n**Valor de venda: R$ 185.000**\n\nAceita financiamento bancário, sujeito à análise de crédito e aprovação do imóvel. Fale com o Imoplace para simular a compra e agendar uma visita.",
+      "seo": {
+        "titulo": "Porto Madrid | 2 dormitórios no Parque dos Anjos, Gravataí",
+        "descricao": "Apartamento de 40 m² com 2 dormitórios e vaga em Parque dos Anjos, Gravataí, por R$ 185.000. Aceita financiamento. Fale com o Imoplace."
+      },
+      "localizacao": {
+        "bairro": "Parque dos Anjos",
+        "cidade": "Gravataí",
+        "uf": "RS",
+        "endereco": "Av. Ely Corrêa",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 185000.0,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": true,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": 2.0,
+      "suites": null,
+      "banheiros": 1.0,
+      "vagas": 1.0,
+      "areaTotal": null,
+      "areaUtil": 40.0,
+      "comodidades": [],
+      "caracteristicasImovel": [],
+      "caracteristicasCondominio": [],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": true,
+        "meta": true,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [],
+      "unidade": "",
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2027-01-06T08:00:00-03:00",
+        "narracao2": "Apartamento com dois dormitórios em Gravataí. Quer conhecer o imóvel e simular seu financiamento? Chame o Imoplace agora!"
+      },
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/porto-madrid-2-dormitorios-no-parque-dos-anjos-gravatai-40-m-1097/imagens/clipboard-ie6fca1c71b.v1.webp",
+          "legenda": "Foto 1",
+          "alt": "Porto Madrid | 2 dormitórios no Parque dos Anjos, Gravataí | 40 m² — foto 1",
+          "adaptativas": {
+            "largura": 648,
+            "altura": 480,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/porto-madrid-2-dormitorios-no-parque-dos-anjos-gravatai-40-m-1097/imagens/adaptativas/l540-0114aa8dae6ad465/480.webp",
+                  "largura": 480,
+                  "altura": 356,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-0114aa8dae6ad465",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/porto-madrid-2-dormitorios-no-parque-dos-anjos-gravatai-40-m-1097/imagens/clipboard-ie257d23624.v1.webp",
+          "legenda": "Foto 2",
+          "alt": "Porto Madrid | 2 dormitórios no Parque dos Anjos, Gravataí | 40 m² — foto 2",
+          "adaptativas": {
+            "largura": 648,
+            "altura": 480,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/porto-madrid-2-dormitorios-no-parque-dos-anjos-gravatai-40-m-1097/imagens/adaptativas/l540-7c0da74ecb93590a/480.webp",
+                  "largura": 480,
+                  "altura": 356,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-7c0da74ecb93590a",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/porto-madrid-2-dormitorios-no-parque-dos-anjos-gravatai-40-m-1097/imagens/clipboard-i161bafac53.v1.webp",
+          "legenda": "Foto 3",
+          "alt": "Porto Madrid | 2 dormitórios no Parque dos Anjos, Gravataí | 40 m² — foto 3",
+          "adaptativas": {
+            "largura": 648,
+            "altura": 480,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/porto-madrid-2-dormitorios-no-parque-dos-anjos-gravatai-40-m-1097/imagens/adaptativas/l540-7cf4007b1e41292b/480.webp",
+                  "largura": 480,
+                  "altura": 356,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-7cf4007b1e41292b",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        }
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Gravataí",
+          "uf": "RS",
+          "caminho": "cidades/gravatai/"
+        },
+        "bairro": {
+          "nome": "Parque dos Anjos",
+          "caminho": "cidades/gravatai/parque-dos-anjos/"
         }
       }
     },
