@@ -1,0 +1,18 @@
+{
+  "largura": 674,
+  "altura": 505,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/adaptativas/l540-c02eb82eb2fcdb87/480.webp",
+        "largura": 480,
+        "altura": 360,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-c02eb82eb2fcdb87",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

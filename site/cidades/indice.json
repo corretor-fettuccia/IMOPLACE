@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-29T03:05:42+00:00",
+  "geradoEm": "2026-12-29T03:14:35+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -196,7 +196,7 @@
       "tipo": "cidade",
       "imoveis": 17,
       "indexar": true,
-      "lastmod": "2026-12-29T03:05:34+00:00"
+      "lastmod": "2026-12-29T03:12:40+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/auxiliadora/",
@@ -210,7 +210,7 @@
       "tipo": "bairro",
       "imoveis": 2,
       "indexar": false,
-      "lastmod": "2026-12-29T03:05:34+00:00"
+      "lastmod": "2026-12-29T03:12:40+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/centro-historico/",

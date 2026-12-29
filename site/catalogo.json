@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-29T03:05:42.170419+00:00",
+  "geradoEm": "2026-12-29T03:14:35.136750+00:00",
   "total": 94,
   "imoveis": [
     {
@@ -16196,7 +16196,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-29T03:05:34.483Z",
+      "atualizadoEm": "2026-12-29T03:12:40.236Z",
       "tipo": "Apartamento",
       "condicao": "Na planta",
       "titulo": "Tauphick Residências | 3 suítes e 266 m² no bairro Bela Vista, Porto Alegre",
@@ -16290,6 +16290,473 @@
           "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/clipboard-ic9f20abc95.v1.webp",
           "legenda": "Foto 4",
           "alt": "Tauphick Residências | 3 suítes e 266 m² no bairro Bela Vista, Porto Alegre — foto 4"
+        },
+        {
+          "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/clipboard-ia366d6527d.v1.webp",
+          "legenda": "Foto 5",
+          "alt": "Tauphick Residências | 3 suítes e 266 m² no bairro Bela Vista, Porto Alegre — foto 5"
+        },
+        {
+          "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/clipboard-i7b3e26bb39.v1.webp",
+          "legenda": "Foto 6",
+          "alt": "Tauphick Residências | 3 suítes e 266 m² no bairro Bela Vista, Porto Alegre — foto 6"
+        },
+        {
+          "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/clipboard-i21cbb87e82.v1.webp",
+          "legenda": "Foto 7",
+          "alt": "Tauphick Residências | 3 suítes e 266 m² no bairro Bela Vista, Porto Alegre — foto 7",
+          "adaptativas": {
+            "largura": 901,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/adaptativas/l540-a4a049ae1b68b26a/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-a4a049ae1b68b26a",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/clipboard-i395344f48a.v1.webp",
+          "legenda": "Foto 8",
+          "alt": "Tauphick Residências | 3 suítes e 266 m² no bairro Bela Vista, Porto Alegre — foto 8"
+        },
+        {
+          "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/clipboard-ic2675015c6.v1.webp",
+          "legenda": "Foto 9",
+          "alt": "Tauphick Residências | 3 suítes e 266 m² no bairro Bela Vista, Porto Alegre — foto 9",
+          "adaptativas": {
+            "largura": 901,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/adaptativas/l540-16f9611ddb988adc/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-16f9611ddb988adc",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/clipboard-ic13245f512.v1.webp",
+          "legenda": "Foto 10",
+          "alt": "Tauphick Residências | 3 suítes e 266 m² no bairro Bela Vista, Porto Alegre — foto 10",
+          "adaptativas": {
+            "largura": 901,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/adaptativas/l540-38fa7a1db8400ed9/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-38fa7a1db8400ed9",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/clipboard-if1ddbec99a.v1.webp",
+          "legenda": "Foto 11",
+          "alt": "Tauphick Residências | 3 suítes e 266 m² no bairro Bela Vista, Porto Alegre — foto 11",
+          "adaptativas": {
+            "largura": 901,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/adaptativas/l540-bbcf256f06b50692/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-bbcf256f06b50692",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/clipboard-i7b318d82aa.v1.webp",
+          "legenda": "Foto 12",
+          "alt": "Tauphick Residências | 3 suítes e 266 m² no bairro Bela Vista, Porto Alegre — foto 12",
+          "adaptativas": {
+            "largura": 901,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/adaptativas/l540-6e86f3c96771a6b2/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-6e86f3c96771a6b2",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/clipboard-ifae2c16bba.v1.webp",
+          "legenda": "Foto 13",
+          "alt": "Tauphick Residências | 3 suítes e 266 m² no bairro Bela Vista, Porto Alegre — foto 13"
+        },
+        {
+          "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/clipboard-i6a882b4375.v1.webp",
+          "legenda": "Foto 14",
+          "alt": "Tauphick Residências | 3 suítes e 266 m² no bairro Bela Vista, Porto Alegre — foto 14",
+          "adaptativas": {
+            "largura": 901,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/adaptativas/l540-a0829a6e61fa916e/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-a0829a6e61fa916e",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/clipboard-if43d76f09c.v1.webp",
+          "legenda": "Foto 15",
+          "alt": "Tauphick Residências | 3 suítes e 266 m² no bairro Bela Vista, Porto Alegre — foto 15",
+          "adaptativas": {
+            "largura": 901,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/adaptativas/l540-59ceebfc252bb855/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-59ceebfc252bb855",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/clipboard-if02e52c052.v1.webp",
+          "legenda": "Foto 16",
+          "alt": "Tauphick Residências | 3 suítes e 266 m² no bairro Bela Vista, Porto Alegre — foto 16",
+          "adaptativas": {
+            "largura": 901,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/adaptativas/l540-70495da188895ede/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-70495da188895ede",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/clipboard-ibf399edca0.v1.webp",
+          "legenda": "Foto 17",
+          "alt": "Tauphick Residências | 3 suítes e 266 m² no bairro Bela Vista, Porto Alegre — foto 17",
+          "adaptativas": {
+            "largura": 901,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/adaptativas/l540-53638d5c785656f7/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-53638d5c785656f7",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/clipboard-i58b5e27d0a.v1.webp",
+          "legenda": "Foto 18",
+          "alt": "Tauphick Residências | 3 suítes e 266 m² no bairro Bela Vista, Porto Alegre — foto 18",
+          "adaptativas": {
+            "largura": 901,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/adaptativas/l540-325795ffeea3a046/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-325795ffeea3a046",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/clipboard-i6934e74649.v1.webp",
+          "legenda": "Foto 19",
+          "alt": "Tauphick Residências | 3 suítes e 266 m² no bairro Bela Vista, Porto Alegre — foto 19",
+          "adaptativas": {
+            "largura": 901,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/adaptativas/l540-03702818b3873e17/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-03702818b3873e17",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/clipboard-i0af5e621c8.v1.webp",
+          "legenda": "Foto 20",
+          "alt": "Tauphick Residências | 3 suítes e 266 m² no bairro Bela Vista, Porto Alegre — foto 20"
+        },
+        {
+          "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/clipboard-i9cc8d126a1.v1.webp",
+          "legenda": "Foto 21",
+          "alt": "Tauphick Residências | 3 suítes e 266 m² no bairro Bela Vista, Porto Alegre — foto 21",
+          "adaptativas": {
+            "largura": 901,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/adaptativas/l540-61327231256ef0da/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-61327231256ef0da",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/clipboard-i4d532d4635.v1.webp",
+          "legenda": "Foto 22",
+          "alt": "Tauphick Residências | 3 suítes e 266 m² no bairro Bela Vista, Porto Alegre — foto 22",
+          "adaptativas": {
+            "largura": 901,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/adaptativas/l540-424ea0599798bf5e/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-424ea0599798bf5e",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/clipboard-i1cc3f766bf.v1.webp",
+          "legenda": "Foto 23",
+          "alt": "Tauphick Residências | 3 suítes e 266 m² no bairro Bela Vista, Porto Alegre — foto 23",
+          "adaptativas": {
+            "largura": 901,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/adaptativas/l540-ccebcd343db2676d/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-ccebcd343db2676d",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/clipboard-i0f8519bf4a.v1.webp",
+          "legenda": "Foto 24",
+          "alt": "Tauphick Residências | 3 suítes e 266 m² no bairro Bela Vista, Porto Alegre — foto 24",
+          "adaptativas": {
+            "largura": 901,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/adaptativas/l540-90178114eadc81e6/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-90178114eadc81e6",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/clipboard-i071a01b93e.v1.webp",
+          "legenda": "Foto 25",
+          "alt": "Tauphick Residências | 3 suítes e 266 m² no bairro Bela Vista, Porto Alegre — foto 25"
+        },
+        {
+          "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/clipboard-i6d9e375505.v1.webp",
+          "legenda": "Foto 26",
+          "alt": "Tauphick Residências | 3 suítes e 266 m² no bairro Bela Vista, Porto Alegre — foto 26",
+          "adaptativas": {
+            "largura": 901,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/adaptativas/l540-65012df8c392f94a/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-65012df8c392f94a",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/clipboard-ife57ba4120.v1.webp",
+          "legenda": "Foto 27",
+          "alt": "Tauphick Residências | 3 suítes e 266 m² no bairro Bela Vista, Porto Alegre — foto 27",
+          "adaptativas": {
+            "largura": 674,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/adaptativas/l540-c02eb82eb2fcdb87/480.webp",
+                  "largura": 480,
+                  "altura": 360,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-c02eb82eb2fcdb87",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/clipboard-i1f6d85e8f9.v1.webp",
+          "legenda": "Foto 28",
+          "alt": "Tauphick Residências | 3 suítes e 266 m² no bairro Bela Vista, Porto Alegre — foto 28",
+          "adaptativas": {
+            "largura": 901,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/adaptativas/l540-d3c691d998f9a407/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-d3c691d998f9a407",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/clipboard-i1d24eec1b8.v1.webp",
+          "legenda": "Foto 29",
+          "alt": "Tauphick Residências | 3 suítes e 266 m² no bairro Bela Vista, Porto Alegre — foto 29",
+          "adaptativas": {
+            "largura": 901,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/adaptativas/l540-c2d8c835071ca9b2/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-c2d8c835071ca9b2",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
         }
       ],
       "paginasLocal": {
