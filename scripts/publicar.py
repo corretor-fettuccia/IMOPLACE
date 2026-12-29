@@ -67,7 +67,7 @@ def cmd_gerar():
 def _buscar(url, metodo='GET'):
     req = Request(url, method=metodo, headers={'User-Agent': UA, 'Cache-Control': 'no-cache'})
     with urlopen(req, timeout=30) as r:
-        return r.status, (r.read(2_000_000) if metodo == 'GET' else b'')
+        return r.status, (r.read(20_000_000) if metodo == 'GET' else b'')
 
 
 def cmd_conferir():
