@@ -1,8 +1,8 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-29T01:22:31.666729+00:00",
-  "total": 84,
+  "geradoEm": "2026-12-29T01:28:58.176241+00:00",
+  "total": 86,
   "imoveis": [
     {
       "id": "1092",
@@ -15745,6 +15745,304 @@
           "nome": "Nova Santa Rita",
           "uf": "RS",
           "caminho": "cidades/nova-santa-rita/"
+        }
+      }
+    },
+    {
+      "id": "1096",
+      "codigo": "casa-com-2-dormitorios-em-salinas-cidreira-50-m2-1096",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/casa-com-2-dormitorios-em-salinas-cidreira-50-m2-1096/",
+      "destaque": false,
+      "tag": "",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-29T01:27:26.717Z",
+      "tipo": "Casa",
+      "condicao": "Usado",
+      "titulo": "Casa com 2 dormitórios em Salinas, Cidreira | 50 m²",
+      "descricao": "Imoplace vende casa na Rua 29F, na região da Nazaré, bairro Salinas, em Cidreira. Com 50 m² e dois dormitórios, é uma opção para morar o ano inteiro ou passar a temporada no litoral gaúcho. A casa está pronta para morar e tem um banheiro e uma vaga de garagem.\n\n## Detalhes do imóvel\n- 50 m² de área construída\n- 2 dormitórios\n- 1 banheiro\n- 1 vaga de garagem\n\n**Valor de venda: R$ 185.000**\n\nAceita financiamento bancário, sujeito à análise de crédito e aprovação do imóvel. Fale com o Imoplace para simular a compra e agendar uma visita.",
+      "seo": {
+        "titulo": "Casa com 2 dormitórios em Salinas, Cidreira",
+        "descricao": "Casa de 50 m² com 2 dormitórios e vaga em Salinas, Cidreira, por R$ 185.000. Aceita financiamento. Fale com o Imoplace."
+      },
+      "localizacao": {
+        "bairro": "Salinas",
+        "cidade": "Cidreira",
+        "uf": "RS",
+        "endereco": "Rua 29F",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 185000.0,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": true,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": 2.0,
+      "suites": null,
+      "banheiros": 1.0,
+      "vagas": 1.0,
+      "areaTotal": null,
+      "areaUtil": 50.0,
+      "comodidades": [],
+      "caracteristicasImovel": [],
+      "caracteristicasCondominio": [],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": true,
+        "meta": true,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [],
+      "unidade": "",
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2027-01-07T08:00:00-03:00",
+        "narracao2": "Casa com dois dormitórios em Cidreira. Quer conhecer o imóvel e simular seu financiamento? Chame o Imoplace agora!"
+      },
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/casa-com-2-dormitorios-em-salinas-cidreira-50-m2-1096/imagens/clipboard-i47630fe31d.v1.webp",
+          "legenda": "Foto 1",
+          "alt": "Casa com 2 dormitórios em Salinas, Cidreira | 50 m² — foto 1",
+          "adaptativas": {
+            "largura": 648,
+            "altura": 480,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-com-2-dormitorios-em-salinas-cidreira-50-m2-1096/imagens/adaptativas/l540-30e174a2a34aa660/480.webp",
+                  "largura": 480,
+                  "altura": 356,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-30e174a2a34aa660",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/casa-com-2-dormitorios-em-salinas-cidreira-50-m2-1096/imagens/clipboard-i0989625ec3.v1.webp",
+          "legenda": "Foto 2",
+          "alt": "Casa com 2 dormitórios em Salinas, Cidreira | 50 m² — foto 2",
+          "adaptativas": {
+            "largura": 648,
+            "altura": 480,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-com-2-dormitorios-em-salinas-cidreira-50-m2-1096/imagens/adaptativas/l540-1ea3baa180ffbaff/480.webp",
+                  "largura": 480,
+                  "altura": 356,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-1ea3baa180ffbaff",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/casa-com-2-dormitorios-em-salinas-cidreira-50-m2-1096/imagens/clipboard-i3c41d89278.v1.webp",
+          "legenda": "Foto 3",
+          "alt": "Casa com 2 dormitórios em Salinas, Cidreira | 50 m² — foto 3",
+          "adaptativas": {
+            "largura": 648,
+            "altura": 480,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-com-2-dormitorios-em-salinas-cidreira-50-m2-1096/imagens/adaptativas/l540-de0235a8faaabec7/480.webp",
+                  "largura": 480,
+                  "altura": 356,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-de0235a8faaabec7",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        }
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Cidreira",
+          "uf": "RS",
+          "caminho": "cidades/cidreira/"
+        },
+        "bairro": {
+          "nome": "Salinas",
+          "caminho": "cidades/cidreira/salinas/"
+        }
+      }
+    },
+    {
+      "id": "1095",
+      "codigo": "casa-com-2-dormitorios-e-vaga-no-sao-luiz-gravatai-48-m2-1095",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/casa-com-2-dormitorios-e-vaga-no-sao-luiz-gravatai-48-m2-1095/",
+      "destaque": false,
+      "tag": "",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-29T01:23:54.756Z",
+      "tipo": "Casa",
+      "condicao": "Usado",
+      "titulo": "Casa com 2 dormitórios e vaga no São Luiz, Gravataí | 48 m²",
+      "descricao": "Imoplace vende casa de dois dormitórios na Rua Clementina Cambruzi, bairro São Luiz, em Gravataí. A casa 05 está pronta para morar. São 48 m², um banheiro e uma vaga de garagem. Para quem quer sair do aluguel, vale comparar o valor da entrada e das parcelas com o orçamento da família.\n\n## Detalhes do imóvel\n- 48 m² de área construída\n- 2 dormitórios\n- 1 banheiro\n- 1 vaga de garagem\n\n**Valor de venda: R$ 170.000**\n\nAceita financiamento bancário, sujeito à análise de crédito e aprovação do imóvel. Fale com o Imoplace para simular a compra e agendar uma visita.",
+      "seo": {
+        "titulo": "Casa com 2 dormitórios e vaga no São Luiz, Gravataí",
+        "descricao": "Casa de 48 m² com 2 dormitórios e vaga em São Luiz, Gravataí, por R$ 170.000. Aceita financiamento. Fale com o Imoplace."
+      },
+      "localizacao": {
+        "bairro": "São Luiz",
+        "cidade": "Gravataí",
+        "uf": "RS",
+        "endereco": "Rua Clementina Cambruzi",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 170000.0,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": true,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": 2.0,
+      "suites": null,
+      "banheiros": 1.0,
+      "vagas": 1.0,
+      "areaTotal": null,
+      "areaUtil": 48.0,
+      "comodidades": [],
+      "caracteristicasImovel": [],
+      "caracteristicasCondominio": [],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": true,
+        "meta": true,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [],
+      "unidade": "",
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2027-01-08T08:00:00-03:00",
+        "narracao2": "Casa com dois dormitórios em Gravataí. Quer conhecer o imóvel e simular seu financiamento? Chame o Imoplace agora!"
+      },
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/casa-com-2-dormitorios-e-vaga-no-sao-luiz-gravatai-48-m2-1095/imagens/clipboard-i6322dfeafd.v1.webp",
+          "legenda": "Foto 1",
+          "alt": "Casa com 2 dormitórios e vaga no São Luiz, Gravataí | 48 m² — foto 1",
+          "adaptativas": {
+            "largura": 648,
+            "altura": 480,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-com-2-dormitorios-e-vaga-no-sao-luiz-gravatai-48-m2-1095/imagens/adaptativas/l540-bff1e9deffba9cb4/480.webp",
+                  "largura": 480,
+                  "altura": 356,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-bff1e9deffba9cb4",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/casa-com-2-dormitorios-e-vaga-no-sao-luiz-gravatai-48-m2-1095/imagens/clipboard-i7ac0ee5580.v1.webp",
+          "legenda": "Foto 2",
+          "alt": "Casa com 2 dormitórios e vaga no São Luiz, Gravataí | 48 m² — foto 2",
+          "adaptativas": {
+            "largura": 648,
+            "altura": 480,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-com-2-dormitorios-e-vaga-no-sao-luiz-gravatai-48-m2-1095/imagens/adaptativas/l540-a8048d894cf3be58/480.webp",
+                  "largura": 480,
+                  "altura": 356,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-a8048d894cf3be58",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/casa-com-2-dormitorios-e-vaga-no-sao-luiz-gravatai-48-m2-1095/imagens/clipboard-id3afbb45fe.v1.webp",
+          "legenda": "Foto 3",
+          "alt": "Casa com 2 dormitórios e vaga no São Luiz, Gravataí | 48 m² — foto 3",
+          "adaptativas": {
+            "largura": 648,
+            "altura": 480,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-com-2-dormitorios-e-vaga-no-sao-luiz-gravatai-48-m2-1095/imagens/adaptativas/l540-ca9c29d72c055ae0/480.webp",
+                  "largura": 480,
+                  "altura": 356,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-ca9c29d72c055ae0",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        }
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Gravataí",
+          "uf": "RS",
+          "caminho": "cidades/gravatai/"
+        },
+        "bairro": {
+          "nome": "São Luiz",
+          "caminho": "cidades/gravatai/sao-luiz/"
         }
       }
     },

@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-29T01:22:31+00:00",
+  "geradoEm": "2026-12-29T01:28:58+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -87,6 +87,20 @@
       "lastmod": "2026-12-29T01:21:19+00:00"
     },
     {
+      "caminho": "cidades/cidreira/",
+      "tipo": "cidade",
+      "imoveis": 1,
+      "indexar": false,
+      "lastmod": "2026-12-29T01:27:26+00:00"
+    },
+    {
+      "caminho": "cidades/cidreira/salinas/",
+      "tipo": "bairro",
+      "imoveis": 1,
+      "indexar": false,
+      "lastmod": "2026-12-29T01:27:26+00:00"
+    },
+    {
       "caminho": "cidades/gramado/",
       "tipo": "cidade",
       "imoveis": 2,
@@ -106,6 +120,20 @@
       "imoveis": 1,
       "indexar": false,
       "lastmod": "2026-12-17T18:16:43+00:00"
+    },
+    {
+      "caminho": "cidades/gravatai/",
+      "tipo": "cidade",
+      "imoveis": 1,
+      "indexar": false,
+      "lastmod": "2026-12-29T01:23:54+00:00"
+    },
+    {
+      "caminho": "cidades/gravatai/sao-luiz/",
+      "tipo": "bairro",
+      "imoveis": 1,
+      "indexar": false,
+      "lastmod": "2026-12-29T01:23:54+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/",
@@ -516,6 +544,28 @@
         "nome": "Nova Santa Rita",
         "uf": "RS",
         "caminho": "cidades/nova-santa-rita/"
+      }
+    },
+    "casa-com-2-dormitorios-em-salinas-cidreira-50-m2-1096": {
+      "cidade": {
+        "nome": "Cidreira",
+        "uf": "RS",
+        "caminho": "cidades/cidreira/"
+      },
+      "bairro": {
+        "nome": "Salinas",
+        "caminho": "cidades/cidreira/salinas/"
+      }
+    },
+    "casa-com-2-dormitorios-e-vaga-no-sao-luiz-gravatai-48-m2-1095": {
+      "cidade": {
+        "nome": "Gravataí",
+        "uf": "RS",
+        "caminho": "cidades/gravatai/"
+      },
+      "bairro": {
+        "nome": "São Luiz",
+        "caminho": "cidades/gravatai/sao-luiz/"
       }
     },
     "primavera-ii-apto-303-de-2-dormitorios-em-canoas-40-m2-1094": {

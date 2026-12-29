@@ -1,0 +1,18 @@
+{
+  "largura": 648,
+  "altura": 480,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/casa-com-2-dormitorios-em-salinas-cidreira-50-m2-1096/imagens/adaptativas/l540-1ea3baa180ffbaff/480.webp",
+        "largura": 480,
+        "altura": 356,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-1ea3baa180ffbaff",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

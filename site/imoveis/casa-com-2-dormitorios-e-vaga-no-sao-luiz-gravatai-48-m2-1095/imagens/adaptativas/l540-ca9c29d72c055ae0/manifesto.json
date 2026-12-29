@@ -1,0 +1,18 @@
+{
+  "largura": 648,
+  "altura": 480,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/casa-com-2-dormitorios-e-vaga-no-sao-luiz-gravatai-48-m2-1095/imagens/adaptativas/l540-ca9c29d72c055ae0/480.webp",
+        "largura": 480,
+        "altura": 356,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-ca9c29d72c055ae0",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}
