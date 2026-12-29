@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-29T22:07:32.572824+00:00",
+  "geradoEm": "2026-12-29T22:11:29.194652+00:00",
   "total": 112,
   "imoveis": [
     {
@@ -21756,7 +21756,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-29T22:05:27.855Z",
+      "atualizadoEm": "2026-12-29T22:10:40.353Z",
       "tipo": "Studio",
       "condicao": "Na planta",
       "titulo": "Ora Studios do Cais | Studio e 24,9 m² no bairro Centro Histórico, Porto Alegre",
@@ -21862,75 +21862,9 @@
           }
         },
         {
-          "arquivo": "imoveis/ora-studios-do-cais-centro-historico-porto-alegre-410-1109/imagens/clipboard-i43600a0579.v1.webp",
-          "legenda": "Foto 2",
-          "alt": "Ora Studios do Cais | Studio e 24,9 m² no bairro Centro Histórico, Porto Alegre — foto 2"
-        },
-        {
-          "arquivo": "imoveis/ora-studios-do-cais-centro-historico-porto-alegre-410-1109/imagens/clipboard-i2f8bb06929.v1.webp",
-          "legenda": "Foto 3",
-          "alt": "Ora Studios do Cais | Studio e 24,9 m² no bairro Centro Histórico, Porto Alegre — foto 3"
-        },
-        {
-          "arquivo": "imoveis/ora-studios-do-cais-centro-historico-porto-alegre-410-1109/imagens/clipboard-ibcbfdafe76.v1.webp",
-          "legenda": "Foto 4",
-          "alt": "Ora Studios do Cais | Studio e 24,9 m² no bairro Centro Histórico, Porto Alegre — foto 4"
-        },
-        {
-          "arquivo": "imoveis/ora-studios-do-cais-centro-historico-porto-alegre-410-1109/imagens/clipboard-i12e0fdac2a.v1.webp",
-          "legenda": "Foto 5",
-          "alt": "Ora Studios do Cais | Studio e 24,9 m² no bairro Centro Histórico, Porto Alegre — foto 5",
-          "adaptativas": {
-            "largura": 901,
-            "altura": 505,
-            "formatos": {
-              "webp": [
-                {
-                  "arquivo": "imoveis/ora-studios-do-cais-centro-historico-porto-alegre-410-1109/imagens/adaptativas/l540-7fa3410ea9716bf8/480.webp",
-                  "largura": 480,
-                  "altura": 269,
-                  "mime": "image/webp"
-                }
-              ]
-            },
-            "versaoConteudo": "l540-7fa3410ea9716bf8",
-            "origem": "webp-legado-leve",
-            "incluirOriginal": true,
-            "preferido": "webp"
-          }
-        },
-        {
-          "arquivo": "imoveis/ora-studios-do-cais-centro-historico-porto-alegre-410-1109/imagens/clipboard-i60fa1a1381.v1.webp",
-          "legenda": "Foto 6",
-          "alt": "Ora Studios do Cais | Studio e 24,9 m² no bairro Centro Histórico, Porto Alegre — foto 6",
-          "adaptativas": {
-            "largura": 901,
-            "altura": 505,
-            "formatos": {
-              "webp": [
-                {
-                  "arquivo": "imoveis/ora-studios-do-cais-centro-historico-porto-alegre-410-1109/imagens/adaptativas/l540-255cf55bb2278c5a/480.webp",
-                  "largura": 480,
-                  "altura": 269,
-                  "mime": "image/webp"
-                }
-              ]
-            },
-            "versaoConteudo": "l540-255cf55bb2278c5a",
-            "origem": "webp-legado-leve",
-            "incluirOriginal": true,
-            "preferido": "webp"
-          }
-        },
-        {
-          "arquivo": "imoveis/ora-studios-do-cais-centro-historico-porto-alegre-410-1109/imagens/clipboard-i20fd4a9cdf.v1.webp",
-          "legenda": "Foto 7",
-          "alt": "Ora Studios do Cais | Studio e 24,9 m² no bairro Centro Histórico, Porto Alegre — foto 7"
-        },
-        {
           "arquivo": "imoveis/ora-studios-do-cais-centro-historico-porto-alegre-410-1109/imagens/image-ic96968c18c.v1.webp",
-          "legenda": "Foto 8",
-          "alt": "Ora Studios do Cais | Studio e 24,9 m² no bairro Centro Histórico, Porto Alegre — foto 8",
+          "legenda": "Foto 2",
+          "alt": "Ora Studios do Cais | Studio e 24,9 m² no bairro Centro Histórico, Porto Alegre — foto 2",
           "adaptativas": {
             "largura": 1672,
             "altura": 941,
@@ -21964,8 +21898,8 @@
         },
         {
           "arquivo": "imoveis/ora-studios-do-cais-centro-historico-porto-alegre-410-1109/imagens/image-i78fdbfdde7.v1.webp",
-          "legenda": "Foto 9",
-          "alt": "Ora Studios do Cais | Studio e 24,9 m² no bairro Centro Histórico, Porto Alegre — foto 9",
+          "legenda": "Foto 3",
+          "alt": "Ora Studios do Cais | Studio e 24,9 m² no bairro Centro Histórico, Porto Alegre — foto 3",
           "adaptativas": {
             "largura": 1672,
             "altura": 941,
@@ -21992,6 +21926,101 @@
               ]
             },
             "versaoConteudo": "l540-3caecb9a9d513a4e",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/ora-studios-do-cais-centro-historico-porto-alegre-410-1109/imagens/clipboard-i43600a0579.v1.webp",
+          "legenda": "Foto 4",
+          "alt": "Ora Studios do Cais | Studio e 24,9 m² no bairro Centro Histórico, Porto Alegre — foto 4"
+        },
+        {
+          "arquivo": "imoveis/ora-studios-do-cais-centro-historico-porto-alegre-410-1109/imagens/clipboard-i2f8bb06929.v1.webp",
+          "legenda": "Foto 5",
+          "alt": "Ora Studios do Cais | Studio e 24,9 m² no bairro Centro Histórico, Porto Alegre — foto 5"
+        },
+        {
+          "arquivo": "imoveis/ora-studios-do-cais-centro-historico-porto-alegre-410-1109/imagens/clipboard-ibcbfdafe76.v1.webp",
+          "legenda": "Foto 6",
+          "alt": "Ora Studios do Cais | Studio e 24,9 m² no bairro Centro Histórico, Porto Alegre — foto 6"
+        },
+        {
+          "arquivo": "imoveis/ora-studios-do-cais-centro-historico-porto-alegre-410-1109/imagens/clipboard-i12e0fdac2a.v1.webp",
+          "legenda": "Foto 7",
+          "alt": "Ora Studios do Cais | Studio e 24,9 m² no bairro Centro Histórico, Porto Alegre — foto 7",
+          "adaptativas": {
+            "largura": 901,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/ora-studios-do-cais-centro-historico-porto-alegre-410-1109/imagens/adaptativas/l540-7fa3410ea9716bf8/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-7fa3410ea9716bf8",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/ora-studios-do-cais-centro-historico-porto-alegre-410-1109/imagens/clipboard-i60fa1a1381.v1.webp",
+          "legenda": "Foto 8",
+          "alt": "Ora Studios do Cais | Studio e 24,9 m² no bairro Centro Histórico, Porto Alegre — foto 8",
+          "adaptativas": {
+            "largura": 901,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/ora-studios-do-cais-centro-historico-porto-alegre-410-1109/imagens/adaptativas/l540-255cf55bb2278c5a/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-255cf55bb2278c5a",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/ora-studios-do-cais-centro-historico-porto-alegre-410-1109/imagens/clipboard-i20fd4a9cdf.v1.webp",
+          "legenda": "Foto 9",
+          "alt": "Ora Studios do Cais | Studio e 24,9 m² no bairro Centro Histórico, Porto Alegre — foto 9"
+        },
+        {
+          "arquivo": "imoveis/ora-studios-do-cais-centro-historico-porto-alegre-410-1109/imagens/image-i814761067f.v1.webp",
+          "legenda": "Foto 10",
+          "alt": "Ora Studios do Cais | Studio e 24,9 m² no bairro Centro Histórico, Porto Alegre — foto 10",
+          "adaptativas": {
+            "largura": 1024,
+            "altura": 576,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/ora-studios-do-cais-centro-historico-porto-alegre-410-1109/imagens/adaptativas/l540-314d8e9799d8c85b/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/ora-studios-do-cais-centro-historico-porto-alegre-410-1109/imagens/adaptativas/l540-314d8e9799d8c85b/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-314d8e9799d8c85b",
             "origem": "webp-legado-leve",
             "incluirOriginal": true,
             "preferido": "webp"
