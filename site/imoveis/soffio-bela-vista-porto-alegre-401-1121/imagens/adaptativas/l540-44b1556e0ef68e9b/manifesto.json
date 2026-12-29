@@ -1,0 +1,18 @@
+{
+  "largura": 897,
+  "altura": 505,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/soffio-bela-vista-porto-alegre-401-1121/imagens/adaptativas/l540-44b1556e0ef68e9b/480.webp",
+        "largura": 480,
+        "altura": 270,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-44b1556e0ef68e9b",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

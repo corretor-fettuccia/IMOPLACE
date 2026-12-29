@@ -1,0 +1,24 @@
+{
+  "largura": 1098,
+  "altura": 274,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/soffio-bela-vista-porto-alegre-401-1121/imagens/adaptativas/l540-5178714bb1f8931a/480.webp",
+        "largura": 480,
+        "altura": 120,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/soffio-bela-vista-porto-alegre-401-1121/imagens/adaptativas/l540-5178714bb1f8931a/768.webp",
+        "largura": 768,
+        "altura": 192,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-5178714bb1f8931a",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}
