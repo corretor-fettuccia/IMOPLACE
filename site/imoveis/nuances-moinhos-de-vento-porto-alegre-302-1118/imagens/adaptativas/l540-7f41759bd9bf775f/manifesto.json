@@ -1,0 +1,24 @@
+{
+  "largura": 1014,
+  "altura": 505,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/nuances-moinhos-de-vento-porto-alegre-302-1118/imagens/adaptativas/l540-7f41759bd9bf775f/480.webp",
+        "largura": 480,
+        "altura": 239,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/nuances-moinhos-de-vento-porto-alegre-302-1118/imagens/adaptativas/l540-7f41759bd9bf775f/768.webp",
+        "largura": 768,
+        "altura": 382,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-7f41759bd9bf775f",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

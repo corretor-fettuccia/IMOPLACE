@@ -1,0 +1,18 @@
+{
+  "largura": 901,
+  "altura": 505,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/casa-gardel-bela-vista-porto-alegre-402-1119/imagens/adaptativas/l540-e0b6af17266af995/480.webp",
+        "largura": 480,
+        "altura": 269,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-e0b6af17266af995",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

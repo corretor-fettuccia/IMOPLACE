@@ -1,0 +1,18 @@
+{
+  "largura": 901,
+  "altura": 505,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/nuances-moinhos-de-vento-porto-alegre-302-1118/imagens/adaptativas/l540-045c2ade5f6879d5/480.webp",
+        "largura": 480,
+        "altura": 269,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-045c2ade5f6879d5",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

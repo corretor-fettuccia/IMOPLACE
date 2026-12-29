@@ -1,0 +1,18 @@
+{
+  "largura": 758,
+  "altura": 505,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/espirito-santo-bela-vista-porto-alegre-502-1120/imagens/adaptativas/l540-9e8726db791beda6/480.webp",
+        "largura": 480,
+        "altura": 320,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-9e8726db791beda6",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-29T19:35:15+00:00",
+  "geradoEm": "2026-12-29T19:39:30+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -194,7 +194,7 @@
     {
       "caminho": "cidades/porto-alegre/",
       "tipo": "cidade",
-      "imoveis": 20,
+      "imoveis": 23,
       "indexar": true,
       "lastmod": "2026-12-29T19:34:47+00:00"
     },
@@ -208,9 +208,9 @@
     {
       "caminho": "cidades/porto-alegre/bela-vista/",
       "tipo": "bairro",
-      "imoveis": 3,
+      "imoveis": 5,
       "indexar": true,
-      "lastmod": "2026-12-29T19:29:52+00:00"
+      "lastmod": "2026-12-29T19:32:04+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/centro-historico/",
@@ -243,7 +243,7 @@
     {
       "caminho": "cidades/porto-alegre/moinhos-de-vento/",
       "tipo": "bairro",
-      "imoveis": 1,
+      "imoveis": 2,
       "indexar": false,
       "lastmod": "2026-12-29T19:34:47+00:00"
     },
@@ -623,6 +623,39 @@
       "bairro": {
         "nome": "Bela Vista",
         "caminho": "cidades/porto-alegre/bela-vista/"
+      }
+    },
+    "espirito-santo-bela-vista-porto-alegre-502-1120": {
+      "cidade": {
+        "nome": "Porto Alegre",
+        "uf": "RS",
+        "caminho": "cidades/porto-alegre/"
+      },
+      "bairro": {
+        "nome": "Bela Vista",
+        "caminho": "cidades/porto-alegre/bela-vista/"
+      }
+    },
+    "casa-gardel-bela-vista-porto-alegre-402-1119": {
+      "cidade": {
+        "nome": "Porto Alegre",
+        "uf": "RS",
+        "caminho": "cidades/porto-alegre/"
+      },
+      "bairro": {
+        "nome": "Bela Vista",
+        "caminho": "cidades/porto-alegre/bela-vista/"
+      }
+    },
+    "nuances-moinhos-de-vento-porto-alegre-302-1118": {
+      "cidade": {
+        "nome": "Porto Alegre",
+        "uf": "RS",
+        "caminho": "cidades/porto-alegre/"
+      },
+      "bairro": {
+        "nome": "Moinhos de Vento",
+        "caminho": "cidades/porto-alegre/moinhos-de-vento/"
       }
     },
     "barao-428-moinhos-de-vento-porto-alegre-302-1117": {
