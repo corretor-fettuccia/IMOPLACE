@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-29T23:15:24+00:00",
+  "geradoEm": "2026-12-29T23:21:07+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -147,7 +147,7 @@
       "tipo": "cidade",
       "imoveis": 23,
       "indexar": true,
-      "lastmod": "2026-12-29T18:19:46+00:00"
+      "lastmod": "2026-12-29T23:20:04+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/berto-cirio/",
@@ -168,7 +168,7 @@
       "tipo": "bairro",
       "imoveis": 7,
       "indexar": true,
-      "lastmod": "2026-12-29T13:55:36+00:00"
+      "lastmod": "2026-12-29T23:20:04+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/sanga-funda/",
