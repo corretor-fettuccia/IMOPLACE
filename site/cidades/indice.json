@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-29T22:32:52+00:00",
+  "geradoEm": "2026-12-29T22:35:20+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -196,7 +196,7 @@
       "tipo": "cidade",
       "imoveis": 34,
       "indexar": true,
-      "lastmod": "2026-12-29T22:32:39+00:00"
+      "lastmod": "2026-12-29T22:33:07+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/auxiliadora/",
@@ -217,7 +217,7 @@
       "tipo": "bairro",
       "imoveis": 2,
       "indexar": false,
-      "lastmod": "2026-12-29T22:32:39+00:00"
+      "lastmod": "2026-12-29T22:33:07+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/jardim-botanico/",
@@ -340,6 +340,17 @@
     }
   ],
   "links": {
+    "ora-studios-do-cais-centro-historico-porto-alegre-410-1109": {
+      "cidade": {
+        "nome": "Porto Alegre",
+        "uf": "RS",
+        "caminho": "cidades/porto-alegre/"
+      },
+      "bairro": {
+        "nome": "Centro Histórico",
+        "caminho": "cidades/porto-alegre/centro-historico/"
+      }
+    },
     "casa-cromo-residencial-jardins-nova-santa-rita-1092": {
       "cidade": {
         "nome": "Nova Santa Rita",
@@ -729,17 +740,6 @@
       "bairro": {
         "nome": "Rio Branco",
         "caminho": "cidades/porto-alegre/rio-branco/"
-      }
-    },
-    "ora-studios-do-cais-centro-historico-porto-alegre-410-1109": {
-      "cidade": {
-        "nome": "Porto Alegre",
-        "uf": "RS",
-        "caminho": "cidades/porto-alegre/"
-      },
-      "bairro": {
-        "nome": "Centro Histórico",
-        "caminho": "cidades/porto-alegre/centro-historico/"
       }
     },
     "malmo-petropolis-porto-alegre-302-1108": {
