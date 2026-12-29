@@ -1,0 +1,18 @@
+{
+  "largura": 648,
+  "altura": 480,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/casa-na-rua-boto-rosa-com-2-dormitorios-em-tramandai-60-m2-1100/imagens/adaptativas/l540-4a27c1d53a1d9f53/480.webp",
+        "largura": 480,
+        "altura": 356,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-4a27c1d53a1d9f53",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

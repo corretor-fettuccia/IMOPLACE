@@ -1,8 +1,8 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-29T01:37:07.133955+00:00",
-  "total": 89,
+  "geradoEm": "2026-12-29T01:39:52.175542+00:00",
+  "total": 90,
   "imoveis": [
     {
       "id": "1092",
@@ -15745,6 +15745,159 @@
           "nome": "Nova Santa Rita",
           "uf": "RS",
           "caminho": "cidades/nova-santa-rita/"
+        }
+      }
+    },
+    {
+      "id": "1100",
+      "codigo": "casa-na-rua-boto-rosa-com-2-dormitorios-em-tramandai-60-m2-1100",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/casa-na-rua-boto-rosa-com-2-dormitorios-em-tramandai-60-m2-1100/",
+      "destaque": false,
+      "tag": "",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-29T01:38:40.172Z",
+      "tipo": "Casa",
+      "condicao": "Usado",
+      "titulo": "Casa na Rua Boto Rosa com 2 dormitórios em Tramandaí | 60 m²",
+      "descricao": "Imoplace vende casa pronta para morar na Rua Boto Rosa, na Aldeia da Lagoa, em Tramandaí. O terreno mede 6 m de frente por 25 m de profundidade. Nos 60 m² de construção, a planta reúne dois dormitórios, sala, cozinha, banheiro e área de serviço. Há uma vaga de garagem.\n\n## Detalhes do imóvel\n- 60 m² de área construída\n- 2 dormitórios\n- 1 banheiro\n- 1 vaga de garagem\n- Terreno de 150 m²\n\n**Valor de venda: R$ 200.000**\n\nAceita financiamento bancário, sujeito à análise de crédito e aprovação do imóvel. Fale com o Imoplace para simular a compra e agendar uma visita.",
+      "seo": {
+        "titulo": "Casa na Rua Boto Rosa com 2 dormitórios em Tramandaí",
+        "descricao": "Casa de 60 m² com 2 dormitórios e vaga em Aldeia da Lagoa, Tramandaí, por R$ 200.000. Aceita financiamento. Fale com o Imoplace."
+      },
+      "localizacao": {
+        "bairro": "Aldeia da Lagoa",
+        "cidade": "Tramandaí",
+        "uf": "RS",
+        "endereco": "Rua Boto Rosa",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 200000.0,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": true,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": 2.0,
+      "suites": null,
+      "banheiros": 1.0,
+      "vagas": 1.0,
+      "areaTotal": 150.0,
+      "areaUtil": 60.0,
+      "comodidades": [],
+      "caracteristicasImovel": [
+        "Sala",
+        "Cozinha",
+        "Área de serviço"
+      ],
+      "caracteristicasCondominio": [],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": true,
+        "meta": true,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [],
+      "unidade": "",
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2027-01-03T08:00:00-03:00",
+        "narracao2": "Casa com dois dormitórios em Tramandaí. Quer conhecer o imóvel e simular seu financiamento? Chame o Imoplace agora!"
+      },
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/casa-na-rua-boto-rosa-com-2-dormitorios-em-tramandai-60-m2-1100/imagens/clipboard-i01c0ee8790.v1.webp",
+          "legenda": "Foto 1",
+          "alt": "Casa na Rua Boto Rosa com 2 dormitórios em Tramandaí | 60 m² — foto 1",
+          "adaptativas": {
+            "largura": 648,
+            "altura": 480,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-na-rua-boto-rosa-com-2-dormitorios-em-tramandai-60-m2-1100/imagens/adaptativas/l540-d7b828fcba33f940/480.webp",
+                  "largura": 480,
+                  "altura": 356,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-d7b828fcba33f940",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/casa-na-rua-boto-rosa-com-2-dormitorios-em-tramandai-60-m2-1100/imagens/clipboard-i610e3bfb02.v1.webp",
+          "legenda": "Foto 2",
+          "alt": "Casa na Rua Boto Rosa com 2 dormitórios em Tramandaí | 60 m² — foto 2",
+          "adaptativas": {
+            "largura": 648,
+            "altura": 480,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-na-rua-boto-rosa-com-2-dormitorios-em-tramandai-60-m2-1100/imagens/adaptativas/l540-4a27c1d53a1d9f53/480.webp",
+                  "largura": 480,
+                  "altura": 356,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-4a27c1d53a1d9f53",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/casa-na-rua-boto-rosa-com-2-dormitorios-em-tramandai-60-m2-1100/imagens/clipboard-i2fa81ba123.v1.webp",
+          "legenda": "Foto 3",
+          "alt": "Casa na Rua Boto Rosa com 2 dormitórios em Tramandaí | 60 m² — foto 3",
+          "adaptativas": {
+            "largura": 648,
+            "altura": 480,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-na-rua-boto-rosa-com-2-dormitorios-em-tramandai-60-m2-1100/imagens/adaptativas/l540-b8be5f07ca09f752/480.webp",
+                  "largura": 480,
+                  "altura": 356,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-b8be5f07ca09f752",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        }
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Tramandaí",
+          "uf": "RS",
+          "caminho": "cidades/tramandai/"
+        },
+        "bairro": {
+          "nome": "Aldeia da Lagoa",
+          "caminho": "cidades/tramandai/aldeia-da-lagoa/"
         }
       }
     },
