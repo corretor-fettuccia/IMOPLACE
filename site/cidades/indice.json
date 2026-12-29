@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-29T23:05:48+00:00",
+  "geradoEm": "2026-12-29T23:08:38+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -196,7 +196,7 @@
       "tipo": "cidade",
       "imoveis": 35,
       "indexar": true,
-      "lastmod": "2026-12-29T23:04:18+00:00"
+      "lastmod": "2026-12-29T23:06:33+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/auxiliadora/",
@@ -245,7 +245,7 @@
       "tipo": "bairro",
       "imoveis": 4,
       "indexar": false,
-      "lastmod": "2026-12-29T23:04:18+00:00"
+      "lastmod": "2026-12-29T23:06:33+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/mont-serrat/",

@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-29T23:05:48.600535+00:00",
+  "geradoEm": "2026-12-29T23:08:38.281637+00:00",
   "total": 113,
   "imoveis": [
     {
@@ -13,7 +13,7 @@
       "destaque": true,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-29T23:04:18.659Z",
+      "atualizadoEm": "2026-12-29T23:06:33.906Z",
       "tipo": "Studio",
       "condicao": "Novo",
       "titulo": "Moinhos Park | Studio e 32,1 m² no bairro Moinhos de Vento, Porto Alegre",
@@ -83,7 +83,7 @@
       "video": {
         "gerar": true,
         "quando": "agendado",
-        "agendadoEm": "2027-01-22T08:00:00-03:00",
+        "agendadoEm": "2026-12-28T20:30:00-03:00",
         "narracao2": "últimas unidades! Studio novo com vista privilegiada para o Parcão, pronto e com vaga de garagem no Moinhos de Vento. Morar ou investir: qual seria a sua jogada?"
       },
       "midias": [],
