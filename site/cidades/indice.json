@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-29T13:56:59+00:00",
+  "geradoEm": "2026-12-29T17:04:52+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -145,9 +145,9 @@
     {
       "caminho": "cidades/nova-santa-rita/",
       "tipo": "cidade",
-      "imoveis": 22,
+      "imoveis": 23,
       "indexar": true,
-      "lastmod": "2026-12-29T13:55:36+00:00"
+      "lastmod": "2026-12-29T17:03:30+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/berto-cirio/",
@@ -159,9 +159,9 @@
     {
       "caminho": "cidades/nova-santa-rita/caju/",
       "tipo": "bairro",
-      "imoveis": 4,
+      "imoveis": 5,
       "indexar": true,
-      "lastmod": "2026-12-24T19:25:30+00:00"
+      "lastmod": "2026-12-29T17:03:30+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/centro/",
@@ -583,6 +583,17 @@
         "nome": "Nova Santa Rita",
         "uf": "RS",
         "caminho": "cidades/nova-santa-rita/"
+      }
+    },
+    "casa-2-dormitorios-com-suite-vaga-coberta-1123": {
+      "cidade": {
+        "nome": "Nova Santa Rita",
+        "uf": "RS",
+        "caminho": "cidades/nova-santa-rita/"
+      },
+      "bairro": {
+        "nome": "Caju",
+        "caminho": "cidades/nova-santa-rita/caju/"
       }
     },
     "tauphick-residencias-bela-vista-porto-alegre-301t01-1122": {

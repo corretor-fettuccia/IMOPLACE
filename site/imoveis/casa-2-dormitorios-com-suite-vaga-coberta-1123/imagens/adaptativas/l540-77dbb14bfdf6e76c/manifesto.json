@@ -1,0 +1,24 @@
+{
+  "largura": 1086,
+  "altura": 1448,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/casa-2-dormitorios-com-suite-vaga-coberta-1123/imagens/adaptativas/l540-77dbb14bfdf6e76c/480.webp",
+        "largura": 480,
+        "altura": 640,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/casa-2-dormitorios-com-suite-vaga-coberta-1123/imagens/adaptativas/l540-77dbb14bfdf6e76c/768.webp",
+        "largura": 768,
+        "altura": 1024,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-77dbb14bfdf6e76c",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}
