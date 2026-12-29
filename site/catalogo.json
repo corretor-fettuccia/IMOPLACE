@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-29T22:11:29.194652+00:00",
+  "geradoEm": "2026-12-29T22:19:04.255263+00:00",
   "total": 112,
   "imoveis": [
     {
@@ -21756,7 +21756,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-29T22:10:40.353Z",
+      "atualizadoEm": "2026-12-29T22:17:37.112Z",
       "tipo": "Studio",
       "condicao": "Na planta",
       "titulo": "Ora Studios do Cais | Studio e 24,9 m² no bairro Centro Histórico, Porto Alegre",
@@ -22021,6 +22021,41 @@
               ]
             },
             "versaoConteudo": "l540-314d8e9799d8c85b",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/ora-studios-do-cais-centro-historico-porto-alegre-410-1109/imagens/image-i6748012718.v1.webp",
+          "legenda": "Foto 11",
+          "alt": "Ora Studios do Cais | Studio e 24,9 m² no bairro Centro Histórico, Porto Alegre — foto 11",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/ora-studios-do-cais-centro-historico-porto-alegre-410-1109/imagens/adaptativas/l540-f0379dd6e4d754d8/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/ora-studios-do-cais-centro-historico-porto-alegre-410-1109/imagens/adaptativas/l540-f0379dd6e4d754d8/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/ora-studios-do-cais-centro-historico-porto-alegre-410-1109/imagens/adaptativas/l540-f0379dd6e4d754d8/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-f0379dd6e4d754d8",
             "origem": "webp-legado-leve",
             "incluirOriginal": true,
             "preferido": "webp"
