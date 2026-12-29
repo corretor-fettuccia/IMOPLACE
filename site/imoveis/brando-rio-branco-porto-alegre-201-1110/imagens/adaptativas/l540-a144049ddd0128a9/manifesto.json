@@ -1,0 +1,18 @@
+{
+  "largura": 674,
+  "altura": 505,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/adaptativas/l540-a144049ddd0128a9/480.webp",
+        "largura": 480,
+        "altura": 360,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-a144049ddd0128a9",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

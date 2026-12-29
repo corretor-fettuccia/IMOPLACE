@@ -1,8 +1,8 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-29T20:07:40.198395+00:00",
-  "total": 110,
+  "geradoEm": "2026-12-29T22:01:27.055668+00:00",
+  "total": 112,
   "imoveis": [
     {
       "id": "1092",
@@ -21186,6 +21186,728 @@
         "bairro": {
           "nome": "Rio Branco",
           "caminho": "cidades/porto-alegre/rio-branco/"
+        }
+      }
+    },
+    {
+      "id": "1110",
+      "codigo": "brando-rio-branco-porto-alegre-201-1110",
+      "categoria": "lancamento",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/brando-rio-branco-porto-alegre-201-1110/",
+      "destaque": false,
+      "tag": "",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-29T21:59:34.890Z",
+      "tipo": "Apartamento",
+      "condicao": "Na planta",
+      "titulo": "Brando | 3 suítes e 130,6 m² no bairro Rio Branco, Porto Alegre",
+      "descricao": "Imoplace vende apartamento de 130,6 m² privativos no Brando, na Rua Vítor Meireles, 167, bairro Rio Branco, em Porto Alegre.\n\nAs três suítes dão privacidade a quem divide o apartamento. O condomínio tem brinquedoteca, academia e um espaço gourmet para reunir os amigos.\n\n## Detalhes da unidade\n- 3 dormitórios, sendo 3 suítes\n- 2 vagas de garagem\n- Lançamento\n\n**Valor de referência: R$ 1.849.000**\n\nConsulte o Imoplace para confirmar a disponibilidade, receber a planta e conhecer as condições de pagamento desta unidade.",
+      "seo": {
+        "titulo": "Brando | 130,6 m² em Rio Branco, Porto Alegre",
+        "descricao": "Brando em Rio Branco, Porto Alegre. Apartamento de 130,6 m² com 2 vagas por R$ 1.849.000. Consulte a planta com o Imoplace."
+      },
+      "localizacao": {
+        "bairro": "Rio Branco",
+        "cidade": "Porto Alegre",
+        "uf": "RS",
+        "endereco": "Rua Vítor Meireles, 167",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 1849000.0,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": true,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": 3.0,
+      "suites": 3.0,
+      "banheiros": 4.0,
+      "vagas": 2.0,
+      "areaTotal": null,
+      "areaUtil": 130.6,
+      "comodidades": [],
+      "caracteristicasImovel": [],
+      "caracteristicasCondominio": [
+        "Elevador social",
+        "Espaço gourmet",
+        "Piscina adulto",
+        "Portaria",
+        "Segurança",
+        "Academia",
+        "Brinquedoteca",
+        "Delivery",
+        "Depósito",
+        "Adega"
+      ],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": true,
+        "meta": true,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G19",
+          "nome": "Apartamento na planta",
+          "tipo": "Condomínio",
+          "titulo": ""
+        }
+      ],
+      "unidade": "",
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2027-01-16T08:00:00-03:00",
+        "narracao2": "Adega, espaço gourmet e três suítes em um lançamento no Rio Branco. Quem você convidaria para o primeiro jantar?"
+      },
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/clipboard-i0e02cee4cd.v1.webp",
+          "legenda": "Foto 1",
+          "alt": "Brando | 3 suítes e 130,6 m² no bairro Rio Branco, Porto Alegre — foto 1"
+        },
+        {
+          "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/clipboard-i44a4bb3881.v1.webp",
+          "legenda": "Foto 2",
+          "alt": "Brando | 3 suítes e 130,6 m² no bairro Rio Branco, Porto Alegre — foto 2",
+          "adaptativas": {
+            "largura": 1014,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/adaptativas/l540-4859118cee36a940/480.webp",
+                  "largura": 480,
+                  "altura": 239,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/adaptativas/l540-4859118cee36a940/768.webp",
+                  "largura": 768,
+                  "altura": 382,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-4859118cee36a940",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/clipboard-ia8a0782799.v1.webp",
+          "legenda": "Foto 3",
+          "alt": "Brando | 3 suítes e 130,6 m² no bairro Rio Branco, Porto Alegre — foto 3",
+          "adaptativas": {
+            "largura": 1014,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/adaptativas/l540-16b324ee66a57a68/480.webp",
+                  "largura": 480,
+                  "altura": 239,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/adaptativas/l540-16b324ee66a57a68/768.webp",
+                  "largura": 768,
+                  "altura": 382,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-16b324ee66a57a68",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/clipboard-ic3645cb940.v1.webp",
+          "legenda": "Foto 4",
+          "alt": "Brando | 3 suítes e 130,6 m² no bairro Rio Branco, Porto Alegre — foto 4"
+        },
+        {
+          "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/clipboard-ic4d26a7c19.v1.webp",
+          "legenda": "Foto 5",
+          "alt": "Brando | 3 suítes e 130,6 m² no bairro Rio Branco, Porto Alegre — foto 5"
+        },
+        {
+          "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/clipboard-i319a365da7.v1.webp",
+          "legenda": "Foto 6",
+          "alt": "Brando | 3 suítes e 130,6 m² no bairro Rio Branco, Porto Alegre — foto 6",
+          "adaptativas": {
+            "largura": 1014,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/adaptativas/l540-857a5e490b2bcf24/480.webp",
+                  "largura": 480,
+                  "altura": 239,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/adaptativas/l540-857a5e490b2bcf24/768.webp",
+                  "largura": 768,
+                  "altura": 382,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-857a5e490b2bcf24",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/clipboard-i221fec1cb4.v1.webp",
+          "legenda": "Foto 7",
+          "alt": "Brando | 3 suítes e 130,6 m² no bairro Rio Branco, Porto Alegre — foto 7",
+          "adaptativas": {
+            "largura": 673,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/adaptativas/l540-a2549565b064e18c/480.webp",
+                  "largura": 480,
+                  "altura": 360,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-a2549565b064e18c",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/clipboard-i714783ba31.v1.webp",
+          "legenda": "Foto 8",
+          "alt": "Brando | 3 suítes e 130,6 m² no bairro Rio Branco, Porto Alegre — foto 8",
+          "adaptativas": {
+            "largura": 1098,
+            "altura": 390,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/adaptativas/l540-92289b63ed785f2b/480.webp",
+                  "largura": 480,
+                  "altura": 170,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/adaptativas/l540-92289b63ed785f2b/768.webp",
+                  "largura": 768,
+                  "altura": 273,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-92289b63ed785f2b",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/clipboard-ia3175bae21.v1.webp",
+          "legenda": "Foto 9",
+          "alt": "Brando | 3 suítes e 130,6 m² no bairro Rio Branco, Porto Alegre — foto 9",
+          "adaptativas": {
+            "largura": 674,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/adaptativas/l540-e505bfcf003d84ed/480.webp",
+                  "largura": 480,
+                  "altura": 360,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-e505bfcf003d84ed",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/clipboard-i2c91e5a7e4.v1.webp",
+          "legenda": "Foto 10",
+          "alt": "Brando | 3 suítes e 130,6 m² no bairro Rio Branco, Porto Alegre — foto 10",
+          "adaptativas": {
+            "largura": 674,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/adaptativas/l540-a144049ddd0128a9/480.webp",
+                  "largura": 480,
+                  "altura": 360,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-a144049ddd0128a9",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/clipboard-ifde3c204f3.v1.webp",
+          "legenda": "Foto 11",
+          "alt": "Brando | 3 suítes e 130,6 m² no bairro Rio Branco, Porto Alegre — foto 11",
+          "adaptativas": {
+            "largura": 674,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/adaptativas/l540-adf6530175a659eb/480.webp",
+                  "largura": 480,
+                  "altura": 360,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-adf6530175a659eb",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/clipboard-ic04c233c01.v1.webp",
+          "legenda": "Foto 12",
+          "alt": "Brando | 3 suítes e 130,6 m² no bairro Rio Branco, Porto Alegre — foto 12",
+          "adaptativas": {
+            "largura": 674,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/adaptativas/l540-c2601b86fc6d2a69/480.webp",
+                  "largura": 480,
+                  "altura": 360,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-c2601b86fc6d2a69",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/clipboard-ibc538e2ad0.v1.webp",
+          "legenda": "Foto 13",
+          "alt": "Brando | 3 suítes e 130,6 m² no bairro Rio Branco, Porto Alegre — foto 13",
+          "adaptativas": {
+            "largura": 674,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/adaptativas/l540-901a65bbe9a250d0/480.webp",
+                  "largura": 480,
+                  "altura": 360,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-901a65bbe9a250d0",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/clipboard-i236188bc4b.v1.webp",
+          "legenda": "Foto 14",
+          "alt": "Brando | 3 suítes e 130,6 m² no bairro Rio Branco, Porto Alegre — foto 14",
+          "adaptativas": {
+            "largura": 674,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/adaptativas/l540-aea1a5e71a7d40c9/480.webp",
+                  "largura": 480,
+                  "altura": 360,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-aea1a5e71a7d40c9",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/clipboard-i8d54b77846.v1.webp",
+          "legenda": "Foto 15",
+          "alt": "Brando | 3 suítes e 130,6 m² no bairro Rio Branco, Porto Alegre — foto 15",
+          "adaptativas": {
+            "largura": 1098,
+            "altura": 465,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/adaptativas/l540-9e72b09cb7d75813/480.webp",
+                  "largura": 480,
+                  "altura": 203,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/adaptativas/l540-9e72b09cb7d75813/768.webp",
+                  "largura": 768,
+                  "altura": 325,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-9e72b09cb7d75813",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/clipboard-i6ac8e6f8db.v1.webp",
+          "legenda": "Foto 16",
+          "alt": "Brando | 3 suítes e 130,6 m² no bairro Rio Branco, Porto Alegre — foto 16",
+          "adaptativas": {
+            "largura": 1014,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/adaptativas/l540-05918063404e3e8f/480.webp",
+                  "largura": 480,
+                  "altura": 239,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/adaptativas/l540-05918063404e3e8f/768.webp",
+                  "largura": 768,
+                  "altura": 382,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-05918063404e3e8f",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/clipboard-i9bdf3d907d.v1.webp",
+          "legenda": "Foto 17",
+          "alt": "Brando | 3 suítes e 130,6 m² no bairro Rio Branco, Porto Alegre — foto 17",
+          "adaptativas": {
+            "largura": 1098,
+            "altura": 465,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/adaptativas/l540-2022ffc774270ee9/480.webp",
+                  "largura": 480,
+                  "altura": 203,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/adaptativas/l540-2022ffc774270ee9/768.webp",
+                  "largura": 768,
+                  "altura": 325,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-2022ffc774270ee9",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/clipboard-i502cc422bf.v1.webp",
+          "legenda": "Foto 18",
+          "alt": "Brando | 3 suítes e 130,6 m² no bairro Rio Branco, Porto Alegre — foto 18",
+          "adaptativas": {
+            "largura": 674,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/adaptativas/l540-ef1836b94325215f/480.webp",
+                  "largura": 480,
+                  "altura": 360,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-ef1836b94325215f",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/clipboard-i9bdfe60829.v1.webp",
+          "legenda": "Foto 19",
+          "alt": "Brando | 3 suítes e 130,6 m² no bairro Rio Branco, Porto Alegre — foto 19",
+          "adaptativas": {
+            "largura": 1014,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/adaptativas/l540-08e4da451a41f20e/480.webp",
+                  "largura": 480,
+                  "altura": 239,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/adaptativas/l540-08e4da451a41f20e/768.webp",
+                  "largura": 768,
+                  "altura": 382,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-08e4da451a41f20e",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/clipboard-i810515be6b.v1.webp",
+          "legenda": "Foto 20",
+          "alt": "Brando | 3 suítes e 130,6 m² no bairro Rio Branco, Porto Alegre — foto 20",
+          "adaptativas": {
+            "largura": 1014,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/adaptativas/l540-7c13efaa2e0f0ce7/480.webp",
+                  "largura": 480,
+                  "altura": 239,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/adaptativas/l540-7c13efaa2e0f0ce7/768.webp",
+                  "largura": 768,
+                  "altura": 382,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-7c13efaa2e0f0ce7",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        }
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Porto Alegre",
+          "uf": "RS",
+          "caminho": "cidades/porto-alegre/"
+        },
+        "bairro": {
+          "nome": "Rio Branco",
+          "caminho": "cidades/porto-alegre/rio-branco/"
+        }
+      }
+    },
+    {
+      "id": "1109",
+      "codigo": "ora-studios-do-cais-centro-historico-porto-alegre-410-1109",
+      "categoria": "lancamento",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/ora-studios-do-cais-centro-historico-porto-alegre-410-1109/",
+      "destaque": false,
+      "tag": "",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-29T22:01:03.427Z",
+      "tipo": "Studio",
+      "condicao": "Na planta",
+      "titulo": "Ora Studios do Cais | Studio e 24,9 m² no bairro Centro Histórico, Porto Alegre",
+      "descricao": "Imoplace vende studio de 24,9 m² privativos no Ora Studios do Cais, na Rua Siqueira Campos, 853, bairro Centro Histórico, em Porto Alegre.\n\nO coworking permite manter a mesa de trabalho fora do espaço de descanso. No mesmo endereço, os moradores têm academia, lounge e piscina.\n\n## Detalhes da unidade\n- Studio\n- Sem vaga de garagem\n- Em construção\n\n**Valor de referência: R$ 305.676**\n\nConsulte o Imoplace para confirmar a disponibilidade, receber a planta e conhecer as condições de pagamento desta unidade.",
+      "seo": {
+        "titulo": "Ora Studios do Cais | 24,9 m² em Centro Histórico",
+        "descricao": "Ora Studios do Cais em Centro Histórico, Porto Alegre. Studio de 24,9 m² por R$ 305.676. Consulte a planta com o Imoplace."
+      },
+      "localizacao": {
+        "bairro": "Centro Histórico",
+        "cidade": "Porto Alegre",
+        "uf": "RS",
+        "endereco": "Rua Siqueira Campos, 853",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 305676.0,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": true,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": 1.0,
+      "suites": 0.0,
+      "banheiros": 1.0,
+      "vagas": 0.0,
+      "areaTotal": null,
+      "areaUtil": 24.9,
+      "comodidades": [],
+      "caracteristicasImovel": [],
+      "caracteristicasCondominio": [
+        "Elevador social",
+        "Lounge",
+        "Piscina adulto",
+        "Portaria",
+        "Segurança",
+        "Academia",
+        "Coworking",
+        "Espaço gourmet",
+        "Hall com pé direito triplo",
+        "Lavanderia"
+      ],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": true,
+        "meta": true,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G19",
+          "nome": "Apartamento na planta",
+          "tipo": "Condomínio",
+          "titulo": ""
+        }
+      ],
+      "unidade": "",
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2027-01-15T08:00:00-03:00",
+        "narracao2": "Um studio no Centro Histórico, com piscina, academia e coworking no mesmo endereço. Você moraria aqui ou colocaria para render?"
+      },
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/ora-studios-do-cais-centro-historico-porto-alegre-410-1109/imagens/clipboard-i43600a0579.v1.webp",
+          "legenda": "Foto 1",
+          "alt": "Ora Studios do Cais | Studio e 24,9 m² no bairro Centro Histórico, Porto Alegre — foto 1"
+        },
+        {
+          "arquivo": "imoveis/ora-studios-do-cais-centro-historico-porto-alegre-410-1109/imagens/clipboard-i2f8bb06929.v1.webp",
+          "legenda": "Foto 2",
+          "alt": "Ora Studios do Cais | Studio e 24,9 m² no bairro Centro Histórico, Porto Alegre — foto 2"
+        },
+        {
+          "arquivo": "imoveis/ora-studios-do-cais-centro-historico-porto-alegre-410-1109/imagens/clipboard-ibcbfdafe76.v1.webp",
+          "legenda": "Foto 3",
+          "alt": "Ora Studios do Cais | Studio e 24,9 m² no bairro Centro Histórico, Porto Alegre — foto 3"
+        },
+        {
+          "arquivo": "imoveis/ora-studios-do-cais-centro-historico-porto-alegre-410-1109/imagens/clipboard-i12e0fdac2a.v1.webp",
+          "legenda": "Foto 4",
+          "alt": "Ora Studios do Cais | Studio e 24,9 m² no bairro Centro Histórico, Porto Alegre — foto 4",
+          "adaptativas": {
+            "largura": 901,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/ora-studios-do-cais-centro-historico-porto-alegre-410-1109/imagens/adaptativas/l540-7fa3410ea9716bf8/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-7fa3410ea9716bf8",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/ora-studios-do-cais-centro-historico-porto-alegre-410-1109/imagens/clipboard-i60fa1a1381.v1.webp",
+          "legenda": "Foto 5",
+          "alt": "Ora Studios do Cais | Studio e 24,9 m² no bairro Centro Histórico, Porto Alegre — foto 5",
+          "adaptativas": {
+            "largura": 901,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/ora-studios-do-cais-centro-historico-porto-alegre-410-1109/imagens/adaptativas/l540-255cf55bb2278c5a/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-255cf55bb2278c5a",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/ora-studios-do-cais-centro-historico-porto-alegre-410-1109/imagens/clipboard-i20fd4a9cdf.v1.webp",
+          "legenda": "Foto 6",
+          "alt": "Ora Studios do Cais | Studio e 24,9 m² no bairro Centro Histórico, Porto Alegre — foto 6"
+        }
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Porto Alegre",
+          "uf": "RS",
+          "caminho": "cidades/porto-alegre/"
+        },
+        "bairro": {
+          "nome": "Centro Histórico",
+          "caminho": "cidades/porto-alegre/centro-historico/"
         }
       }
     },

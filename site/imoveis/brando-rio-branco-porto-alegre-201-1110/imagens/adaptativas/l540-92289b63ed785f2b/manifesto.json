@@ -1,0 +1,24 @@
+{
+  "largura": 1098,
+  "altura": 390,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/adaptativas/l540-92289b63ed785f2b/480.webp",
+        "largura": 480,
+        "altura": 170,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/brando-rio-branco-porto-alegre-201-1110/imagens/adaptativas/l540-92289b63ed785f2b/768.webp",
+        "largura": 768,
+        "altura": 273,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-92289b63ed785f2b",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

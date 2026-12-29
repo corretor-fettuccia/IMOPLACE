@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-29T20:07:40+00:00",
+  "geradoEm": "2026-12-29T22:01:27+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -194,9 +194,9 @@
     {
       "caminho": "cidades/porto-alegre/",
       "tipo": "cidade",
-      "imoveis": 32,
+      "imoveis": 34,
       "indexar": true,
-      "lastmod": "2026-12-29T20:03:32+00:00"
+      "lastmod": "2026-12-29T22:01:03+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/auxiliadora/",
@@ -215,9 +215,9 @@
     {
       "caminho": "cidades/porto-alegre/centro-historico/",
       "tipo": "bairro",
-      "imoveis": 1,
+      "imoveis": 2,
       "indexar": false,
-      "lastmod": "2026-12-24T19:19:16+00:00"
+      "lastmod": "2026-12-29T22:01:03+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/jardim-botanico/",
@@ -271,9 +271,9 @@
     {
       "caminho": "cidades/porto-alegre/rio-branco/",
       "tipo": "bairro",
-      "imoveis": 2,
+      "imoveis": 3,
       "indexar": false,
-      "lastmod": "2026-12-29T20:03:29+00:00"
+      "lastmod": "2026-12-29T21:59:34+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/santana/",
@@ -718,6 +718,28 @@
       "bairro": {
         "nome": "Rio Branco",
         "caminho": "cidades/porto-alegre/rio-branco/"
+      }
+    },
+    "brando-rio-branco-porto-alegre-201-1110": {
+      "cidade": {
+        "nome": "Porto Alegre",
+        "uf": "RS",
+        "caminho": "cidades/porto-alegre/"
+      },
+      "bairro": {
+        "nome": "Rio Branco",
+        "caminho": "cidades/porto-alegre/rio-branco/"
+      }
+    },
+    "ora-studios-do-cais-centro-historico-porto-alegre-410-1109": {
+      "cidade": {
+        "nome": "Porto Alegre",
+        "uf": "RS",
+        "caminho": "cidades/porto-alegre/"
+      },
+      "bairro": {
+        "nome": "Centro Histórico",
+        "caminho": "cidades/porto-alegre/centro-historico/"
       }
     },
     "malmo-petropolis-porto-alegre-302-1108": {
