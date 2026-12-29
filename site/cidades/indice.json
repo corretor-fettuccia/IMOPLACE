@@ -1,13 +1,13 @@
 {
-  "geradoEm": "2026-12-29T01:18:52+00:00",
+  "geradoEm": "2026-12-29T01:22:31+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
       "caminho": "cidades/canoas/",
       "tipo": "cidade",
-      "imoveis": 40,
+      "imoveis": 41,
       "indexar": true,
-      "lastmod": "2026-12-29T01:17:52+00:00"
+      "lastmod": "2026-12-29T01:21:19+00:00"
     },
     {
       "caminho": "cidades/canoas/centro/",
@@ -82,9 +82,9 @@
     {
       "caminho": "cidades/canoas/rio-branco/",
       "tipo": "bairro",
-      "imoveis": 2,
-      "indexar": false,
-      "lastmod": "2026-12-29T01:17:52+00:00"
+      "imoveis": 3,
+      "indexar": true,
+      "lastmod": "2026-12-29T01:21:19+00:00"
     },
     {
       "caminho": "cidades/gramado/",
@@ -516,6 +516,17 @@
         "nome": "Nova Santa Rita",
         "uf": "RS",
         "caminho": "cidades/nova-santa-rita/"
+      }
+    },
+    "primavera-ii-apto-303-de-2-dormitorios-em-canoas-40-m2-1094": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Rio Branco",
+        "caminho": "cidades/canoas/rio-branco/"
       }
     },
     "primavera-ii-apto-101-de-2-dormitorios-em-canoas-40-m2-1093": {

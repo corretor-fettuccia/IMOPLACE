@@ -1,8 +1,8 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-29T01:18:52.270844+00:00",
-  "total": 83,
+  "geradoEm": "2026-12-29T01:22:31.666729+00:00",
+  "total": 84,
   "imoveis": [
     {
       "id": "1092",
@@ -15745,6 +15745,155 @@
           "nome": "Nova Santa Rita",
           "uf": "RS",
           "caminho": "cidades/nova-santa-rita/"
+        }
+      }
+    },
+    {
+      "id": "1094",
+      "codigo": "primavera-ii-apto-303-de-2-dormitorios-em-canoas-40-m2-1094",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/primavera-ii-apto-303-de-2-dormitorios-em-canoas-40-m2-1094/",
+      "destaque": false,
+      "tag": "",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-29T01:21:19.374Z",
+      "tipo": "Apartamento",
+      "condicao": "Usado",
+      "titulo": "Primavera II | Apto 303 de 2 dormitórios em Canoas | 40 m²",
+      "descricao": "Imoplace vende o apartamento 303 do bloco 8 no Condomínio Primavera II, no bairro Rio Branco, em Canoas. São 40 m² com dois dormitórios, banheiro e uma vaga de garagem. A unidade está pronta para morar na Rua Machadinho. O segundo dormitório também pode servir de escritório para quem trabalha em casa.\n\n## Detalhes do imóvel\n- 40 m² de área do apartamento\n- 2 dormitórios\n- 1 banheiro\n- 1 vaga de garagem\n\n**Valor de venda: R$ 150.000**\n\nAceita financiamento bancário, sujeito à análise de crédito e aprovação do imóvel. Fale com o Imoplace para simular a compra e agendar uma visita.",
+      "seo": {
+        "titulo": "Primavera II | Apto 303 de 2 dormitórios em Canoas",
+        "descricao": "Apartamento de 40 m² com 2 dormitórios e vaga em Rio Branco, Canoas, por R$ 150.000. Aceita financiamento. Fale com o Imoplace."
+      },
+      "localizacao": {
+        "bairro": "Rio Branco",
+        "cidade": "Canoas",
+        "uf": "RS",
+        "endereco": "Rua Machadinho",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 150000.0,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": true,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": 2.0,
+      "suites": null,
+      "banheiros": 1.0,
+      "vagas": 1.0,
+      "areaTotal": null,
+      "areaUtil": 40.0,
+      "comodidades": [],
+      "caracteristicasImovel": [],
+      "caracteristicasCondominio": [],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": true,
+        "meta": true,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [],
+      "unidade": "",
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2027-01-09T08:00:00-03:00",
+        "narracao2": "Apartamento com dois dormitórios em Canoas. Quer conhecer o imóvel e simular seu financiamento? Chame o Imoplace agora!"
+      },
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/primavera-ii-apto-303-de-2-dormitorios-em-canoas-40-m2-1094/imagens/clipboard-i56da3fe3cf.v1.webp",
+          "legenda": "Foto 1",
+          "alt": "Primavera II | Apto 303 de 2 dormitórios em Canoas | 40 m² — foto 1",
+          "adaptativas": {
+            "largura": 648,
+            "altura": 480,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/primavera-ii-apto-303-de-2-dormitorios-em-canoas-40-m2-1094/imagens/adaptativas/l540-22f39b7cbcd2c36b/480.webp",
+                  "largura": 480,
+                  "altura": 356,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-22f39b7cbcd2c36b",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/primavera-ii-apto-303-de-2-dormitorios-em-canoas-40-m2-1094/imagens/clipboard-i9a36b57960.v1.webp",
+          "legenda": "Foto 2",
+          "alt": "Primavera II | Apto 303 de 2 dormitórios em Canoas | 40 m² — foto 2",
+          "adaptativas": {
+            "largura": 648,
+            "altura": 480,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/primavera-ii-apto-303-de-2-dormitorios-em-canoas-40-m2-1094/imagens/adaptativas/l540-1ce67f724933fe22/480.webp",
+                  "largura": 480,
+                  "altura": 356,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-1ce67f724933fe22",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/primavera-ii-apto-303-de-2-dormitorios-em-canoas-40-m2-1094/imagens/clipboard-i1add6e9a4c.v1.webp",
+          "legenda": "Foto 3",
+          "alt": "Primavera II | Apto 303 de 2 dormitórios em Canoas | 40 m² — foto 3",
+          "adaptativas": {
+            "largura": 648,
+            "altura": 480,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/primavera-ii-apto-303-de-2-dormitorios-em-canoas-40-m2-1094/imagens/adaptativas/l540-af6c519368839324/480.webp",
+                  "largura": 480,
+                  "altura": 356,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-af6c519368839324",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        }
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        },
+        "bairro": {
+          "nome": "Rio Branco",
+          "caminho": "cidades/canoas/rio-branco/"
         }
       }
     },
