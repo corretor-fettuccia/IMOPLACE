@@ -24,11 +24,11 @@
       "seoTitulo": "Inteligência artificial e o futuro do corretor de imóveis",
       "seoDescricao": "Uma reflexão de Roberto Fettuccia sobre atendimento imobiliário, inteligência artificial e o tempo que resta para os corretores se adaptarem.",
       "publicadoEm": "2026-12-29T23:46:19.354Z",
-      "atualizadoEm": "2026-12-29T23:46:19.354Z",
-      "versao": 1,
+      "atualizadoEm": "2026-12-29T23:49:35.603Z",
+      "versao": 2,
       "video": {
-        "gerar": false,
-        "quando": "",
+        "gerar": true,
+        "quando": "agora",
         "agendadoEm": ""
       }
     },
