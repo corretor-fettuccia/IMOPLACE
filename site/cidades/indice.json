@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-29T01:34:46+00:00",
+  "geradoEm": "2026-12-29T01:37:07+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -299,9 +299,16 @@
     {
       "caminho": "cidades/tramandai/",
       "tipo": "cidade",
+      "imoveis": 2,
+      "indexar": false,
+      "lastmod": "2026-12-29T01:35:45+00:00"
+    },
+    {
+      "caminho": "cidades/tramandai/aldeia-da-lagoa/",
+      "tipo": "bairro",
       "imoveis": 1,
       "indexar": false,
-      "lastmod": "2026-12-17T18:15:53+00:00"
+      "lastmod": "2026-12-29T01:35:45+00:00"
     },
     {
       "caminho": "cidades/tramandai/centro/",
@@ -558,6 +565,17 @@
         "nome": "Nova Santa Rita",
         "uf": "RS",
         "caminho": "cidades/nova-santa-rita/"
+      }
+    },
+    "casa-na-rua-boto-verde-com-2-dormitorios-em-tramandai-60-m2-1099": {
+      "cidade": {
+        "nome": "Tramandaí",
+        "uf": "RS",
+        "caminho": "cidades/tramandai/"
+      },
+      "bairro": {
+        "nome": "Aldeia da Lagoa",
+        "caminho": "cidades/tramandai/aldeia-da-lagoa/"
       }
     },
     "porto-la-paz-2-dormitorios-no-morro-santana-porto-alegre-40-1098": {
