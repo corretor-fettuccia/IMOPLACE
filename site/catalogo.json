@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-29T19:39:30.046465+00:00",
+  "geradoEm": "2026-12-29T20:00:12.970156+00:00",
   "total": 101,
   "imoveis": [
     {
@@ -17616,7 +17616,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-29T19:31:04.919Z",
+      "atualizadoEm": "2026-12-29T19:58:39.753Z",
       "tipo": "Apartamento",
       "condicao": "Novo",
       "titulo": "Espírito Santo | 2 dormitórios e 69,4 m² no bairro Bela Vista, Porto Alegre",
@@ -17685,7 +17685,7 @@
         "gerar": true,
         "quando": "agendado",
         "agendadoEm": "2027-01-26T08:00:00-03:00",
-        "narracao2": "Novo, pronto para morar, com suíte e vaga na Bela Vista. Por que esperar a obra dos outros terminar?"
+        "narracao2": "Novo, pronto para morar, com suíte e vaga na Bela Vista. Por que esperar a obra dos outros terminar? Venha conhecer."
       },
       "midias": [],
       "links_externos": [],
