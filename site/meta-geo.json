@@ -31,6 +31,14 @@
     -30.036127,
     -51.181398
   ],
+  "Avenida Guaporé, 50, Porto Alegre, RS, Brasil": [
+    -30.036127,
+    -51.181398
+  ],
+  "Avenida Palmeira, 295, Porto Alegre, RS, Brasil": [
+    -30.036001,
+    -51.183525
+  ],
   "Avenida Passo do Caí, Nova Santa Rita, RS, Brasil": null,
   "Avenida Santos Ferreira, 4200 - Bairro Estância Velha, Canoas-RS, Canoas, RS, Brasil": null,
   "Bela Vista, Porto Alegre, RS, Brasil": [
@@ -121,6 +129,14 @@
     -51.145556
   ],
   "Rua Amilton da Silva Amorim, 1850, Nova Santa Rita, RS, Brasil": null,
+  "Rua Amélia Teles, 257, Porto Alegre, RS, Brasil": [
+    -30.04151,
+    -51.190834
+  ],
+  "Rua Amélia Teles, 305, Porto Alegre, RS, Brasil": [
+    -30.04151,
+    -51.190834
+  ],
   "Rua Arthur Bernardes - Niterói, Canoas/RS, Canoas, RS, Brasil": null,
   "Rua Bartolomeu Dias, Canoas, RS, Brasil": [
     -29.93108,
@@ -146,6 +162,10 @@
   ],
   "Rua Camboatás, 465, bairro Igara, Canoas – RS., Canoas, RS, Brasil": null,
   "Rua Carazinho, 577 - Bela Vista, Porto Alegre/RS, Porto Alegre, RS, Brasil": null,
+  "Rua Carazinho, 577, Porto Alegre, RS, Brasil": [
+    -30.039762,
+    -51.183961
+  ],
   "Rua Carlos Gardel, 210, Porto Alegre, RS, Brasil": [
     -30.034042,
     -51.187499
@@ -168,6 +188,10 @@
     -51.195891
   ],
   "Rua Coronel Lafayette Cruz - Estância Velha, Canoas/RS, Canoas, RS, Brasil": null,
+  "Rua Coronel Paulino Teixeira, 190, Porto Alegre, RS, Brasil": [
+    -30.03546,
+    -51.203111
+  ],
   "Rua Dario Totta, 215 - Teresópolis, Porto Alegre/RS, Porto Alegre, RS, Brasil": [
     -30.081402,
     -51.213804
@@ -189,6 +213,10 @@
     -30.033373,
     -51.228298
   ],
+  "Rua General Caldwell, 775, Porto Alegre, RS, Brasil": [
+    -30.051188,
+    -51.219962
+  ],
   "Rua General Rondon, 165 - Tristeza, Porto Alegre/RS, Porto Alegre, RS, Brasil": [
     -30.104417,
     -51.250987
@@ -208,6 +236,10 @@
   "Rua Manoel Silveira, Nova Santa Rita, RS, Brasil": [
     -29.847291,
     -51.284134
+  ],
+  "Rua Marquês do Herval, 650, Porto Alegre, RS, Brasil": [
+    -30.02122,
+    -51.198559
   ],
   "Rua Miguel Couto, 197 - Menino Deus, Porto Alegre/RS, Porto Alegre, RS, Brasil": [
     -30.064776,
@@ -242,6 +274,10 @@
   "Rua Vasco da Gama, 263 - Centro, Canoas - RS, Canoas, RS, Brasil": [
     -29.916412,
     -51.18793
+  ],
+  "Rua Vasco da Gama, 879, Porto Alegre, RS, Brasil": [
+    -30.03187,
+    -51.20848
   ],
   "Rua Venâncio Aires, niterói, Canoas-RS, Canoas, RS, Brasil": [
     -29.951187,

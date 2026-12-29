@@ -1,0 +1,24 @@
+{
+  "largura": 1053,
+  "altura": 800,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/young-577-petropolis-porto-alegre-304-1104/imagens/adaptativas/l540-2e4d93b4f2fb3360/480.webp",
+        "largura": 480,
+        "altura": 365,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/young-577-petropolis-porto-alegre-304-1104/imagens/adaptativas/l540-2e4d93b4f2fb3360/768.webp",
+        "largura": 768,
+        "altura": 583,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-2e4d93b4f2fb3360",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

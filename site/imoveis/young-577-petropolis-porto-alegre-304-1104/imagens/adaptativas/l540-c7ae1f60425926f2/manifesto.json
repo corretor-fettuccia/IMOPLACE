@@ -1,0 +1,18 @@
+{
+  "largura": 776,
+  "altura": 716,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/young-577-petropolis-porto-alegre-304-1104/imagens/adaptativas/l540-c7ae1f60425926f2/480.webp",
+        "largura": 480,
+        "altura": 443,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-c7ae1f60425926f2",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

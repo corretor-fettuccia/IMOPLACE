@@ -1,0 +1,18 @@
+{
+  "largura": 758,
+  "altura": 505,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/the-park-inspired-by-dror-rio-branco-porto-alegre-601-tc-1112/imagens/adaptativas/l540-2eec3f6e9a3692e3/480.webp",
+        "largura": 480,
+        "altura": 320,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-2eec3f6e9a3692e3",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

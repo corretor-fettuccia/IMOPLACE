@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-29T20:00:12+00:00",
+  "geradoEm": "2026-12-29T20:07:40+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -194,9 +194,9 @@
     {
       "caminho": "cidades/porto-alegre/",
       "tipo": "cidade",
-      "imoveis": 23,
+      "imoveis": 32,
       "indexar": true,
-      "lastmod": "2026-12-29T19:58:39+00:00"
+      "lastmod": "2026-12-29T20:03:32+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/auxiliadora/",
@@ -236,16 +236,16 @@
     {
       "caminho": "cidades/porto-alegre/menino-deus/",
       "tipo": "bairro",
-      "imoveis": 2,
-      "indexar": false,
-      "lastmod": "2026-12-24T19:20:02+00:00"
+      "imoveis": 3,
+      "indexar": true,
+      "lastmod": "2026-12-29T20:03:32+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/moinhos-de-vento/",
       "tipo": "bairro",
-      "imoveis": 2,
+      "imoveis": 3,
       "indexar": false,
-      "lastmod": "2026-12-29T19:34:47+00:00"
+      "lastmod": "2026-12-29T20:03:26+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/mont-serrat/",
@@ -264,9 +264,16 @@
     {
       "caminho": "cidades/porto-alegre/petropolis/",
       "tipo": "bairro",
-      "imoveis": 3,
+      "imoveis": 8,
       "indexar": true,
-      "lastmod": "2026-12-29T12:21:10+00:00"
+      "lastmod": "2026-12-29T20:03:19+00:00"
+    },
+    {
+      "caminho": "cidades/porto-alegre/rio-branco/",
+      "tipo": "bairro",
+      "imoveis": 2,
+      "indexar": false,
+      "lastmod": "2026-12-29T20:03:29+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/santana/",
@@ -667,6 +674,105 @@
       "bairro": {
         "nome": "Moinhos de Vento",
         "caminho": "cidades/porto-alegre/moinhos-de-vento/"
+      }
+    },
+    "marques-650-moinhos-de-vento-porto-alegre-503-1115": {
+      "cidade": {
+        "nome": "Porto Alegre",
+        "uf": "RS",
+        "caminho": "cidades/porto-alegre/"
+      },
+      "bairro": {
+        "nome": "Moinhos de Vento",
+        "caminho": "cidades/porto-alegre/moinhos-de-vento/"
+      }
+    },
+    "nino-775-menino-deus-porto-alegre-302-1114": {
+      "cidade": {
+        "nome": "Porto Alegre",
+        "uf": "RS",
+        "caminho": "cidades/porto-alegre/"
+      },
+      "bairro": {
+        "nome": "Menino Deus",
+        "caminho": "cidades/porto-alegre/menino-deus/"
+      }
+    },
+    "the-park-inspired-by-dror-rio-branco-porto-alegre-601-tc-1112": {
+      "cidade": {
+        "nome": "Porto Alegre",
+        "uf": "RS",
+        "caminho": "cidades/porto-alegre/"
+      },
+      "bairro": {
+        "nome": "Rio Branco",
+        "caminho": "cidades/porto-alegre/rio-branco/"
+      }
+    },
+    "gama-879-rio-branco-porto-alegre-201-1111": {
+      "cidade": {
+        "nome": "Porto Alegre",
+        "uf": "RS",
+        "caminho": "cidades/porto-alegre/"
+      },
+      "bairro": {
+        "nome": "Rio Branco",
+        "caminho": "cidades/porto-alegre/rio-branco/"
+      }
+    },
+    "malmo-petropolis-porto-alegre-302-1108": {
+      "cidade": {
+        "nome": "Porto Alegre",
+        "uf": "RS",
+        "caminho": "cidades/porto-alegre/"
+      },
+      "bairro": {
+        "nome": "Petrópolis",
+        "caminho": "cidades/porto-alegre/petropolis/"
+      }
+    },
+    "jardim-amelia-petropolis-porto-alegre-302-1107": {
+      "cidade": {
+        "nome": "Porto Alegre",
+        "uf": "RS",
+        "caminho": "cidades/porto-alegre/"
+      },
+      "bairro": {
+        "nome": "Petrópolis",
+        "caminho": "cidades/porto-alegre/petropolis/"
+      }
+    },
+    "unik-green-residences-petropolis-porto-alegre-401-1106": {
+      "cidade": {
+        "nome": "Porto Alegre",
+        "uf": "RS",
+        "caminho": "cidades/porto-alegre/"
+      },
+      "bairro": {
+        "nome": "Petrópolis",
+        "caminho": "cidades/porto-alegre/petropolis/"
+      }
+    },
+    "icaro-petropolis-porto-alegre-303-1105": {
+      "cidade": {
+        "nome": "Porto Alegre",
+        "uf": "RS",
+        "caminho": "cidades/porto-alegre/"
+      },
+      "bairro": {
+        "nome": "Petrópolis",
+        "caminho": "cidades/porto-alegre/petropolis/"
+      }
+    },
+    "young-577-petropolis-porto-alegre-304-1104": {
+      "cidade": {
+        "nome": "Porto Alegre",
+        "uf": "RS",
+        "caminho": "cidades/porto-alegre/"
+      },
+      "bairro": {
+        "nome": "Petrópolis",
+        "caminho": "cidades/porto-alegre/petropolis/"
       }
     },
     "casa-guapore-petropolis-porto-alegre-902-1103": {

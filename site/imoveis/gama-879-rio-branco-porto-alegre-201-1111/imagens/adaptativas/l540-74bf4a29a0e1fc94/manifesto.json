@@ -1,0 +1,24 @@
+{
+  "largura": 1098,
+  "altura": 462,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/gama-879-rio-branco-porto-alegre-201-1111/imagens/adaptativas/l540-74bf4a29a0e1fc94/480.webp",
+        "largura": 480,
+        "altura": 202,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/gama-879-rio-branco-porto-alegre-201-1111/imagens/adaptativas/l540-74bf4a29a0e1fc94/768.webp",
+        "largura": 768,
+        "altura": 323,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-74bf4a29a0e1fc94",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

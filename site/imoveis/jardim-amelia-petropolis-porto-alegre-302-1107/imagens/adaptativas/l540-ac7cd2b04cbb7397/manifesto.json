@@ -1,0 +1,18 @@
+{
+  "largura": 708,
+  "altura": 470,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/jardim-amelia-petropolis-porto-alegre-302-1107/imagens/adaptativas/l540-ac7cd2b04cbb7397/480.webp",
+        "largura": 480,
+        "altura": 319,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-ac7cd2b04cbb7397",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

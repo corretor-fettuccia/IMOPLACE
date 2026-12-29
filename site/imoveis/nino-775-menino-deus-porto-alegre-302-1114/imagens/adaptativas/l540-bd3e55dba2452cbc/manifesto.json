@@ -1,0 +1,24 @@
+{
+  "largura": 1098,
+  "altura": 462,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/nino-775-menino-deus-porto-alegre-302-1114/imagens/adaptativas/l540-bd3e55dba2452cbc/480.webp",
+        "largura": 480,
+        "altura": 202,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/nino-775-menino-deus-porto-alegre-302-1114/imagens/adaptativas/l540-bd3e55dba2452cbc/768.webp",
+        "largura": 768,
+        "altura": 323,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-bd3e55dba2452cbc",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}
