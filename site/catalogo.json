@@ -1,9 +1,531 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-28T23:43:18.082299+00:00",
-  "total": 81,
+  "geradoEm": "2026-12-29T00:01:52.168543+00:00",
+  "total": 82,
   "imoveis": [
+    {
+      "id": "1092",
+      "codigo": "casa-cromo-residencial-jardins-nova-santa-rita-1092",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/",
+      "destaque": true,
+      "tag": "",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-29T00:00:37.248Z",
+      "tipo": "Casa",
+      "condicao": "Novo",
+      "titulo": "Casa Cromo | 2 dormitórios com suíte e pátio no Residencial Jardins, Nova Santa Rita",
+      "descricao": "Imoplace vende **casa térrea nova com 2 dormitórios, sendo 1 suíte**, no Residencial Jardins, no Centro de Nova Santa Rita/RS. A Casa Cromo fica de frente para a Avenida Passo do Caí e tem **69,34 m² de área construída**, uma vaga de garagem e pátio privativo nos fundos.\n\nA sala de estar e a cozinha formam um ambiente integrado. A bancada já está instalada e o piso em porcelanato se estende por toda a casa. Na área íntima, além do banheiro da suíte, há um banheiro social.\n\n## Qual é a diferença entre as duas casas?\nAs duas têm a mesma área construída. O que muda é o tamanho do terreno privativo.\n\n- **Casa 01** — 183,32 m² de terreno\n- **Casa 02** — 190,86 m² de terreno\n\nO pátio plano nos fundos deixa espaço para planejar um jardim, uma área gourmet ou uma piscina, conforme o projeto.\n\n## Acabamentos e infraestrutura\n- Construção em alvenaria com platibanda e iluminação decorativa na fachada\n- Esperas para ar-condicionado split\n- Preparação para água quente nos chuveiros\n- Uma vaga de garagem por casa\n\n## Localização\nO Residencial Jardins fica em uma parte alta do Centro, com acesso à BR-386. Nas proximidades estão o Parque Municipal Olmiro Brandão, a Policlínica Municipal, escolas, creches, supermercados e pontos de ônibus.\n\nFale com a Imoplace para consultar a disponibilidade de cada casa e agendar uma visita. Aproveite para comparar os dois pátios e escolher o que melhor atende aos seus planos.",
+      "seo": {
+        "titulo": "Casa Cromo com suíte Residencial Jardins | Nova Santa Rita",
+        "descricao": "Casa térrea de 69,34 m² com 2 dormitórios, 1 suíte, pátio privativo e vaga no Centro de Nova Santa Rita. R$ 439 mil no Residencial Jardins."
+      },
+      "localizacao": {
+        "bairro": "Centro",
+        "cidade": "Nova Santa Rita",
+        "uf": "RS",
+        "endereco": "Avenida Passo do Caí",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 439000.0,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": true,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": 2.0,
+      "suites": 1.0,
+      "banheiros": 2.0,
+      "vagas": 1.0,
+      "areaTotal": null,
+      "areaUtil": null,
+      "comodidades": [],
+      "caracteristicasImovel": [
+        "Pátio privativo",
+        "Sala e cozinha integradas",
+        "Bancada na cozinha",
+        "Porcelanato",
+        "Espera para split",
+        "Espera para água quente nos chuveiros",
+        "Iluminação de fachada"
+      ],
+      "caracteristicasCondominio": [],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": true,
+        "meta": true,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G6",
+          "nome": "Casa de bairro",
+          "tipo": "Outro",
+          "titulo": ""
+        },
+        {
+          "id": "G21",
+          "nome": "Residencial Jardins",
+          "tipo": "Loteamento",
+          "titulo": "Residencial Jardins | Nova Santa Rita"
+        }
+      ],
+      "unidade": "Casa Cromo | 2 dormitórios com suíte",
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2026-12-31T08:00:00-03:00",
+        "narracao2": "Aproveite agora esta oportunidade e agende agora sua visita."
+      },
+      "midias": [
+        {
+          "tipo": "iframe",
+          "url": "https://www.google.com/maps/embed?pb=!4v1798501953646!6m8!1m7!1sFsrHCsvEJ2EvOlo3NP18Vw!2m2!1d-29.86566071159677!2d-51.28399408970876!3f77.30536747147897!4f-0.26061447603457566!5f0.7820865974627469",
+          "titulo": "Vista da rua",
+          "descricao": "",
+          "ordem": 1.0,
+          "visivel": true,
+          "proporcao": "600/450",
+          "capa": ""
+        }
+      ],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/clipboard-ia8744f64b6.v1.webp",
+          "legenda": "Foto 1",
+          "alt": "Fachada da Casa Cromo e acesso às garagens no Residencial Jardins",
+          "adaptativas": {
+            "largura": 1370,
+            "altura": 771,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/adaptativas/l540-ba74ea10d4b0131a/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/adaptativas/l540-ba74ea10d4b0131a/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/adaptativas/l540-ba74ea10d4b0131a/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-ba74ea10d4b0131a",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/image-i5e4dc62cc9.v1.webp",
+          "legenda": "Foto 2",
+          "alt": "Casa Cromo | 2 dormitórios com suíte e pátio no Residencial Jardins, Nova Santa Rita — foto 2",
+          "adaptativas": {
+            "largura": 1086,
+            "altura": 1448,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/adaptativas/l540-1ef24a12febc5081/480.webp",
+                  "largura": 480,
+                  "altura": 640,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/adaptativas/l540-1ef24a12febc5081/768.webp",
+                  "largura": 768,
+                  "altura": 1024,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-1ef24a12febc5081",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/clipboard-icf95067bb6.v1.webp",
+          "legenda": "Suíte",
+          "alt": "Suíte com piso em porcelanato e acesso ao banheiro",
+          "adaptativas": {
+            "largura": 660,
+            "altura": 881,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/adaptativas/l540-6dd2ffead8eddbb6/480.webp",
+                  "largura": 480,
+                  "altura": 641,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-6dd2ffead8eddbb6",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/clipboard-i8acd801880.v1.webp",
+          "legenda": "Foto 4",
+          "alt": "Dormitório com janela para a área externa",
+          "adaptativas": {
+            "largura": 1175,
+            "altura": 881,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/adaptativas/l540-5fe0981521240568/480.webp",
+                  "largura": 480,
+                  "altura": 360,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/adaptativas/l540-5fe0981521240568/768.webp",
+                  "largura": 768,
+                  "altura": 576,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/adaptativas/l540-5fe0981521240568/960.webp",
+                  "largura": 960,
+                  "altura": 720,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-5fe0981521240568",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/clipboard-i45bde6c0c7.v1.webp",
+          "legenda": "Banho da suíte",
+          "alt": "Banheiro com revestimento cinza e nicho na parede",
+          "adaptativas": {
+            "largura": 660,
+            "altura": 881,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/adaptativas/l540-7154b0f01590c6db/480.webp",
+                  "largura": 480,
+                  "altura": 641,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-7154b0f01590c6db",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/clipboard-ie321e95089.v1.webp",
+          "legenda": "Foto 6",
+          "alt": "Vista interna do dormitório e acesso ao corredor",
+          "adaptativas": {
+            "largura": 660,
+            "altura": 881,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/adaptativas/l540-82e07ef36b2641ce/480.webp",
+                  "largura": 480,
+                  "altura": 641,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-82e07ef36b2641ce",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/clipboard-i532325a555.v1.webp",
+          "legenda": "Foto 7",
+          "alt": "Dormitório com iluminação natural",
+          "adaptativas": {
+            "largura": 660,
+            "altura": 881,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/adaptativas/l540-1239bac8b355098b/480.webp",
+                  "largura": 480,
+                  "altura": 641,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-1239bac8b355098b",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/clipboard-i5741268e14.v1.webp",
+          "legenda": "Foto 8",
+          "alt": "Corredor de acesso à área íntima",
+          "adaptativas": {
+            "largura": 660,
+            "altura": 881,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/adaptativas/l540-9ad7f349c44132f1/480.webp",
+                  "largura": 480,
+                  "altura": 641,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-9ad7f349c44132f1",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/clipboard-ic22d37de74.v1.webp",
+          "legenda": "Foto 9",
+          "alt": "Banheiro com janela e louças brancas",
+          "adaptativas": {
+            "largura": 660,
+            "altura": 881,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/adaptativas/l540-0149664b22c445c2/480.webp",
+                  "largura": 480,
+                  "altura": 641,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-0149664b22c445c2",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/clipboard-i0e07601b14.v1.webp",
+          "legenda": "Foto 10",
+          "alt": "Vista do dormitório a partir da janela",
+          "adaptativas": {
+            "largura": 1175,
+            "altura": 881,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/adaptativas/l540-d8e64a617e51a342/480.webp",
+                  "largura": 480,
+                  "altura": 360,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/adaptativas/l540-d8e64a617e51a342/768.webp",
+                  "largura": 768,
+                  "altura": 576,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/adaptativas/l540-d8e64a617e51a342/960.webp",
+                  "largura": 960,
+                  "altura": 720,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-d8e64a617e51a342",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/clipboard-i7f8c53fa33.v1.webp",
+          "legenda": "Foto 11",
+          "alt": "Circulação entre os dormitórios",
+          "adaptativas": {
+            "largura": 660,
+            "altura": 881,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/adaptativas/l540-ea04226f487033cc/480.webp",
+                  "largura": 480,
+                  "altura": 641,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-ea04226f487033cc",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/clipboard-i2e3b62918d.v1.webp",
+          "legenda": "Foto 12",
+          "alt": "Pátio privativo e lateral da casa",
+          "adaptativas": {
+            "largura": 660,
+            "altura": 881,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/adaptativas/l540-f25687cb3c82ccc6/480.webp",
+                  "largura": 480,
+                  "altura": 641,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-f25687cb3c82ccc6",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/clipboard-i55f30b201e.v1.webp",
+          "legenda": "Foto 13",
+          "alt": "Passagem externa junto à casa",
+          "adaptativas": {
+            "largura": 660,
+            "altura": 881,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/adaptativas/l540-7828591922bc0dbb/480.webp",
+                  "largura": 480,
+                  "altura": 641,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-7828591922bc0dbb",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/clipboard-i09e19059cd.v1.webp",
+          "legenda": "Foto 14",
+          "alt": "Detalhe da área lateral descoberta",
+          "adaptativas": {
+            "largura": 660,
+            "altura": 881,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/adaptativas/l540-58844d82d4d3c610/480.webp",
+                  "largura": 480,
+                  "altura": 641,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-58844d82d4d3c610",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/clipboard-i8426f5e27b.v1.webp",
+          "legenda": "Foto 15",
+          "alt": "Porta de acesso à área externa",
+          "adaptativas": {
+            "largura": 660,
+            "altura": 881,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/adaptativas/l540-d58f5c8a2e7602c9/480.webp",
+                  "largura": 480,
+                  "altura": 641,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-d58f5c8a2e7602c9",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/clipboard-ie74f9456e4.v1.webp",
+          "legenda": "Espera para chuveriro a gás e elétrico",
+          "alt": "Detalhe do revestimento e da espera para chuveiro",
+          "adaptativas": {
+            "largura": 660,
+            "altura": 881,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/adaptativas/l540-3d2ce30ea2f637fb/480.webp",
+                  "largura": 480,
+                  "altura": 641,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-3d2ce30ea2f637fb",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        }
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Nova Santa Rita",
+          "uf": "RS",
+          "caminho": "cidades/nova-santa-rita/"
+        },
+        "bairro": {
+          "nome": "Centro",
+          "caminho": "cidades/nova-santa-rita/centro/"
+        }
+      }
+    },
     {
       "id": "1088",
       "codigo": "loteamento-do-parque-terrenos-centro-nova-santa-rita-1088",

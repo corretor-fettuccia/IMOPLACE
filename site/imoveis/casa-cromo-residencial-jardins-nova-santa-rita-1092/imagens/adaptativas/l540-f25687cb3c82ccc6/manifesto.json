@@ -1,0 +1,18 @@
+{
+  "largura": 660,
+  "altura": 881,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/adaptativas/l540-f25687cb3c82ccc6/480.webp",
+        "largura": 480,
+        "altura": 641,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-f25687cb3c82ccc6",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

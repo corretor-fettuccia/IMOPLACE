@@ -1,0 +1,30 @@
+{
+  "largura": 1370,
+  "altura": 771,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/adaptativas/l540-ba74ea10d4b0131a/480.webp",
+        "largura": 480,
+        "altura": 270,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/adaptativas/l540-ba74ea10d4b0131a/768.webp",
+        "largura": 768,
+        "altura": 432,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/casa-cromo-residencial-jardins-nova-santa-rita-1092/imagens/adaptativas/l540-ba74ea10d4b0131a/960.webp",
+        "largura": 960,
+        "altura": 540,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-ba74ea10d4b0131a",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}
