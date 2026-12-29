@@ -1,8 +1,8 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-29T01:39:52.175542+00:00",
-  "total": 90,
+  "geradoEm": "2026-12-29T01:45:34.172373+00:00",
+  "total": 91,
   "imoveis": [
     {
       "id": "1092",
@@ -15745,6 +15745,155 @@
           "nome": "Nova Santa Rita",
           "uf": "RS",
           "caminho": "cidades/nova-santa-rita/"
+        }
+      }
+    },
+    {
+      "id": "1101",
+      "codigo": "casa-em-obras-com-2-dormitorios-na-emboaba-tramandai-55-m2-1101",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/casa-em-obras-com-2-dormitorios-na-emboaba-tramandai-55-m2-1101/",
+      "destaque": false,
+      "tag": "Em obras",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-29T01:45:07.412Z",
+      "tipo": "Casa",
+      "condicao": "Novo",
+      "titulo": "Casa em obras com 2 dormitórios na Emboaba, Tramandaí | 55 m²",
+      "descricao": "Imoplace vende uma casa em construção na Emboaba, em Tramandaí. São 55 m² com dois dormitórios para quem planeja morar no litoral ou ter um endereço para passar as férias. Antes de organizar a mudança, consulte a equipe sobre a etapa atual da obra e a previsão de entrega.\n\n## Detalhes do imóvel\n- 55 m² de área construída\n- 2 dormitórios\n- Em obras\n\n**Valor de venda: R$ 200.000**\n\nAceita financiamento bancário, sujeito à análise de crédito e aprovação do imóvel. Fale com o Imoplace para simular a compra e agendar uma visita.",
+      "seo": {
+        "titulo": "Casa em obras com 2 dormitórios na Emboaba, Tramandaí",
+        "descricao": "Casa de 55 m² com 2 dormitórios em obras em Emboaba, Tramandaí, por R$ 200.000. Aceita financiamento. Fale com o Imoplace."
+      },
+      "localizacao": {
+        "bairro": "Emboaba",
+        "cidade": "Tramandaí",
+        "uf": "RS",
+        "endereco": "",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 200000.0,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": true,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": 2.0,
+      "suites": null,
+      "banheiros": null,
+      "vagas": null,
+      "areaTotal": null,
+      "areaUtil": 55.0,
+      "comodidades": [],
+      "caracteristicasImovel": [],
+      "caracteristicasCondominio": [],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": true,
+        "meta": true,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [],
+      "unidade": "",
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2027-01-02T08:00:00-03:00",
+        "narracao2": "Casa com dois dormitórios em Tramandaí. Quer acompanhar a obra e saber mais? Chame o Imoplace agora!"
+      },
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/casa-em-obras-com-2-dormitorios-na-emboaba-tramandai-55-m2-1101/imagens/clipboard-i29e73b7e17.v1.webp",
+          "legenda": "Foto 1",
+          "alt": "Casa em obras com 2 dormitórios na Emboaba, Tramandaí | 55 m² — foto 1",
+          "adaptativas": {
+            "largura": 648,
+            "altura": 480,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-em-obras-com-2-dormitorios-na-emboaba-tramandai-55-m2-1101/imagens/adaptativas/l540-77aa1473396b5a91/480.webp",
+                  "largura": 480,
+                  "altura": 356,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-77aa1473396b5a91",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/casa-em-obras-com-2-dormitorios-na-emboaba-tramandai-55-m2-1101/imagens/clipboard-ic2f4cee692.v1.webp",
+          "legenda": "Foto 2",
+          "alt": "Casa em obras com 2 dormitórios na Emboaba, Tramandaí | 55 m² — foto 2",
+          "adaptativas": {
+            "largura": 648,
+            "altura": 480,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-em-obras-com-2-dormitorios-na-emboaba-tramandai-55-m2-1101/imagens/adaptativas/l540-e0058e602f475e66/480.webp",
+                  "largura": 480,
+                  "altura": 356,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-e0058e602f475e66",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/casa-em-obras-com-2-dormitorios-na-emboaba-tramandai-55-m2-1101/imagens/clipboard-id7b05e3c16.v1.webp",
+          "legenda": "Foto 3",
+          "alt": "Casa em obras com 2 dormitórios na Emboaba, Tramandaí | 55 m² — foto 3",
+          "adaptativas": {
+            "largura": 648,
+            "altura": 480,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-em-obras-com-2-dormitorios-na-emboaba-tramandai-55-m2-1101/imagens/adaptativas/l540-d152b3075bac3814/480.webp",
+                  "largura": 480,
+                  "altura": 356,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-d152b3075bac3814",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        }
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Tramandaí",
+          "uf": "RS",
+          "caminho": "cidades/tramandai/"
+        },
+        "bairro": {
+          "nome": "Emboaba",
+          "caminho": "cidades/tramandai/emboaba/"
         }
       }
     },

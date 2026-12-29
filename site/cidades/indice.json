@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-29T01:39:52+00:00",
+  "geradoEm": "2026-12-29T01:45:34+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -299,9 +299,9 @@
     {
       "caminho": "cidades/tramandai/",
       "tipo": "cidade",
-      "imoveis": 3,
+      "imoveis": 4,
       "indexar": true,
-      "lastmod": "2026-12-29T01:38:40+00:00"
+      "lastmod": "2026-12-29T01:45:07+00:00"
     },
     {
       "caminho": "cidades/tramandai/aldeia-da-lagoa/",
@@ -316,6 +316,13 @@
       "imoveis": 1,
       "indexar": false,
       "lastmod": "2026-12-17T18:15:53+00:00"
+    },
+    {
+      "caminho": "cidades/tramandai/emboaba/",
+      "tipo": "bairro",
+      "imoveis": 1,
+      "indexar": false,
+      "lastmod": "2026-12-29T01:45:07+00:00"
     }
   ],
   "links": {
@@ -565,6 +572,17 @@
         "nome": "Nova Santa Rita",
         "uf": "RS",
         "caminho": "cidades/nova-santa-rita/"
+      }
+    },
+    "casa-em-obras-com-2-dormitorios-na-emboaba-tramandai-55-m2-1101": {
+      "cidade": {
+        "nome": "Tramandaí",
+        "uf": "RS",
+        "caminho": "cidades/tramandai/"
+      },
+      "bairro": {
+        "nome": "Emboaba",
+        "caminho": "cidades/tramandai/emboaba/"
       }
     },
     "casa-na-rua-boto-rosa-com-2-dormitorios-em-tramandai-60-m2-1100": {
