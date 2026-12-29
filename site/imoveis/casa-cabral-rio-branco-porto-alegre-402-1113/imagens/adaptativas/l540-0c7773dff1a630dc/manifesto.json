@@ -1,0 +1,18 @@
+{
+  "largura": 758,
+  "altura": 505,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/casa-cabral-rio-branco-porto-alegre-402-1113/imagens/adaptativas/l540-0c7773dff1a630dc/480.webp",
+        "largura": 480,
+        "altura": 320,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-0c7773dff1a630dc",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

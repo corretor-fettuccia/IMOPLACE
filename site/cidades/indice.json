@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-29T23:08:38+00:00",
+  "geradoEm": "2026-12-29T23:15:24+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -194,9 +194,9 @@
     {
       "caminho": "cidades/porto-alegre/",
       "tipo": "cidade",
-      "imoveis": 35,
+      "imoveis": 36,
       "indexar": true,
-      "lastmod": "2026-12-29T23:06:33+00:00"
+      "lastmod": "2026-12-29T23:14:10+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/auxiliadora/",
@@ -271,9 +271,9 @@
     {
       "caminho": "cidades/porto-alegre/rio-branco/",
       "tipo": "bairro",
-      "imoveis": 3,
+      "imoveis": 4,
       "indexar": false,
-      "lastmod": "2026-12-29T21:59:34+00:00"
+      "lastmod": "2026-12-29T23:14:10+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/santana/",
@@ -349,6 +349,17 @@
       "bairro": {
         "nome": "Moinhos de Vento",
         "caminho": "cidades/porto-alegre/moinhos-de-vento/"
+      }
+    },
+    "casa-cabral-rio-branco-porto-alegre-402-1113": {
+      "cidade": {
+        "nome": "Porto Alegre",
+        "uf": "RS",
+        "caminho": "cidades/porto-alegre/"
+      },
+      "bairro": {
+        "nome": "Rio Branco",
+        "caminho": "cidades/porto-alegre/rio-branco/"
       }
     },
     "ora-studios-do-cais-centro-historico-porto-alegre-410-1109": {
