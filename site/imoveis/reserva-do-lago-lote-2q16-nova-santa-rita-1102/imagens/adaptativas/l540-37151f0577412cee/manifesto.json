@@ -1,0 +1,18 @@
+{
+  "largura": 648,
+  "altura": 486,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/reserva-do-lago-lote-2q16-nova-santa-rita-1102/imagens/adaptativas/l540-37151f0577412cee/480.webp",
+        "largura": 480,
+        "altura": 360,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-37151f0577412cee",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

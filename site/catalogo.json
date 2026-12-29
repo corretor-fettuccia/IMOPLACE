@@ -1,8 +1,8 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-29T01:45:34.172373+00:00",
-  "total": 91,
+  "geradoEm": "2026-12-29T02:49:42.823560+00:00",
+  "total": 92,
   "imoveis": [
     {
       "id": "1092",
@@ -15737,6 +15737,114 @@
               "bytes": 82946,
               "mime": "image/jpeg"
             }
+          }
+        }
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Nova Santa Rita",
+          "uf": "RS",
+          "caminho": "cidades/nova-santa-rita/"
+        }
+      }
+    },
+    {
+      "id": "1102",
+      "codigo": "reserva-do-lago-lote-2q16-nova-santa-rita-1102",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/reserva-do-lago-lote-2q16-nova-santa-rita-1102/",
+      "destaque": false,
+      "tag": "",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-29T02:48:28.673Z",
+      "tipo": "Terreno",
+      "condicao": "Novo",
+      "titulo": "Reserva do Lago | Lote 2Q16 de 364 m² em Nova Santa Rita",
+      "descricao": "Imoplace vende o lote 2 da quadra 16 no Condomínio Reserva do Lago, em Nova Santa Rita. Com 364 m² de área privativa, o terreno permite planejar uma casa de acordo com a rotina da família e as regras construtivas do condomínio.\n\n## Lazer e convivência\nA piscina externa com borda infinita e o espaço gourmet são opções para aproveitar o fim de semana no próprio condomínio. Para quem pratica esportes, há quadras de tênis, beach tennis e poliesportiva. As crianças contam com brinquedoteca.\n\n## Localização\nO acesso fica na Rua Amilton da Silva Amorim, 1850. A portaria tem entrada e saída separadas para moradores.\n\nFale com o Imoplace para conhecer a posição do lote, consultar as condições de compra e agendar uma visita.",
+      "seo": {
+        "titulo": "Reserva do Lago | Terreno de 364 m² em Nova Santa Rita",
+        "descricao": "Lote 2Q16 à venda no Reserva do Lago, em Nova Santa Rita. São 364 m² em condomínio com piscina, quadras e espaço gourmet. Agende sua visita."
+      },
+      "localizacao": {
+        "bairro": "",
+        "cidade": "Nova Santa Rita",
+        "uf": "RS",
+        "endereco": "Rua Amilton da Silva Amorim, 1850",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 250000.0,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": false,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": null,
+      "suites": null,
+      "banheiros": null,
+      "vagas": null,
+      "areaTotal": 364.0,
+      "areaUtil": 364.0,
+      "comodidades": [],
+      "caracteristicasImovel": [],
+      "caracteristicasCondominio": [
+        "Academia",
+        "Beach tennis",
+        "Brinquedoteca",
+        "Espaço gourmet",
+        "Piscina aquecida",
+        "Piscina com borda infinita",
+        "Quadra de tênis",
+        "Quadra poliesportiva",
+        "Sala de jogos"
+      ],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": false,
+        "meta": false,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [],
+      "unidade": "",
+      "video": {
+        "gerar": false,
+        "quando": "",
+        "agendadoEm": ""
+      },
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/reserva-do-lago-lote-2q16-nova-santa-rita-1102/imagens/clipboard-i995bd0d591.v1.webp",
+          "legenda": "Foto 1",
+          "alt": "Reserva do Lago | Lote 2Q16 de 364 m² em Nova Santa Rita — foto 1",
+          "adaptativas": {
+            "largura": 648,
+            "altura": 486,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/reserva-do-lago-lote-2q16-nova-santa-rita-1102/imagens/adaptativas/l540-37151f0577412cee/480.webp",
+                  "largura": 480,
+                  "altura": 360,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-37151f0577412cee",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
           }
         }
       ],

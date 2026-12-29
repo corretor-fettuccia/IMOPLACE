@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-29T01:45:34+00:00",
+  "geradoEm": "2026-12-29T02:49:42+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -145,9 +145,9 @@
     {
       "caminho": "cidades/nova-santa-rita/",
       "tipo": "cidade",
-      "imoveis": 21,
+      "imoveis": 22,
       "indexar": true,
-      "lastmod": "2026-12-29T00:00:37+00:00"
+      "lastmod": "2026-12-29T02:48:28+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/berto-cirio/",
@@ -568,6 +568,13 @@
       }
     },
     "reservas-do-lago-sobrado-4-suites-vaga-carro-eletrico-nsr-1011": {
+      "cidade": {
+        "nome": "Nova Santa Rita",
+        "uf": "RS",
+        "caminho": "cidades/nova-santa-rita/"
+      }
+    },
+    "reserva-do-lago-lote-2q16-nova-santa-rita-1102": {
       "cidade": {
         "nome": "Nova Santa Rita",
         "uf": "RS",
