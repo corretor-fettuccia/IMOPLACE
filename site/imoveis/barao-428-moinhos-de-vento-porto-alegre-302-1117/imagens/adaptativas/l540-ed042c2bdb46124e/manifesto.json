@@ -1,0 +1,18 @@
+{
+  "largura": 901,
+  "altura": 505,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/barao-428-moinhos-de-vento-porto-alegre-302-1117/imagens/adaptativas/l540-ed042c2bdb46124e/480.webp",
+        "largura": 480,
+        "altura": 269,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-ed042c2bdb46124e",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

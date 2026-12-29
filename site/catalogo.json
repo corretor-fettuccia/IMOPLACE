@@ -1,8 +1,8 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-29T19:31:04.753952+00:00",
-  "total": 97,
+  "geradoEm": "2026-12-29T19:35:15.446441+00:00",
+  "total": 98,
   "imoveis": [
     {
       "id": "1092",
@@ -17604,6 +17604,474 @@
         "bairro": {
           "nome": "Bela Vista",
           "caminho": "cidades/porto-alegre/bela-vista/"
+        }
+      }
+    },
+    {
+      "id": "1117",
+      "codigo": "barao-428-moinhos-de-vento-porto-alegre-302-1117",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/barao-428-moinhos-de-vento-porto-alegre-302-1117/",
+      "destaque": false,
+      "tag": "",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-29T19:34:47.887Z",
+      "tipo": "Apartamento",
+      "condicao": "Novo",
+      "titulo": "Barão 428 | 3 suítes e 330 m² no bairro Moinhos de Vento, Porto Alegre",
+      "descricao": "Imoplace vende apartamento de 330 m² privativos no Barão 428, na Rua Barão de Santo Ângelo, 428, bairro Moinhos de Vento, em Porto Alegre.\n\nSão quatro vagas para esta unidade de três suítes. A área de lazer reúne piscina aquecida, sauna, jardim e sala de jogos.\n\n## Detalhes da unidade\n- 3 dormitórios, sendo 3 suítes\n- 4 vagas de garagem\n- Imóvel novo e pronto\n\n**Valor de referência: R$ 8.659.723**\n\nConsulte o Imoplace para confirmar a disponibilidade, receber a planta e conhecer as condições de pagamento desta unidade.",
+      "seo": {
+        "titulo": "Barão 428 | 330 m² em Moinhos de Vento, Porto Alegre",
+        "descricao": "Barão 428 em Moinhos de Vento, Porto Alegre. Apartamento de 330 m² com 4 vagas por R$ 8.659.723. Consulte a planta com o Imoplace."
+      },
+      "localizacao": {
+        "bairro": "Moinhos de Vento",
+        "cidade": "Porto Alegre",
+        "uf": "RS",
+        "endereco": "Rua Barão de Santo Ângelo, 428",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 8659723.0,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": true,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": 3.0,
+      "suites": 3.0,
+      "banheiros": 5.0,
+      "vagas": 4.0,
+      "areaTotal": null,
+      "areaUtil": 330.0,
+      "comodidades": [],
+      "caracteristicasImovel": [],
+      "caracteristicasCondominio": [
+        "Brinquedoteca",
+        "Elevador social",
+        "Academia",
+        "Jardim",
+        "Lounge",
+        "Piscina aquecida",
+        "Portaria",
+        "Salão de festas",
+        "Sala de jogos",
+        "Sauna"
+      ],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": true,
+        "meta": true,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G2",
+          "nome": "Condomínio de apartamento",
+          "tipo": "Condomínio",
+          "titulo": "Condomínio de apartamento"
+        }
+      ],
+      "unidade": "",
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2027-01-23T08:00:00-03:00",
+        "narracao2": "Trezentos e trinta metros quadrados, quatro vagas, piscina aquecida e sauna. Isso ainda é apartamento ou já é outra categoria?"
+      },
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/barao-428-moinhos-de-vento-porto-alegre-302-1117/imagens/clipboard-i8984de4835.v1.webp",
+          "legenda": "Foto 1",
+          "alt": "Barão 428 | 3 suítes e 330 m² no bairro Moinhos de Vento, Porto Alegre — foto 1"
+        },
+        {
+          "arquivo": "imoveis/barao-428-moinhos-de-vento-porto-alegre-302-1117/imagens/clipboard-ia4f0ea5fbe.v1.webp",
+          "legenda": "Foto 2",
+          "alt": "Barão 428 | 3 suítes e 330 m² no bairro Moinhos de Vento, Porto Alegre — foto 2",
+          "adaptativas": {
+            "largura": 901,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/barao-428-moinhos-de-vento-porto-alegre-302-1117/imagens/adaptativas/l540-d6872d2cc5b7539c/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-d6872d2cc5b7539c",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/barao-428-moinhos-de-vento-porto-alegre-302-1117/imagens/clipboard-i8c82d765de.v1.webp",
+          "legenda": "Foto 3",
+          "alt": "Barão 428 | 3 suítes e 330 m² no bairro Moinhos de Vento, Porto Alegre — foto 3",
+          "adaptativas": {
+            "largura": 901,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/barao-428-moinhos-de-vento-porto-alegre-302-1117/imagens/adaptativas/l540-ce59fb5afc893627/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-ce59fb5afc893627",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/barao-428-moinhos-de-vento-porto-alegre-302-1117/imagens/clipboard-i5c038a8cc3.v1.webp",
+          "legenda": "Foto 4",
+          "alt": "Barão 428 | 3 suítes e 330 m² no bairro Moinhos de Vento, Porto Alegre — foto 4",
+          "adaptativas": {
+            "largura": 901,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/barao-428-moinhos-de-vento-porto-alegre-302-1117/imagens/adaptativas/l540-2bf8067b530a15a9/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-2bf8067b530a15a9",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/barao-428-moinhos-de-vento-porto-alegre-302-1117/imagens/clipboard-i0756634f8e.v1.webp",
+          "legenda": "Foto 5",
+          "alt": "Barão 428 | 3 suítes e 330 m² no bairro Moinhos de Vento, Porto Alegre — foto 5"
+        },
+        {
+          "arquivo": "imoveis/barao-428-moinhos-de-vento-porto-alegre-302-1117/imagens/clipboard-icd50424595.v1.webp",
+          "legenda": "Foto 6",
+          "alt": "Barão 428 | 3 suítes e 330 m² no bairro Moinhos de Vento, Porto Alegre — foto 6",
+          "adaptativas": {
+            "largura": 901,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/barao-428-moinhos-de-vento-porto-alegre-302-1117/imagens/adaptativas/l540-23fb78bdaf74b2b0/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-23fb78bdaf74b2b0",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/barao-428-moinhos-de-vento-porto-alegre-302-1117/imagens/clipboard-i634d9daff6.v1.webp",
+          "legenda": "Foto 7",
+          "alt": "Barão 428 | 3 suítes e 330 m² no bairro Moinhos de Vento, Porto Alegre — foto 7",
+          "adaptativas": {
+            "largura": 901,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/barao-428-moinhos-de-vento-porto-alegre-302-1117/imagens/adaptativas/l540-53af76fdf7f7ca9a/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-53af76fdf7f7ca9a",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/barao-428-moinhos-de-vento-porto-alegre-302-1117/imagens/clipboard-i694f2d5df0.v1.webp",
+          "legenda": "Foto 8",
+          "alt": "Barão 428 | 3 suítes e 330 m² no bairro Moinhos de Vento, Porto Alegre — foto 8"
+        },
+        {
+          "arquivo": "imoveis/barao-428-moinhos-de-vento-porto-alegre-302-1117/imagens/clipboard-i7d4f123e3f.v1.webp",
+          "legenda": "Foto 9",
+          "alt": "Barão 428 | 3 suítes e 330 m² no bairro Moinhos de Vento, Porto Alegre — foto 9"
+        },
+        {
+          "arquivo": "imoveis/barao-428-moinhos-de-vento-porto-alegre-302-1117/imagens/clipboard-icedaed7591.v1.webp",
+          "legenda": "Foto 10",
+          "alt": "Barão 428 | 3 suítes e 330 m² no bairro Moinhos de Vento, Porto Alegre — foto 10",
+          "adaptativas": {
+            "largura": 901,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/barao-428-moinhos-de-vento-porto-alegre-302-1117/imagens/adaptativas/l540-66fd799704d5a1af/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-66fd799704d5a1af",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/barao-428-moinhos-de-vento-porto-alegre-302-1117/imagens/clipboard-ida0d9d79e2.v1.webp",
+          "legenda": "Foto 11",
+          "alt": "Barão 428 | 3 suítes e 330 m² no bairro Moinhos de Vento, Porto Alegre — foto 11",
+          "adaptativas": {
+            "largura": 901,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/barao-428-moinhos-de-vento-porto-alegre-302-1117/imagens/adaptativas/l540-b0634fb29cf4400c/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-b0634fb29cf4400c",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/barao-428-moinhos-de-vento-porto-alegre-302-1117/imagens/clipboard-i436e282d35.v1.webp",
+          "legenda": "Foto 12",
+          "alt": "Barão 428 | 3 suítes e 330 m² no bairro Moinhos de Vento, Porto Alegre — foto 12",
+          "adaptativas": {
+            "largura": 901,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/barao-428-moinhos-de-vento-porto-alegre-302-1117/imagens/adaptativas/l540-fcd04d414b7b2856/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-fcd04d414b7b2856",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/barao-428-moinhos-de-vento-porto-alegre-302-1117/imagens/clipboard-ia7db400173.v1.webp",
+          "legenda": "Foto 13",
+          "alt": "Barão 428 | 3 suítes e 330 m² no bairro Moinhos de Vento, Porto Alegre — foto 13"
+        },
+        {
+          "arquivo": "imoveis/barao-428-moinhos-de-vento-porto-alegre-302-1117/imagens/clipboard-iad4a423fb8.v1.webp",
+          "legenda": "Foto 14",
+          "alt": "Barão 428 | 3 suítes e 330 m² no bairro Moinhos de Vento, Porto Alegre — foto 14",
+          "adaptativas": {
+            "largura": 901,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/barao-428-moinhos-de-vento-porto-alegre-302-1117/imagens/adaptativas/l540-f9ecb594f1b28c14/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-f9ecb594f1b28c14",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/barao-428-moinhos-de-vento-porto-alegre-302-1117/imagens/clipboard-ia14c85653b.v1.webp",
+          "legenda": "Foto 15",
+          "alt": "Barão 428 | 3 suítes e 330 m² no bairro Moinhos de Vento, Porto Alegre — foto 15",
+          "adaptativas": {
+            "largura": 901,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/barao-428-moinhos-de-vento-porto-alegre-302-1117/imagens/adaptativas/l540-24ccbf7be17a5d89/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-24ccbf7be17a5d89",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/barao-428-moinhos-de-vento-porto-alegre-302-1117/imagens/clipboard-ifab6e14306.v1.webp",
+          "legenda": "Foto 16",
+          "alt": "Barão 428 | 3 suítes e 330 m² no bairro Moinhos de Vento, Porto Alegre — foto 16",
+          "adaptativas": {
+            "largura": 901,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/barao-428-moinhos-de-vento-porto-alegre-302-1117/imagens/adaptativas/l540-ed042c2bdb46124e/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-ed042c2bdb46124e",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/barao-428-moinhos-de-vento-porto-alegre-302-1117/imagens/clipboard-i0acc7c914e.v1.webp",
+          "legenda": "Foto 17",
+          "alt": "Barão 428 | 3 suítes e 330 m² no bairro Moinhos de Vento, Porto Alegre — foto 17",
+          "adaptativas": {
+            "largura": 901,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/barao-428-moinhos-de-vento-porto-alegre-302-1117/imagens/adaptativas/l540-24bfa4c59b5a3842/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-24bfa4c59b5a3842",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/barao-428-moinhos-de-vento-porto-alegre-302-1117/imagens/clipboard-i2b13990bab.v1.webp",
+          "legenda": "Foto 18",
+          "alt": "Barão 428 | 3 suítes e 330 m² no bairro Moinhos de Vento, Porto Alegre — foto 18",
+          "adaptativas": {
+            "largura": 901,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/barao-428-moinhos-de-vento-porto-alegre-302-1117/imagens/adaptativas/l540-509d2ac3f6daa9a6/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-509d2ac3f6daa9a6",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/barao-428-moinhos-de-vento-porto-alegre-302-1117/imagens/clipboard-id969e5fa78.v1.webp",
+          "legenda": "Foto 19",
+          "alt": "Barão 428 | 3 suítes e 330 m² no bairro Moinhos de Vento, Porto Alegre — foto 19",
+          "adaptativas": {
+            "largura": 901,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/barao-428-moinhos-de-vento-porto-alegre-302-1117/imagens/adaptativas/l540-3a8715f8ffc5b092/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-3a8715f8ffc5b092",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/barao-428-moinhos-de-vento-porto-alegre-302-1117/imagens/clipboard-i7d72c43ac6.v1.webp",
+          "legenda": "Foto 20",
+          "alt": "Barão 428 | 3 suítes e 330 m² no bairro Moinhos de Vento, Porto Alegre — foto 20",
+          "adaptativas": {
+            "largura": 901,
+            "altura": 505,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/barao-428-moinhos-de-vento-porto-alegre-302-1117/imagens/adaptativas/l540-19370cd3e2cc2acd/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-19370cd3e2cc2acd",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        }
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Porto Alegre",
+          "uf": "RS",
+          "caminho": "cidades/porto-alegre/"
+        },
+        "bairro": {
+          "nome": "Moinhos de Vento",
+          "caminho": "cidades/porto-alegre/moinhos-de-vento/"
         }
       }
     },

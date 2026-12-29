@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-29T19:31:04+00:00",
+  "geradoEm": "2026-12-29T19:35:15+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -194,9 +194,9 @@
     {
       "caminho": "cidades/porto-alegre/",
       "tipo": "cidade",
-      "imoveis": 19,
+      "imoveis": 20,
       "indexar": true,
-      "lastmod": "2026-12-29T19:29:52+00:00"
+      "lastmod": "2026-12-29T19:34:47+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/auxiliadora/",
@@ -239,6 +239,13 @@
       "imoveis": 2,
       "indexar": false,
       "lastmod": "2026-12-24T19:20:02+00:00"
+    },
+    {
+      "caminho": "cidades/porto-alegre/moinhos-de-vento/",
+      "tipo": "bairro",
+      "imoveis": 1,
+      "indexar": false,
+      "lastmod": "2026-12-29T19:34:47+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/mont-serrat/",
@@ -616,6 +623,17 @@
       "bairro": {
         "nome": "Bela Vista",
         "caminho": "cidades/porto-alegre/bela-vista/"
+      }
+    },
+    "barao-428-moinhos-de-vento-porto-alegre-302-1117": {
+      "cidade": {
+        "nome": "Porto Alegre",
+        "uf": "RS",
+        "caminho": "cidades/porto-alegre/"
+      },
+      "bairro": {
+        "nome": "Moinhos de Vento",
+        "caminho": "cidades/porto-alegre/moinhos-de-vento/"
       }
     },
     "casa-guapore-petropolis-porto-alegre-902-1103": {
