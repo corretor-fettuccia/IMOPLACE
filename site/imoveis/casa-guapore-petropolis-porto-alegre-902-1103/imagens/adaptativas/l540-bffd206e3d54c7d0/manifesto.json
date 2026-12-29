@@ -1,0 +1,18 @@
+{
+  "largura": 640,
+  "altura": 320,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/casa-guapore-petropolis-porto-alegre-902-1103/imagens/adaptativas/l540-bffd206e3d54c7d0/480.webp",
+        "largura": 480,
+        "altura": 240,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-bffd206e3d54c7d0",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

@@ -1,8 +1,8 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-29T03:14:35.136750+00:00",
-  "total": 94,
+  "geradoEm": "2026-12-29T12:22:39.044750+00:00",
+  "total": 95,
   "imoveis": [
     {
       "id": "1092",
@@ -16768,6 +16768,206 @@
         "bairro": {
           "nome": "Bela Vista",
           "caminho": "cidades/porto-alegre/bela-vista/"
+        }
+      }
+    },
+    {
+      "id": "1103",
+      "codigo": "casa-guapore-petropolis-porto-alegre-902-1103",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/casa-guapore-petropolis-porto-alegre-902-1103/",
+      "destaque": false,
+      "tag": "",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-29T12:21:10.774Z",
+      "tipo": "Apartamento",
+      "condicao": "Novo",
+      "titulo": "Casa Guaporé | 3 suítes e 132,5 m² no bairro Petrópolis, Porto Alegre",
+      "descricao": "Imoplace vende apartamento de 132,5 m² privativos no Casa Guaporé, na Avenida Guaporé, 230, bairro Petrópolis, em Porto Alegre.\n\nPara trabalhar perto de casa, o condomínio oferece coworking. A horta coletiva e o jardim criam espaços ao ar livre para uma pausa entre compromissos.\n\n## Detalhes da unidade\n- 3 dormitórios, sendo 3 suítes\n- 2 vagas de garagem\n- Imóvel novo e pronto\n\n**Valor de referência: R$ 1.980.000**\n\nConsulte o Imoplace para confirmar a disponibilidade, receber a planta e conhecer as condições de pagamento desta unidade.",
+      "seo": {
+        "titulo": "Casa Guaporé | 132,5 m² em Petrópolis, Porto Alegre",
+        "descricao": "Casa Guaporé em Petrópolis, Porto Alegre. Apartamento de 132,5 m² com 2 vagas por R$ 1.980.000. Consulte a planta com o Imoplace."
+      },
+      "localizacao": {
+        "bairro": "Petrópolis",
+        "cidade": "Porto Alegre",
+        "uf": "RS",
+        "endereco": "Avenida Guaporé, 230",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 1980000.0,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": false,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": 3.0,
+      "suites": 3.0,
+      "banheiros": 4.0,
+      "vagas": 2.0,
+      "areaTotal": null,
+      "areaUtil": 132.5,
+      "comodidades": [],
+      "caracteristicasImovel": [],
+      "caracteristicasCondominio": [
+        "Bicicletário",
+        "Coworking",
+        "Churrasqueira condominial",
+        "Elevador de serviço",
+        "Elevador social",
+        "Academia",
+        "Horta coletiva",
+        "Jardim",
+        "Piscina adulto",
+        "Playground"
+      ],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": true,
+        "meta": true,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G2",
+          "nome": "Condomínio de apartamento",
+          "tipo": "Condomínio",
+          "titulo": "Condomínio de apartamento"
+        }
+      ],
+      "unidade": "",
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2027-01-07T08:00:00-03:00"
+      },
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/casa-guapore-petropolis-porto-alegre-902-1103/imagens/image-id44b15efd6.v1.webp",
+          "legenda": "Foto 1",
+          "alt": "Casa Guaporé | 3 suítes e 132,5 m² no bairro Petrópolis, Porto Alegre — foto 1",
+          "adaptativas": {
+            "largura": 640,
+            "altura": 863,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-guapore-petropolis-porto-alegre-902-1103/imagens/adaptativas/l540-5ba10676733c5491/480.webp",
+                  "largura": 480,
+                  "altura": 647,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-5ba10676733c5491",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/casa-guapore-petropolis-porto-alegre-902-1103/imagens/clipboard-i2f7b8a2c8b.v1.webp",
+          "legenda": "Foto 2",
+          "alt": "Casa Guaporé | 3 suítes e 132,5 m² no bairro Petrópolis, Porto Alegre — foto 2"
+        },
+        {
+          "arquivo": "imoveis/casa-guapore-petropolis-porto-alegre-902-1103/imagens/image-ieb0162b200.v1.webp",
+          "legenda": "Foto 3",
+          "alt": "Casa Guaporé | 3 suítes e 132,5 m² no bairro Petrópolis, Porto Alegre — foto 3",
+          "adaptativas": {
+            "largura": 640,
+            "altura": 320,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-guapore-petropolis-porto-alegre-902-1103/imagens/adaptativas/l540-fb516f8ed9ab3bfc/480.webp",
+                  "largura": 480,
+                  "altura": 240,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-fb516f8ed9ab3bfc",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/casa-guapore-petropolis-porto-alegre-902-1103/imagens/image-i43a80459bc.v1.webp",
+          "legenda": "Foto 4",
+          "alt": "Casa Guaporé | 3 suítes e 132,5 m² no bairro Petrópolis, Porto Alegre — foto 4",
+          "adaptativas": {
+            "largura": 640,
+            "altura": 320,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-guapore-petropolis-porto-alegre-902-1103/imagens/adaptativas/l540-bffd206e3d54c7d0/480.webp",
+                  "largura": 480,
+                  "altura": 240,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-bffd206e3d54c7d0",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/casa-guapore-petropolis-porto-alegre-902-1103/imagens/image-i056e878bcc.v1.webp",
+          "legenda": "Foto 5",
+          "alt": "Casa Guaporé | 3 suítes e 132,5 m² no bairro Petrópolis, Porto Alegre — foto 5",
+          "adaptativas": {
+            "largura": 1024,
+            "altura": 512,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/casa-guapore-petropolis-porto-alegre-902-1103/imagens/adaptativas/l540-42f60dd135c1b896/480.webp",
+                  "largura": 480,
+                  "altura": 240,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/casa-guapore-petropolis-porto-alegre-902-1103/imagens/adaptativas/l540-42f60dd135c1b896/768.webp",
+                  "largura": 768,
+                  "altura": 384,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-42f60dd135c1b896",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        }
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Porto Alegre",
+          "uf": "RS",
+          "caminho": "cidades/porto-alegre/"
+        },
+        "bairro": {
+          "nome": "Petrópolis",
+          "caminho": "cidades/porto-alegre/petropolis/"
         }
       }
     },

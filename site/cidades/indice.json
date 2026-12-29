@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-29T03:14:35+00:00",
+  "geradoEm": "2026-12-29T12:22:39+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -194,9 +194,9 @@
     {
       "caminho": "cidades/porto-alegre/",
       "tipo": "cidade",
-      "imoveis": 17,
+      "imoveis": 18,
       "indexar": true,
-      "lastmod": "2026-12-29T03:12:40+00:00"
+      "lastmod": "2026-12-29T12:21:10+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/auxiliadora/",
@@ -257,9 +257,9 @@
     {
       "caminho": "cidades/porto-alegre/petropolis/",
       "tipo": "bairro",
-      "imoveis": 2,
-      "indexar": false,
-      "lastmod": "2026-12-24T19:33:46+00:00"
+      "imoveis": 3,
+      "indexar": true,
+      "lastmod": "2026-12-29T12:21:10+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/santana/",
@@ -594,6 +594,17 @@
       "bairro": {
         "nome": "Bela Vista",
         "caminho": "cidades/porto-alegre/bela-vista/"
+      }
+    },
+    "casa-guapore-petropolis-porto-alegre-902-1103": {
+      "cidade": {
+        "nome": "Porto Alegre",
+        "uf": "RS",
+        "caminho": "cidades/porto-alegre/"
+      },
+      "bairro": {
+        "nome": "Petrópolis",
+        "caminho": "cidades/porto-alegre/petropolis/"
       }
     },
     "reserva-do-lago-lote-2q16-nova-santa-rita-1102": {
