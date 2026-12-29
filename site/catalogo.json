@@ -1,9 +1,550 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-29T22:35:20.411389+00:00",
-  "total": 112,
+  "geradoEm": "2026-12-29T23:05:48.600535+00:00",
+  "total": 113,
   "imoveis": [
+    {
+      "id": "1116",
+      "codigo": "moinhos-park-moinhos-de-vento-porto-alegre-1207-1116",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/",
+      "destaque": true,
+      "tag": "",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-29T23:04:18.659Z",
+      "tipo": "Studio",
+      "condicao": "Novo",
+      "titulo": "Moinhos Park | Studio e 32,1 m² no bairro Moinhos de Vento, Porto Alegre",
+      "descricao": "Imoplace vende studio de 32,1 m² privativos no Moinhos Park, na Rua Comendador Caminha, 488, bairro Moinhos de Vento, em Porto Alegre.\n\nUma vaga de garagem acompanha este studio. O edifício também oferece bicicletário, academia e churrasqueira de uso comum.\n\n## Detalhes da unidade\n- Studio\n- 1 vaga de garagem\n- Imóvel novo e pronto\n\n**Valor de referência: R$ 738.500**\n\nConsulte o Imoplace para confirmar a disponibilidade, receber a planta e conhecer as condições de pagamento desta unidade.",
+      "seo": {
+        "titulo": "Moinhos Park | 32,1 m² em Moinhos de Vento, Porto Alegre",
+        "descricao": "Moinhos Park em Moinhos de Vento, Porto Alegre. Studio de 32,1 m² com 1 vaga por R$ 738.500. Consulte a planta com o Imoplace."
+      },
+      "localizacao": {
+        "bairro": "Moinhos de Vento",
+        "cidade": "Porto Alegre",
+        "uf": "RS",
+        "endereco": "Rua Comendador Caminha, 488",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 738500.0,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": true,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": 1.0,
+      "suites": 0.0,
+      "banheiros": null,
+      "vagas": 1.0,
+      "areaTotal": null,
+      "areaUtil": 32.1,
+      "comodidades": [],
+      "caracteristicasImovel": [],
+      "caracteristicasCondominio": [
+        "Academia",
+        "Acessibilidade",
+        "Bicicletário",
+        "Churrasqueira condominial",
+        "Circuito de TV",
+        "Elevador social",
+        "Elevador codificado",
+        "Espaço gourmet",
+        "Gerador",
+        "Portaria"
+      ],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": true,
+        "meta": true,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G2",
+          "nome": "Condomínio de apartamento",
+          "tipo": "Condomínio",
+          "titulo": "Condomínio de apartamento"
+        }
+      ],
+      "unidade": "",
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2027-01-22T08:00:00-03:00",
+        "narracao2": "últimas unidades! Studio novo com vista privilegiada para o Parcão, pronto e com vaga de garagem no Moinhos de Vento. Morar ou investir: qual seria a sua jogada?"
+      },
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/image-i9864c9c05b.v1.webp",
+          "legenda": "Living - studio",
+          "alt": "Moinhos Park | Studio e 32,1 m² no bairro Moinhos de Vento, Porto Alegre — foto 1",
+          "adaptativas": {
+            "largura": 1793,
+            "altura": 877,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-a66988f36e3f1216/480.webp",
+                  "largura": 480,
+                  "altura": 235,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-a66988f36e3f1216/768.webp",
+                  "largura": 768,
+                  "altura": 376,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-a66988f36e3f1216/960.webp",
+                  "largura": 960,
+                  "altura": 470,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-a66988f36e3f1216",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/image-i8252d2687e.v1.webp",
+          "legenda": "Fachada",
+          "alt": "Moinhos Park | Studio e 32,1 m² no bairro Moinhos de Vento, Porto Alegre — foto 2",
+          "adaptativas": {
+            "largura": 1024,
+            "altura": 1535,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-dd800d23a937b513/480.webp",
+                  "largura": 480,
+                  "altura": 720,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-dd800d23a937b513/768.webp",
+                  "largura": 768,
+                  "altura": 1151,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-dd800d23a937b513",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/image-i4398dc670c.v1.webp",
+          "legenda": "Foto 3",
+          "alt": "Moinhos Park | Studio e 32,1 m² no bairro Moinhos de Vento, Porto Alegre — foto 3",
+          "adaptativas": {
+            "largura": 906,
+            "altura": 581,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-d90fafb3c875d333/480.webp",
+                  "largura": 480,
+                  "altura": 308,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-d90fafb3c875d333/768.webp",
+                  "largura": 768,
+                  "altura": 493,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-d90fafb3c875d333",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/image-i9e737d2d31.v1.webp",
+          "legenda": "Foto 4",
+          "alt": "Moinhos Park | Studio e 32,1 m² no bairro Moinhos de Vento, Porto Alegre — foto 4",
+          "adaptativas": {
+            "largura": 1753,
+            "altura": 897,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-fa9f9d1aa563b225/480.webp",
+                  "largura": 480,
+                  "altura": 246,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-fa9f9d1aa563b225/768.webp",
+                  "largura": 768,
+                  "altura": 393,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-fa9f9d1aa563b225/960.webp",
+                  "largura": 960,
+                  "altura": 491,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-fa9f9d1aa563b225",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/image-i2c93f8d7a9.v1.webp",
+          "legenda": "Foto 5",
+          "alt": "Moinhos Park | Studio e 32,1 m² no bairro Moinhos de Vento, Porto Alegre — foto 5",
+          "adaptativas": {
+            "largura": 2172,
+            "altura": 724,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-155fb56ddb80710d/480.webp",
+                  "largura": 480,
+                  "altura": 160,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-155fb56ddb80710d/768.webp",
+                  "largura": 768,
+                  "altura": 256,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-155fb56ddb80710d/960.webp",
+                  "largura": 960,
+                  "altura": 320,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-155fb56ddb80710d",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/image-if38a5c35f9.v1.webp",
+          "legenda": "Foto 6",
+          "alt": "Moinhos Park | Studio e 32,1 m² no bairro Moinhos de Vento, Porto Alegre — foto 6",
+          "adaptativas": {
+            "largura": 1724,
+            "altura": 912,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-3cba5df69dde92f0/480.webp",
+                  "largura": 480,
+                  "altura": 254,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-3cba5df69dde92f0/768.webp",
+                  "largura": 768,
+                  "altura": 406,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-3cba5df69dde92f0/960.webp",
+                  "largura": 960,
+                  "altura": 508,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-3cba5df69dde92f0",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/image-i00015b73ff.v1.webp",
+          "legenda": "Foto 7",
+          "alt": "Moinhos Park | Studio e 32,1 m² no bairro Moinhos de Vento, Porto Alegre — foto 7",
+          "adaptativas": {
+            "largura": 1449,
+            "altura": 1085,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-836fe8a3979399cb/480.webp",
+                  "largura": 480,
+                  "altura": 359,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-836fe8a3979399cb/768.webp",
+                  "largura": 768,
+                  "altura": 575,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-836fe8a3979399cb/960.webp",
+                  "largura": 960,
+                  "altura": 719,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-836fe8a3979399cb",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/image-ia3fc718cbc.v1.webp",
+          "legenda": "Foto 8",
+          "alt": "Moinhos Park | Studio e 32,1 m² no bairro Moinhos de Vento, Porto Alegre — foto 8",
+          "adaptativas": {
+            "largura": 1774,
+            "altura": 887,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-25a5cce0dfd32bdc/480.webp",
+                  "largura": 480,
+                  "altura": 240,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-25a5cce0dfd32bdc/768.webp",
+                  "largura": 768,
+                  "altura": 384,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-25a5cce0dfd32bdc/960.webp",
+                  "largura": 960,
+                  "altura": 480,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-25a5cce0dfd32bdc",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/image-i80cd1ea895.v1.webp",
+          "legenda": "Foto 9",
+          "alt": "Moinhos Park | Studio e 32,1 m² no bairro Moinhos de Vento, Porto Alegre — foto 9",
+          "adaptativas": {
+            "largura": 1449,
+            "altura": 1085,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-9925b8a25ca002ac/480.webp",
+                  "largura": 480,
+                  "altura": 359,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-9925b8a25ca002ac/768.webp",
+                  "largura": 768,
+                  "altura": 575,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-9925b8a25ca002ac/960.webp",
+                  "largura": 960,
+                  "altura": 719,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-9925b8a25ca002ac",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/image-icecd32100f.v1.webp",
+          "legenda": "Foto 10",
+          "alt": "Moinhos Park | Studio e 32,1 m² no bairro Moinhos de Vento, Porto Alegre — foto 10",
+          "adaptativas": {
+            "largura": 1535,
+            "altura": 1024,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-3b1846dfa79d6723/480.webp",
+                  "largura": 480,
+                  "altura": 320,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-3b1846dfa79d6723/768.webp",
+                  "largura": 768,
+                  "altura": 512,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-3b1846dfa79d6723/960.webp",
+                  "largura": 960,
+                  "altura": 640,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-3b1846dfa79d6723",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/image-i1f5abc9341.v1.webp",
+          "legenda": "Foto 11",
+          "alt": "Moinhos Park | Studio e 32,1 m² no bairro Moinhos de Vento, Porto Alegre — foto 11",
+          "adaptativas": {
+            "largura": 1449,
+            "altura": 1085,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-cda8a2a0d57d5e91/480.webp",
+                  "largura": 480,
+                  "altura": 359,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-cda8a2a0d57d5e91/768.webp",
+                  "largura": 768,
+                  "altura": 575,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-cda8a2a0d57d5e91/960.webp",
+                  "largura": 960,
+                  "altura": 719,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-cda8a2a0d57d5e91",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/image-i914d828e03.v1.webp",
+          "legenda": "Foto 12",
+          "alt": "Moinhos Park | Studio e 32,1 m² no bairro Moinhos de Vento, Porto Alegre — foto 12",
+          "adaptativas": {
+            "largura": 1577,
+            "altura": 997,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-16b261c9782f2dc3/480.webp",
+                  "largura": 480,
+                  "altura": 303,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-16b261c9782f2dc3/768.webp",
+                  "largura": 768,
+                  "altura": 486,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-16b261c9782f2dc3/960.webp",
+                  "largura": 960,
+                  "altura": 607,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-16b261c9782f2dc3",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/image-i5c65615479.v1.webp",
+          "legenda": "Foto 13",
+          "alt": "Moinhos Park | Studio e 32,1 m² no bairro Moinhos de Vento, Porto Alegre — foto 13",
+          "adaptativas": {
+            "largura": 1740,
+            "altura": 904,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-e4a159b25afabfbc/480.webp",
+                  "largura": 480,
+                  "altura": 249,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-e4a159b25afabfbc/768.webp",
+                  "largura": 768,
+                  "altura": 399,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-e4a159b25afabfbc/960.webp",
+                  "largura": 960,
+                  "altura": 499,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-e4a159b25afabfbc",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        }
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Porto Alegre",
+          "uf": "RS",
+          "caminho": "cidades/porto-alegre/"
+        },
+        "bairro": {
+          "nome": "Moinhos de Vento",
+          "caminho": "cidades/porto-alegre/moinhos-de-vento/"
+        }
+      }
+    },
     {
       "id": "1109",
       "codigo": "ora-studios-do-cais-centro-historico-porto-alegre-410-1109",

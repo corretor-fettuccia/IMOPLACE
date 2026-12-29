@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-29T22:35:20+00:00",
+  "geradoEm": "2026-12-29T23:05:48+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -194,9 +194,9 @@
     {
       "caminho": "cidades/porto-alegre/",
       "tipo": "cidade",
-      "imoveis": 34,
+      "imoveis": 35,
       "indexar": true,
-      "lastmod": "2026-12-29T22:33:07+00:00"
+      "lastmod": "2026-12-29T23:04:18+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/auxiliadora/",
@@ -243,9 +243,9 @@
     {
       "caminho": "cidades/porto-alegre/moinhos-de-vento/",
       "tipo": "bairro",
-      "imoveis": 3,
+      "imoveis": 4,
       "indexar": false,
-      "lastmod": "2026-12-29T20:03:26+00:00"
+      "lastmod": "2026-12-29T23:04:18+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/mont-serrat/",
@@ -340,6 +340,17 @@
     }
   ],
   "links": {
+    "moinhos-park-moinhos-de-vento-porto-alegre-1207-1116": {
+      "cidade": {
+        "nome": "Porto Alegre",
+        "uf": "RS",
+        "caminho": "cidades/porto-alegre/"
+      },
+      "bairro": {
+        "nome": "Moinhos de Vento",
+        "caminho": "cidades/porto-alegre/moinhos-de-vento/"
+      }
+    },
     "ora-studios-do-cais-centro-historico-porto-alegre-410-1109": {
       "cidade": {
         "nome": "Porto Alegre",

@@ -1,0 +1,30 @@
+{
+  "largura": 1753,
+  "altura": 897,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-fa9f9d1aa563b225/480.webp",
+        "largura": 480,
+        "altura": 246,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-fa9f9d1aa563b225/768.webp",
+        "largura": 768,
+        "altura": 393,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/moinhos-park-moinhos-de-vento-porto-alegre-1207-1116/imagens/adaptativas/l540-fa9f9d1aa563b225/960.webp",
+        "largura": 960,
+        "altura": 491,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-fa9f9d1aa563b225",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}
