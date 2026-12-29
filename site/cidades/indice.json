@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-29T22:01:27+00:00",
+  "geradoEm": "2026-12-29T22:07:32+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -196,7 +196,7 @@
       "tipo": "cidade",
       "imoveis": 34,
       "indexar": true,
-      "lastmod": "2026-12-29T22:01:03+00:00"
+      "lastmod": "2026-12-29T22:05:27+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/auxiliadora/",
@@ -217,7 +217,7 @@
       "tipo": "bairro",
       "imoveis": 2,
       "indexar": false,
-      "lastmod": "2026-12-29T22:01:03+00:00"
+      "lastmod": "2026-12-29T22:05:27+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/jardim-botanico/",
