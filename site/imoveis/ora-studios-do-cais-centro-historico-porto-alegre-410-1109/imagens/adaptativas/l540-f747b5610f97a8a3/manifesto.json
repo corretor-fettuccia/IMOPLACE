@@ -1,0 +1,30 @@
+{
+  "largura": 1671,
+  "altura": 941,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/ora-studios-do-cais-centro-historico-porto-alegre-410-1109/imagens/adaptativas/l540-f747b5610f97a8a3/480.webp",
+        "largura": 480,
+        "altura": 270,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/ora-studios-do-cais-centro-historico-porto-alegre-410-1109/imagens/adaptativas/l540-f747b5610f97a8a3/768.webp",
+        "largura": 768,
+        "altura": 432,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/ora-studios-do-cais-centro-historico-porto-alegre-410-1109/imagens/adaptativas/l540-f747b5610f97a8a3/960.webp",
+        "largura": 960,
+        "altura": 541,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-f747b5610f97a8a3",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}
