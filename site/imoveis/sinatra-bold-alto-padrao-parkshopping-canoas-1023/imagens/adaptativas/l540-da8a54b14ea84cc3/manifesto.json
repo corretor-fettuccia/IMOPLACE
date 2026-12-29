@@ -1,0 +1,30 @@
+{
+  "largura": 1675,
+  "altura": 939,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/imagens/adaptativas/l540-da8a54b14ea84cc3/480.webp",
+        "largura": 480,
+        "altura": 269,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/imagens/adaptativas/l540-da8a54b14ea84cc3/768.webp",
+        "largura": 768,
+        "altura": 431,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/imagens/adaptativas/l540-da8a54b14ea84cc3/960.webp",
+        "largura": 960,
+        "altura": 538,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-da8a54b14ea84cc3",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

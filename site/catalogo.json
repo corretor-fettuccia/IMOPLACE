@@ -1,8 +1,8 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-29T02:49:42.823560+00:00",
-  "total": 92,
+  "geradoEm": "2026-12-29T02:56:46.183257+00:00",
+  "total": 94,
   "imoveis": [
     {
       "id": "1092",
@@ -11248,6 +11248,445 @@
       }
     },
     {
+      "id": "1023",
+      "codigo": "sinatra-bold-alto-padrao-parkshopping-canoas-1023",
+      "categoria": "lancamento",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/",
+      "destaque": true,
+      "tag": "Alto padrão",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-29T02:55:24.187Z",
+      "tipo": "Apartamento",
+      "condicao": "Na planta",
+      "titulo": "Sinatra | Alto padrão, 3 a 4 suítes ao lado do ParkShopping Canoas",
+      "descricao": "Viver bem é mais do que escolher um imóvel: é encontrar um endereço capaz de reunir privacidade, conforto, arquitetura e conveniência no mesmo lugar. O Sinatra, da Bold Incorporadora, traz para o Marechal Rondon um conceito residencial de alto padrão, com apenas 48 residências em um terreno de aproximadamente 4.579 m², concebido para transformar cada momento da rotina.\n\n## Um dos endereços mais desejados de Canoas\nNa Avenida Noruega, 466, o Sinatra está junto ao ParkShopping Canoas, com sua oferta de gastronomia, cinema, comércio e serviços. O Parque Getúlio Vargas, conhecido como Capão do Corvo, é um convite à caminhada, à atividade física e ao contato com a natureza. O Bourbon Hipermercado e os serviços do Marechal Rondon complementam a conveniência da região. A localização também permite acesso às principais vias da cidade e às conexões com Porto Alegre e o Aeroporto Salgado Filho. Um endereço para quem valoriza tempo, mobilidade e a liberdade de aproveitar a cidade.\n\n## Arquitetura autoral e exclusividade\nO projeto arquitetônico é assinado pelo Studio Ronaldo Rezende, com paisagismo de Tellini Vontobel e interiores da Vista. A concepção privilegia a experiência dos moradores, a integração dos espaços sociais e a relação entre arquitetura e natureza. São dez pavimentos e subsolo, com um conjunto limitado de residências pensado para diferentes estilos de vida.\n\n## Plantas generosas e versatilidade\nO projeto contempla:\n- Apartamentos de aproximadamente 139, 165 e 181 m²;\n- Penthouses de aproximadamente 216 e 266 m²;\n- Garden de aproximadamente 292 m²;\n- Configurações com 3 a 4 suítes e 2 a 4 vagas, conforme a tipologia.\n\nNa tabela comercial de dezembro de 2026, as opções divulgadas incluem apartamentos de 139,8 m² e 181 m², garden de 165,8 m² e cobertura duplex de 216,2 m², todos com três suítes. Consulte a disponibilidade e a configuração individual de cada unidade.\n\n## Um verdadeiro refúgio dentro de casa\nA infraestrutura de lazer contempla piscina externa adulta e infantil, piscina interna aquecida, solário, sauna, spa, sala de massagem e espaços de descanso ao ar livre. Para receber amigos e família, os salões social e gourmet e o lounge externo ampliam as possibilidades de convivência. Quadra de beach tennis, miniquadra poliesportiva, academia interna e externa, brinquedoteca, sala de jogos, coworking e sala de reuniões tornam o condomínio um complemento da própria residência.\n\n## Diferenciais técnicos que fazem diferença no dia a dia\nAlém do padrão arquitetônico, o projeto prevê gerador de energia de cobertura integral, infraestrutura para ponto de recarga elétrica junto às vagas, cisterna com autonomia ampliada, painéis fotovoltaicos para as áreas comuns, fachada ventilada e integralmente revestida, vidros duplos, isolamento acústico no piso e espera para piso aquecido. A torre NY possui elevador privativo, conforme as características da planta. A recepção com porte-cochère, guarita blindada e espaço de entregas reforça a proposta de segurança e comodidade.\n\n## Conheça o Sinatra com o Imoplace\nA previsão comercial de entrega é outubro de 2027, sujeita ao cronograma e às condições contratuais. Descubra as diferentes plantas, avalie a posição solar, a distribuição dos ambientes e as condições de aquisição de acordo com o seu perfil. \n\n**Agende um atendimento personalizado com o Imoplace e conheça de perto o conceito Sinatra.**\n\nPerspectivas ilustrativas; disponibilidade, valores, características de cada unidade e prazo de entrega sujeitos à confirmação com a incorporadora.",
+      "seo": {
+        "titulo": "Sinatra Bold | Alto padrão no ParkShopping Canoas",
+        "descricao": "Sinatra da Bold em Canoas: 3 a 4 suítes, gardens e penthouses, piscinas, spa e arquitetura autoral junto ao ParkShopping. Conheça no Imoplace."
+      },
+      "localizacao": {
+        "bairro": "Marechal Rondon",
+        "cidade": "Canoas",
+        "uf": "RS",
+        "endereco": "Avenida Noruega, 466 — Marechal Rondon, Canoas – RS",
+        "lat": -29.914281,
+        "lng": -51.161554
+      },
+      "preco": 2754558.0,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": false,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": 3.0,
+      "suites": 3.0,
+      "banheiros": 4.0,
+      "vagas": 3.0,
+      "areaTotal": null,
+      "areaUtil": 139.8,
+      "comodidades": [
+        "Piscina",
+        "Academia",
+        "Elevador",
+        "Aceita pets",
+        "Salão de festas",
+        "Playground"
+      ],
+      "caracteristicasImovel": [
+        "3 a 4 suítes",
+        "2 a 4 vagas por tipologia",
+        "apartamentos",
+        "gardens e penthouses",
+        "vidros duplos",
+        "isolamento acústico no piso",
+        "espera para piso aquecido",
+        "infraestrutura para tomada elétrica junto às vagas",
+        "elevador privativo na torre NY"
+      ],
+      "caracteristicasCondominio": [
+        "Porte-cochère",
+        "guarita blindada",
+        "delivery room",
+        "piscina coberta aquecida",
+        "piscina externa adulto e infantil",
+        "solário",
+        "sauna",
+        "spa",
+        "sala de massagem",
+        "tendas zen",
+        "salão de festas com lounge externo",
+        "salão de festas gourmet",
+        "espaço kids",
+        "sala de jogos",
+        "miniquadra poliesportiva",
+        "academia indoor e outdoor",
+        "beach tennis",
+        "sala de reuniões",
+        "coworking",
+        "bicicletário",
+        "pet place",
+        "gerador pleno",
+        "cisterna",
+        "placas fotovoltaicas nas áreas comuns",
+        "fachada ventilada e revestida"
+      ],
+      "anunciante": {
+        "nome": "",
+        "creci": "",
+        "whatsapp": ""
+      },
+      "feeds": {
+        "google": true,
+        "meta": true,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "oportunidade",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G19",
+          "nome": "Apartamento na planta",
+          "tipo": "Condomínio",
+          "titulo": ""
+        }
+      ],
+      "unidade": "",
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2027-01-10T08:00:00-03:00",
+        "narracao2": "Imagine viver ao lado do ParkShopping Canoas, em um endereço de arquitetura autoral, com três ou quatro suítes e lazer de alto padrão. Quer conhecer as plantas e as condições do Sinatra? Chame agora o Imoplace e agende seu atendimento!"
+      },
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/imagens/clipboard-i87e0bce73d.v1.webp",
+          "legenda": "Fachadas ao entardecer — perspectiva ilustrativa",
+          "alt": "Fachadas ao entardecer do Sinatra, Bold Incorporadora, Marechal Rondon, Canoas — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1675,
+            "altura": 939,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/imagens/adaptativas/l540-da8a54b14ea84cc3/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/imagens/adaptativas/l540-da8a54b14ea84cc3/768.webp",
+                  "largura": 768,
+                  "altura": 431,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/imagens/adaptativas/l540-da8a54b14ea84cc3/960.webp",
+                  "largura": 960,
+                  "altura": 538,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-da8a54b14ea84cc3",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/imagens/clipboard-i711e350800.v1.webp",
+          "legenda": "Fachada e paisagismo — perspectiva ilustrativa",
+          "alt": "Fachada e paisagismo do Sinatra, Bold Incorporadora, Marechal Rondon, Canoas — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1675,
+            "altura": 939,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/imagens/adaptativas/l540-bd15eb12f49d8280/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/imagens/adaptativas/l540-bd15eb12f49d8280/768.webp",
+                  "largura": 768,
+                  "altura": 431,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/imagens/adaptativas/l540-bd15eb12f49d8280/960.webp",
+                  "largura": 960,
+                  "altura": 538,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-bd15eb12f49d8280",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/imagens/clipboard-i0c062d5d95.v1.webp",
+          "legenda": "Living com pé-direito duplo — perspectiva ilustrativa",
+          "alt": "Living com pé-direito duplo do Sinatra, Bold Incorporadora, Marechal Rondon, Canoas — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1675,
+            "altura": 939,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/imagens/adaptativas/l540-079100e1d166b72c/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/imagens/adaptativas/l540-079100e1d166b72c/768.webp",
+                  "largura": 768,
+                  "altura": 431,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/imagens/adaptativas/l540-079100e1d166b72c/960.webp",
+                  "largura": 960,
+                  "altura": 538,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-079100e1d166b72c",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/imagens/clipboard-i38b2bc45d4.v1.webp",
+          "legenda": "Academia — perspectiva ilustrativa",
+          "alt": "Academia do Sinatra, Bold Incorporadora, Marechal Rondon, Canoas — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1675,
+            "altura": 939,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/imagens/adaptativas/l540-fd9083deda2ec345/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/imagens/adaptativas/l540-fd9083deda2ec345/768.webp",
+                  "largura": 768,
+                  "altura": 431,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/imagens/adaptativas/l540-fd9083deda2ec345/960.webp",
+                  "largura": 960,
+                  "altura": 538,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-fd9083deda2ec345",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/imagens/clipboard-i07c253a609.v1.webp",
+          "legenda": "Brinquedoteca — perspectiva ilustrativa",
+          "alt": "Brinquedoteca do Sinatra, Bold Incorporadora, Marechal Rondon, Canoas — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1675,
+            "altura": 939,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/imagens/adaptativas/l540-cc975719d8997dac/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/imagens/adaptativas/l540-cc975719d8997dac/768.webp",
+                  "largura": 768,
+                  "altura": 431,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/imagens/adaptativas/l540-cc975719d8997dac/960.webp",
+                  "largura": 960,
+                  "altura": 538,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-cc975719d8997dac",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/imagens/clipboard-i87363413ee.v1.webp",
+          "legenda": "Praça e paisagismo — perspectiva ilustrativa",
+          "alt": "Praça e paisagismo do Sinatra, Bold Incorporadora, Marechal Rondon, Canoas — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1675,
+            "altura": 939,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/imagens/adaptativas/l540-f9f0c17846d95b57/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/imagens/adaptativas/l540-f9f0c17846d95b57/768.webp",
+                  "largura": 768,
+                  "altura": 431,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/imagens/adaptativas/l540-f9f0c17846d95b57/960.webp",
+                  "largura": 960,
+                  "altura": 538,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-f9f0c17846d95b57",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/imagens/clipboard-i6358e1428f.v1.webp",
+          "legenda": "Quadra de beach tennis — perspectiva ilustrativa",
+          "alt": "Quadra de beach tennis do Sinatra, Bold Incorporadora, Marechal Rondon, Canoas — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1675,
+            "altura": 939,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/imagens/adaptativas/l540-809cdd58b6017e09/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/imagens/adaptativas/l540-809cdd58b6017e09/768.webp",
+                  "largura": 768,
+                  "altura": 431,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/imagens/adaptativas/l540-809cdd58b6017e09/960.webp",
+                  "largura": 960,
+                  "altura": 538,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-809cdd58b6017e09",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/imagens/clipboard-ie61c6907ee.v1.webp",
+          "legenda": "Piscina externa — perspectiva ilustrativa",
+          "alt": "Piscina externa do Sinatra, Bold Incorporadora, Marechal Rondon, Canoas — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1674,
+            "altura": 940,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/imagens/adaptativas/l540-7b7e9b0945d99d83/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/imagens/adaptativas/l540-7b7e9b0945d99d83/768.webp",
+                  "largura": 768,
+                  "altura": 431,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/imagens/adaptativas/l540-7b7e9b0945d99d83/960.webp",
+                  "largura": 960,
+                  "altura": 539,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-7b7e9b0945d99d83",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/imagens/clipboard-ifc6c7f4ce7.v1.webp",
+          "legenda": "Perspectiva aérea das sacadas e entorno — perspectiva ilustrativa",
+          "alt": "Perspectiva aérea das sacadas e entorno do Sinatra, Bold Incorporadora, Marechal Rondon, Canoas — perspectiva ilustrativa.",
+          "adaptativas": {
+            "largura": 1087,
+            "altura": 1447,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/imagens/adaptativas/l540-294e81ce6829412b/480.webp",
+                  "largura": 480,
+                  "altura": 639,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/sinatra-bold-alto-padrao-parkshopping-canoas-1023/imagens/adaptativas/l540-294e81ce6829412b/768.webp",
+                  "largura": 768,
+                  "altura": 1022,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-294e81ce6829412b",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        }
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        },
+        "bairro": {
+          "nome": "Marechal Rondon",
+          "caminho": "cidades/canoas/marechal-rondon/"
+        }
+      }
+    },
+    {
       "id": "1004",
       "codigo": "novo-imovel-1004",
       "categoria": "venda",
@@ -15745,6 +16184,108 @@
           "nome": "Nova Santa Rita",
           "uf": "RS",
           "caminho": "cidades/nova-santa-rita/"
+        }
+      }
+    },
+    {
+      "id": "1122",
+      "codigo": "tauphick-residencias-bela-vista-porto-alegre-301t01-1122",
+      "categoria": "lancamento",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/",
+      "destaque": false,
+      "tag": "",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-29T02:56:11.593Z",
+      "tipo": "Apartamento",
+      "condicao": "Na planta",
+      "titulo": "Tauphick Residências | 3 suítes e 266 m² no bairro Bela Vista, Porto Alegre",
+      "descricao": "Imoplace vende apartamento de 266 m² privativos no Tauphick Residências, na Rua Doutor Tauphick Saadi, 455, bairro Bela Vista, em Porto Alegre.\n\nA planta reúne três suítes e três vagas. O condomínio oferece coworking para os dias de trabalho remoto e espaço gourmet para receber convidados.\n\n## Detalhes da unidade\n- 3 dormitórios, sendo 3 suítes\n- 3 vagas de garagem\n- Em construção\n\n**Valor de referência: R$ 6.782.615**\n\nConsulte o Imoplace para confirmar a disponibilidade, receber a planta e conhecer as condições de pagamento desta unidade.",
+      "seo": {
+        "titulo": "Tauphick Residências | 266 m² em Bela Vista, Porto Alegre",
+        "descricao": "Tauphick Residências em Bela Vista, Porto Alegre. Apartamento de 266 m² com 3 vagas por R$ 6.782.615. Consulte a planta com o Imoplace."
+      },
+      "localizacao": {
+        "bairro": "Bela Vista",
+        "cidade": "Porto Alegre",
+        "uf": "RS",
+        "endereco": "Rua Doutor Tauphick Saadi, 455",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 6782615.0,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": false,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": 3.0,
+      "suites": 3.0,
+      "banheiros": null,
+      "vagas": 3.0,
+      "areaTotal": null,
+      "areaUtil": 266.0,
+      "comodidades": [],
+      "caracteristicasImovel": [],
+      "caracteristicasCondominio": [
+        "Brinquedoteca",
+        "Coworking",
+        "Elevador social",
+        "Espaço gourmet",
+        "Academia",
+        "Piscina adulto",
+        "Portaria",
+        "Salão de festas",
+        "Sala de jogos",
+        "Segurança"
+      ],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": true,
+        "meta": true,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G19",
+          "nome": "Apartamento na planta",
+          "tipo": "Condomínio",
+          "titulo": ""
+        }
+      ],
+      "unidade": "",
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2027-01-12T08:00:00-03:00"
+      },
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/tauphick-residencias-bela-vista-porto-alegre-301t01-1122/imagens/clipboard-i2e1fc94fa4.v1.webp",
+          "legenda": "Foto 1",
+          "alt": "Tauphick Residências | 3 suítes e 266 m² no bairro Bela Vista, Porto Alegre — foto 1"
+        }
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Porto Alegre",
+          "uf": "RS",
+          "caminho": "cidades/porto-alegre/"
+        },
+        "bairro": {
+          "nome": "Bela Vista",
+          "caminho": "cidades/porto-alegre/bela-vista/"
         }
       }
     },

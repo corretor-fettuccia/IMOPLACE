@@ -1,13 +1,13 @@
 {
-  "geradoEm": "2026-12-29T02:49:42+00:00",
+  "geradoEm": "2026-12-29T02:56:46+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
       "caminho": "cidades/canoas/",
       "tipo": "cidade",
-      "imoveis": 41,
+      "imoveis": 42,
       "indexar": true,
-      "lastmod": "2026-12-29T01:21:19+00:00"
+      "lastmod": "2026-12-29T02:55:24+00:00"
     },
     {
       "caminho": "cidades/canoas/centro/",
@@ -40,9 +40,9 @@
     {
       "caminho": "cidades/canoas/marechal-rondon/",
       "tipo": "bairro",
-      "imoveis": 4,
+      "imoveis": 5,
       "indexar": true,
-      "lastmod": "2026-12-24T19:29:23+00:00"
+      "lastmod": "2026-12-29T02:55:24+00:00"
     },
     {
       "caminho": "cidades/canoas/mato-grande/",
@@ -194,9 +194,9 @@
     {
       "caminho": "cidades/porto-alegre/",
       "tipo": "cidade",
-      "imoveis": 16,
+      "imoveis": 17,
       "indexar": true,
-      "lastmod": "2026-12-29T01:33:14+00:00"
+      "lastmod": "2026-12-29T02:56:11+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/auxiliadora/",
@@ -208,9 +208,9 @@
     {
       "caminho": "cidades/porto-alegre/bela-vista/",
       "tipo": "bairro",
-      "imoveis": 1,
+      "imoveis": 2,
       "indexar": false,
-      "lastmod": "2026-12-24T19:14:52+00:00"
+      "lastmod": "2026-12-29T02:56:11+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/centro-historico/",
@@ -549,6 +549,17 @@
         "caminho": "cidades/canoas/"
       }
     },
+    "sinatra-bold-alto-padrao-parkshopping-canoas-1023": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Marechal Rondon",
+        "caminho": "cidades/canoas/marechal-rondon/"
+      }
+    },
     "novo-imovel-1004": {
       "cidade": {
         "nome": "Canoas",
@@ -572,6 +583,17 @@
         "nome": "Nova Santa Rita",
         "uf": "RS",
         "caminho": "cidades/nova-santa-rita/"
+      }
+    },
+    "tauphick-residencias-bela-vista-porto-alegre-301t01-1122": {
+      "cidade": {
+        "nome": "Porto Alegre",
+        "uf": "RS",
+        "caminho": "cidades/porto-alegre/"
+      },
+      "bairro": {
+        "nome": "Bela Vista",
+        "caminho": "cidades/porto-alegre/bela-vista/"
       }
     },
     "reserva-do-lago-lote-2q16-nova-santa-rita-1102": {
