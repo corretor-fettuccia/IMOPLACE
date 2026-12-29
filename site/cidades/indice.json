@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-29T01:31:34+00:00",
+  "geradoEm": "2026-12-29T01:34:46+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -194,9 +194,9 @@
     {
       "caminho": "cidades/porto-alegre/",
       "tipo": "cidade",
-      "imoveis": 15,
+      "imoveis": 16,
       "indexar": true,
-      "lastmod": "2026-12-24T19:33:46+00:00"
+      "lastmod": "2026-12-29T01:33:14+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/auxiliadora/",
@@ -246,6 +246,13 @@
       "imoveis": 1,
       "indexar": false,
       "lastmod": "2026-12-24T19:15:40+00:00"
+    },
+    {
+      "caminho": "cidades/porto-alegre/morro-santana/",
+      "tipo": "bairro",
+      "imoveis": 1,
+      "indexar": false,
+      "lastmod": "2026-12-29T01:33:14+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/petropolis/",
@@ -551,6 +558,17 @@
         "nome": "Nova Santa Rita",
         "uf": "RS",
         "caminho": "cidades/nova-santa-rita/"
+      }
+    },
+    "porto-la-paz-2-dormitorios-no-morro-santana-porto-alegre-40-1098": {
+      "cidade": {
+        "nome": "Porto Alegre",
+        "uf": "RS",
+        "caminho": "cidades/porto-alegre/"
+      },
+      "bairro": {
+        "nome": "Morro Santana",
+        "caminho": "cidades/porto-alegre/morro-santana/"
       }
     },
     "porto-madrid-2-dormitorios-no-parque-dos-anjos-gravatai-40-m-1097": {

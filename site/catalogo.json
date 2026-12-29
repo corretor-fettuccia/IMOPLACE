@@ -1,8 +1,8 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-29T01:31:34.165394+00:00",
-  "total": 87,
+  "geradoEm": "2026-12-29T01:34:46.981678+00:00",
+  "total": 88,
   "imoveis": [
     {
       "id": "1092",
@@ -15745,6 +15745,161 @@
           "nome": "Nova Santa Rita",
           "uf": "RS",
           "caminho": "cidades/nova-santa-rita/"
+        }
+      }
+    },
+    {
+      "id": "1098",
+      "codigo": "porto-la-paz-2-dormitorios-no-morro-santana-porto-alegre-40-1098",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/porto-la-paz-2-dormitorios-no-morro-santana-porto-alegre-40-1098/",
+      "destaque": false,
+      "tag": "",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-29T01:33:14.810Z",
+      "tipo": "Apartamento",
+      "condicao": "Usado",
+      "titulo": "Porto La Paz | 2 dormitórios no Morro Santana, Porto Alegre | 40 m²",
+      "descricao": "Imoplace vende apartamento de dois dormitórios no Residencial Porto La Paz, da MRV, na Avenida Protásio Alves, em Porto Alegre. Além dos 40 m² do apartamento, os moradores contam com salão de festas e espaço gourmet para receber convidados. O condomínio também oferece playground, bicicletário e áreas de convivência.\n\n## Detalhes do imóvel\n- 40 m² de área do apartamento\n- 2 dormitórios\n- 1 banheiro\n- 1 vaga de garagem\n\n**Valor de venda: R$ 195.000**\n\nAceita financiamento bancário, sujeito à análise de crédito e aprovação do imóvel. Fale com o Imoplace para simular a compra e agendar uma visita.",
+      "seo": {
+        "titulo": "Porto La Paz | 2 dormitórios no Morro Santana, Porto Alegre",
+        "descricao": "Apartamento de 40 m² com 2 dormitórios e vaga em Morro Santana, Porto Alegre, por R$ 195.000. Aceita financiamento. Fale com o Imoplace."
+      },
+      "localizacao": {
+        "bairro": "Morro Santana",
+        "cidade": "Porto Alegre",
+        "uf": "RS",
+        "endereco": "Av. Protásio Alves",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 195000.0,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": true,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": 2.0,
+      "suites": null,
+      "banheiros": 1.0,
+      "vagas": 1.0,
+      "areaTotal": null,
+      "areaUtil": 40.0,
+      "comodidades": [],
+      "caracteristicasImovel": [],
+      "caracteristicasCondominio": [
+        "Salão de festas",
+        "Playground",
+        "Espaço gourmet",
+        "Bicicletário",
+        "Áreas de convivência"
+      ],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": true,
+        "meta": true,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [],
+      "unidade": "",
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2027-01-05T08:00:00-03:00",
+        "narracao2": "Apartamento com dois dormitórios em Porto Alegre. Quer conhecer o imóvel e simular seu financiamento? Chame o Imoplace agora!"
+      },
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/porto-la-paz-2-dormitorios-no-morro-santana-porto-alegre-40-1098/imagens/clipboard-i36c5505918.v1.webp",
+          "legenda": "Foto 1",
+          "alt": "Porto La Paz | 2 dormitórios no Morro Santana, Porto Alegre | 40 m² — foto 1",
+          "adaptativas": {
+            "largura": 648,
+            "altura": 480,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/porto-la-paz-2-dormitorios-no-morro-santana-porto-alegre-40-1098/imagens/adaptativas/l540-3b036b5ee58f20e9/480.webp",
+                  "largura": 480,
+                  "altura": 356,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-3b036b5ee58f20e9",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/porto-la-paz-2-dormitorios-no-morro-santana-porto-alegre-40-1098/imagens/clipboard-ie2bfec904a.v1.webp",
+          "legenda": "Foto 2",
+          "alt": "Porto La Paz | 2 dormitórios no Morro Santana, Porto Alegre | 40 m² — foto 2",
+          "adaptativas": {
+            "largura": 648,
+            "altura": 480,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/porto-la-paz-2-dormitorios-no-morro-santana-porto-alegre-40-1098/imagens/adaptativas/l540-e439618433f7d31f/480.webp",
+                  "largura": 480,
+                  "altura": 356,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-e439618433f7d31f",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/porto-la-paz-2-dormitorios-no-morro-santana-porto-alegre-40-1098/imagens/clipboard-i03ca398ab9.v1.webp",
+          "legenda": "Foto 3",
+          "alt": "Porto La Paz | 2 dormitórios no Morro Santana, Porto Alegre | 40 m² — foto 3",
+          "adaptativas": {
+            "largura": 648,
+            "altura": 480,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/porto-la-paz-2-dormitorios-no-morro-santana-porto-alegre-40-1098/imagens/adaptativas/l540-019ca707f9cb506e/480.webp",
+                  "largura": 480,
+                  "altura": 356,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-019ca707f9cb506e",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        }
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Porto Alegre",
+          "uf": "RS",
+          "caminho": "cidades/porto-alegre/"
+        },
+        "bairro": {
+          "nome": "Morro Santana",
+          "caminho": "cidades/porto-alegre/morro-santana/"
         }
       }
     },

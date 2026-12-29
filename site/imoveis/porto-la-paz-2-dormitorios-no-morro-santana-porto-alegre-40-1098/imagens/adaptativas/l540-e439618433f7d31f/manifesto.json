@@ -1,0 +1,18 @@
+{
+  "largura": 648,
+  "altura": 480,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/porto-la-paz-2-dormitorios-no-morro-santana-porto-alegre-40-1098/imagens/adaptativas/l540-e439618433f7d31f/480.webp",
+        "largura": 480,
+        "altura": 356,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-e439618433f7d31f",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}
