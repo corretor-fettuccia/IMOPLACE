@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-31T22:15:59+00:00",
+  "geradoEm": "2026-12-31T22:18:15+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -19,9 +19,9 @@
     {
       "caminho": "cidades/canoas/",
       "tipo": "cidade",
-      "imoveis": 46,
+      "imoveis": 47,
       "indexar": true,
-      "lastmod": "2026-12-31T22:14:43+00:00"
+      "lastmod": "2026-12-31T22:17:31+00:00"
     },
     {
       "caminho": "cidades/canoas/centro/",
@@ -40,9 +40,9 @@
     {
       "caminho": "cidades/canoas/fatima/",
       "tipo": "bairro",
-      "imoveis": 4,
+      "imoveis": 5,
       "indexar": true,
-      "lastmod": "2026-12-24T19:31:54+00:00"
+      "lastmod": "2026-12-31T22:17:05+00:00"
     },
     {
       "caminho": "cidades/canoas/igara/",
@@ -91,7 +91,7 @@
       "tipo": "bairro",
       "imoveis": 3,
       "indexar": true,
-      "lastmod": "2026-12-24T19:24:22+00:00"
+      "lastmod": "2026-12-31T22:17:31+00:00"
     },
     {
       "caminho": "cidades/canoas/rio-branco/",
@@ -161,7 +161,7 @@
       "tipo": "cidade",
       "imoveis": 24,
       "indexar": true,
-      "lastmod": "2026-12-31T20:39:47+00:00"
+      "lastmod": "2026-12-31T22:18:03+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/berto-cirio/",
@@ -175,14 +175,14 @@
       "tipo": "bairro",
       "imoveis": 6,
       "indexar": true,
-      "lastmod": "2026-12-31T20:39:47+00:00"
+      "lastmod": "2026-12-31T22:18:03+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/centro/",
       "tipo": "bairro",
       "imoveis": 7,
       "indexar": true,
-      "lastmod": "2026-12-29T23:20:04+00:00"
+      "lastmod": "2026-12-31T22:16:28+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/sanga-funda/",
@@ -1200,6 +1200,17 @@
       }
     },
     "novo-imovel-1050": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Fátima",
+        "caminho": "cidades/canoas/fatima/"
+      }
+    },
+    "novo-imovel-1049": {
       "cidade": {
         "nome": "Canoas",
         "uf": "RS",
