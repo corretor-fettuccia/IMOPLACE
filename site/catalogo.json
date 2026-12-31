@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-31T22:18:15.059172+00:00",
+  "geradoEm": "2026-12-31T22:20:31.901226+00:00",
   "total": 121,
   "imoveis": [
     {
@@ -38618,7 +38618,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-31T22:18:03.606Z",
+      "atualizadoEm": "2026-12-31T22:19:26.139Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "Floresta dos platanos - 1041",
@@ -38703,9 +38703,38 @@
       "links_externos": [],
       "imagens": [
         {
-          "arquivo": "imoveis/floresta-dos-platanos-1041/imagens/46b25593-4faf-4c54-ba31-418bef667258-con-i8b9e43f995.v1.webp",
-          "legenda": "Foto 1",
+          "arquivo": "imoveis/floresta-dos-platanos-1041/imagens/055c2bc3-bda4-4a0c-9a8a-87139e05ef6a-con-i80d9c5633b.v1.webp",
+          "legenda": "Lazer",
           "alt": "Floresta dos platanos - 1041 — foto 1",
+          "adaptativas": {
+            "largura": 1086,
+            "altura": 1448,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/floresta-dos-platanos-1041/imagens/adaptativas/l540-945ae3110f231cad/480.webp",
+                  "largura": 480,
+                  "altura": 640,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/floresta-dos-platanos-1041/imagens/adaptativas/l540-945ae3110f231cad/768.webp",
+                  "largura": 768,
+                  "altura": 1024,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-945ae3110f231cad",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/floresta-dos-platanos-1041/imagens/46b25593-4faf-4c54-ba31-418bef667258-con-i8b9e43f995.v1.webp",
+          "legenda": "Foto 2",
+          "alt": "Floresta dos platanos - 1041 — foto 2",
           "adaptativas": {
             "largura": 1448,
             "altura": 1086,
@@ -38732,35 +38761,6 @@
               ]
             },
             "versaoConteudo": "l540-83d8fb6f331eaa5f",
-            "origem": "webp-legado-leve",
-            "incluirOriginal": true,
-            "preferido": "webp"
-          }
-        },
-        {
-          "arquivo": "imoveis/floresta-dos-platanos-1041/imagens/055c2bc3-bda4-4a0c-9a8a-87139e05ef6a-con-i80d9c5633b.v1.webp",
-          "legenda": "Lazer",
-          "alt": "Floresta dos platanos - 1041 — foto 2",
-          "adaptativas": {
-            "largura": 1086,
-            "altura": 1448,
-            "formatos": {
-              "webp": [
-                {
-                  "arquivo": "imoveis/floresta-dos-platanos-1041/imagens/adaptativas/l540-945ae3110f231cad/480.webp",
-                  "largura": 480,
-                  "altura": 640,
-                  "mime": "image/webp"
-                },
-                {
-                  "arquivo": "imoveis/floresta-dos-platanos-1041/imagens/adaptativas/l540-945ae3110f231cad/768.webp",
-                  "largura": 768,
-                  "altura": 1024,
-                  "mime": "image/webp"
-                }
-              ]
-            },
-            "versaoConteudo": "l540-945ae3110f231cad",
             "origem": "webp-legado-leve",
             "incluirOriginal": true,
             "preferido": "webp"
@@ -39340,7 +39340,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-24T19:25:14.732Z",
+      "atualizadoEm": "2026-12-31T22:18:39.250Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "Floresta dos platanos - 1039",
@@ -39425,9 +39425,38 @@
       "links_externos": [],
       "imagens": [
         {
-          "arquivo": "imoveis/floresta-dos-platanos-1039-1039/imagens/46b25593-4faf-4c54-ba31-418bef667258-con-i610795945f.v1.webp",
-          "legenda": "Foto 1",
+          "arquivo": "imoveis/floresta-dos-platanos-1039-1039/imagens/911cbf16-956a-48a3-bf00-6c40d1e7219f-con-i5b1a167c37.v1.webp",
+          "legenda": "Áreas de lazer",
           "alt": "Floresta dos platanos - 1039 — foto 1",
+          "adaptativas": {
+            "largura": 1086,
+            "altura": 1448,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/floresta-dos-platanos-1039-1039/imagens/adaptativas/l540-ed962e246d195028/480.webp",
+                  "largura": 480,
+                  "altura": 640,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/floresta-dos-platanos-1039-1039/imagens/adaptativas/l540-ed962e246d195028/768.webp",
+                  "largura": 768,
+                  "altura": 1024,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-ed962e246d195028",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/floresta-dos-platanos-1039-1039/imagens/46b25593-4faf-4c54-ba31-418bef667258-con-i610795945f.v1.webp",
+          "legenda": "Foto 2",
+          "alt": "Floresta dos platanos - 1039 — foto 2",
           "adaptativas": {
             "largura": 1448,
             "altura": 1086,
@@ -39462,7 +39491,7 @@
         {
           "arquivo": "imoveis/floresta-dos-platanos-1039-1039/imagens/055c2bc3-bda4-4a0c-9a8a-87139e05ef6a-con-i9ccfb9795f.v1.webp",
           "legenda": "Lazer",
-          "alt": "Floresta dos platanos - 1039 — foto 2",
+          "alt": "Floresta dos platanos - 1039 — foto 3",
           "adaptativas": {
             "largura": 1086,
             "altura": 1448,
@@ -39491,7 +39520,7 @@
         {
           "arquivo": "imoveis/floresta-dos-platanos-1039-1039/imagens/56d92ce7-3fbe-4f5b-a2a1-8a735023de75-con-id7a35915cc.v1.webp",
           "legenda": "Áreas verdes",
-          "alt": "Floresta dos platanos - 1039 — foto 3",
+          "alt": "Floresta dos platanos - 1039 — foto 4",
           "adaptativas": {
             "largura": 1448,
             "altura": 1086,
@@ -39518,35 +39547,6 @@
               ]
             },
             "versaoConteudo": "l540-83530197123b50d3",
-            "origem": "webp-legado-leve",
-            "incluirOriginal": true,
-            "preferido": "webp"
-          }
-        },
-        {
-          "arquivo": "imoveis/floresta-dos-platanos-1039-1039/imagens/911cbf16-956a-48a3-bf00-6c40d1e7219f-con-i5b1a167c37.v1.webp",
-          "legenda": "Áreas de lazer",
-          "alt": "Floresta dos platanos - 1039 — foto 4",
-          "adaptativas": {
-            "largura": 1086,
-            "altura": 1448,
-            "formatos": {
-              "webp": [
-                {
-                  "arquivo": "imoveis/floresta-dos-platanos-1039-1039/imagens/adaptativas/l540-ed962e246d195028/480.webp",
-                  "largura": 480,
-                  "altura": 640,
-                  "mime": "image/webp"
-                },
-                {
-                  "arquivo": "imoveis/floresta-dos-platanos-1039-1039/imagens/adaptativas/l540-ed962e246d195028/768.webp",
-                  "largura": 768,
-                  "altura": 1024,
-                  "mime": "image/webp"
-                }
-              ]
-            },
-            "versaoConteudo": "l540-ed962e246d195028",
             "origem": "webp-legado-leve",
             "incluirOriginal": true,
             "preferido": "webp"
