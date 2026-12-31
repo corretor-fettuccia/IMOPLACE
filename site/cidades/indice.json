@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-31T21:00:28+00:00",
+  "geradoEm": "2026-12-31T22:15:59+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -19,9 +19,9 @@
     {
       "caminho": "cidades/canoas/",
       "tipo": "cidade",
-      "imoveis": 45,
+      "imoveis": 46,
       "indexar": true,
-      "lastmod": "2026-12-31T20:56:25+00:00"
+      "lastmod": "2026-12-31T22:14:43+00:00"
     },
     {
       "caminho": "cidades/canoas/centro/",
@@ -54,9 +54,9 @@
     {
       "caminho": "cidades/canoas/marechal-rondon/",
       "tipo": "bairro",
-      "imoveis": 6,
+      "imoveis": 7,
       "indexar": true,
-      "lastmod": "2026-12-31T20:38:38+00:00"
+      "lastmod": "2026-12-31T22:14:43+00:00"
     },
     {
       "caminho": "cidades/canoas/mato-grande/",
@@ -644,6 +644,17 @@
         "nome": "Nova Santa Rita",
         "uf": "RS",
         "caminho": "cidades/nova-santa-rita/"
+      }
+    },
+    "paseo-da-imprensa-sala-comercial-marechal-rondon-canoas-1129": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Marechal Rondon",
+        "caminho": "cidades/canoas/marechal-rondon/"
       }
     },
     "on-prime-sala-comercial-centro-canoas-1128": {

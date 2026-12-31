@@ -1,8 +1,8 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-31T21:00:28.509636+00:00",
-  "total": 119,
+  "geradoEm": "2026-12-31T22:15:59.886563+00:00",
+  "total": 120,
   "imoveis": [
     {
       "id": "1116",
@@ -17935,6 +17935,213 @@
           "nome": "Nova Santa Rita",
           "uf": "RS",
           "caminho": "cidades/nova-santa-rita/"
+        }
+      }
+    },
+    {
+      "id": "1129",
+      "codigo": "paseo-da-imprensa-sala-comercial-marechal-rondon-canoas-1129",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/paseo-da-imprensa-sala-comercial-marechal-rondon-canoas-1129/",
+      "destaque": false,
+      "tag": "Sala comercial",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-31T22:14:43.075Z",
+      "tipo": "Comercial",
+      "condicao": "Novo",
+      "titulo": "Paseo da Imprensa | Sala comercial no 10º andar em Canoas",
+      "descricao": "IMOPLACE VENDE\n\nSala 1001 no Paseo da Imprensa, na Rua Sete Povos, bairro Marechal Rondon, em Canoas. São 38,38 m² privativos e 64,80 m² de área total em um edifício pronto com fácil acesso à BR-116.\n\nO prédio conta com portaria com controle de acesso, dois elevadores, espaço para café no hall e lavabo de uso comum em cada pavimento. A sala de eventos oferece churrasqueira e terraço.\n\nValor à vista de R$ 270.957,43. O preço de tabela é de R$ 338.696,79. A política de parcelamento direto prevê entrada de 20% e saldo em 50 parcelas com correção pelo IPCA e juros de 0,7% ao mês, sujeito à análise de crédito. Consulte as condições atualizadas e a disponibilidade de boxes.\n\nAs imagens ilustram o empreendimento. Agende uma visita com a Imoplace.",
+      "seo": {
+        "titulo": "Paseo da Imprensa | Sala no Marechal Rondon, Canoas",
+        "descricao": "Sala comercial de 38,38 m² no 10º andar do Paseo da Imprensa em Canoas. Portaria, dois elevadores e sala de eventos. Consulte parcelamento direto."
+      },
+      "localizacao": {
+        "bairro": "Marechal Rondon",
+        "cidade": "Canoas",
+        "uf": "RS",
+        "endereco": "Rua Sete Povos, Marechal Rondon, Canoas/RS",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 270957.43,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": true,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": null,
+      "suites": null,
+      "banheiros": null,
+      "vagas": null,
+      "areaTotal": 64.8,
+      "areaUtil": 38.38,
+      "comodidades": [
+        "Churrasqueira",
+        "Elevador",
+        "Salão de festas"
+      ],
+      "caracteristicasImovel": [
+        "Sala comercial",
+        "10º andar",
+        "Final 01"
+      ],
+      "caracteristicasCondominio": [
+        "Portaria com controle de acesso",
+        "Dois elevadores",
+        "Sala de eventos com churrasqueira e terraço",
+        "Espaço café",
+        "Gerador",
+        "Lavabo em cada andar"
+      ],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": true,
+        "meta": true,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G16",
+          "nome": "Imovel comercial",
+          "tipo": "Condomínio",
+          "titulo": ""
+        }
+      ],
+      "unidade": "Paseo da Imprensa — Sala 1001",
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2027-01-07T11:00:00-03:00",
+        "narracao2": "Receba seus clientes no Marechal Rondon, em Canoas. Conheça a sala do décimo andar do Paseo da Imprensa e consulte o parcelamento direto com a incorporadora."
+      },
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/paseo-da-imprensa-sala-comercial-marechal-rondon-canoas-1129/imagens/clipboard-i5a13167011.v1.webp",
+          "legenda": "Foto 1",
+          "alt": "Paseo da Imprensa | Sala comercial no 10º andar em Canoas — foto 1",
+          "adaptativas": {
+            "largura": 1486,
+            "altura": 1058,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/paseo-da-imprensa-sala-comercial-marechal-rondon-canoas-1129/imagens/adaptativas/l540-a6a0f5f44eb2bb50/480.webp",
+                  "largura": 480,
+                  "altura": 342,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/paseo-da-imprensa-sala-comercial-marechal-rondon-canoas-1129/imagens/adaptativas/l540-a6a0f5f44eb2bb50/768.webp",
+                  "largura": 768,
+                  "altura": 547,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/paseo-da-imprensa-sala-comercial-marechal-rondon-canoas-1129/imagens/adaptativas/l540-a6a0f5f44eb2bb50/960.webp",
+                  "largura": 960,
+                  "altura": 683,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-a6a0f5f44eb2bb50",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/paseo-da-imprensa-sala-comercial-marechal-rondon-canoas-1129/imagens/clipboard-if1ab7b07b5.v1.webp",
+          "legenda": "Foto 2",
+          "alt": "Paseo da Imprensa | Sala comercial no 10º andar em Canoas — foto 2",
+          "adaptativas": {
+            "largura": 1540,
+            "altura": 1021,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/paseo-da-imprensa-sala-comercial-marechal-rondon-canoas-1129/imagens/adaptativas/l540-69959be3d72b5ea8/480.webp",
+                  "largura": 480,
+                  "altura": 318,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/paseo-da-imprensa-sala-comercial-marechal-rondon-canoas-1129/imagens/adaptativas/l540-69959be3d72b5ea8/768.webp",
+                  "largura": 768,
+                  "altura": 509,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/paseo-da-imprensa-sala-comercial-marechal-rondon-canoas-1129/imagens/adaptativas/l540-69959be3d72b5ea8/960.webp",
+                  "largura": 960,
+                  "altura": 636,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-69959be3d72b5ea8",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/paseo-da-imprensa-sala-comercial-marechal-rondon-canoas-1129/imagens/clipboard-if4fd8981ed.v1.webp",
+          "legenda": "Foto 3",
+          "alt": "Paseo da Imprensa | Sala comercial no 10º andar em Canoas — foto 3",
+          "adaptativas": {
+            "largura": 1540,
+            "altura": 1021,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/paseo-da-imprensa-sala-comercial-marechal-rondon-canoas-1129/imagens/adaptativas/l540-71b5509d9513b8d9/480.webp",
+                  "largura": 480,
+                  "altura": 318,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/paseo-da-imprensa-sala-comercial-marechal-rondon-canoas-1129/imagens/adaptativas/l540-71b5509d9513b8d9/768.webp",
+                  "largura": 768,
+                  "altura": 509,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/paseo-da-imprensa-sala-comercial-marechal-rondon-canoas-1129/imagens/adaptativas/l540-71b5509d9513b8d9/960.webp",
+                  "largura": 960,
+                  "altura": 636,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-71b5509d9513b8d9",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        }
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        },
+        "bairro": {
+          "nome": "Marechal Rondon",
+          "caminho": "cidades/canoas/marechal-rondon/"
         }
       }
     },

@@ -1,0 +1,30 @@
+{
+  "largura": 1486,
+  "altura": 1058,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/paseo-da-imprensa-sala-comercial-marechal-rondon-canoas-1129/imagens/adaptativas/l540-a6a0f5f44eb2bb50/480.webp",
+        "largura": 480,
+        "altura": 342,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/paseo-da-imprensa-sala-comercial-marechal-rondon-canoas-1129/imagens/adaptativas/l540-a6a0f5f44eb2bb50/768.webp",
+        "largura": 768,
+        "altura": 547,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/paseo-da-imprensa-sala-comercial-marechal-rondon-canoas-1129/imagens/adaptativas/l540-a6a0f5f44eb2bb50/960.webp",
+        "largura": 960,
+        "altura": 683,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-a6a0f5f44eb2bb50",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}
