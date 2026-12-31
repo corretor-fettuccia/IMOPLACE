@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-31T20:18:42+00:00",
+  "geradoEm": "2026-12-31T20:25:30+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -159,9 +159,9 @@
     {
       "caminho": "cidades/nova-santa-rita/",
       "tipo": "cidade",
-      "imoveis": 23,
+      "imoveis": 24,
       "indexar": true,
-      "lastmod": "2026-12-29T23:20:04+00:00"
+      "lastmod": "2026-12-31T20:24:15+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/berto-cirio/",
@@ -173,9 +173,9 @@
     {
       "caminho": "cidades/nova-santa-rita/caju/",
       "tipo": "bairro",
-      "imoveis": 5,
+      "imoveis": 6,
       "indexar": true,
-      "lastmod": "2026-12-29T18:19:46+00:00"
+      "lastmod": "2026-12-31T20:24:15+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/centro/",
@@ -644,6 +644,17 @@
         "nome": "Nova Santa Rita",
         "uf": "RS",
         "caminho": "cidades/nova-santa-rita/"
+      }
+    },
+    "novo-imovel-1126": {
+      "cidade": {
+        "nome": "Nova Santa Rita",
+        "uf": "RS",
+        "caminho": "cidades/nova-santa-rita/"
+      },
+      "bairro": {
+        "nome": "Caju",
+        "caminho": "cidades/nova-santa-rita/caju/"
       }
     },
     "novo-imovel-1125": {

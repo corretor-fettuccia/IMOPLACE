@@ -1,8 +1,8 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-31T20:18:42.952709+00:00",
-  "total": 116,
+  "geradoEm": "2026-12-31T20:25:30.279497+00:00",
+  "total": 117,
   "imoveis": [
     {
       "id": "1116",
@@ -17935,6 +17935,268 @@
           "nome": "Nova Santa Rita",
           "uf": "RS",
           "caminho": "cidades/nova-santa-rita/"
+        }
+      }
+    },
+    {
+      "id": "1126",
+      "codigo": "novo-imovel-1126",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/novo-imovel-1126/",
+      "destaque": false,
+      "tag": "",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-31T20:24:15.580Z",
+      "tipo": "Terreno",
+      "condicao": "Novo",
+      "titulo": "Fazenda Interlagos | Condomínio de sítios em Nova Santa Rita",
+      "descricao": "IMOPLACE VENDE\n\nFazenda Interlagos, em Nova Santa Rita/RS, uma oportunidade para quem deseja um refúgio junto à natureza, com amplas áreas privativas e paisagem verde.\n\nSão lotes de grandes dimensões, com opções para desenvolver um projeto residencial em um ambiente de tranquilidade e contato com a natureza. Escolha a unidade conforme sua preferência de área e localização.\n\nValor a partir de R$ 365.564,61 à vista, referente ao lote 12, com 2.286,12 m² privativos e 5.920,53 m² de área total. Tabela de dezembro de 2026. Disponibilidade e condições sujeitas a atualização.\n\nA tabela prevê opções de parcelamento direto em 50, 60 e 100 vezes, conforme unidade e análise de crédito. Consulte entrada, encargos e correção aplicáveis.\n\nAgende sua visita e conheça as possibilidades de viver próximo à natureza.",
+      "seo": {
+        "titulo": "Fazenda Interlagos | Sítios em Nova Santa Rita",
+        "descricao": "Conheça os terrenos da Fazenda Interlagos em Nova Santa Rita, com amplas áreas privativas e natureza. Consulte valores e agende sua visita."
+      },
+      "localizacao": {
+        "bairro": "Caju",
+        "cidade": "Nova Santa Rita",
+        "uf": "RS",
+        "endereco": "Caju, Nova Santa Rita/RS",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 365564.61,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": false,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": null,
+      "suites": null,
+      "banheiros": null,
+      "vagas": null,
+      "areaTotal": 5920.53,
+      "areaUtil": 2286.12,
+      "comodidades": [],
+      "caracteristicasImovel": [],
+      "caracteristicasCondominio": [],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": true,
+        "meta": true,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G14",
+          "nome": "Área de terras / Fazenda / Sítio",
+          "tipo": "Outro",
+          "titulo": ""
+        }
+      ],
+      "unidade": "",
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2027-01-04T11:00:00-03:00",
+        "narracao2": "Imagine seu refúgio na natureza em Nova Santa Rita. Conheça os lotes da Fazenda Interlagos, com amplas áreas privativas e opções de negociação. Fale com a Imoplace e agende uma visita."
+      },
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/novo-imovel-1126/imagens/clipboard-i58fe1b73e4.v1.webp",
+          "legenda": "Vista aérea dos lagos",
+          "alt": "Fazenda Interlagos, Nova Santa Rita — Vista aérea dos lagos",
+          "adaptativas": {
+            "largura": 1388,
+            "altura": 1133,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/novo-imovel-1126/imagens/adaptativas/l540-2fd93631d47030b6/480.webp",
+                  "largura": 480,
+                  "altura": 392,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/novo-imovel-1126/imagens/adaptativas/l540-2fd93631d47030b6/768.webp",
+                  "largura": 768,
+                  "altura": 627,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/novo-imovel-1126/imagens/adaptativas/l540-2fd93631d47030b6/960.webp",
+                  "largura": 960,
+                  "altura": 784,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-2fd93631d47030b6",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1126/imagens/clipboard-i4c41bc9a49.v1.webp",
+          "legenda": "Lago e paisagem do condomínio",
+          "alt": "Fazenda Interlagos, Nova Santa Rita — Lago e paisagem do condomínio",
+          "adaptativas": {
+            "largura": 1388,
+            "altura": 1133,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/novo-imovel-1126/imagens/adaptativas/l540-96fc3a789c3de7a7/480.webp",
+                  "largura": 480,
+                  "altura": 392,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/novo-imovel-1126/imagens/adaptativas/l540-96fc3a789c3de7a7/768.webp",
+                  "largura": 768,
+                  "altura": 627,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/novo-imovel-1126/imagens/adaptativas/l540-96fc3a789c3de7a7/960.webp",
+                  "largura": 960,
+                  "altura": 784,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-96fc3a789c3de7a7",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1126/imagens/clipboard-iffb7ef3090.v1.webp",
+          "legenda": "Caminho arborizado",
+          "alt": "Fazenda Interlagos, Nova Santa Rita — Caminho arborizado",
+          "adaptativas": {
+            "largura": 1388,
+            "altura": 1133,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/novo-imovel-1126/imagens/adaptativas/l540-6f88007088534146/480.webp",
+                  "largura": 480,
+                  "altura": 392,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/novo-imovel-1126/imagens/adaptativas/l540-6f88007088534146/768.webp",
+                  "largura": 768,
+                  "altura": 627,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/novo-imovel-1126/imagens/adaptativas/l540-6f88007088534146/960.webp",
+                  "largura": 960,
+                  "altura": 784,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-6f88007088534146",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1126/imagens/clipboard-i1196dff293.v1.webp",
+          "legenda": "Jardins e área verde",
+          "alt": "Fazenda Interlagos, Nova Santa Rita — Jardins e área verde",
+          "adaptativas": {
+            "largura": 1388,
+            "altura": 1133,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/novo-imovel-1126/imagens/adaptativas/l540-01af62305ccbb49a/480.webp",
+                  "largura": 480,
+                  "altura": 392,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/novo-imovel-1126/imagens/adaptativas/l540-01af62305ccbb49a/768.webp",
+                  "largura": 768,
+                  "altura": 627,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/novo-imovel-1126/imagens/adaptativas/l540-01af62305ccbb49a/960.webp",
+                  "largura": 960,
+                  "altura": 784,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-01af62305ccbb49a",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1126/imagens/clipboard-i4563933517.v1.webp",
+          "legenda": "Vista aérea da área verde",
+          "alt": "Fazenda Interlagos, Nova Santa Rita — Vista aérea da área verde",
+          "adaptativas": {
+            "largura": 1388,
+            "altura": 1133,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/novo-imovel-1126/imagens/adaptativas/l540-4a73c60a477bad4a/480.webp",
+                  "largura": 480,
+                  "altura": 392,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/novo-imovel-1126/imagens/adaptativas/l540-4a73c60a477bad4a/768.webp",
+                  "largura": 768,
+                  "altura": 627,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/novo-imovel-1126/imagens/adaptativas/l540-4a73c60a477bad4a/960.webp",
+                  "largura": 960,
+                  "altura": 784,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-4a73c60a477bad4a",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        }
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Nova Santa Rita",
+          "uf": "RS",
+          "caminho": "cidades/nova-santa-rita/"
+        },
+        "bairro": {
+          "nome": "Caju",
+          "caminho": "cidades/nova-santa-rita/caju/"
         }
       }
     },
