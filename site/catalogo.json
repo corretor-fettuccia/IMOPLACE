@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-31T20:40:25.922127+00:00",
+  "geradoEm": "2026-12-31T20:45:20.460729+00:00",
   "total": 118,
   "imoveis": [
     {
@@ -18760,13 +18760,13 @@
       "status": "publicado",
       "url": "https://imoplace.com.br/imoveis/porto-verde-canoas-1124/",
       "destaque": false,
-      "tag": "",
+      "tag": "Casa + terreno",
       "ordem": 0,
-      "atualizadoEm": "2026-12-31T20:17:25.107Z",
+      "atualizadoEm": "2026-12-31T20:43:56.604Z",
       "tipo": "Casa",
       "condicao": "Na planta",
       "titulo": "Casas Porto Verde | 2 e 3 dormitórios em Estância Velha, Canoas",
-      "descricao": "IMOPLACE VENDE\n\nCasas Porto Verde — lançamento da URBANA no loteamento Porto Verde, em Estância Velha, Canoas/RS. Escolha o lote e o modelo de casa de acordo com o seu projeto de vida.\n\n• Opções de 2 e 3 dormitórios\n• Casas com 40 a 57 m² de área construída\n• Lotes com dimensões variadas, incluindo opções de 152 m²\n• Valor inicial de R$ 312.050,57 para casa + terreno, conforme tabela vigente.\n\nConsulte as opções de implantação, modelos, disponibilidade e condições comerciais. Há desconto anunciado para as cinco primeiras vendas, sujeito à confirmação. Agende seu atendimento para conhecer as alternativas e avaliar a melhor opção para você.\n\nValores e disponibilidade sujeitos a alteração. Imagens ilustrativas.",
+      "descricao": "IMOPLACE VENDE\n\nCasa e terreno no loteamento Porto Verde, bairro Estância Velha, em Canoas. O lançamento da Urbana oferece modelos de 40 a 57 m², com dois ou três dormitórios.\n\nO valor inicial de R$ 312.050,57 corresponde à casa de 40 m² sem laje, com dois dormitórios e um banheiro, no lote G03. O terreno tem 158,81 m² e mede 8,50 x 18,69 m. O preço de tabela considera terreno, casa, projeto e taxas. Para o mesmo lote, a opção de 40 m² com laje custa R$ 320.050,57.\n\nO financiamento bancário fica a cargo do comprador e depende de aprovação de crédito. As imagens são ilustrativas e mostram diferentes opções de projeto. Consulte valores, disponibilidade e condições atualizadas. Agende sua visita com a Imoplace.",
       "seo": {
         "titulo": "Casas Porto Verde | 2 e 3 dormitórios em Canoas",
         "descricao": "Casas de 2 e 3 dormitórios em Estância Velha, Canoas, com 40 a 57 m². Casa e terreno a partir de R$ 312.050,57. Consulte condições."
@@ -18789,13 +18789,16 @@
       "suites": null,
       "banheiros": 1.0,
       "vagas": null,
-      "areaTotal": 152.0,
+      "areaTotal": 158.81,
       "areaUtil": 40.0,
       "comodidades": [],
       "caracteristicasImovel": [
-        "Opções de 2 e 3 dormitórios",
-        "modelos de 40 a 57 m²",
-        "casa e terreno"
+        "Casa térrea",
+        "Dois dormitórios",
+        "Banheiro social",
+        "Modelo sem laje",
+        "Lote G03",
+        "Projeto e taxas incluídos no preço de tabela"
       ],
       "caracteristicasCondominio": [],
       "anunciante": {
@@ -18827,7 +18830,7 @@
           "titulo": ""
         }
       ],
-      "unidade": "",
+      "unidade": "Casas Porto Verde — G03",
       "video": {
         "gerar": true,
         "quando": "agendado",
