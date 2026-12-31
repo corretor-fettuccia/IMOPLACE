@@ -1,7 +1,21 @@
 {
-  "geradoEm": "2026-12-31T19:52:59+00:00",
+  "geradoEm": "2026-12-31T20:05:04+00:00",
   "minimoIndexar": 3,
   "paginas": [
+    {
+      "caminho": "cidades/cachoeirinha/",
+      "tipo": "cidade",
+      "imoveis": 1,
+      "indexar": false,
+      "lastmod": "2026-12-31T20:03:54+00:00"
+    },
+    {
+      "caminho": "cidades/cachoeirinha/jardim-betania/",
+      "tipo": "bairro",
+      "imoveis": 1,
+      "indexar": false,
+      "lastmod": "2026-12-31T20:03:54+00:00"
+    },
     {
       "caminho": "cidades/canoas/",
       "tipo": "cidade",
@@ -630,6 +644,17 @@
         "nome": "Nova Santa Rita",
         "uf": "RS",
         "caminho": "cidades/nova-santa-rita/"
+      }
+    },
+    "novo-imovel-1125": {
+      "cidade": {
+        "nome": "Cachoeirinha",
+        "uf": "RS",
+        "caminho": "cidades/cachoeirinha/"
+      },
+      "bairro": {
+        "nome": "Jardim Betânia",
+        "caminho": "cidades/cachoeirinha/jardim-betania/"
       }
     },
     "novo-imovel-1124": {

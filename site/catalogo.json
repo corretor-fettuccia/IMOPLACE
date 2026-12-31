@@ -1,8 +1,8 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-31T19:52:59.220952+00:00",
-  "total": 115,
+  "geradoEm": "2026-12-31T20:05:04.669461+00:00",
+  "total": 116,
   "imoveis": [
     {
       "id": "1116",
@@ -17935,6 +17935,298 @@
           "nome": "Nova Santa Rita",
           "uf": "RS",
           "caminho": "cidades/nova-santa-rita/"
+        }
+      }
+    },
+    {
+      "id": "1125",
+      "codigo": "novo-imovel-1125",
+      "categoria": "lancamento",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/novo-imovel-1125/",
+      "destaque": false,
+      "tag": "",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-31T20:03:54.205Z",
+      "tipo": "Apartamento",
+      "condicao": "Na planta",
+      "titulo": "Residencial Santa Catarina | Apartamentos de 2 dormitórios em Cachoeirinha",
+      "descricao": "IMOPLACE VENDE\n\nResidencial Santa Catarina — empreendimento da COUTO Engenharia, no bairro Jardim Betânia, em Cachoeirinha/RS. Uma opção para quem deseja conquistar o próprio apartamento de dois dormitórios e aproveitar as possibilidades de um condomínio residencial.\n\n• Apartamentos de 2 dormitórios\n• Áreas de 42,50 a 48,47 m², conforme tipologia\n• Opções com sacada ou varandim, conforme unidade\n• Portaria, clube com piscinas, quadra esportiva, playground e áreas de convivência\n• Tipologias sem sacada, com sacada, varandim e pátio, incluindo opção térrea acessível, conforme disponibilidade\n• Valores de tabela a partir de R$ 225.395,00\n\nA segunda fase tem lançamento anunciado em breve. Consulte as unidades disponíveis da etapa atual, a planta e as condições comerciais. Agende seu atendimento para avaliar as alternativas e conhecer o empreendimento.\n\nValores, disponibilidade, etapa e características específicas sujeitos à confirmação. Imagens ilustrativas.",
+      "seo": {
+        "titulo": "Residencial Santa Catarina | Apartamentos em Cachoeirinha",
+        "descricao": "Apartamentos de 2 dormitórios, 42,50 a 48,47 m², no bairro Jardim Betânia em Cachoeirinha. Consulte opções, valores e condições."
+      },
+      "localizacao": {
+        "bairro": "Jardim Betânia",
+        "cidade": "Cachoeirinha",
+        "uf": "RS",
+        "endereco": "Jardim Betânia, Cachoeirinha/RS",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 225395.0,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": false,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": 2.0,
+      "suites": null,
+      "banheiros": 1.0,
+      "vagas": null,
+      "areaTotal": null,
+      "areaUtil": 42.5,
+      "comodidades": [
+        "Piscina",
+        "Playground"
+      ],
+      "caracteristicasImovel": [
+        "2 dormitórios",
+        "tipologias de 42",
+        "50 a 48",
+        "47 m²",
+        "opções com sacada ou varandim"
+      ],
+      "caracteristicasCondominio": [
+        "Portaria",
+        "piscinas",
+        "quadra esportiva",
+        "playground",
+        "espaços de convivência",
+        "pergolados"
+      ],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": true,
+        "meta": true,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "lancamento",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G19",
+          "nome": "Apartamento na planta",
+          "tipo": "Condomínio",
+          "titulo": ""
+        },
+        {
+          "id": "G2",
+          "nome": "Condomínio de apartamento",
+          "tipo": "Condomínio",
+          "titulo": "Condomínio de apartamento"
+        }
+      ],
+      "unidade": "",
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2027-01-03T11:00:00-03:00",
+        "narracao2": "Em Jardim Betânia, apartamentos de dois dormitórios a partir de 225 mil reais. Conheça as plantas, a área de lazer e as opções disponíveis do Residencial Santa Catarina."
+      },
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/novo-imovel-1125/imagens/clipboard-ifebeb72fd0.v1.webp",
+          "legenda": "Fachada ilustrativa do Residencial Santa Catarina",
+          "alt": "Fachada ilustrativa do Residencial Santa Catarina | Jardim Betânia, Cachoeirinha",
+          "adaptativas": {
+            "largura": 1675,
+            "altura": 939,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/novo-imovel-1125/imagens/adaptativas/l540-5223eb80a6b1af4b/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/novo-imovel-1125/imagens/adaptativas/l540-5223eb80a6b1af4b/768.webp",
+                  "largura": 768,
+                  "altura": 431,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/novo-imovel-1125/imagens/adaptativas/l540-5223eb80a6b1af4b/960.webp",
+                  "largura": 960,
+                  "altura": 538,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-5223eb80a6b1af4b",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1125/imagens/clipboard-i9883c55066.v1.webp",
+          "legenda": "Portaria e acesso ao condomínio",
+          "alt": "Portaria e acesso ao condomínio | Jardim Betânia, Cachoeirinha",
+          "adaptativas": {
+            "largura": 1374,
+            "altura": 1145,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/novo-imovel-1125/imagens/adaptativas/l540-c0a7abd09ce28b60/480.webp",
+                  "largura": 480,
+                  "altura": 400,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/novo-imovel-1125/imagens/adaptativas/l540-c0a7abd09ce28b60/768.webp",
+                  "largura": 768,
+                  "altura": 640,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/novo-imovel-1125/imagens/adaptativas/l540-c0a7abd09ce28b60/960.webp",
+                  "largura": 960,
+                  "altura": 800,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-c0a7abd09ce28b60",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1125/imagens/clipboard-iebc29152b2.v1.webp",
+          "legenda": "Clube com piscinas e quadra esportiva",
+          "alt": "Clube com piscinas e quadra esportiva | Jardim Betânia, Cachoeirinha",
+          "adaptativas": {
+            "largura": 1675,
+            "altura": 939,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/novo-imovel-1125/imagens/adaptativas/l540-66c4929274cb3d2a/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/novo-imovel-1125/imagens/adaptativas/l540-66c4929274cb3d2a/768.webp",
+                  "largura": 768,
+                  "altura": 431,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/novo-imovel-1125/imagens/adaptativas/l540-66c4929274cb3d2a/960.webp",
+                  "largura": 960,
+                  "altura": 538,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-66c4929274cb3d2a",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1125/imagens/clipboard-i5a424ac6f8.v1.webp",
+          "legenda": "Área de lazer e playground",
+          "alt": "Área de lazer e playground | Jardim Betânia, Cachoeirinha",
+          "adaptativas": {
+            "largura": 1676,
+            "altura": 939,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/novo-imovel-1125/imagens/adaptativas/l540-f5f294a65beebd97/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/novo-imovel-1125/imagens/adaptativas/l540-f5f294a65beebd97/768.webp",
+                  "largura": 768,
+                  "altura": 430,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/novo-imovel-1125/imagens/adaptativas/l540-f5f294a65beebd97/960.webp",
+                  "largura": 960,
+                  "altura": 538,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-f5f294a65beebd97",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1125/imagens/clipboard-ie03a0cd481.v1.webp",
+          "legenda": "Planta tipo sem sacada — 3º ao 5º andar",
+          "alt": "Planta tipo sem sacada — 3º ao 5º andar | Jardim Betânia, Cachoeirinha"
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1125/imagens/clipboard-i1bc4dcb47a.v1.webp",
+          "legenda": "Planta térrea com varandim e pátio",
+          "alt": "Planta térrea com varandim e pátio | Jardim Betânia, Cachoeirinha"
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1125/imagens/clipboard-id1c9203e63.v1.webp",
+          "legenda": "Planta térrea acessível com varandim",
+          "alt": "Planta térrea acessível com varandim | Jardim Betânia, Cachoeirinha",
+          "adaptativas": {
+            "largura": 566,
+            "altura": 434,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/novo-imovel-1125/imagens/adaptativas/l540-b6d46d267128c0e9/480.webp",
+                  "largura": 480,
+                  "altura": 368,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-b6d46d267128c0e9",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1125/imagens/clipboard-i03a24039f2.v1.webp",
+          "legenda": "Planta térrea de ponta com varandim",
+          "alt": "Planta térrea de ponta com varandim | Jardim Betânia, Cachoeirinha"
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1125/imagens/clipboard-i41b25a8d12.v1.webp",
+          "legenda": "Planta do 2º andar com sacada",
+          "alt": "Planta do 2º andar com sacada | Jardim Betânia, Cachoeirinha"
+        }
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Cachoeirinha",
+          "uf": "RS",
+          "caminho": "cidades/cachoeirinha/"
+        },
+        "bairro": {
+          "nome": "Jardim Betânia",
+          "caminho": "cidades/cachoeirinha/jardim-betania/"
         }
       }
     },
