@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-31T20:57:29+00:00",
+  "geradoEm": "2026-12-31T21:00:28+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -7,14 +7,14 @@
       "tipo": "cidade",
       "imoveis": 1,
       "indexar": false,
-      "lastmod": "2026-12-31T20:03:54+00:00"
+      "lastmod": "2026-12-31T20:57:24+00:00"
     },
     {
       "caminho": "cidades/cachoeirinha/jardim-betania/",
       "tipo": "bairro",
       "imoveis": 1,
       "indexar": false,
-      "lastmod": "2026-12-31T20:03:54+00:00"
+      "lastmod": "2026-12-31T20:57:24+00:00"
     },
     {
       "caminho": "cidades/canoas/",
@@ -679,7 +679,7 @@
         "caminho": "cidades/nova-santa-rita/caju/"
       }
     },
-    "novo-imovel-1125": {
+    "residencial-santa-catarina-jardim-betania-cachoeirinha-1125": {
       "cidade": {
         "nome": "Cachoeirinha",
         "uf": "RS",
