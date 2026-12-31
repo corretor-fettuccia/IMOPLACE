@@ -1,13 +1,13 @@
 {
-  "geradoEm": "2026-12-29T23:21:07+00:00",
+  "geradoEm": "2026-12-31T19:52:59+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
       "caminho": "cidades/canoas/",
       "tipo": "cidade",
-      "imoveis": 42,
+      "imoveis": 43,
       "indexar": true,
-      "lastmod": "2026-12-29T02:55:24+00:00"
+      "lastmod": "2026-12-31T19:51:50+00:00"
     },
     {
       "caminho": "cidades/canoas/centro/",
@@ -19,9 +19,9 @@
     {
       "caminho": "cidades/canoas/estancia-velha/",
       "tipo": "bairro",
-      "imoveis": 6,
+      "imoveis": 7,
       "indexar": true,
-      "lastmod": "2026-12-24T19:36:25+00:00"
+      "lastmod": "2026-12-31T19:51:50+00:00"
     },
     {
       "caminho": "cidades/canoas/fatima/",
@@ -630,6 +630,17 @@
         "nome": "Nova Santa Rita",
         "uf": "RS",
         "caminho": "cidades/nova-santa-rita/"
+      }
+    },
+    "novo-imovel-1124": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Estância Velha",
+        "caminho": "cidades/canoas/estancia-velha/"
       }
     },
     "casa-2-dormitorios-com-suite-vaga-coberta-1123": {

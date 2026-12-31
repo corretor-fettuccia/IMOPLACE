@@ -1,8 +1,8 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-29T23:21:07.292582+00:00",
-  "total": 114,
+  "geradoEm": "2026-12-31T19:52:59.220952+00:00",
+  "total": 115,
   "imoveis": [
     {
       "id": "1116",
@@ -17935,6 +17935,303 @@
           "nome": "Nova Santa Rita",
           "uf": "RS",
           "caminho": "cidades/nova-santa-rita/"
+        }
+      }
+    },
+    {
+      "id": "1124",
+      "codigo": "novo-imovel-1124",
+      "categoria": "lancamento",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/novo-imovel-1124/",
+      "destaque": false,
+      "tag": "",
+      "ordem": 0,
+      "atualizadoEm": "2026-12-31T19:51:50.412Z",
+      "tipo": "Casa",
+      "condicao": "Na planta",
+      "titulo": "Casas Porto Verde | 2 e 3 dormitórios em Estância Velha, Canoas",
+      "descricao": "IMOPLACE VENDE\n\nCasas Porto Verde — lançamento da URBANA no loteamento Porto Verde, em Estância Velha, Canoas/RS. Escolha o lote e o modelo de casa de acordo com o seu projeto de vida.\n\n• Opções de 2 e 3 dormitórios\n• Casas com 40 a 57 m² de área construída\n• Lotes com dimensões variadas, incluindo opções de 152 m²\n• Valor inicial de R$ 312.050,57 para casa + terreno, conforme tabela vigente.\n\nConsulte as opções de implantação, modelos, disponibilidade e condições comerciais. Há desconto anunciado para as cinco primeiras vendas, sujeito à confirmação. Agende seu atendimento para conhecer as alternativas e avaliar a melhor opção para você.\n\nValores e disponibilidade sujeitos a alteração. Imagens ilustrativas.",
+      "seo": {
+        "titulo": "Casas Porto Verde | 2 e 3 dormitórios em Canoas",
+        "descricao": "Casas de 2 e 3 dormitórios em Estância Velha, Canoas, com 40 a 57 m². Casa e terreno a partir de R$ 312.050,57. Consulte condições."
+      },
+      "localizacao": {
+        "bairro": "Estância Velha",
+        "cidade": "Canoas",
+        "uf": "RS",
+        "endereco": "Estância Velha, Canoas/RS — Loteamento Porto Verde",
+        "lat": null,
+        "lng": null
+      },
+      "preco": 312050.57,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": false,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": 2.0,
+      "suites": null,
+      "banheiros": 1.0,
+      "vagas": null,
+      "areaTotal": 152.0,
+      "areaUtil": 40.0,
+      "comodidades": [],
+      "caracteristicasImovel": [
+        "Opções de 2 e 3 dormitórios",
+        "modelos de 40 a 57 m²",
+        "casa e terreno"
+      ],
+      "caracteristicasCondominio": [],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": true,
+        "meta": true,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "lancamento",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G6",
+          "nome": "Casa de bairro",
+          "tipo": "Outro",
+          "titulo": ""
+        },
+        {
+          "id": "G4",
+          "nome": "Loteamento",
+          "tipo": "Loteamento",
+          "titulo": ""
+        }
+      ],
+      "unidade": "",
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2027-01-02T11:00:00-03:00",
+        "narracao2": "Escolha seu lote e o modelo de casa. São opções de dois ou três dormitórios em Estância Velha, Canoas, com casa e terreno a partir de 312 mil reais. Consulte as condições de lançamento."
+      },
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/novo-imovel-1124/imagens/clipboard-i0e5f8d659d.v1.webp",
+          "legenda": "Fachada ilustrativa — modelo de 40 m²",
+          "alt": "Fachada ilustrativa — modelo de 40 m² | Casas Porto Verde, Estância Velha, Canoas",
+          "adaptativas": {
+            "largura": 1480,
+            "altura": 1063,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/novo-imovel-1124/imagens/adaptativas/l540-4a6eb183fe4f5a9a/480.webp",
+                  "largura": 480,
+                  "altura": 345,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/novo-imovel-1124/imagens/adaptativas/l540-4a6eb183fe4f5a9a/768.webp",
+                  "largura": 768,
+                  "altura": 552,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/novo-imovel-1124/imagens/adaptativas/l540-4a6eb183fe4f5a9a/960.webp",
+                  "largura": 960,
+                  "altura": 690,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-4a6eb183fe4f5a9a",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1124/imagens/clipboard-id2b5cb1200.v1.webp",
+          "legenda": "Planta de 40 m² — 2 dormitórios",
+          "alt": "Planta de 40 m² — 2 dormitórios | Casas Porto Verde, Estância Velha, Canoas"
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1124/imagens/clipboard-ie22635a039.v1.webp",
+          "legenda": "Fachada ilustrativa — modelo de 45 m²",
+          "alt": "Fachada ilustrativa — modelo de 45 m² | Casas Porto Verde, Estância Velha, Canoas",
+          "adaptativas": {
+            "largura": 1482,
+            "altura": 1062,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/novo-imovel-1124/imagens/adaptativas/l540-ce99954070bed217/480.webp",
+                  "largura": 480,
+                  "altura": 344,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/novo-imovel-1124/imagens/adaptativas/l540-ce99954070bed217/768.webp",
+                  "largura": 768,
+                  "altura": 550,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/novo-imovel-1124/imagens/adaptativas/l540-ce99954070bed217/960.webp",
+                  "largura": 960,
+                  "altura": 688,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-ce99954070bed217",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1124/imagens/clipboard-ibc72fa00ea.v1.webp",
+          "legenda": "Planta de 45 m² — 2 dormitórios",
+          "alt": "Planta de 45 m² — 2 dormitórios | Casas Porto Verde, Estância Velha, Canoas"
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1124/imagens/clipboard-idcb5a29166.v1.webp",
+          "legenda": "Fachada ilustrativa — opção com revestimento em pedra",
+          "alt": "Fachada ilustrativa — opção com revestimento em pedra | Casas Porto Verde, Estância Velha, Canoas",
+          "adaptativas": {
+            "largura": 1672,
+            "altura": 941,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/novo-imovel-1124/imagens/adaptativas/l540-46717b0438e97aa8/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/novo-imovel-1124/imagens/adaptativas/l540-46717b0438e97aa8/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/novo-imovel-1124/imagens/adaptativas/l540-46717b0438e97aa8/960.webp",
+                  "largura": 960,
+                  "altura": 540,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-46717b0438e97aa8",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1124/imagens/clipboard-i275ceecb01.v1.webp",
+          "legenda": "Planta ilustrada — opção de 2 dormitórios",
+          "alt": "Planta ilustrada — opção de 2 dormitórios | Casas Porto Verde, Estância Velha, Canoas"
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1124/imagens/clipboard-i04e8fc1dc5.v1.webp",
+          "legenda": "Fachada ilustrativa — opção com varanda",
+          "alt": "Fachada ilustrativa — opção com varanda | Casas Porto Verde, Estância Velha, Canoas",
+          "adaptativas": {
+            "largura": 1677,
+            "altura": 938,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/novo-imovel-1124/imagens/adaptativas/l540-00567d651995d78a/480.webp",
+                  "largura": 480,
+                  "altura": 268,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/novo-imovel-1124/imagens/adaptativas/l540-00567d651995d78a/768.webp",
+                  "largura": 768,
+                  "altura": 430,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/novo-imovel-1124/imagens/adaptativas/l540-00567d651995d78a/960.webp",
+                  "largura": 960,
+                  "altura": 537,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-00567d651995d78a",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1124/imagens/clipboard-i28073cbb8b.v1.webp",
+          "legenda": "Planta ilustrada — opção de 2 dormitórios",
+          "alt": "Planta ilustrada — opção de 2 dormitórios | Casas Porto Verde, Estância Velha, Canoas"
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1124/imagens/clipboard-i63bfb48e14.v1.webp",
+          "legenda": "Fachada ilustrativa — modelo de 57 m²",
+          "alt": "Fachada ilustrativa — modelo de 57 m² | Casas Porto Verde, Estância Velha, Canoas",
+          "adaptativas": {
+            "largura": 1482,
+            "altura": 1062,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/novo-imovel-1124/imagens/adaptativas/l540-475e578c422a15f9/480.webp",
+                  "largura": 480,
+                  "altura": 344,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/novo-imovel-1124/imagens/adaptativas/l540-475e578c422a15f9/768.webp",
+                  "largura": 768,
+                  "altura": 550,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/novo-imovel-1124/imagens/adaptativas/l540-475e578c422a15f9/960.webp",
+                  "largura": 960,
+                  "altura": 688,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-475e578c422a15f9",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/novo-imovel-1124/imagens/clipboard-i5330d46039.v1.webp",
+          "legenda": "Planta de 57 m² — 3 dormitórios",
+          "alt": "Planta de 57 m² — 3 dormitórios | Casas Porto Verde, Estância Velha, Canoas"
+        }
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        },
+        "bairro": {
+          "nome": "Estância Velha",
+          "caminho": "cidades/canoas/estancia-velha/"
         }
       }
     },
