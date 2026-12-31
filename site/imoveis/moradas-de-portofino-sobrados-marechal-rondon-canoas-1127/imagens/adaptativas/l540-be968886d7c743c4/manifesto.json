@@ -1,0 +1,30 @@
+{
+  "largura": 1540,
+  "altura": 1021,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/moradas-de-portofino-sobrados-marechal-rondon-canoas-1127/imagens/adaptativas/l540-be968886d7c743c4/480.webp",
+        "largura": 480,
+        "altura": 318,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/moradas-de-portofino-sobrados-marechal-rondon-canoas-1127/imagens/adaptativas/l540-be968886d7c743c4/768.webp",
+        "largura": 768,
+        "altura": 509,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/moradas-de-portofino-sobrados-marechal-rondon-canoas-1127/imagens/adaptativas/l540-be968886d7c743c4/960.webp",
+        "largura": 960,
+        "altura": 636,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-be968886d7c743c4",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

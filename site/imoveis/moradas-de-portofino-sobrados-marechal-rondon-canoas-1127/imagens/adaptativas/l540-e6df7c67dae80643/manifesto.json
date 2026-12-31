@@ -1,0 +1,18 @@
+{
+  "largura": 609,
+  "altura": 434,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/moradas-de-portofino-sobrados-marechal-rondon-canoas-1127/imagens/adaptativas/l540-e6df7c67dae80643/480.webp",
+        "largura": 480,
+        "altura": 342,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-e6df7c67dae80643",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-31T20:25:30+00:00",
+  "geradoEm": "2026-12-31T20:40:25+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -19,9 +19,9 @@
     {
       "caminho": "cidades/canoas/",
       "tipo": "cidade",
-      "imoveis": 43,
+      "imoveis": 44,
       "indexar": true,
-      "lastmod": "2026-12-31T20:17:25+00:00"
+      "lastmod": "2026-12-31T20:38:38+00:00"
     },
     {
       "caminho": "cidades/canoas/centro/",
@@ -54,9 +54,9 @@
     {
       "caminho": "cidades/canoas/marechal-rondon/",
       "tipo": "bairro",
-      "imoveis": 5,
+      "imoveis": 6,
       "indexar": true,
-      "lastmod": "2026-12-29T02:55:24+00:00"
+      "lastmod": "2026-12-31T20:38:38+00:00"
     },
     {
       "caminho": "cidades/canoas/mato-grande/",
@@ -161,7 +161,7 @@
       "tipo": "cidade",
       "imoveis": 24,
       "indexar": true,
-      "lastmod": "2026-12-31T20:24:15+00:00"
+      "lastmod": "2026-12-31T20:39:47+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/berto-cirio/",
@@ -175,7 +175,7 @@
       "tipo": "bairro",
       "imoveis": 6,
       "indexar": true,
-      "lastmod": "2026-12-31T20:24:15+00:00"
+      "lastmod": "2026-12-31T20:39:47+00:00"
     },
     {
       "caminho": "cidades/nova-santa-rita/centro/",
@@ -646,7 +646,18 @@
         "caminho": "cidades/nova-santa-rita/"
       }
     },
-    "novo-imovel-1126": {
+    "moradas-de-portofino-sobrados-marechal-rondon-canoas-1127": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Marechal Rondon",
+        "caminho": "cidades/canoas/marechal-rondon/"
+      }
+    },
+    "fazenda-interlagos-terrenos-caju-nova-santa-rita-1126": {
       "cidade": {
         "nome": "Nova Santa Rita",
         "uf": "RS",
