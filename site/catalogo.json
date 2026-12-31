@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2026-12-31T22:20:31.901226+00:00",
+  "geradoEm": "2026-12-31T22:23:06.796879+00:00",
   "total": 121,
   "imoveis": [
     {
@@ -37592,7 +37592,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2026-12-24T19:23:37.466Z",
+      "atualizadoEm": "2026-12-31T22:20:45.565Z",
       "tipo": "Terreno",
       "condicao": "Novo",
       "titulo": "Paradis Canoas | Lotes a partir de 200 m² em bairro planejado - L11-Q B10",
@@ -37674,29 +37674,35 @@
       "links_externos": [],
       "imagens": [
         {
-          "arquivo": "imoveis/paradis-canoas-1044/imagens/attxzdvgt7621nav7-i82f49e8555.v1.webp",
-          "legenda": "Paradis Canoas",
+          "arquivo": "imoveis/paradis-canoas-1044/imagens/canoas-11-convertido-i8f28d0c3c8.v1.webp",
+          "legenda": "Foto 1",
           "alt": "Paradis Canoas | Lotes a partir de 200 m² em bairro planejado - L11-Q B10 — foto 1",
           "adaptativas": {
-            "largura": 1024,
-            "altura": 681,
+            "largura": 1280,
+            "altura": 719,
             "formatos": {
               "webp": [
                 {
-                  "arquivo": "imoveis/paradis-canoas-1044/imagens/adaptativas/l540-3cedb73a61bda070/480.webp",
+                  "arquivo": "imoveis/paradis-canoas-1044/imagens/adaptativas/l540-33461e464de58a45/480.webp",
                   "largura": 480,
-                  "altura": 319,
+                  "altura": 270,
                   "mime": "image/webp"
                 },
                 {
-                  "arquivo": "imoveis/paradis-canoas-1044/imagens/adaptativas/l540-3cedb73a61bda070/768.webp",
+                  "arquivo": "imoveis/paradis-canoas-1044/imagens/adaptativas/l540-33461e464de58a45/768.webp",
                   "largura": 768,
-                  "altura": 511,
+                  "altura": 431,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/paradis-canoas-1044/imagens/adaptativas/l540-33461e464de58a45/960.webp",
+                  "largura": 960,
+                  "altura": 539,
                   "mime": "image/webp"
                 }
               ]
             },
-            "versaoConteudo": "l540-3cedb73a61bda070",
+            "versaoConteudo": "l540-33461e464de58a45",
             "origem": "webp-legado-leve",
             "incluirOriginal": true,
             "preferido": "webp"
@@ -37738,44 +37744,9 @@
           }
         },
         {
-          "arquivo": "imoveis/paradis-canoas-1044/imagens/canoas-11-convertido-i8f28d0c3c8.v1.webp",
+          "arquivo": "imoveis/paradis-canoas-1044/imagens/canoas-16-convertido-ib8552fa0b4.v1.webp",
           "legenda": "Foto 3",
           "alt": "Paradis Canoas | Lotes a partir de 200 m² em bairro planejado - L11-Q B10 — foto 3",
-          "adaptativas": {
-            "largura": 1280,
-            "altura": 719,
-            "formatos": {
-              "webp": [
-                {
-                  "arquivo": "imoveis/paradis-canoas-1044/imagens/adaptativas/l540-33461e464de58a45/480.webp",
-                  "largura": 480,
-                  "altura": 270,
-                  "mime": "image/webp"
-                },
-                {
-                  "arquivo": "imoveis/paradis-canoas-1044/imagens/adaptativas/l540-33461e464de58a45/768.webp",
-                  "largura": 768,
-                  "altura": 431,
-                  "mime": "image/webp"
-                },
-                {
-                  "arquivo": "imoveis/paradis-canoas-1044/imagens/adaptativas/l540-33461e464de58a45/960.webp",
-                  "largura": 960,
-                  "altura": 539,
-                  "mime": "image/webp"
-                }
-              ]
-            },
-            "versaoConteudo": "l540-33461e464de58a45",
-            "origem": "webp-legado-leve",
-            "incluirOriginal": true,
-            "preferido": "webp"
-          }
-        },
-        {
-          "arquivo": "imoveis/paradis-canoas-1044/imagens/canoas-16-convertido-ib8552fa0b4.v1.webp",
-          "legenda": "Foto 4",
-          "alt": "Paradis Canoas | Lotes a partir de 200 m² em bairro planejado - L11-Q B10 — foto 4",
           "adaptativas": {
             "largura": 1280,
             "altura": 719,
@@ -37809,8 +37780,8 @@
         },
         {
           "arquivo": "imoveis/paradis-canoas-1044/imagens/canoas-18-convertido-i6eaa0aa0ca.v1.webp",
-          "legenda": "Foto 5",
-          "alt": "Paradis Canoas | Lotes a partir de 200 m² em bairro planejado - L11-Q B10 — foto 5",
+          "legenda": "Foto 4",
+          "alt": "Paradis Canoas | Lotes a partir de 200 m² em bairro planejado - L11-Q B10 — foto 4",
           "adaptativas": {
             "largura": 1280,
             "altura": 719,
@@ -37844,8 +37815,8 @@
         },
         {
           "arquivo": "imoveis/paradis-canoas-1044/imagens/canoas-20-convertido-i2c2827b766.v1.webp",
-          "legenda": "Foto 6",
-          "alt": "Paradis Canoas | Lotes a partir de 200 m² em bairro planejado - L11-Q B10 — foto 6",
+          "legenda": "Foto 5",
+          "alt": "Paradis Canoas | Lotes a partir de 200 m² em bairro planejado - L11-Q B10 — foto 5",
           "adaptativas": {
             "largura": 1280,
             "altura": 719,
@@ -37879,8 +37850,8 @@
         },
         {
           "arquivo": "imoveis/paradis-canoas-1044/imagens/canoas-24-convertido-i17dceb4a01.v1.webp",
-          "legenda": "Foto 7",
-          "alt": "Paradis Canoas | Lotes a partir de 200 m² em bairro planejado - L11-Q B10 — foto 7",
+          "legenda": "Foto 6",
+          "alt": "Paradis Canoas | Lotes a partir de 200 m² em bairro planejado - L11-Q B10 — foto 6",
           "adaptativas": {
             "largura": 1280,
             "altura": 719,
@@ -37907,6 +37878,35 @@
               ]
             },
             "versaoConteudo": "l540-b0379f7df283408b",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/paradis-canoas-1044/imagens/attxzdvgt7621nav7-i82f49e8555.v1.webp",
+          "legenda": "Paradis Canoas",
+          "alt": "Paradis Canoas | Lotes a partir de 200 m² em bairro planejado - L11-Q B10 — foto 7",
+          "adaptativas": {
+            "largura": 1024,
+            "altura": 681,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/paradis-canoas-1044/imagens/adaptativas/l540-3cedb73a61bda070/480.webp",
+                  "largura": 480,
+                  "altura": 319,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/paradis-canoas-1044/imagens/adaptativas/l540-3cedb73a61bda070/768.webp",
+                  "largura": 768,
+                  "altura": 511,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-3cedb73a61bda070",
             "origem": "webp-legado-leve",
             "incluirOriginal": true,
             "preferido": "webp"

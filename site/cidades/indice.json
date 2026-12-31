@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-31T22:20:31+00:00",
+  "geradoEm": "2026-12-31T22:23:06+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -21,7 +21,7 @@
       "tipo": "cidade",
       "imoveis": 47,
       "indexar": true,
-      "lastmod": "2026-12-31T22:17:31+00:00"
+      "lastmod": "2026-12-31T22:20:45+00:00"
     },
     {
       "caminho": "cidades/canoas/centro/",
@@ -91,7 +91,7 @@
       "tipo": "bairro",
       "imoveis": 3,
       "indexar": true,
-      "lastmod": "2026-12-31T22:17:31+00:00"
+      "lastmod": "2026-12-31T22:20:45+00:00"
     },
     {
       "caminho": "cidades/canoas/rio-branco/",
