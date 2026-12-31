@@ -1,0 +1,30 @@
+{
+  "largura": 1540,
+  "altura": 1021,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/on-prime-sala-comercial-centro-canoas-1128/imagens/adaptativas/l540-46453cea964e2cc3/480.webp",
+        "largura": 480,
+        "altura": 318,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/on-prime-sala-comercial-centro-canoas-1128/imagens/adaptativas/l540-46453cea964e2cc3/768.webp",
+        "largura": 768,
+        "altura": 509,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/on-prime-sala-comercial-centro-canoas-1128/imagens/adaptativas/l540-46453cea964e2cc3/960.webp",
+        "largura": 960,
+        "altura": 636,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-46453cea964e2cc3",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

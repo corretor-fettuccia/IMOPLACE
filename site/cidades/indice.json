@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-31T20:45:20+00:00",
+  "geradoEm": "2026-12-31T20:57:29+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -19,16 +19,16 @@
     {
       "caminho": "cidades/canoas/",
       "tipo": "cidade",
-      "imoveis": 44,
+      "imoveis": 45,
       "indexar": true,
-      "lastmod": "2026-12-31T20:43:56+00:00"
+      "lastmod": "2026-12-31T20:56:25+00:00"
     },
     {
       "caminho": "cidades/canoas/centro/",
       "tipo": "bairro",
-      "imoveis": 4,
+      "imoveis": 5,
       "indexar": true,
-      "lastmod": "2026-12-24T19:29:57+00:00"
+      "lastmod": "2026-12-31T20:56:25+00:00"
     },
     {
       "caminho": "cidades/canoas/estancia-velha/",
@@ -644,6 +644,17 @@
         "nome": "Nova Santa Rita",
         "uf": "RS",
         "caminho": "cidades/nova-santa-rita/"
+      }
+    },
+    "on-prime-sala-comercial-centro-canoas-1128": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Centro",
+        "caminho": "cidades/canoas/centro/"
       }
     },
     "moradas-de-portofino-sobrados-marechal-rondon-canoas-1127": {
