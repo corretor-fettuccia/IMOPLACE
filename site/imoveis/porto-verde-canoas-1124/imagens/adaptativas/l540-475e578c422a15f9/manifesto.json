@@ -4,26 +4,26 @@
   "formatos": {
     "webp": [
       {
-        "arquivo": "imoveis/novo-imovel-1124/imagens/adaptativas/l540-ce99954070bed217/480.webp",
+        "arquivo": "imoveis/porto-verde-canoas-1124/imagens/adaptativas/l540-475e578c422a15f9/480.webp",
         "largura": 480,
         "altura": 344,
         "mime": "image/webp"
       },
       {
-        "arquivo": "imoveis/novo-imovel-1124/imagens/adaptativas/l540-ce99954070bed217/768.webp",
+        "arquivo": "imoveis/porto-verde-canoas-1124/imagens/adaptativas/l540-475e578c422a15f9/768.webp",
         "largura": 768,
         "altura": 550,
         "mime": "image/webp"
       },
       {
-        "arquivo": "imoveis/novo-imovel-1124/imagens/adaptativas/l540-ce99954070bed217/960.webp",
+        "arquivo": "imoveis/porto-verde-canoas-1124/imagens/adaptativas/l540-475e578c422a15f9/960.webp",
         "largura": 960,
         "altura": 688,
         "mime": "image/webp"
       }
     ]
   },
-  "versaoConteudo": "l540-ce99954070bed217",
+  "versaoConteudo": "l540-475e578c422a15f9",
   "origem": "webp-legado-leve",
   "incluirOriginal": true,
   "preferido": "webp"

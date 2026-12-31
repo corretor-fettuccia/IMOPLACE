@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-31T20:05:04+00:00",
+  "geradoEm": "2026-12-31T20:18:42+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -21,7 +21,7 @@
       "tipo": "cidade",
       "imoveis": 43,
       "indexar": true,
-      "lastmod": "2026-12-31T19:51:50+00:00"
+      "lastmod": "2026-12-31T20:17:25+00:00"
     },
     {
       "caminho": "cidades/canoas/centro/",
@@ -35,7 +35,7 @@
       "tipo": "bairro",
       "imoveis": 7,
       "indexar": true,
-      "lastmod": "2026-12-31T19:51:50+00:00"
+      "lastmod": "2026-12-31T20:17:25+00:00"
     },
     {
       "caminho": "cidades/canoas/fatima/",
@@ -657,7 +657,7 @@
         "caminho": "cidades/cachoeirinha/jardim-betania/"
       }
     },
-    "novo-imovel-1124": {
+    "porto-verde-canoas-1124": {
       "cidade": {
         "nome": "Canoas",
         "uf": "RS",
