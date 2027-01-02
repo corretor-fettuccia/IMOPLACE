@@ -1,7 +1,7 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2027-01-02T02:34:35.440344+00:00",
+  "geradoEm": "2027-01-02T02:39:07.122762+00:00",
   "total": 122,
   "imoveis": [
     {
@@ -17947,7 +17947,7 @@
       "destaque": false,
       "tag": "",
       "ordem": 0,
-      "atualizadoEm": "2027-01-02T02:33:19.712Z",
+      "atualizadoEm": "2027-01-02T02:37:57.106Z",
       "tipo": "Apartamento",
       "condicao": "Novo",
       "titulo": "Parque da Vinícola | 3 dormitórios e 120,2 m² no bairro Centro, Gramado",
@@ -18180,6 +18180,41 @@
               ]
             },
             "versaoConteudo": "l540-273881b6681bfa38",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/image-if35ac0e338.v1.webp",
+          "legenda": "Foto 6",
+          "alt": "Parque da Vinícola | 3 dormitórios e 120,2 m² no bairro Centro, Gramado — foto 6",
+          "adaptativas": {
+            "largura": 1536,
+            "altura": 1024,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-aaffc6aca54c7e48/480.webp",
+                  "largura": 480,
+                  "altura": 320,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-aaffc6aca54c7e48/768.webp",
+                  "largura": 768,
+                  "altura": 512,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-aaffc6aca54c7e48/960.webp",
+                  "largura": 960,
+                  "altura": 640,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-aaffc6aca54c7e48",
             "origem": "webp-legado-leve",
             "incluirOriginal": true,
             "preferido": "webp"

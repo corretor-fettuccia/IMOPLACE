@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2027-01-02T02:34:35+00:00",
+  "geradoEm": "2027-01-02T02:39:07+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -119,14 +119,14 @@
       "tipo": "cidade",
       "imoveis": 3,
       "indexar": true,
-      "lastmod": "2027-01-02T02:33:19+00:00"
+      "lastmod": "2027-01-02T02:37:57+00:00"
     },
     {
       "caminho": "cidades/gramado/centro/",
       "tipo": "bairro",
       "imoveis": 2,
       "indexar": false,
-      "lastmod": "2027-01-02T02:33:19+00:00"
+      "lastmod": "2027-01-02T02:37:57+00:00"
     },
     {
       "caminho": "cidades/gramado/varzea-grande/",
