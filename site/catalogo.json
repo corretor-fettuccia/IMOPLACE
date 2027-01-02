@@ -1,8 +1,8 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2027-01-02T15:09:03.017549+00:00",
-  "total": 125,
+  "geradoEm": "2027-01-02T15:19:34.379678+00:00",
+  "total": 126,
   "imoveis": [
     {
       "id": "1132",
@@ -19126,6 +19126,312 @@
           "nome": "Nova Santa Rita",
           "uf": "RS",
           "caminho": "cidades/nova-santa-rita/"
+        }
+      }
+    },
+    {
+      "id": "1134",
+      "codigo": "open-major-fase-2-marechal-rondon-canoas-1134",
+      "categoria": "lancamento",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/open-major-fase-2-marechal-rondon-canoas-1134/",
+      "destaque": false,
+      "tag": "",
+      "ordem": 0,
+      "atualizadoEm": "2027-01-02T15:18:19.941Z",
+      "tipo": "Apartamento",
+      "condicao": "Novo",
+      "titulo": "Open Major Fase 2 | 2 dormitórios e 43,9 m² no bairro Marechal Rondon, Canoas",
+      "descricao": "Imoplace vende apartamentos de 2 dormitórios e 43,9 m² privativos no Open Major - Fase 2, na Rua Major Sezefredo, 1179, bairro Marechal Rondon, em Canoas.\n\nA planta integra cozinha, estar e jantar, com 2 dormitórios e 1 banheiro. Há unidades sem vaga e unidades com 1 vaga de garagem.\n\nO empreendimento é da Open e está em construção, com entrega prevista para outubro de 2028. São 192 apartamentos em 16 andares, com 12 unidades por andar.\n\n## Opções disponíveis\n\n- 2 dormitórios, 43,9 m², sem vaga: a partir de R$ 254.900\n- 2 dormitórios, 43,9 m², com 1 vaga: a partir de R$ 284.445\n\n## Lazer e segurança\n\nO condomínio terá piscina com solarium, playground e salão de festas, além de elevador social, portaria e segurança.\n\nConsulte o Imoplace para confirmar a disponibilidade, receber a planta e conhecer as condições de pagamento.",
+      "seo": {
+        "titulo": "Open Major Fase 2 | Apartamento 2 dormitórios em Canoas",
+        "descricao": "Open Major Fase 2, Marechal Rondon, Canoas. Apartamento na planta de 43,9 m², 2 dormitórios, a partir de R$ 254.900. Entrega em outubro de 2028."
+      },
+      "localizacao": {
+        "bairro": "Marechal Rondon",
+        "cidade": "Canoas",
+        "uf": "RS",
+        "endereco": "Rua Major Sezefredo, 1179",
+        "lat": -29.904471,
+        "lng": -51.173915
+      },
+      "preco": 254900.0,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": true,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": 2.0,
+      "suites": null,
+      "banheiros": 1.0,
+      "vagas": null,
+      "areaTotal": null,
+      "areaUtil": 43.9,
+      "comodidades": [
+        "Piscina",
+        "Elevador",
+        "Salão de festas",
+        "Playground"
+      ],
+      "caracteristicasImovel": [
+        "Cozinha",
+        "estar e jantar integrados"
+      ],
+      "caracteristicasCondominio": [
+        "Elevador social",
+        "Piscina adulto",
+        "Playground",
+        "Portaria",
+        "Salão de festas",
+        "Segurança",
+        "Solarium"
+      ],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": true,
+        "meta": true,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G19",
+          "nome": "Apartamento na planta",
+          "tipo": "Condomínio",
+          "titulo": ""
+        }
+      ],
+      "unidade": "Open Major - Fase 2",
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2027-01-03T12:16:00-03:00",
+        "narracao2": "Excelente localização com excelente preço, contate para saber mais!"
+      },
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/open-major-fase-2-marechal-rondon-canoas-1134/imagens/image-i8c8a783b43.v1.webp",
+          "legenda": "Fachada do Open Major",
+          "alt": "Open Major Fase 2 | 2 dormitórios e 43,9 m² no bairro Marechal Rondon, Canoas — foto 1",
+          "adaptativas": {
+            "largura": 1024,
+            "altura": 820,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/open-major-fase-2-marechal-rondon-canoas-1134/imagens/adaptativas/l540-cf5513876c92655b/480.webp",
+                  "largura": 480,
+                  "altura": 384,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/open-major-fase-2-marechal-rondon-canoas-1134/imagens/adaptativas/l540-cf5513876c92655b/768.webp",
+                  "largura": 768,
+                  "altura": 615,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-cf5513876c92655b",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/open-major-fase-2-marechal-rondon-canoas-1134/imagens/image-i4471aa84f1.v1.webp",
+          "legenda": "Acesso ao condomínio",
+          "alt": "Open Major Fase 2 | 2 dormitórios e 43,9 m² no bairro Marechal Rondon, Canoas — foto 2",
+          "adaptativas": {
+            "largura": 1024,
+            "altura": 576,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/open-major-fase-2-marechal-rondon-canoas-1134/imagens/adaptativas/l540-4a767d20712a9475/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/open-major-fase-2-marechal-rondon-canoas-1134/imagens/adaptativas/l540-4a767d20712a9475/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-4a767d20712a9475",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/open-major-fase-2-marechal-rondon-canoas-1134/imagens/image-i8da1024723.v1.webp",
+          "legenda": "Salão de festas",
+          "alt": "Open Major Fase 2 | 2 dormitórios e 43,9 m² no bairro Marechal Rondon, Canoas — foto 3",
+          "adaptativas": {
+            "largura": 1024,
+            "altura": 576,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/open-major-fase-2-marechal-rondon-canoas-1134/imagens/adaptativas/l540-f5d403e3d4ce0129/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/open-major-fase-2-marechal-rondon-canoas-1134/imagens/adaptativas/l540-f5d403e3d4ce0129/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-f5d403e3d4ce0129",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/open-major-fase-2-marechal-rondon-canoas-1134/imagens/image-if3dd60a014.v1.webp",
+          "legenda": "Playground",
+          "alt": "Open Major Fase 2 | 2 dormitórios e 43,9 m² no bairro Marechal Rondon, Canoas — foto 4",
+          "adaptativas": {
+            "largura": 1024,
+            "altura": 576,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/open-major-fase-2-marechal-rondon-canoas-1134/imagens/adaptativas/l540-ef4e419335a9d4ec/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/open-major-fase-2-marechal-rondon-canoas-1134/imagens/adaptativas/l540-ef4e419335a9d4ec/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-ef4e419335a9d4ec",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/open-major-fase-2-marechal-rondon-canoas-1134/imagens/image-ib13338c287.v1.webp",
+          "legenda": "Piscina",
+          "alt": "Open Major Fase 2 | 2 dormitórios e 43,9 m² no bairro Marechal Rondon, Canoas — foto 5",
+          "adaptativas": {
+            "largura": 1024,
+            "altura": 576,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/open-major-fase-2-marechal-rondon-canoas-1134/imagens/adaptativas/l540-f41c33547853ec02/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/open-major-fase-2-marechal-rondon-canoas-1134/imagens/adaptativas/l540-f41c33547853ec02/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-f41c33547853ec02",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/open-major-fase-2-marechal-rondon-canoas-1134/imagens/image-ie6fa914ee0.v1.webp",
+          "legenda": "Vista aérea da área de lazer",
+          "alt": "Open Major Fase 2 | 2 dormitórios e 43,9 m² no bairro Marechal Rondon, Canoas — foto 6",
+          "adaptativas": {
+            "largura": 1024,
+            "altura": 576,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/open-major-fase-2-marechal-rondon-canoas-1134/imagens/adaptativas/l540-abb85bbd5273e5e6/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/open-major-fase-2-marechal-rondon-canoas-1134/imagens/adaptativas/l540-abb85bbd5273e5e6/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-abb85bbd5273e5e6",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/open-major-fase-2-marechal-rondon-canoas-1134/imagens/image-i73d72ad80e.v1.webp",
+          "legenda": "Planta 2 dormitórios - 43 m²",
+          "alt": "Open Major Fase 2 | 2 dormitórios e 43,9 m² no bairro Marechal Rondon, Canoas — foto 7",
+          "adaptativas": {
+            "largura": 1024,
+            "altura": 772,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/open-major-fase-2-marechal-rondon-canoas-1134/imagens/adaptativas/l540-2ade8255ca0135b4/480.webp",
+                  "largura": 480,
+                  "altura": 362,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/open-major-fase-2-marechal-rondon-canoas-1134/imagens/adaptativas/l540-2ade8255ca0135b4/768.webp",
+                  "largura": 768,
+                  "altura": 579,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-2ade8255ca0135b4",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        }
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        },
+        "bairro": {
+          "nome": "Marechal Rondon",
+          "caminho": "cidades/canoas/marechal-rondon/"
         }
       }
     },

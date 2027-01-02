@@ -1,0 +1,24 @@
+{
+  "largura": 1024,
+  "altura": 772,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/open-major-fase-2-marechal-rondon-canoas-1134/imagens/adaptativas/l540-2ade8255ca0135b4/480.webp",
+        "largura": 480,
+        "altura": 362,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/open-major-fase-2-marechal-rondon-canoas-1134/imagens/adaptativas/l540-2ade8255ca0135b4/768.webp",
+        "largura": 768,
+        "altura": 579,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-2ade8255ca0135b4",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

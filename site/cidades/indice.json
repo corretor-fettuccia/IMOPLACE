@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2027-01-02T15:09:03+00:00",
+  "geradoEm": "2027-01-02T15:19:34+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -26,9 +26,9 @@
     {
       "caminho": "cidades/canoas/",
       "tipo": "cidade",
-      "imoveis": 48,
+      "imoveis": 49,
       "indexar": true,
-      "lastmod": "2027-01-02T15:07:38+00:00"
+      "lastmod": "2027-01-02T15:18:19+00:00"
     },
     {
       "caminho": "cidades/canoas/centro/",
@@ -61,9 +61,9 @@
     {
       "caminho": "cidades/canoas/marechal-rondon/",
       "tipo": "bairro",
-      "imoveis": 7,
+      "imoveis": 8,
       "indexar": true,
-      "lastmod": "2026-12-31T22:14:43+00:00"
+      "lastmod": "2027-01-02T15:18:19+00:00"
     },
     {
       "caminho": "cidades/canoas/mato-grande/",
@@ -669,6 +669,17 @@
         "nome": "Nova Santa Rita",
         "uf": "RS",
         "caminho": "cidades/nova-santa-rita/"
+      }
+    },
+    "open-major-fase-2-marechal-rondon-canoas-1134": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Marechal Rondon",
+        "caminho": "cidades/canoas/marechal-rondon/"
       }
     },
     "domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133": {
