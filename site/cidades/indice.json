@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-31T22:23:06+00:00",
+  "geradoEm": "2027-01-02T02:34:35+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -117,16 +117,16 @@
     {
       "caminho": "cidades/gramado/",
       "tipo": "cidade",
-      "imoveis": 2,
-      "indexar": false,
-      "lastmod": "2026-12-24T18:36:58+00:00"
+      "imoveis": 3,
+      "indexar": true,
+      "lastmod": "2027-01-02T02:33:19+00:00"
     },
     {
       "caminho": "cidades/gramado/centro/",
       "tipo": "bairro",
-      "imoveis": 1,
+      "imoveis": 2,
       "indexar": false,
-      "lastmod": "2026-12-24T18:36:58+00:00"
+      "lastmod": "2027-01-02T02:33:19+00:00"
     },
     {
       "caminho": "cidades/gramado/varzea-grande/",
@@ -644,6 +644,17 @@
         "nome": "Nova Santa Rita",
         "uf": "RS",
         "caminho": "cidades/nova-santa-rita/"
+      }
+    },
+    "parque-da-vinicola-centro-gramado-501-1130": {
+      "cidade": {
+        "nome": "Gramado",
+        "uf": "RS",
+        "caminho": "cidades/gramado/"
+      },
+      "bairro": {
+        "nome": "Centro",
+        "caminho": "cidades/gramado/centro/"
       }
     },
     "paseo-da-imprensa-sala-comercial-marechal-rondon-canoas-1129": {

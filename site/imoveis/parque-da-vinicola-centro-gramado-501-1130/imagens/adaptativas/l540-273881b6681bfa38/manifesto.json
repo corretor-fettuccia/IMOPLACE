@@ -1,0 +1,24 @@
+{
+  "largura": 1025,
+  "altura": 1534,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-273881b6681bfa38/480.webp",
+        "largura": 480,
+        "altura": 718,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-273881b6681bfa38/768.webp",
+        "largura": 768,
+        "altura": 1149,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-273881b6681bfa38",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}
