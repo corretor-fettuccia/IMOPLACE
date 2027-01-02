@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2027-01-02T02:39:07+00:00",
+  "geradoEm": "2027-01-02T02:41:05+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -119,14 +119,14 @@
       "tipo": "cidade",
       "imoveis": 3,
       "indexar": true,
-      "lastmod": "2027-01-02T02:37:57+00:00"
+      "lastmod": "2027-01-02T02:39:30+00:00"
     },
     {
       "caminho": "cidades/gramado/centro/",
       "tipo": "bairro",
       "imoveis": 2,
       "indexar": false,
-      "lastmod": "2027-01-02T02:37:57+00:00"
+      "lastmod": "2027-01-02T02:39:30+00:00"
     },
     {
       "caminho": "cidades/gramado/varzea-grande/",
@@ -354,6 +354,17 @@
     }
   ],
   "links": {
+    "parque-da-vinicola-centro-gramado-501-1130": {
+      "cidade": {
+        "nome": "Gramado",
+        "uf": "RS",
+        "caminho": "cidades/gramado/"
+      },
+      "bairro": {
+        "nome": "Centro",
+        "caminho": "cidades/gramado/centro/"
+      }
+    },
     "moinhos-park-moinhos-de-vento-porto-alegre-1207-1116": {
       "cidade": {
         "nome": "Porto Alegre",
@@ -644,17 +655,6 @@
         "nome": "Nova Santa Rita",
         "uf": "RS",
         "caminho": "cidades/nova-santa-rita/"
-      }
-    },
-    "parque-da-vinicola-centro-gramado-501-1130": {
-      "cidade": {
-        "nome": "Gramado",
-        "uf": "RS",
-        "caminho": "cidades/gramado/"
-      },
-      "bairro": {
-        "nome": "Centro",
-        "caminho": "cidades/gramado/centro/"
       }
     },
     "paseo-da-imprensa-sala-comercial-marechal-rondon-canoas-1129": {

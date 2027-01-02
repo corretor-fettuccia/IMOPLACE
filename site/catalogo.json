@@ -1,9 +1,304 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2027-01-02T02:39:07.122762+00:00",
+  "geradoEm": "2027-01-02T02:41:05.359017+00:00",
   "total": 122,
   "imoveis": [
+    {
+      "id": "1130",
+      "codigo": "parque-da-vinicola-centro-gramado-501-1130",
+      "categoria": "lancamento",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/parque-da-vinicola-centro-gramado-501-1130/",
+      "destaque": true,
+      "tag": "",
+      "ordem": 0,
+      "atualizadoEm": "2027-01-02T02:39:30.045Z",
+      "tipo": "Apartamento",
+      "condicao": "Novo",
+      "titulo": "Parque da Vinícola | 3 dormitórios e 120,2 m² no bairro Centro, Gramado",
+      "descricao": "Imoplace vende apartamento de 120,2 m² privativos no Parque da Vinícola, na Rua Prefeito Nelson Dinnebier, 160, bairro Centro, em Gramado.\n\nNa unidade 501, duas suítes permitem receber hóspedes com privacidade e ainda reservar o terceiro dormitório para a família ou para trabalhar em casa.\n\nO condomínio conta com elevador social, portaria e segurança. O apartamento tem duas vagas de garagem.\n\n## Detalhes da unidade\n- 3 dormitórios, sendo 2 suítes\n- 3 banheiros\n- 2 vagas\n- Novo, pronto para morar\n\n**Valor de referência: R$ 1.999.276,00**\n\nConsulte o Imoplace para confirmar a disponibilidade, receber a planta e conhecer as condições de pagamento desta unidade.",
+      "seo": {
+        "titulo": "Parque da Vinícola | 120,2 m² em Centro, Gramado",
+        "descricao": "Parque da Vinícola, Centro de Gramado. Apartamento de 120,2 m² com 3 dormitórios, 2 suítes e 2 vagas por R$ 1.999.276,00. Consulte a unidade 501."
+      },
+      "localizacao": {
+        "bairro": "Centro",
+        "cidade": "Gramado",
+        "uf": "RS",
+        "endereco": "Rua Prefeito Nelson Dinnebier, 160",
+        "lat": -29.380114,
+        "lng": -50.876344
+      },
+      "preco": 1999276.0,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": true,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": 3.0,
+      "suites": 2.0,
+      "banheiros": 3.0,
+      "vagas": 2.0,
+      "areaTotal": null,
+      "areaUtil": 120.2,
+      "comodidades": [],
+      "caracteristicasImovel": [],
+      "caracteristicasCondominio": [
+        "Elevador social",
+        "Portaria",
+        "Segurança"
+      ],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": true,
+        "meta": true,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G2",
+          "nome": "Condomínio de apartamento",
+          "tipo": "Condomínio",
+          "titulo": "Condomínio de apartamento"
+        }
+      ],
+      "unidade": "Apto 501",
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2027-01-02T20:30:00-03:00",
+        "narracao2": "Quer morar no Centro de Gramado? Duas suítes dão mais privacidade à família e duas vagas facilitam a rotina. Agende sua visita."
+      },
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/clipboard-i620078484c.v1.webp",
+          "legenda": "Fachada do Parque da Vinícola",
+          "alt": "Parque da Vinícola | 3 dormitórios e 120,2 m² no bairro Centro, Gramado — foto 1",
+          "adaptativas": {
+            "largura": 2280,
+            "altura": 1522,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-409e562ced70e456/480.webp",
+                  "largura": 480,
+                  "altura": 320,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-409e562ced70e456/768.webp",
+                  "largura": 768,
+                  "altura": 513,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-409e562ced70e456/960.webp",
+                  "largura": 960,
+                  "altura": 641,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-409e562ced70e456",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/clipboard-ib21e5dfd77.v1.webp",
+          "legenda": "Sala de estar — foto de referência do empreendimento",
+          "alt": "Parque da Vinícola | 3 dormitórios e 120,2 m² no bairro Centro, Gramado — foto 2",
+          "adaptativas": {
+            "largura": 1535,
+            "altura": 1025,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-a2473ae92d7e2d5d/480.webp",
+                  "largura": 480,
+                  "altura": 321,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-a2473ae92d7e2d5d/768.webp",
+                  "largura": 768,
+                  "altura": 513,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-a2473ae92d7e2d5d/960.webp",
+                  "largura": 960,
+                  "altura": 641,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-a2473ae92d7e2d5d",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/clipboard-ic31ecd69c2.v1.webp",
+          "legenda": "Cozinha — foto de referência do empreendimento",
+          "alt": "Parque da Vinícola | 3 dormitórios e 120,2 m² no bairro Centro, Gramado — foto 3",
+          "adaptativas": {
+            "largura": 1535,
+            "altura": 1025,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-647a9920256bdc21/480.webp",
+                  "largura": 480,
+                  "altura": 321,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-647a9920256bdc21/768.webp",
+                  "largura": 768,
+                  "altura": 513,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-647a9920256bdc21/960.webp",
+                  "largura": 960,
+                  "altura": 641,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-647a9920256bdc21",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/clipboard-i0b5643193b.v1.webp",
+          "legenda": "Dormitório — foto de referência do empreendimento",
+          "alt": "Parque da Vinícola | 3 dormitórios e 120,2 m² no bairro Centro, Gramado — foto 4",
+          "adaptativas": {
+            "largura": 1535,
+            "altura": 1025,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-f8dd9ce721f6364c/480.webp",
+                  "largura": 480,
+                  "altura": 321,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-f8dd9ce721f6364c/768.webp",
+                  "largura": 768,
+                  "altura": 513,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-f8dd9ce721f6364c/960.webp",
+                  "largura": 960,
+                  "altura": 641,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-f8dd9ce721f6364c",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/clipboard-i54b0026427.v1.webp",
+          "legenda": "Banheiro — foto de referência do empreendimento",
+          "alt": "Parque da Vinícola | 3 dormitórios e 120,2 m² no bairro Centro, Gramado — foto 5",
+          "adaptativas": {
+            "largura": 1025,
+            "altura": 1534,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-273881b6681bfa38/480.webp",
+                  "largura": 480,
+                  "altura": 718,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-273881b6681bfa38/768.webp",
+                  "largura": 768,
+                  "altura": 1149,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-273881b6681bfa38",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/image-if35ac0e338.v1.webp",
+          "legenda": "Foto 6",
+          "alt": "Parque da Vinícola | 3 dormitórios e 120,2 m² no bairro Centro, Gramado — foto 6",
+          "adaptativas": {
+            "largura": 1536,
+            "altura": 1024,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-aaffc6aca54c7e48/480.webp",
+                  "largura": 480,
+                  "altura": 320,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-aaffc6aca54c7e48/768.webp",
+                  "largura": 768,
+                  "altura": 512,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-aaffc6aca54c7e48/960.webp",
+                  "largura": 960,
+                  "altura": 640,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-aaffc6aca54c7e48",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        }
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Gramado",
+          "uf": "RS",
+          "caminho": "cidades/gramado/"
+        },
+        "bairro": {
+          "nome": "Centro",
+          "caminho": "cidades/gramado/centro/"
+        }
+      }
+    },
     {
       "id": "1116",
       "codigo": "moinhos-park-moinhos-de-vento-porto-alegre-1207-1116",
@@ -17935,301 +18230,6 @@
           "nome": "Nova Santa Rita",
           "uf": "RS",
           "caminho": "cidades/nova-santa-rita/"
-        }
-      }
-    },
-    {
-      "id": "1130",
-      "codigo": "parque-da-vinicola-centro-gramado-501-1130",
-      "categoria": "lancamento",
-      "status": "publicado",
-      "url": "https://imoplace.com.br/imoveis/parque-da-vinicola-centro-gramado-501-1130/",
-      "destaque": false,
-      "tag": "",
-      "ordem": 0,
-      "atualizadoEm": "2027-01-02T02:37:57.106Z",
-      "tipo": "Apartamento",
-      "condicao": "Novo",
-      "titulo": "Parque da Vinícola | 3 dormitórios e 120,2 m² no bairro Centro, Gramado",
-      "descricao": "Imoplace vende apartamento de 120,2 m² privativos no Parque da Vinícola, na Rua Prefeito Nelson Dinnebier, 160, bairro Centro, em Gramado.\n\nNa unidade 501, duas suítes permitem receber hóspedes com privacidade e ainda reservar o terceiro dormitório para a família ou para trabalhar em casa.\n\nO condomínio conta com elevador social, portaria e segurança. O apartamento tem duas vagas de garagem.\n\n## Detalhes da unidade\n- 3 dormitórios, sendo 2 suítes\n- 3 banheiros\n- 2 vagas\n- Novo, pronto para morar\n\n**Valor de referência: R$ 1.999.276,00**\n\nConsulte o Imoplace para confirmar a disponibilidade, receber a planta e conhecer as condições de pagamento desta unidade.",
-      "seo": {
-        "titulo": "Parque da Vinícola | 120,2 m² em Centro, Gramado",
-        "descricao": "Parque da Vinícola, Centro de Gramado. Apartamento de 120,2 m² com 3 dormitórios, 2 suítes e 2 vagas por R$ 1.999.276,00. Consulte a unidade 501."
-      },
-      "localizacao": {
-        "bairro": "Centro",
-        "cidade": "Gramado",
-        "uf": "RS",
-        "endereco": "Rua Prefeito Nelson Dinnebier, 160",
-        "lat": -29.380114,
-        "lng": -50.876344
-      },
-      "preco": 1999276.0,
-      "condominio": null,
-      "iptuAnual": null,
-      "financiamento": false,
-      "permuta": false,
-      "documentacaoEmDia": false,
-      "dormitorios": 3.0,
-      "suites": 2.0,
-      "banheiros": 3.0,
-      "vagas": 2.0,
-      "areaTotal": null,
-      "areaUtil": 120.2,
-      "comodidades": [],
-      "caracteristicasImovel": [],
-      "caracteristicasCondominio": [
-        "Elevador social",
-        "Portaria",
-        "Segurança"
-      ],
-      "anunciante": {
-        "nome": "Roberto",
-        "creci": "83599-F",
-        "whatsapp": "5551998111078"
-      },
-      "feeds": {
-        "google": true,
-        "meta": true,
-        "disponibilidade": "in_stock"
-      },
-      "disponibilidade": "in_stock",
-      "vendidoEm": "",
-      "tarja": "",
-      "tarjaTexto": "",
-      "precoAnterior": null,
-      "grupos": [
-        {
-          "id": "G2",
-          "nome": "Condomínio de apartamento",
-          "tipo": "Condomínio",
-          "titulo": "Condomínio de apartamento"
-        }
-      ],
-      "unidade": "Apto 501",
-      "video": {
-        "gerar": true,
-        "quando": "agendado",
-        "agendadoEm": "2027-01-02T20:30:00-03:00",
-        "narracao2": "Quer morar no Centro de Gramado? Duas suítes dão mais privacidade à família e duas vagas facilitam a rotina. Agende sua visita."
-      },
-      "midias": [],
-      "links_externos": [],
-      "imagens": [
-        {
-          "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/clipboard-i620078484c.v1.webp",
-          "legenda": "Fachada do Parque da Vinícola",
-          "alt": "Parque da Vinícola | 3 dormitórios e 120,2 m² no bairro Centro, Gramado — foto 1",
-          "adaptativas": {
-            "largura": 2280,
-            "altura": 1522,
-            "formatos": {
-              "webp": [
-                {
-                  "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-409e562ced70e456/480.webp",
-                  "largura": 480,
-                  "altura": 320,
-                  "mime": "image/webp"
-                },
-                {
-                  "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-409e562ced70e456/768.webp",
-                  "largura": 768,
-                  "altura": 513,
-                  "mime": "image/webp"
-                },
-                {
-                  "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-409e562ced70e456/960.webp",
-                  "largura": 960,
-                  "altura": 641,
-                  "mime": "image/webp"
-                }
-              ]
-            },
-            "versaoConteudo": "l540-409e562ced70e456",
-            "origem": "webp-legado-leve",
-            "incluirOriginal": true,
-            "preferido": "webp"
-          }
-        },
-        {
-          "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/clipboard-ib21e5dfd77.v1.webp",
-          "legenda": "Sala de estar — foto de referência do empreendimento",
-          "alt": "Parque da Vinícola | 3 dormitórios e 120,2 m² no bairro Centro, Gramado — foto 2",
-          "adaptativas": {
-            "largura": 1535,
-            "altura": 1025,
-            "formatos": {
-              "webp": [
-                {
-                  "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-a2473ae92d7e2d5d/480.webp",
-                  "largura": 480,
-                  "altura": 321,
-                  "mime": "image/webp"
-                },
-                {
-                  "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-a2473ae92d7e2d5d/768.webp",
-                  "largura": 768,
-                  "altura": 513,
-                  "mime": "image/webp"
-                },
-                {
-                  "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-a2473ae92d7e2d5d/960.webp",
-                  "largura": 960,
-                  "altura": 641,
-                  "mime": "image/webp"
-                }
-              ]
-            },
-            "versaoConteudo": "l540-a2473ae92d7e2d5d",
-            "origem": "webp-legado-leve",
-            "incluirOriginal": true,
-            "preferido": "webp"
-          }
-        },
-        {
-          "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/clipboard-ic31ecd69c2.v1.webp",
-          "legenda": "Cozinha — foto de referência do empreendimento",
-          "alt": "Parque da Vinícola | 3 dormitórios e 120,2 m² no bairro Centro, Gramado — foto 3",
-          "adaptativas": {
-            "largura": 1535,
-            "altura": 1025,
-            "formatos": {
-              "webp": [
-                {
-                  "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-647a9920256bdc21/480.webp",
-                  "largura": 480,
-                  "altura": 321,
-                  "mime": "image/webp"
-                },
-                {
-                  "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-647a9920256bdc21/768.webp",
-                  "largura": 768,
-                  "altura": 513,
-                  "mime": "image/webp"
-                },
-                {
-                  "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-647a9920256bdc21/960.webp",
-                  "largura": 960,
-                  "altura": 641,
-                  "mime": "image/webp"
-                }
-              ]
-            },
-            "versaoConteudo": "l540-647a9920256bdc21",
-            "origem": "webp-legado-leve",
-            "incluirOriginal": true,
-            "preferido": "webp"
-          }
-        },
-        {
-          "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/clipboard-i0b5643193b.v1.webp",
-          "legenda": "Dormitório — foto de referência do empreendimento",
-          "alt": "Parque da Vinícola | 3 dormitórios e 120,2 m² no bairro Centro, Gramado — foto 4",
-          "adaptativas": {
-            "largura": 1535,
-            "altura": 1025,
-            "formatos": {
-              "webp": [
-                {
-                  "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-f8dd9ce721f6364c/480.webp",
-                  "largura": 480,
-                  "altura": 321,
-                  "mime": "image/webp"
-                },
-                {
-                  "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-f8dd9ce721f6364c/768.webp",
-                  "largura": 768,
-                  "altura": 513,
-                  "mime": "image/webp"
-                },
-                {
-                  "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-f8dd9ce721f6364c/960.webp",
-                  "largura": 960,
-                  "altura": 641,
-                  "mime": "image/webp"
-                }
-              ]
-            },
-            "versaoConteudo": "l540-f8dd9ce721f6364c",
-            "origem": "webp-legado-leve",
-            "incluirOriginal": true,
-            "preferido": "webp"
-          }
-        },
-        {
-          "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/clipboard-i54b0026427.v1.webp",
-          "legenda": "Banheiro — foto de referência do empreendimento",
-          "alt": "Parque da Vinícola | 3 dormitórios e 120,2 m² no bairro Centro, Gramado — foto 5",
-          "adaptativas": {
-            "largura": 1025,
-            "altura": 1534,
-            "formatos": {
-              "webp": [
-                {
-                  "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-273881b6681bfa38/480.webp",
-                  "largura": 480,
-                  "altura": 718,
-                  "mime": "image/webp"
-                },
-                {
-                  "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-273881b6681bfa38/768.webp",
-                  "largura": 768,
-                  "altura": 1149,
-                  "mime": "image/webp"
-                }
-              ]
-            },
-            "versaoConteudo": "l540-273881b6681bfa38",
-            "origem": "webp-legado-leve",
-            "incluirOriginal": true,
-            "preferido": "webp"
-          }
-        },
-        {
-          "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/image-if35ac0e338.v1.webp",
-          "legenda": "Foto 6",
-          "alt": "Parque da Vinícola | 3 dormitórios e 120,2 m² no bairro Centro, Gramado — foto 6",
-          "adaptativas": {
-            "largura": 1536,
-            "altura": 1024,
-            "formatos": {
-              "webp": [
-                {
-                  "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-aaffc6aca54c7e48/480.webp",
-                  "largura": 480,
-                  "altura": 320,
-                  "mime": "image/webp"
-                },
-                {
-                  "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-aaffc6aca54c7e48/768.webp",
-                  "largura": 768,
-                  "altura": 512,
-                  "mime": "image/webp"
-                },
-                {
-                  "arquivo": "imoveis/parque-da-vinicola-centro-gramado-501-1130/imagens/adaptativas/l540-aaffc6aca54c7e48/960.webp",
-                  "largura": 960,
-                  "altura": 640,
-                  "mime": "image/webp"
-                }
-              ]
-            },
-            "versaoConteudo": "l540-aaffc6aca54c7e48",
-            "origem": "webp-legado-leve",
-            "incluirOriginal": true,
-            "preferido": "webp"
-          }
-        }
-      ],
-      "paginasLocal": {
-        "cidade": {
-          "nome": "Gramado",
-          "uf": "RS",
-          "caminho": "cidades/gramado/"
-        },
-        "bairro": {
-          "nome": "Centro",
-          "caminho": "cidades/gramado/centro/"
         }
       }
     },
