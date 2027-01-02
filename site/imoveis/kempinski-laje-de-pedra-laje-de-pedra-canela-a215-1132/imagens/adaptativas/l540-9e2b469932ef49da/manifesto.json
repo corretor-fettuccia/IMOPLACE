@@ -1,0 +1,30 @@
+{
+  "largura": 1716,
+  "altura": 930,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-9e2b469932ef49da/480.webp",
+        "largura": 480,
+        "altura": 260,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-9e2b469932ef49da/768.webp",
+        "largura": 768,
+        "altura": 416,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-9e2b469932ef49da/960.webp",
+        "largura": 960,
+        "altura": 520,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-9e2b469932ef49da",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}

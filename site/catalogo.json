@@ -1,9 +1,905 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2027-01-02T03:07:00.248959+00:00",
-  "total": 123,
+  "geradoEm": "2027-01-02T14:33:49.078273+00:00",
+  "total": 124,
   "imoveis": [
+    {
+      "id": "1132",
+      "codigo": "kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132",
+      "categoria": "lancamento",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/",
+      "destaque": true,
+      "tag": "",
+      "ordem": 0,
+      "atualizadoEm": "2027-01-02T14:32:17.547Z",
+      "tipo": "Apartamento",
+      "condicao": "Na planta",
+      "titulo": "Kempinski Laje de Pedra | 2 suítes e 103 m² no bairro Laje de Pedra, Canela",
+      "descricao": "Imoplace vende apartamento de 103 m² privativos no Kempinski Laje de Pedra, na Rua das Flores, 222, bairro Laje de Pedra, em Canela.\n\nO A215 tem duas suítes e um terceiro banheiro. Quem recebe visitas pode manter os banheiros das suítes reservados e usar o coworking do condomínio para reuniões durante a estadia.\n\nO empreendimento tem vista para o Vale do Quilombo. O projeto prevê piscina aquecida, spa e restaurante. As trilhas no bosque são uma opção para caminhadas.\n\n## Detalhes da unidade\n- 2 dormitórios, todos suítes\n- 3 banheiros\n- 1 vaga de garagem\n- Em construção, com entrega prevista para setembro de 2027\n\n**Valor de referência: R$ 10.974.000,00**\n\nConsulte o Imoplace para confirmar a disponibilidade, receber a planta e conhecer as condições de pagamento desta unidade.",
+      "seo": {
+        "titulo": "Kempinski Laje de Pedra | 103 m² em Laje de Pedra, Canela",
+        "descricao": "Kempinski Laje de Pedra, Canela. Apartamento de 103 m² com 2 suítes e 1 vaga por R$ 10.974.000. Consulte a unidade A215."
+      },
+      "localizacao": {
+        "bairro": "Laje de Pedra",
+        "cidade": "Canela",
+        "uf": "RS",
+        "endereco": "Rua das Flores, 222",
+        "lat": -29.380251,
+        "lng": -50.830491
+      },
+      "preco": 10974000.0,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": false,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": 2.0,
+      "suites": 2.0,
+      "banheiros": 3.0,
+      "vagas": 1.0,
+      "areaTotal": null,
+      "areaUtil": 103.0,
+      "comodidades": [
+        "Piscina",
+        "Academia",
+        "Elevador",
+        "Playground"
+      ],
+      "caracteristicasImovel": [],
+      "caracteristicasCondominio": [
+        "Bar",
+        "Brinquedoteca",
+        "Lareira",
+        "Lounge",
+        "Portaria 24 horas",
+        "Segurança",
+        "Terraço",
+        "Acessibilidade",
+        "Ar-condicionado central",
+        "Coworking",
+        "Espaço de beleza",
+        "Espaço gourmet",
+        "Espaço zen",
+        "Sala de jogos",
+        "Gerador",
+        "Hidromassagem",
+        "Ofurô",
+        "Quadra de pádel",
+        "Praça",
+        "Porte-cochère",
+        "Ponto para carro elétrico",
+        "Pista de caminhada",
+        "Piscina infantil",
+        "Piscina aquecida",
+        "Lavanderia",
+        "Estacionamento para visitantes",
+        "Espaço café",
+        "Deck molhado",
+        "Condomínio fechado",
+        "Auditório",
+        "Restaurante",
+        "Adega",
+        "Bicicletário",
+        "Jardim",
+        "Sports bar",
+        "Spa",
+        "Trilhas e bosque"
+      ],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": true,
+        "meta": true,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": 11050818.0,
+      "grupos": [
+        {
+          "id": "G19",
+          "nome": "Apartamento na planta",
+          "tipo": "Condomínio",
+          "titulo": ""
+        }
+      ],
+      "unidade": "A215",
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2027-01-02T12:00:00-03:00",
+        "narracao2": "Que tal trabalhar na serra e terminar o dia na piscina aquecida? Conheça o projeto com duas suítes e coworking. Solicite a planta."
+      },
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/clipboard-if06ccdd548.v1.webp",
+          "legenda": "Fachada e piscinas — perspectiva ilustrativa",
+          "alt": "Kempinski Laje de Pedra | 2 suítes e 103 m² no bairro Laje de Pedra, Canela — foto 1",
+          "adaptativas": {
+            "largura": 1716,
+            "altura": 917,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-6550a26fa28a3cc0/480.webp",
+                  "largura": 480,
+                  "altura": 257,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-6550a26fa28a3cc0/768.webp",
+                  "largura": 768,
+                  "altura": 410,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-6550a26fa28a3cc0/960.webp",
+                  "largura": 960,
+                  "altura": 513,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-6550a26fa28a3cc0",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/clipboard-i3b8e476f8d.v1.webp",
+          "legenda": "Piscina do rooftop — perspectiva ilustrativa",
+          "alt": "Kempinski Laje de Pedra | 2 suítes e 103 m² no bairro Laje de Pedra, Canela — foto 2",
+          "adaptativas": {
+            "largura": 1775,
+            "altura": 886,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-ffe05631da5e395f/480.webp",
+                  "largura": 480,
+                  "altura": 240,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-ffe05631da5e395f/768.webp",
+                  "largura": 768,
+                  "altura": 383,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-ffe05631da5e395f/960.webp",
+                  "largura": 960,
+                  "altura": 479,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-ffe05631da5e395f",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/clipboard-i84b8a0cdba.v1.webp",
+          "legenda": "Lounge dos proprietários — perspectiva ilustrativa",
+          "alt": "Kempinski Laje de Pedra | 2 suítes e 103 m² no bairro Laje de Pedra, Canela — foto 3",
+          "adaptativas": {
+            "largura": 1716,
+            "altura": 917,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-ec32e9b7079ade53/480.webp",
+                  "largura": 480,
+                  "altura": 257,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-ec32e9b7079ade53/768.webp",
+                  "largura": 768,
+                  "altura": 410,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-ec32e9b7079ade53/960.webp",
+                  "largura": 960,
+                  "altura": 513,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-ec32e9b7079ade53",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/image-i3839bfcc9a.v1.webp",
+          "legenda": "Vista aérea — perspectiva ilustrativa",
+          "alt": "Kempinski Laje de Pedra | 2 suítes e 103 m² no bairro Laje de Pedra, Canela — foto 4",
+          "adaptativas": {
+            "largura": 1716,
+            "altura": 913,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-9d89a59e28a0c715/480.webp",
+                  "largura": 480,
+                  "altura": 255,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-9d89a59e28a0c715/768.webp",
+                  "largura": 768,
+                  "altura": 409,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-9d89a59e28a0c715/960.webp",
+                  "largura": 960,
+                  "altura": 511,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-9d89a59e28a0c715",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/image-ib880be7e44.v1.webp",
+          "legenda": "Vista a partir do vale — perspectiva ilustrativa",
+          "alt": "Kempinski Laje de Pedra | 2 suítes e 103 m² no bairro Laje de Pedra, Canela — foto 5",
+          "adaptativas": {
+            "largura": 1716,
+            "altura": 915,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-4ee500b1487a8f9b/480.webp",
+                  "largura": 480,
+                  "altura": 256,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-4ee500b1487a8f9b/768.webp",
+                  "largura": 768,
+                  "altura": 410,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-4ee500b1487a8f9b/960.webp",
+                  "largura": 960,
+                  "altura": 512,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-4ee500b1487a8f9b",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/image-i9998c47bbd.v1.webp",
+          "legenda": "Piscinas externas — perspectiva ilustrativa",
+          "alt": "Kempinski Laje de Pedra | 2 suítes e 103 m² no bairro Laje de Pedra, Canela — foto 6",
+          "adaptativas": {
+            "largura": 1716,
+            "altura": 920,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-faad3f7cda684299/480.webp",
+                  "largura": 480,
+                  "altura": 257,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-faad3f7cda684299/768.webp",
+                  "largura": 768,
+                  "altura": 412,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-faad3f7cda684299/960.webp",
+                  "largura": 960,
+                  "altura": 515,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-faad3f7cda684299",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/image-i559458a705.v1.webp",
+          "legenda": "Entrada principal — perspectiva ilustrativa",
+          "alt": "Kempinski Laje de Pedra | 2 suítes e 103 m² no bairro Laje de Pedra, Canela — foto 7",
+          "adaptativas": {
+            "largura": 1716,
+            "altura": 920,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-f22a4389123ed8c9/480.webp",
+                  "largura": 480,
+                  "altura": 257,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-f22a4389123ed8c9/768.webp",
+                  "largura": 768,
+                  "altura": 412,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-f22a4389123ed8c9/960.webp",
+                  "largura": 960,
+                  "altura": 515,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-f22a4389123ed8c9",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/image-i0bb100fe07.v1.webp",
+          "legenda": "Lobby — perspectiva ilustrativa",
+          "alt": "Kempinski Laje de Pedra | 2 suítes e 103 m² no bairro Laje de Pedra, Canela — foto 8",
+          "adaptativas": {
+            "largura": 1716,
+            "altura": 923,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-24cda91bee22c5bc/480.webp",
+                  "largura": 480,
+                  "altura": 258,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-24cda91bee22c5bc/768.webp",
+                  "largura": 768,
+                  "altura": 413,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-24cda91bee22c5bc/960.webp",
+                  "largura": 960,
+                  "altura": 516,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-24cda91bee22c5bc",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/image-i956b41a82d.v1.webp",
+          "legenda": "Estar do lobby — perspectiva ilustrativa",
+          "alt": "Kempinski Laje de Pedra | 2 suítes e 103 m² no bairro Laje de Pedra, Canela — foto 9",
+          "adaptativas": {
+            "largura": 1716,
+            "altura": 913,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-b6c4705d6df722d5/480.webp",
+                  "largura": 480,
+                  "altura": 255,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-b6c4705d6df722d5/768.webp",
+                  "largura": 768,
+                  "altura": 409,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-b6c4705d6df722d5/960.webp",
+                  "largura": 960,
+                  "altura": 511,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-b6c4705d6df722d5",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/image-id21c60c004.v1.webp",
+          "legenda": "Garden lounge dos proprietários — perspectiva ilustrativa",
+          "alt": "Kempinski Laje de Pedra | 2 suítes e 103 m² no bairro Laje de Pedra, Canela — foto 10",
+          "adaptativas": {
+            "largura": 1716,
+            "altura": 920,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-abc3c3abeda74957/480.webp",
+                  "largura": 480,
+                  "altura": 257,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-abc3c3abeda74957/768.webp",
+                  "largura": 768,
+                  "altura": 412,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-abc3c3abeda74957/960.webp",
+                  "largura": 960,
+                  "altura": 515,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-abc3c3abeda74957",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/image-i5dc64cb660.v1.webp",
+          "legenda": "Spa com vista para o vale — perspectiva ilustrativa",
+          "alt": "Kempinski Laje de Pedra | 2 suítes e 103 m² no bairro Laje de Pedra, Canela — foto 11",
+          "adaptativas": {
+            "largura": 1716,
+            "altura": 925,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-3cdd36db1f887e5f/480.webp",
+                  "largura": 480,
+                  "altura": 259,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-3cdd36db1f887e5f/768.webp",
+                  "largura": 768,
+                  "altura": 414,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-3cdd36db1f887e5f/960.webp",
+                  "largura": 960,
+                  "altura": 517,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-3cdd36db1f887e5f",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/image-icee92932f1.v1.webp",
+          "legenda": "Academia — perspectiva ilustrativa",
+          "alt": "Kempinski Laje de Pedra | 2 suítes e 103 m² no bairro Laje de Pedra, Canela — foto 12",
+          "adaptativas": {
+            "largura": 1716,
+            "altura": 858,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-6ec1d4055cec278b/480.webp",
+                  "largura": 480,
+                  "altura": 240,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-6ec1d4055cec278b/768.webp",
+                  "largura": 768,
+                  "altura": 384,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-6ec1d4055cec278b/960.webp",
+                  "largura": 960,
+                  "altura": 480,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-6ec1d4055cec278b",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/image-i56f35b79d9.v1.webp",
+          "legenda": "Square Garden — perspectiva ilustrativa",
+          "alt": "Kempinski Laje de Pedra | 2 suítes e 103 m² no bairro Laje de Pedra, Canela — foto 13",
+          "adaptativas": {
+            "largura": 1716,
+            "altura": 858,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-4a05d24ee1b40d31/480.webp",
+                  "largura": 480,
+                  "altura": 240,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-4a05d24ee1b40d31/768.webp",
+                  "largura": 768,
+                  "altura": 384,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-4a05d24ee1b40d31/960.webp",
+                  "largura": 960,
+                  "altura": 480,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-4a05d24ee1b40d31",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/image-i1d6cebfc19.v1.webp",
+          "legenda": "Biergarten — perspectiva ilustrativa",
+          "alt": "Kempinski Laje de Pedra | 2 suítes e 103 m² no bairro Laje de Pedra, Canela — foto 14",
+          "adaptativas": {
+            "largura": 1716,
+            "altura": 954,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-f50a74392136071f/480.webp",
+                  "largura": 480,
+                  "altura": 267,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-f50a74392136071f/768.webp",
+                  "largura": 768,
+                  "altura": 427,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-f50a74392136071f/960.webp",
+                  "largura": 960,
+                  "altura": 534,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-f50a74392136071f",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/image-i2236eaf214.v1.webp",
+          "legenda": "Wine bar, área de estar — perspectiva ilustrativa",
+          "alt": "Kempinski Laje de Pedra | 2 suítes e 103 m² no bairro Laje de Pedra, Canela — foto 15",
+          "adaptativas": {
+            "largura": 1716,
+            "altura": 930,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-9e2b469932ef49da/480.webp",
+                  "largura": 480,
+                  "altura": 260,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-9e2b469932ef49da/768.webp",
+                  "largura": 768,
+                  "altura": 416,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-9e2b469932ef49da/960.webp",
+                  "largura": 960,
+                  "altura": 520,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-9e2b469932ef49da",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/image-i8d0e842906.v1.webp",
+          "legenda": "Wine bar, balcão e adega — perspectiva ilustrativa",
+          "alt": "Kempinski Laje de Pedra | 2 suítes e 103 m² no bairro Laje de Pedra, Canela — foto 16",
+          "adaptativas": {
+            "largura": 1716,
+            "altura": 922,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-71600995515d4a49/480.webp",
+                  "largura": 480,
+                  "altura": 258,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-71600995515d4a49/768.webp",
+                  "largura": 768,
+                  "altura": 413,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-71600995515d4a49/960.webp",
+                  "largura": 960,
+                  "altura": 516,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-71600995515d4a49",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/image-i1963549f0e.v1.webp",
+          "legenda": "Lounge e sports bar — perspectiva ilustrativa",
+          "alt": "Kempinski Laje de Pedra | 2 suítes e 103 m² no bairro Laje de Pedra, Canela — foto 17",
+          "adaptativas": {
+            "largura": 1716,
+            "altura": 920,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-9d2334efbecd9904/480.webp",
+                  "largura": 480,
+                  "altura": 257,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-9d2334efbecd9904/768.webp",
+                  "largura": 768,
+                  "altura": 412,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-9d2334efbecd9904/960.webp",
+                  "largura": 960,
+                  "altura": 515,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-9d2334efbecd9904",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/image-i3faf07bd58.v1.webp",
+          "legenda": "Lounge do sports bar — perspectiva ilustrativa",
+          "alt": "Kempinski Laje de Pedra | 2 suítes e 103 m² no bairro Laje de Pedra, Canela — foto 18",
+          "adaptativas": {
+            "largura": 1716,
+            "altura": 858,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-bc04055fdd3303dc/480.webp",
+                  "largura": 480,
+                  "altura": 240,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-bc04055fdd3303dc/768.webp",
+                  "largura": 768,
+                  "altura": 384,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-bc04055fdd3303dc/960.webp",
+                  "largura": 960,
+                  "altura": 480,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-bc04055fdd3303dc",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/image-iab287309e9.v1.webp",
+          "legenda": "Piscina infantil — perspectiva ilustrativa",
+          "alt": "Kempinski Laje de Pedra | 2 suítes e 103 m² no bairro Laje de Pedra, Canela — foto 19",
+          "adaptativas": {
+            "largura": 1716,
+            "altura": 927,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-498290b5c9ce4db7/480.webp",
+                  "largura": 480,
+                  "altura": 259,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-498290b5c9ce4db7/768.webp",
+                  "largura": 768,
+                  "altura": 415,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-498290b5c9ce4db7/960.webp",
+                  "largura": 960,
+                  "altura": 519,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-498290b5c9ce4db7",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/image-ic00bd0d124.v1.webp",
+          "legenda": "Espaço kids — perspectiva ilustrativa",
+          "alt": "Kempinski Laje de Pedra | 2 suítes e 103 m² no bairro Laje de Pedra, Canela — foto 20",
+          "adaptativas": {
+            "largura": 1716,
+            "altura": 947,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-ceac746ad2ffea91/480.webp",
+                  "largura": 480,
+                  "altura": 265,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-ceac746ad2ffea91/768.webp",
+                  "largura": 768,
+                  "altura": 424,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-ceac746ad2ffea91/960.webp",
+                  "largura": 960,
+                  "altura": 530,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-ceac746ad2ffea91",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/image-i0d76674072.v1.webp",
+          "legenda": "Espaço kids, outro ângulo — perspectiva ilustrativa",
+          "alt": "Kempinski Laje de Pedra | 2 suítes e 103 m² no bairro Laje de Pedra, Canela — foto 21",
+          "adaptativas": {
+            "largura": 1716,
+            "altura": 913,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-35314a65c023e5bd/480.webp",
+                  "largura": 480,
+                  "altura": 255,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-35314a65c023e5bd/768.webp",
+                  "largura": 768,
+                  "altura": 409,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-35314a65c023e5bd/960.webp",
+                  "largura": 960,
+                  "altura": 511,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-35314a65c023e5bd",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/image-i52a827e971.v1.webp",
+          "legenda": "Box dos proprietários — perspectiva ilustrativa",
+          "alt": "Kempinski Laje de Pedra | 2 suítes e 103 m² no bairro Laje de Pedra, Canela — foto 22",
+          "adaptativas": {
+            "largura": 1716,
+            "altura": 917,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-a5deea443f42afde/480.webp",
+                  "largura": 480,
+                  "altura": 257,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-a5deea443f42afde/768.webp",
+                  "largura": 768,
+                  "altura": 410,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132/imagens/adaptativas/l540-a5deea443f42afde/960.webp",
+                  "largura": 960,
+                  "altura": 513,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-a5deea443f42afde",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        }
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canela",
+          "uf": "RS",
+          "caminho": "cidades/canela/"
+        }
+      }
+    },
     {
       "id": "1130",
       "codigo": "parque-da-vinicola-centro-gramado-501-1130",

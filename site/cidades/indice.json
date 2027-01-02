@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2027-01-02T03:07:00+00:00",
+  "geradoEm": "2027-01-02T14:33:49+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -15,6 +15,13 @@
       "imoveis": 1,
       "indexar": false,
       "lastmod": "2026-12-31T20:57:24+00:00"
+    },
+    {
+      "caminho": "cidades/canela/",
+      "tipo": "cidade",
+      "imoveis": 1,
+      "indexar": false,
+      "lastmod": "2027-01-02T14:32:17+00:00"
     },
     {
       "caminho": "cidades/canoas/",
@@ -354,6 +361,13 @@
     }
   ],
   "links": {
+    "kempinski-laje-de-pedra-laje-de-pedra-canela-a215-1132": {
+      "cidade": {
+        "nome": "Canela",
+        "uf": "RS",
+        "caminho": "cidades/canela/"
+      }
+    },
     "parque-da-vinicola-centro-gramado-501-1130": {
       "cidade": {
         "nome": "Gramado",
