@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2027-01-02T14:33:49+00:00",
+  "geradoEm": "2027-01-02T15:09:03+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -26,9 +26,9 @@
     {
       "caminho": "cidades/canoas/",
       "tipo": "cidade",
-      "imoveis": 47,
+      "imoveis": 48,
       "indexar": true,
-      "lastmod": "2026-12-31T22:20:45+00:00"
+      "lastmod": "2027-01-02T15:07:38+00:00"
     },
     {
       "caminho": "cidades/canoas/centro/",
@@ -82,9 +82,9 @@
     {
       "caminho": "cidades/canoas/nossa-senhora-das-gracas/",
       "tipo": "bairro",
-      "imoveis": 5,
+      "imoveis": 6,
       "indexar": true,
-      "lastmod": "2026-12-28T23:42:37+00:00"
+      "lastmod": "2027-01-02T15:07:38+00:00"
     },
     {
       "caminho": "cidades/canoas/olaria/",
@@ -669,6 +669,17 @@
         "nome": "Nova Santa Rita",
         "uf": "RS",
         "caminho": "cidades/nova-santa-rita/"
+      }
+    },
+    "domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133": {
+      "cidade": {
+        "nome": "Canoas",
+        "uf": "RS",
+        "caminho": "cidades/canoas/"
+      },
+      "bairro": {
+        "nome": "Nossa Senhora das Graças",
+        "caminho": "cidades/canoas/nossa-senhora-das-gracas/"
       }
     },
     "residencial-alpes-da-montanha-planalto-gramado-403a-1131": {

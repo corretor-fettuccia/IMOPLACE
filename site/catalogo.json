@@ -1,8 +1,8 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2027-01-02T14:33:49.078273+00:00",
-  "total": 124,
+  "geradoEm": "2027-01-02T15:09:03.017549+00:00",
+  "total": 125,
   "imoveis": [
     {
       "id": "1132",
@@ -19126,6 +19126,541 @@
           "nome": "Nova Santa Rita",
           "uf": "RS",
           "caminho": "cidades/nova-santa-rita/"
+        }
+      }
+    },
+    {
+      "id": "1133",
+      "codigo": "domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133",
+      "categoria": "lancamento",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/",
+      "destaque": false,
+      "tag": "",
+      "ordem": 0,
+      "atualizadoEm": "2027-01-02T15:07:38.906Z",
+      "tipo": "Apartamento",
+      "condicao": "Novo",
+      "titulo": "Domus Prime Essence | 3 suítes e 129 m² no bairro Nossa Senhora das Graças, Canoas",
+      "descricao": "Imoplace vende apartamento de 129 m² privativos no Domus Prime Essence, na Rua Dom Pedro II, 49, bairro Nossa Senhora das Graças, em Canoas.\n\nSão 3 dormitórios, todos suítes, 4 banheiros e 2 vagas de garagem. Cada quarto tem o próprio banheiro, e o quarto banheiro atende as visitas.\n\nO empreendimento é da Brozauto e está pronto, novo. São 36 apartamentos em 10 andares, com 4 unidades por andar.\n\n## Detalhes da unidade\n\n- Referência 303\n- 129 m² privativos\n- 3 dormitórios, sendo 3 suítes\n- 4 banheiros\n- 2 vagas de garagem\n- Novo, pronto para morar\n\n## Lazer e convivência\n\nO condomínio tem piscina, academia, quadra de futebol sete, playground e brinquedoteca. Para receber, há salão de festas, espaço gourmet, churrasqueira e fire place. Coworking, sala de jogos, espaço zen e pet place completam a estrutura, com portaria e segurança.\n\nValor a partir de R$ 1.524.804.\n\nConsulte o Imoplace para confirmar a disponibilidade, receber a planta e conhecer as condições de pagamento desta unidade.",
+      "seo": {
+        "titulo": "Domus Prime Essence | 3 suítes e 129 m² em Canoas",
+        "descricao": "Domus Prime Essence, Nossa Senhora das Graças, Canoas. Apartamento novo de 129 m², 3 suítes e 2 vagas a partir de R$ 1.524.804. Consulte a unidade."
+      },
+      "localizacao": {
+        "bairro": "Nossa Senhora das Graças",
+        "cidade": "Canoas",
+        "uf": "RS",
+        "endereco": "Rua Dom Pedro II, 49",
+        "lat": -29.929048,
+        "lng": -51.170431
+      },
+      "preco": 1524804.0,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": true,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": 3.0,
+      "suites": 3.0,
+      "banheiros": 4.0,
+      "vagas": 2.0,
+      "areaTotal": null,
+      "areaUtil": 129.0,
+      "comodidades": [
+        "Piscina",
+        "Churrasqueira",
+        "Academia",
+        "Elevador",
+        "Varanda",
+        "Salão de festas",
+        "Playground"
+      ],
+      "caracteristicasImovel": [
+        "Sacada",
+        "Lavabo",
+        "Closet",
+        "Lavanderia",
+        "Estar e jantar integrados"
+      ],
+      "caracteristicasCondominio": [
+        "Academia",
+        "Brinquedoteca",
+        "Churrasqueira condominial",
+        "Coworking",
+        "Elevador social",
+        "Espaço gourmet",
+        "Espaço zen",
+        "Fire place",
+        "Pet place",
+        "Piscina adulto",
+        "Playground",
+        "Portaria",
+        "Quadra futebol sete",
+        "Sala de jogos",
+        "Salão de festas",
+        "Segurança"
+      ],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": true,
+        "meta": true,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G2",
+          "nome": "Condomínio de apartamento",
+          "tipo": "Condomínio",
+          "titulo": "Condomínio de apartamento"
+        }
+      ],
+      "unidade": "Domus Prime Essence - Apto 303",
+      "video": {
+        "gerar": true,
+        "quando": "agora",
+        "agendadoEm": "",
+        "narracao2": "Localizado no Nossa senhora das graças em canoas, se procura apartamento com suíte, agende sua visita agora!"
+      },
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/image-i1664ab7234.v1.webp",
+          "legenda": "Fachada do Domus Prime Essence",
+          "alt": "Domus Prime Essence | 3 suítes e 129 m² no bairro Nossa Senhora das Graças, Canoas — foto 1",
+          "adaptativas": {
+            "largura": 1030,
+            "altura": 1228,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/adaptativas/l540-f6c9eb176ea72076/480.webp",
+                  "largura": 480,
+                  "altura": 572,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/adaptativas/l540-f6c9eb176ea72076/768.webp",
+                  "largura": 768,
+                  "altura": 916,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-f6c9eb176ea72076",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/image-ifecb5ebf2f.v1.webp",
+          "legenda": "Vista lateral da fachada",
+          "alt": "Domus Prime Essence | 3 suítes e 129 m² no bairro Nossa Senhora das Graças, Canoas — foto 2",
+          "adaptativas": {
+            "largura": 820,
+            "altura": 1024,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/adaptativas/l540-3dad85ae2dd33b02/480.webp",
+                  "largura": 480,
+                  "altura": 599,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-3dad85ae2dd33b02",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/image-i71c1a0b638.v1.webp",
+          "legenda": "Foto 3",
+          "alt": "Domus Prime Essence | 3 suítes e 129 m² no bairro Nossa Senhora das Graças, Canoas — foto 3",
+          "adaptativas": {
+            "largura": 820,
+            "altura": 1024,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/adaptativas/l540-3dad85ae2dd33b02/480.webp",
+                  "largura": 480,
+                  "altura": 599,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-3dad85ae2dd33b02",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/image-i0e2cbc81b0.v1.webp",
+          "legenda": "Living integrado",
+          "alt": "Domus Prime Essence | 3 suítes e 129 m² no bairro Nossa Senhora das Graças, Canoas — foto 4",
+          "adaptativas": {
+            "largura": 1024,
+            "altura": 576,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/adaptativas/l540-c1b5fd50e722fd0d/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/adaptativas/l540-c1b5fd50e722fd0d/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-c1b5fd50e722fd0d",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/image-idd2a2fed42.v1.webp",
+          "legenda": "Foto 5",
+          "alt": "Domus Prime Essence | 3 suítes e 129 m² no bairro Nossa Senhora das Graças, Canoas — foto 5",
+          "adaptativas": {
+            "largura": 1024,
+            "altura": 576,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/adaptativas/l540-c1b5fd50e722fd0d/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/adaptativas/l540-c1b5fd50e722fd0d/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-c1b5fd50e722fd0d",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/image-if65df6f2c7.v1.webp",
+          "legenda": "Cozinha",
+          "alt": "Domus Prime Essence | 3 suítes e 129 m² no bairro Nossa Senhora das Graças, Canoas — foto 6",
+          "adaptativas": {
+            "largura": 819,
+            "altura": 1024,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/adaptativas/l540-fa155d810a53de66/480.webp",
+                  "largura": 480,
+                  "altura": 600,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-fa155d810a53de66",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/image-iaeb6662080.v1.webp",
+          "legenda": "Dormitório de casal",
+          "alt": "Domus Prime Essence | 3 suítes e 129 m² no bairro Nossa Senhora das Graças, Canoas — foto 7",
+          "adaptativas": {
+            "largura": 1024,
+            "altura": 576,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/adaptativas/l540-c4a6fb475ce186b8/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/adaptativas/l540-c4a6fb475ce186b8/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-c4a6fb475ce186b8",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/image-i7f6bf043ab.v1.webp",
+          "legenda": "Dormitório",
+          "alt": "Domus Prime Essence | 3 suítes e 129 m² no bairro Nossa Senhora das Graças, Canoas — foto 8",
+          "adaptativas": {
+            "largura": 1024,
+            "altura": 770,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/adaptativas/l540-cf2b0a7f05d69f88/480.webp",
+                  "largura": 480,
+                  "altura": 361,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/adaptativas/l540-cf2b0a7f05d69f88/768.webp",
+                  "largura": 768,
+                  "altura": 578,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-cf2b0a7f05d69f88",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/image-i25f1d13768.v1.webp",
+          "legenda": "Banheiro",
+          "alt": "Domus Prime Essence | 3 suítes e 129 m² no bairro Nossa Senhora das Graças, Canoas — foto 9",
+          "adaptativas": {
+            "largura": 1024,
+            "altura": 722,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/adaptativas/l540-3c6b3a37784c408a/480.webp",
+                  "largura": 480,
+                  "altura": 338,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/adaptativas/l540-3c6b3a37784c408a/768.webp",
+                  "largura": 768,
+                  "altura": 542,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-3c6b3a37784c408a",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/image-ifbfda47cd9.v1.webp",
+          "legenda": "Piscina",
+          "alt": "Domus Prime Essence | 3 suítes e 129 m² no bairro Nossa Senhora das Graças, Canoas — foto 10",
+          "adaptativas": {
+            "largura": 1024,
+            "altura": 620,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/adaptativas/l540-0f9d9dade970a72d/480.webp",
+                  "largura": 480,
+                  "altura": 291,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/adaptativas/l540-0f9d9dade970a72d/768.webp",
+                  "largura": 768,
+                  "altura": 465,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-0f9d9dade970a72d",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/image-iab0e73fe2e.v1.webp",
+          "legenda": "Academia",
+          "alt": "Domus Prime Essence | 3 suítes e 129 m² no bairro Nossa Senhora das Graças, Canoas — foto 11",
+          "adaptativas": {
+            "largura": 1024,
+            "altura": 575,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/adaptativas/l540-d9986477f8036bca/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/adaptativas/l540-d9986477f8036bca/768.webp",
+                  "largura": 768,
+                  "altura": 431,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-d9986477f8036bca",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/image-ie881916a7c.v1.webp",
+          "legenda": "Salão de festas",
+          "alt": "Domus Prime Essence | 3 suítes e 129 m² no bairro Nossa Senhora das Graças, Canoas — foto 12",
+          "adaptativas": {
+            "largura": 1024,
+            "altura": 512,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/adaptativas/l540-0524f69e7ec67303/480.webp",
+                  "largura": 480,
+                  "altura": 240,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/adaptativas/l540-0524f69e7ec67303/768.webp",
+                  "largura": 768,
+                  "altura": 384,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-0524f69e7ec67303",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/image-i49bfc7843a.v1.webp",
+          "legenda": "Quadra de futebol sete",
+          "alt": "Domus Prime Essence | 3 suítes e 129 m² no bairro Nossa Senhora das Graças, Canoas — foto 13",
+          "adaptativas": {
+            "largura": 1024,
+            "altura": 576,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/adaptativas/l540-e1c3848cc9010cce/480.webp",
+                  "largura": 480,
+                  "altura": 270,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/adaptativas/l540-e1c3848cc9010cce/768.webp",
+                  "largura": 768,
+                  "altura": 432,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-e1c3848cc9010cce",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/image-ie944eb8502.v1.webp",
+          "legenda": "Living com vista para a sacada",
+          "alt": "Domus Prime Essence | 3 suítes e 129 m² no bairro Nossa Senhora das Graças, Canoas — foto 14",
+          "adaptativas": {
+            "largura": 1024,
+            "altura": 574,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/adaptativas/l540-4f929d8c2cd4734c/480.webp",
+                  "largura": 480,
+                  "altura": 269,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/adaptativas/l540-4f929d8c2cd4734c/768.webp",
+                  "largura": 768,
+                  "altura": 430,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-4f929d8c2cd4734c",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/image-i13004b2005.v1.webp",
+          "legenda": "Planta 3 suítes - 129,04 m²",
+          "alt": "Domus Prime Essence | 3 suítes e 129 m² no bairro Nossa Senhora das Graças, Canoas — foto 15",
+          "adaptativas": {
+            "largura": 1024,
+            "altura": 735,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/adaptativas/l540-0b5a64c36918106c/480.webp",
+                  "largura": 480,
+                  "altura": 345,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/adaptativas/l540-0b5a64c36918106c/768.webp",
+                  "largura": 768,
+                  "altura": 551,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-0b5a64c36918106c",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        }
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Canoas",
+          "uf": "RS",
+          "caminho": "cidades/canoas/"
+        },
+        "bairro": {
+          "nome": "Nossa Senhora das Graças",
+          "caminho": "cidades/canoas/nossa-senhora-das-gracas/"
         }
       }
     },

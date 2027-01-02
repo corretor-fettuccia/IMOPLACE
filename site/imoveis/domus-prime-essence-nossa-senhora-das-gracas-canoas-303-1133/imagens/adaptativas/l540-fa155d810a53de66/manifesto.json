@@ -1,0 +1,18 @@
+{
+  "largura": 819,
+  "altura": 1024,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/domus-prime-essence-nossa-senhora-das-gracas-canoas-303-1133/imagens/adaptativas/l540-fa155d810a53de66/480.webp",
+        "largura": 480,
+        "altura": 600,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-fa155d810a53de66",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}
