@@ -1,8 +1,8 @@
 {
   "schemaVersao": 2,
   "contrato": "imoplace-v1",
-  "geradoEm": "2027-01-02T02:41:05.359017+00:00",
-  "total": 122,
+  "geradoEm": "2027-01-02T03:04:54.892394+00:00",
+  "total": 123,
   "imoveis": [
     {
       "id": "1130",
@@ -18230,6 +18230,303 @@
           "nome": "Nova Santa Rita",
           "uf": "RS",
           "caminho": "cidades/nova-santa-rita/"
+        }
+      }
+    },
+    {
+      "id": "1131",
+      "codigo": "residencial-alpes-da-montanha-planalto-gramado-403a-1131",
+      "categoria": "venda",
+      "status": "publicado",
+      "url": "https://imoplace.com.br/imoveis/residencial-alpes-da-montanha-planalto-gramado-403a-1131/",
+      "destaque": false,
+      "tag": "",
+      "ordem": 0,
+      "atualizadoEm": "2027-01-02T03:03:47.938Z",
+      "tipo": "Apartamento",
+      "condicao": "Novo",
+      "titulo": "Residencial Alpes da Montanha | 2 dormitórios e 72 m² no bairro Planalto, Gramado",
+      "descricao": "Imoplace vende apartamento de 72 m² privativos no Residencial Alpes da Montanha, na Avenida das Hortênsias, 280, bairro Planalto, em Gramado.\n\nO apartamento 403 do bloco A está totalmente mobiliado. Para quem quer usar o imóvel logo após a mudança, isso reduz a lista de móveis a comprar e montar.\n\nA suíte reserva um banheiro para o casal. O segundo banheiro atende o outro dormitório e as visitas. A vaga de garagem corresponde ao box 21.\n\n## Detalhes da unidade\n- 2 dormitórios, sendo 1 suíte\n- 2 banheiros\n- 1 vaga de garagem\n- Novo, pronto e mobiliado\n\n**Valor de referência: R$ 1.290.000,00**\n\nConsulte o Imoplace para confirmar a disponibilidade, receber a planta e conhecer as condições de pagamento desta unidade.",
+      "seo": {
+        "titulo": "Residencial Alpes da Montanha | 72 m² em Planalto, Gramado",
+        "descricao": "Residencial Alpes da Montanha, Planalto, Gramado. Apartamento mobiliado de 72 m², 2 dormitórios, 1 suíte e 1 vaga por R$ 1.290.000. Consulte o 403A."
+      },
+      "localizacao": {
+        "bairro": "Planalto",
+        "cidade": "Gramado",
+        "uf": "RS",
+        "endereco": "Avenida das Hortênsias, 280",
+        "lat": -29.388708,
+        "lng": -50.883974
+      },
+      "preco": 1290000.0,
+      "condominio": null,
+      "iptuAnual": null,
+      "financiamento": false,
+      "permuta": false,
+      "documentacaoEmDia": false,
+      "dormitorios": 2.0,
+      "suites": 1.0,
+      "banheiros": 2.0,
+      "vagas": 1.0,
+      "areaTotal": null,
+      "areaUtil": 72.0,
+      "comodidades": [
+        "Mobiliado"
+      ],
+      "caracteristicasImovel": [
+        "Box de garagem 21"
+      ],
+      "caracteristicasCondominio": [],
+      "anunciante": {
+        "nome": "Roberto",
+        "creci": "83599-F",
+        "whatsapp": "5551998111078"
+      },
+      "feeds": {
+        "google": true,
+        "meta": true,
+        "disponibilidade": "in_stock"
+      },
+      "disponibilidade": "in_stock",
+      "vendidoEm": "",
+      "tarja": "",
+      "tarjaTexto": "",
+      "precoAnterior": null,
+      "grupos": [
+        {
+          "id": "G2",
+          "nome": "Condomínio de apartamento",
+          "tipo": "Condomínio",
+          "titulo": "Condomínio de apartamento"
+        }
+      ],
+      "unidade": "Apto 403 · Bloco A",
+      "video": {
+        "gerar": true,
+        "quando": "agendado",
+        "agendadoEm": "2027-01-02T18:00:00-03:00",
+        "narracao2": "Quer chegar a Gramado com a mudança resolvida? O apartamento já vem mobiliado, com suíte e vaga de garagem. Agende sua visita."
+      },
+      "midias": [],
+      "links_externos": [],
+      "imagens": [
+        {
+          "arquivo": "imoveis/residencial-alpes-da-montanha-planalto-gramado-403a-1131/imagens/image-i32aed36cce.v1.webp",
+          "legenda": "Fachada do Residencial Alpes da Montanha",
+          "alt": "Residencial Alpes da Montanha | 2 dormitórios e 72 m² no bairro Planalto, Gramado — foto 1",
+          "adaptativas": {
+            "largura": 1536,
+            "altura": 1024,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/residencial-alpes-da-montanha-planalto-gramado-403a-1131/imagens/adaptativas/l540-54dd7027a21b3fea/480.webp",
+                  "largura": 480,
+                  "altura": 320,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/residencial-alpes-da-montanha-planalto-gramado-403a-1131/imagens/adaptativas/l540-54dd7027a21b3fea/768.webp",
+                  "largura": 768,
+                  "altura": 512,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/residencial-alpes-da-montanha-planalto-gramado-403a-1131/imagens/adaptativas/l540-54dd7027a21b3fea/960.webp",
+                  "largura": 960,
+                  "altura": 640,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-54dd7027a21b3fea",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/residencial-alpes-da-montanha-planalto-gramado-403a-1131/imagens/clipboard-i063959f0e9.v1.webp",
+          "legenda": "Sala de estar",
+          "alt": "Residencial Alpes da Montanha | 2 dormitórios e 72 m² no bairro Planalto, Gramado — foto 2",
+          "adaptativas": {
+            "largura": 1537,
+            "altura": 1023,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/residencial-alpes-da-montanha-planalto-gramado-403a-1131/imagens/adaptativas/l540-5bff3f8e826ea369/480.webp",
+                  "largura": 480,
+                  "altura": 319,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/residencial-alpes-da-montanha-planalto-gramado-403a-1131/imagens/adaptativas/l540-5bff3f8e826ea369/768.webp",
+                  "largura": 768,
+                  "altura": 511,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/residencial-alpes-da-montanha-planalto-gramado-403a-1131/imagens/adaptativas/l540-5bff3f8e826ea369/960.webp",
+                  "largura": 960,
+                  "altura": 639,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-5bff3f8e826ea369",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/residencial-alpes-da-montanha-planalto-gramado-403a-1131/imagens/clipboard-ia3b33e0900.v1.webp",
+          "legenda": "Cozinha com bancada",
+          "alt": "Residencial Alpes da Montanha | 2 dormitórios e 72 m² no bairro Planalto, Gramado — foto 3",
+          "adaptativas": {
+            "largura": 1537,
+            "altura": 1023,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/residencial-alpes-da-montanha-planalto-gramado-403a-1131/imagens/adaptativas/l540-121e04ed4edaf14a/480.webp",
+                  "largura": 480,
+                  "altura": 319,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/residencial-alpes-da-montanha-planalto-gramado-403a-1131/imagens/adaptativas/l540-121e04ed4edaf14a/768.webp",
+                  "largura": 768,
+                  "altura": 511,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/residencial-alpes-da-montanha-planalto-gramado-403a-1131/imagens/adaptativas/l540-121e04ed4edaf14a/960.webp",
+                  "largura": 960,
+                  "altura": 639,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-121e04ed4edaf14a",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/residencial-alpes-da-montanha-planalto-gramado-403a-1131/imagens/clipboard-i872af98aa1.v1.webp",
+          "legenda": "Dormitório de casal",
+          "alt": "Residencial Alpes da Montanha | 2 dormitórios e 72 m² no bairro Planalto, Gramado — foto 4",
+          "adaptativas": {
+            "largura": 1538,
+            "altura": 1023,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/residencial-alpes-da-montanha-planalto-gramado-403a-1131/imagens/adaptativas/l540-eba873fdc731f3c4/480.webp",
+                  "largura": 480,
+                  "altura": 319,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/residencial-alpes-da-montanha-planalto-gramado-403a-1131/imagens/adaptativas/l540-eba873fdc731f3c4/768.webp",
+                  "largura": 768,
+                  "altura": 511,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/residencial-alpes-da-montanha-planalto-gramado-403a-1131/imagens/adaptativas/l540-eba873fdc731f3c4/960.webp",
+                  "largura": 960,
+                  "altura": 639,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-eba873fdc731f3c4",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/residencial-alpes-da-montanha-planalto-gramado-403a-1131/imagens/clipboard-i2c39ed238a.v1.webp",
+          "legenda": "Banheiro com box de vidro",
+          "alt": "Residencial Alpes da Montanha | 2 dormitórios e 72 m² no bairro Planalto, Gramado — foto 5",
+          "adaptativas": {
+            "largura": 1536,
+            "altura": 1024,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/residencial-alpes-da-montanha-planalto-gramado-403a-1131/imagens/adaptativas/l540-415e2a2bf2f072fb/480.webp",
+                  "largura": 480,
+                  "altura": 320,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/residencial-alpes-da-montanha-planalto-gramado-403a-1131/imagens/adaptativas/l540-415e2a2bf2f072fb/768.webp",
+                  "largura": 768,
+                  "altura": 512,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/residencial-alpes-da-montanha-planalto-gramado-403a-1131/imagens/adaptativas/l540-415e2a2bf2f072fb/960.webp",
+                  "largura": 960,
+                  "altura": 640,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-415e2a2bf2f072fb",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        },
+        {
+          "arquivo": "imoveis/residencial-alpes-da-montanha-planalto-gramado-403a-1131/imagens/image-i647239df3b.v1.webp",
+          "legenda": "Vista aérea do entorno ao anoitecer",
+          "alt": "Residencial Alpes da Montanha | 2 dormitórios e 72 m² no bairro Planalto, Gramado — foto 6",
+          "adaptativas": {
+            "largura": 1608,
+            "altura": 978,
+            "formatos": {
+              "webp": [
+                {
+                  "arquivo": "imoveis/residencial-alpes-da-montanha-planalto-gramado-403a-1131/imagens/adaptativas/l540-8d75faf891c0ff8c/480.webp",
+                  "largura": 480,
+                  "altura": 292,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/residencial-alpes-da-montanha-planalto-gramado-403a-1131/imagens/adaptativas/l540-8d75faf891c0ff8c/768.webp",
+                  "largura": 768,
+                  "altura": 467,
+                  "mime": "image/webp"
+                },
+                {
+                  "arquivo": "imoveis/residencial-alpes-da-montanha-planalto-gramado-403a-1131/imagens/adaptativas/l540-8d75faf891c0ff8c/960.webp",
+                  "largura": 960,
+                  "altura": 584,
+                  "mime": "image/webp"
+                }
+              ]
+            },
+            "versaoConteudo": "l540-8d75faf891c0ff8c",
+            "origem": "webp-legado-leve",
+            "incluirOriginal": true,
+            "preferido": "webp"
+          }
+        }
+      ],
+      "paginasLocal": {
+        "cidade": {
+          "nome": "Gramado",
+          "uf": "RS",
+          "caminho": "cidades/gramado/"
         }
       }
     },

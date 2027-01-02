@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2027-01-02T02:41:05+00:00",
+  "geradoEm": "2027-01-02T03:04:54+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -117,9 +117,9 @@
     {
       "caminho": "cidades/gramado/",
       "tipo": "cidade",
-      "imoveis": 3,
+      "imoveis": 4,
       "indexar": true,
-      "lastmod": "2027-01-02T02:39:30+00:00"
+      "lastmod": "2027-01-02T03:03:47+00:00"
     },
     {
       "caminho": "cidades/gramado/centro/",
@@ -655,6 +655,13 @@
         "nome": "Nova Santa Rita",
         "uf": "RS",
         "caminho": "cidades/nova-santa-rita/"
+      }
+    },
+    "residencial-alpes-da-montanha-planalto-gramado-403a-1131": {
+      "cidade": {
+        "nome": "Gramado",
+        "uf": "RS",
+        "caminho": "cidades/gramado/"
       }
     },
     "paseo-da-imprensa-sala-comercial-marechal-rondon-canoas-1129": {

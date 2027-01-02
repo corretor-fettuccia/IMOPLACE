@@ -1,0 +1,30 @@
+{
+  "largura": 1608,
+  "altura": 978,
+  "formatos": {
+    "webp": [
+      {
+        "arquivo": "imoveis/residencial-alpes-da-montanha-planalto-gramado-403a-1131/imagens/adaptativas/l540-8d75faf891c0ff8c/480.webp",
+        "largura": 480,
+        "altura": 292,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/residencial-alpes-da-montanha-planalto-gramado-403a-1131/imagens/adaptativas/l540-8d75faf891c0ff8c/768.webp",
+        "largura": 768,
+        "altura": 467,
+        "mime": "image/webp"
+      },
+      {
+        "arquivo": "imoveis/residencial-alpes-da-montanha-planalto-gramado-403a-1131/imagens/adaptativas/l540-8d75faf891c0ff8c/960.webp",
+        "largura": 960,
+        "altura": 584,
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "versaoConteudo": "l540-8d75faf891c0ff8c",
+  "origem": "webp-legado-leve",
+  "incluirOriginal": true,
+  "preferido": "webp"
+}
