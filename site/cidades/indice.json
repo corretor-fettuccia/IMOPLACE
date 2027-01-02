@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2027-01-02T03:04:54+00:00",
+  "geradoEm": "2027-01-02T03:07:00+00:00",
   "minimoIndexar": 3,
   "paginas": [
     {
@@ -224,7 +224,7 @@
       "tipo": "bairro",
       "imoveis": 5,
       "indexar": true,
-      "lastmod": "2026-12-29T19:58:39+00:00"
+      "lastmod": "2026-12-29T23:07:55+00:00"
     },
     {
       "caminho": "cidades/porto-alegre/centro-historico/",
